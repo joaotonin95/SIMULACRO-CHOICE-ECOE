@@ -8058,6 +8058,331 @@
       "Estudio contrastado del colon por enema",
       "Tomografía de abdomen y pelvis"
     ]
+  },
+  {
+    "originalId": "febrero-2025:16",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "Ante una TVP probable corresponde una ecografía venosa proximal con compresión. La falta de compresibilidad de la vena es el hallazgo clave. Un resultado negativo se interpreta junto con el dímero D para decidir si se repite el estudio.",
+    "o": {
+      "A": "La radiografía puede detectar una fractura, pero no demuestra la permeabilidad de las venas profundas.",
+      "C": "La angio-TC pulmonar se utiliza ante sospecha de embolia pulmonar. No es el estudio inicial para esta pierna sintomática.",
+      "D": "La resonancia no es de primera línea cuando las venas proximales pueden evaluarse de inmediato mediante ecografía."
+    },
+    "src": "NICE NG158 · Diagnóstico de TVP probable, recomendaciones 1.1.3–1.1.6",
+    "src_url": "https://www.nice.org.uk/guidance/NG158/chapter/recommendations",
+    "stem": "Una mujer con cirugía ortopédica reciente presenta edema unilateral, dolor sobre el trayecto venoso profundo y pantorrilla 4 cm mayor que la contralateral. Tiene probabilidad clínica alta de TVP y ecografía disponible de inmediato. ¿Cuál es el estudio inicial?",
+    "options": [
+      "Radiografía de pierna",
+      "Ecografía venosa proximal con compresión",
+      "Angio-TC pulmonar",
+      "Resonancia magnética de la pierna"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:17",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "Un recuento de 90.000 plaquetas/µl demuestra trombocitopenia y está por debajo del umbral de 100.000/µl del criterio hematológico. Para atribuirla al lupus hay que evaluar otras causas.",
+    "o": {
+      "A": "La neutropenia se identifica mediante el recuento absoluto de neutrófilos.",
+      "C": "La policitemia implica aumento de la masa eritrocitaria y se evalúa con hemoglobina y hematocrito.",
+      "D": "La linfocitosis corresponde a un aumento de los linfocitos, un dato que el caso no aporta."
+    },
+    "src": "EULAR/ACR · Criterios de clasificación de LES 2019, definición del dominio hematológico",
+    "src_url": "https://ard.bmj.com/content/annrheumdis/early/2019/08/01/annrheumdis-2018-214819.full.pdf",
+    "stem": "Paciente con lupus y recuento de plaquetas confirmado de 90.000/µL. ¿Qué alteración hematológica demuestra este resultado?",
+    "options": [
+      "Neutropenia",
+      "Trombocitopenia",
+      "Policitemia",
+      "Linfocitosis"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:18",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "La bacteriemia por S. aureus asociada a una vegetación tricuspídea localiza la infección en el corazón derecho. Los émbolos sépticos que llegan a los pulmones explican los nódulos cavitados y el dolor pleurítico.",
+    "o": {
+      "A": "Las vegetaciones izquierdas embolizan habitualmente hacia la circulación sistémica. Aquí la lesión demostrada es tricuspídea.",
+      "C": "Una miocarditis puede alterar la función ventricular, pero no explica una vegetación valvular con bacteriemia persistente.",
+      "D": "La pericarditis puede producir dolor pleurítico, pero no explica la vegetación tricuspídea ni los émbolos sépticos pulmonares."
+    },
+    "src": "ESC 2023 · Guía de endocarditis, sección 12.6 sobre endocarditis derecha",
+    "src_url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107?login=true",
+    "stem": "Un hombre que se inyecta drogas tiene fiebre persistente y dolor pleurítico. Dos juegos de hemocultivos dan positivos para S. aureus. La TC muestra nódulos pulmonares periféricos cavitados y el ecocardiograma una vegetación tricuspídea, sin lesiones izquierdas. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:19",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "La orina permanece concentrada pese a la hipotonicidad plasmática. La euvolemia y el sodio urinario mayor de 30 mmol/l, sin diuréticos ni insuficiencia renal, tiroidea o suprarrenal, respaldan SIAD. El carcinoma microcítico es una causa paraneoplásica reconocida.",
+    "o": {
+      "A": "Las metástasis podrían causar confusión, pero por sí solas no explican tan directamente el patrón de osmolalidad y sodio urinarios.",
+      "C": "La calcemia es normal. La hipercalcemia no explica esta hiponatremia hipotónica con orina concentrada.",
+      "D": "La obstrucción de la vena cava superior suele causar edema facial y congestión venosa, sin este patrón de balance hídrico."
+    },
+    "src": "Guía europea de hiponatremia · Criterios diagnósticos de antidiuresis inapropiada, tabla 6 de la guía completa",
+    "src_url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "stem": "Un hombre con carcinoma pulmonar microcítico consulta por náuseas y confusión. Está clínicamente euvolémico. Tiene sodio 118 mmol/l, osmolalidad plasmática 250 mOsm/kg, urinaria 500 mOsm/kg y sodio urinario 65 mmol/l. La glucemia, calcemia y función renal, tiroidea y suprarrenal son normales. No usa diuréticos. ¿Qué síndrome explica mejor los hallazgos?"
+  },
+  {
+    "originalId": "febrero-2025:20",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "La trombocitopenia grave aislada con sangrado mucocutáneo, sin esquistocitos y con tiempos de coagulación normales orienta a trombocitopenia inmune. Es un diagnóstico de exclusión. El sangrado activo con 8.000 plaquetas/µl requiere evaluación urgente.",
+    "o": {
+      "A": "La hemofilia produce un déficit de factores de coagulación y suele cursar con plaquetas normales y sangrado profundo.",
+      "C": "Una leucemia puede causar sangrado, pero la conservación de las otras series y la ausencia de blastos favorecen PTI en este caso.",
+      "D": "En la CID se consumen plaquetas y factores. Un INR y un TTPa normales con trombocitopenia aislada hacen menos probable una coagulopatía de consumo manifiesta."
+    },
+    "src": "International Consensus Report · Investigation and management of primary immune thrombocytopenia, diagnóstico en adultos",
+    "src_url": "https://doi.org/10.1182/bloodadvances.2019000812",
+    "stem": "Un hombre de 38 años presenta equimosis, epistaxis y hematuria. Tiene 8.000 plaquetas/µl en dos muestras, Hb 13 g/dl, leucocitos 7.500/µl, INR y TTPa normales. El frotis no muestra agregados, blastos ni esquistocitos. ¿Cuál es la primera hipótesis diagnóstica?",
+    "options": [
+      "Hemofilia",
+      "Trombocitopenia inmune (PTI)",
+      "Leucemia aguda",
+      "Coagulación intravascular diseminada"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:21",
+    "verifiedOn": "2026-11-27",
+    "a": "D",
+    "why": "La dapagliflozina inhibe SGLT2 y aumenta la excreción urinaria de glucosa. La diabetes insípida es un trastorno de la regulación del agua y no es una indicación aprobada de este fármaco.",
+    "o": {
+      "A": "La dapagliflozina está indicada para el tratamiento de la diabetes tipo 2 en pacientes seleccionados.",
+      "B": "La insuficiencia cardíaca crónica sintomática en adultos es una indicación, aun sin diabetes.",
+      "C": "La enfermedad renal crónica en adultos es otra indicación. La selección clínica depende, entre otros factores, de la función renal."
+    },
+    "src": "Agencia Europea de Medicamentos · Forxiga, indicaciones terapéuticas",
+    "src_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forxiga"
+  },
+  {
+    "originalId": "febrero-2025:22",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "El frotamiento ocular repetido se asocia con el queratocono y su progresión. Conviene preguntar específicamente por el hábito, desalentar el frotamiento y tratar la alergia o el prurito que lo desencadenan.",
+    "o": {
+      "A": "Los anteojos corrigen defectos refractivos y su uso para leer no aplica presión repetida sobre la córnea.",
+      "C": "La lectura con iluminación artificial no produce el microtrauma asociado al frotamiento.",
+      "D": "Los filtros ultravioleta brindan protección frente a radiación. No se consideran un hábito que favorezca la ectasia."
+    },
+    "src": "ERN-EYE 2026 · Paediatric Keratoconus, consenso clínico sobre diagnóstico, tratamiento y seguimiento",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13518778/",
+    "stem": "En un adolescente con queratocono, ¿qué hábito conviene identificar y desalentar por su asociación con la progresión de la ectasia?",
+    "options": [
+      "Usar anteojos para leer",
+      "Frotarse los ojos con frecuencia",
+      "Leer con luz artificial",
+      "Usar lentes con filtro ultravioleta"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:23",
+    "verifiedOn": "2026-11-27",
+    "a": "A",
+    "why": "En la poliartritis periférica se inicia pronto un fármaco convencional modificador de la enfermedad. EULAR prefiere metotrexato si hay psoriasis cutánea clínicamente relevante y no existen contraindicaciones.",
+    "o": {
+      "B": "El adalimumab es eficaz, pero en la estrategia escalonada de EULAR suele indicarse tras respuesta insuficiente a un modificador convencional.",
+      "C": "La prednisona sistémica no es la terapia de base para controlar la evolución articular y cutánea.",
+      "D": "La hidroxicloroquina no integra los modificadores convencionales preferidos para la artritis psoriásica y puede exacerbar las lesiones cutáneas."
+    },
+    "src": "EULAR · Recomendaciones farmacológicas para artritis psoriásica, actualización 2023, recomendación 3",
+    "src_url": "https://ard.bmj.com/content/early/2024/03/18/ard-2024-225531?versioned=true",
+    "stem": "Un varón de 40 años tiene artritis psoriásica confirmada, con sinovitis en seis articulaciones de las manos y placas cutáneas extensas. No recibió modificadores de la enfermedad y no tiene contraindicaciones para ellos. Según EULAR, ¿qué fármaco convencional se prefiere inicialmente?"
+  },
+  {
+    "originalId": "febrero-2025:24",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "El dolor de cuatro horas y la elevación persistente del ST indican reperfusión inmediata. La angioplastia primaria es la estrategia preferida cuando el centro puede realizarla oportunamente.",
+    "o": {
+      "A": "Una prueba de esfuerzo demora la reperfusión y está contraindicada durante un infarto agudo en evolución.",
+      "C": "Con clínica y ECG diagnósticos no se esperan mediciones seriadas de troponina para activar hemodinamia.",
+      "D": "La fibrinólisis se reserva para situaciones en las que no se logra angioplastia en tiempo adecuado. Después requiere traslado y evaluación invasiva, no alta inmediata."
+    },
+    "src": "ACC/AHA 2025 · Guía de síndromes coronarios agudos, reperfusión en IAM con elevación del ST",
+    "src_url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+    "stem": "Adulto con dolor isquémico de cuatro horas y elevación persistente del ST en derivaciones contiguas. Está en un centro con hemodinamia disponible inmediatamente. ¿Qué estrategia de reperfusión se prefiere?",
+    "options": [
+      "Ergometría",
+      "Angioplastia coronaria primaria",
+      "Esperar troponinas seriadas",
+      "Fibrinólisis seguida de alta"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:25",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "La metrorragia, el tamaño uterino mayor de lo esperado, los vómitos y la imagen intrauterina multiquística sin embrión sugieren mola hidatidiforme completa. El material evacuado debe estudiarse por anatomía patológica.",
+    "o": {
+      "A": "La hiperémesis explica los vómitos y la deshidratación, pero no el patrón ecográfico ni el útero mayor que la edad gestacional.",
+      "C": "Una amenaza de aborto puede causar sangrado, pero no explica el tejido intrauterino multiquístico y la marcada discordancia de tamaño.",
+      "D": "Un ectópico puede sangrar, pero no explica esta masa de aspecto molar dentro de la cavidad uterina."
+    },
+    "src": "FIGO · Diagnosis and management of gestational trophoblastic disease, actualización 2025",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411817/",
+    "stem": "Una gestante de 10 semanas por fecha confiable consulta por vómitos intensos y metrorragia. El útero es mayor que lo esperado y la ecografía muestra tejido intrauterino heterogéneo con múltiples espacios quísticos, sin embrión. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:26",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "El desprendimiento puede provocar un hematoma retroplacentario que no drena por vagina. El dolor súbito, la hipertonía uterina y el shock con escaso o nulo sangrado externo son característicos y requieren atención obstétrica inmediata.",
+    "o": {
+      "A": "En la rotura suelen existir factores como cicatriz uterina o trabajo de parto y pueden perderse la presentación y el contorno uterino. El útero hipertónico y doloroso orienta a desprendimiento.",
+      "C": "La placenta previa suele causar sangrado visible e indoloro con útero relajado.",
+      "D": "Un ectópico roto es una causa de hemorragia temprana. No explica la hipertonía de una gestación intrauterina confirmada en el tercer trimestre."
+    },
+    "src": "Manual MSD profesional · Desprendimiento prematuro de placenta, hemorragia oculta",
+    "src_url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae?autoredirectid=20197&ruleredirectid=742autoredirectid%3D23514",
+    "stem": "Una mujer con gestación intrauterina de 34 semanas, sin cicatriz uterina ni trabajo de parto, presenta dolor abdominal súbito, útero hipertónico y doloroso, TA 80/40 mmHg y pulso de 120/min. No hay sangrado vaginal visible. ¿Qué complicación sospechás primero?"
+  },
+  {
+    "originalId": "febrero-2025:27",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "A las 12 horas se puede administrar levonorgestrel 1,5 mg por vía oral en dosis única. La migraña y el tabaquismo no impiden usar este método de emergencia sin estrógeno.",
+    "o": {
+      "A": "Iniciar un anticonceptivo combinado de uso diario no protege retroactivamente esta relación. El esquema combinado de emergencia tiene menor eficacia y más efectos adversos que el levonorgestrel.",
+      "C": "El DIU de cobre es una alternativa de emergencia muy eficaz, pero la paciente lo rechazó luego del asesoramiento.",
+      "D": "La rotura del preservativo implica riesgo de embarazo. Todavía está dentro de la ventana para anticoncepción de emergencia."
+    },
+    "src": "AMAdA · Consenso de anticoncepción de emergencia 2026, levonorgestrel y DIU de cobre",
+    "src_url": "https://amada.org.ar/images/AMAdA_Consenso_de_anticoncepcion_de_emergencia_2026.pdf",
+    "stem": "Una mujer de 20 años consulta 12 horas después de la rotura del preservativo. Fuma y tiene migraña en tratamiento con propranolol. Desea evitar un embarazo y, tras recibir información sobre las opciones, elige un método oral y descarta el DIU. ¿Cuál de estas conductas corresponde?"
+  },
+  {
+    "originalId": "febrero-2025:28",
+    "verifiedOn": "2026-11-27",
+    "a": "C",
+    "why": "La atonía es la causa más frecuente de hemorragia posparto primaria. Al no contraerse eficazmente el miometrio tras el alumbramiento, quedan abiertos los vasos del lecho placentario.",
+    "o": {
+      "A": "El desgarro puede producir sangrado importante incluso con útero firme, pero es menos frecuente que la atonía.",
+      "B": "El tejido placentario retenido dificulta la contracción y puede causar sangrado. No encabeza la frecuencia global.",
+      "D": "Una coagulopatía puede causar o agravar la hemorragia, pero es menos habitual como causa inicial."
+    },
+    "src": "FEBRASGO · Postpartum hemorrhage: prevention, diagnosis and non-surgical management, etiología",
+    "src_url": "https://www.febrasgo.org.br/images/pec/FPS---Ediicao-Especial-2024_1_Ingles.pdf"
+  },
+  {
+    "originalId": "febrero-2025:29",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "El sacubitrilo se convierte en LBQ657, que inhibe la neprilisina y reduce la degradación de péptidos natriuréticos. Se utiliza combinado con valsartán, que bloquea el receptor AT1.",
+    "o": {
+      "A": "El enalapril inhibe la enzima convertidora de angiotensina.",
+      "C": "La espironolactona antagoniza el receptor de mineralocorticoides.",
+      "D": "La furosemida es un diurético de asa que inhibe el cotransportador Na⁺/K⁺/2Cl⁻."
+    },
+    "src": "EMA · Entresto, ficha técnica, sección 5.1, mecanismo de acción",
+    "src_url": "https://www.ema.europa.eu/en/documents/product-information/entresto-epar-product-information_en.pdf"
+  },
+  {
+    "originalId": "febrero-2025:30",
+    "verifiedOn": "2026-11-27",
+    "a": "C",
+    "why": "Después de una prueba de concepto positiva, el ensayo compara dosis para elegir la que ofrezca un balance adecuado entre efecto y toxicidad antes de la fase confirmatoria. Ese objetivo es típico de fase IIb. El número de participantes, por sí solo, no define la fase.",
+    "o": {
+      "A": "La fase I se centra en la evaluación inicial de seguridad, tolerabilidad y farmacocinética. El caso ya superó esa etapa.",
+      "B": "La fase IIa busca habitualmente la primera señal de eficacia en pacientes, que aquí ya se obtuvo.",
+      "D": "La fase III evalúa de forma confirmatoria la estrategia seleccionada. Este ensayo todavía está eligiendo la dosis."
+    },
+    "src": "JACC: Basic to Translational Science · Derisking Phase II Clinical Trials in Heart Failure, prueba de concepto y selección de dosis",
+    "src_url": "https://www.jacc.org/doi/10.1016/j.jacbts.2025.04.003",
+    "stem": "Un fármaco para insuficiencia cardíaca ya completó la evaluación inicial de seguridad y mostró una señal de eficacia en la prueba de concepto. Ahora se comparan cuatro dosis frente a placebo para seleccionar el esquema que pasará al ensayo confirmatorio. En la subdivisión convencional del desarrollo clínico, ¿qué fase describe mejor este objetivo?",
+    "options": [
+      "Fase I",
+      "Fase IIa",
+      "Fase IIb",
+      "Fase III"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:31",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "Una mamografía negativa no descarta una lesión palpable. El siguiente estudio indicado es la ecografía dirigida al sitio exacto del nódulo para buscar un correlato y definir si corresponde biopsia.",
+    "o": {
+      "A": "La biopsia excisional no es el primer paso en un nódulo móvil sin signos clínicos de alta sospecha. Si hay discordancia persistente o una lesión sospechosa se evalúa biopsia percutánea.",
+      "C": "La resonancia no es el siguiente estudio de rutina para caracterizar este nódulo palpable.",
+      "D": "La mamografía diagnóstica ya está completa. Repetir las mismas proyecciones aporta menos que estudiar el sitio palpable con ecografía."
+    },
+    "src": "ACR Appropriateness Criteria · Palpable Breast Masses, variante 5, mamografía negativa en mayores de 40 años",
+    "src_url": "https://acsearch.acr.org/docs/69495/narrative/",
+    "stem": "Una mujer de 44 años tiene un nódulo palpable móvil de 2 cm en el cuadrante superoexterno derecho, sin adenopatías. La mamografía diagnóstica, con proyecciones completas, es BI-RADS 1 y no muestra correlato. ¿Qué estudio por imágenes corresponde ahora?"
+  },
+  {
+    "originalId": "febrero-2025:32",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "En una presentación pelviana de pies se desaconseja planificar el parto vaginal. La rotura de membranas aumenta la preocupación por prolapso de cordón. Con nacimiento no inminente, se evalúa el bienestar fetal y se procede a la cesárea acordada.",
+    "o": {
+      "A": "La inducción no resuelve la presentación desfavorable y contradice la vía elegida tras el asesoramiento.",
+      "C": "A las 37 semanas no corresponde demorar el nacimiento sólo para maduración pulmonar en este escenario.",
+      "D": "La amniocentesis no aporta información necesaria para decidir la vía de nacimiento."
+    },
+    "src": "RCOG · Breech baby at the end of pregnancy, elección de la vía de nacimiento",
+    "src_url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy",
+    "stem": "Una gestante de 37 semanas con rotura de membranas confirmada tiene presentación pelviana de pies, sin prolapso de cordón, con frecuencia fetal normal y parto no inminente. Había elegido cesárea tras el asesoramiento y mantiene su decisión. ¿Qué conducta corresponde?"
+  },
+  {
+    "originalId": "febrero-2025:33",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "Con hipertensión persistente de 150/100 mmHg tras reposo y reevaluación, corresponde iniciar antihipertensivo oral y controlar la respuesta. Si se alcanza el objetivo, los estudios son normales y hay acceso a controles, se puede organizar vigilancia ambulatoria estrecha de la madre y del feto.",
+    "o": {
+      "A": "Dar el alta sin tratar ni verificar la respuesta deja sin abordar cifras persistentemente elevadas.",
+      "C": "A las 33 semanas, sin criterios de gravedad ni compromiso fetal, no se indica finalizar de inmediato sólo por esta cifra de presión.",
+      "D": "La nifedipina sublingual puede provocar una caída brusca de presión. No corresponde como estrategia para hipertensión persistente no severa."
+    },
+    "src": "Ministerio de Salud de la Provincia de Buenos Aires · Guía para el abordaje integral de la hipertensión en el embarazo, HTA no severa",
+    "src_url": "https://normas.gba.gob.ar/anexos/descargar/dV9LrRoB.pdf",
+    "stem": "Una primigesta de 33 semanas, normotensa antes de las 20 semanas, mantiene TA de 150/100 mmHg en controles seriados durante cuatro horas. Está asintomática, sin proteinuria ni alteraciones de plaquetas, creatinina o transaminasas. La evaluación fetal es normal. Según la guía bonaerense, ¿cuál es la conducta?",
+    "options": [
+      "Alta sin medicación ni control de la respuesta tensional",
+      "Iniciar antihipertensivo oral, comprobar respuesta y planificar seguimiento maternofetal estrecho si se estabiliza",
+      "Interrumpir inmediatamente el embarazo",
+      "Administrar nifedipina sublingual"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:34",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "La debilidad progresiva relativamente simétrica, las parestesias y la arreflexia después de una diarrea orientan a Guillain-Barré. Requiere evaluación hospitalaria urgente, incluida la vigilancia respiratoria y autonómica.",
+    "o": {
+      "A": "La esclerosis múltiple afecta el sistema nervioso central y suele dar signos focales o piramidales, más que una parálisis flácida ascendente con arreflexia.",
+      "C": "La mielitis transversa suele acompañarse de nivel sensitivo o disfunción esfinteriana. El patrón periférico bilateral posinfeccioso favorece Guillain-Barré.",
+      "D": "La polineuropatía diabética distal suele ser crónica y de predominio sensitivo. No explica bien la rápida progresión en 48 horas."
+    },
+    "src": "EAN/PNS 2023 · Guideline on diagnosis and treatment of Guillain–Barré syndrome, criterios clínicos",
+    "src_url": "https://aanfiles.blob.core.windows.net/guidelines/61598405-ac04-42cf-898c-5eb582e55ebc/J%20Peripheral%20Nervous%20Sys%20-%202023%20-%20Doorn%20-%20European%20Academy%20of%20Neurology%20Peripheral%20Nerve%20Society%20Guideline%20on%20diagnosis%20and.pdf",
+    "stem": "Una mujer de 32 años tuvo diarrea autolimitada hace dos semanas. En las últimas 48 horas desarrolló parestesias y debilidad simétrica progresiva en ambas piernas que se extendió a las manos. Tiene arreflexia, sin nivel sensitivo ni trastorno esfinteriano. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:35",
+    "verifiedOn": "2026-11-27",
+    "a": "B",
+    "why": "En la referencia de la OMS para 5 a 19 años, un IMC para edad y sexo por encima de +2 desvíos estándar se clasifica como obesidad. El puntaje +2,4 supera ese umbral.",
+    "o": {
+      "A": "El IMC está por encima del rango de peso adecuado para edad y sexo.",
+      "C": "La delgadez corresponde a un IMC para la edad inferior a −2 desvíos estándar.",
+      "D": "La talla baja se determina mediante talla para la edad. No puede clasificarse con este valor de IMC."
+    },
+    "src": "OMS · Referencia de crecimiento de 5 a 19 años, interpretación del IMC para la edad",
+    "src_url": "https://www.who.int/tools/growth-Reference-Data-for-5to19-years/indicators/bmi-for-Age",
+    "stem": "Niño de 11 años con IMC para edad y sexo de +2,4 desvíos estándar según OMS. ¿Cuál es la clasificación?",
+    "options": [
+      "Peso adecuado",
+      "Obesidad",
+      "Delgadez",
+      "Talla baja"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
