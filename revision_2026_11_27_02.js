@@ -9039,6 +9039,337 @@
       "Se pueden considerar metas menos estrictas ante fragilidad o alto riesgo de hipoglucemia",
       "Una HbA1c menor de 8 % siempre indica que se alcanzó la meta individual"
     ]
+  },
+  {
+    "originalId": "febrero-2025:76",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Una masa umbilical firme, irregular, fija y progresiva con pérdida de peso hace sospechar una metástasis umbilical de un tumor abdominal o pelviano. El aspecto orienta al nódulo de la hermana María José y requiere confirmación histológica y búsqueda del primario.",
+    "o": {
+      "A": "Un lipoma suele ser blando y móvil y no explica el síndrome constitucional.",
+      "B": "Una hernia incarcerada puede ser irreductible, pero se espera un defecto de pared con contenido herniario. El crecimiento nodular irregular con pérdida de peso favorece neoplasia.",
+      "D": "Un absceso suele ser doloroso, con calor, eritema o fluctuación. La evolución indolora durante meses lo hace menos probable."
+    },
+    "src": "Clinical Case Reports · Sister Mary Joseph nodule, presentación clínica de metástasis umbilical",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4736531/"
+  },
+  {
+    "originalId": "febrero-2025:77",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La aparición de tenesmo, diarrea y sangrado durante la irradiación pelviana, con inflamación limitada al recto expuesto, orienta a proctitis actínica aguda.",
+    "o": {
+      "A": "La colitis ulcerosa también puede limitarse al recto, pero el inicio durante la irradiación y los hallazgos confinados al campo tratado favorecen una causa actínica.",
+      "B": "La infección por C. difficile suele provocar diarrea y puede afectar segmentos más extensos. No explica tan bien la distribución ni el momento de aparición.",
+      "D": "Un tumor rectal podría sangrar, pero aquí predomina inflamación difusa sin lesión focal y el inicio coincide con la radioterapia."
+    },
+    "src": "National Cancer Institute · Radiation Proctitis, síntomas y relación temporal con la radioterapia",
+    "src_url": "https://www.cancer.gov/about-cancer/treatment/side-effects/radiation-proctitis",
+    "stem": "Un hombre de 68 años recibe radioterapia pelviana por cáncer de próstata desde hace cuatro semanas. Presenta tenesmo, diarrea, moco y escasa sangre roja. La rectosigmoidoscopia muestra eritema y friabilidad difusos en el recto irradiado, sin masa ni lesiones proximales. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:78",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Con la glucemia en ayunas en meta y persistencia de hiperglucemia posprandial, la ADA recomienda considerar un agonista de GLP-1 antes de sumar insulina prandial. La liraglutida puede mejorar HbA1c y peso. Se reevalúa la dosis de insulina según las glucemias.",
+    "o": {
+      "A": "Subir la glargina cuando la glucemia en ayunas ya está en meta aumenta el riesgo de hipoglucemia sin corregir selectivamente los picos posprandiales.",
+      "B": "La insulina prandial es una alternativa si el tratamiento incretínico no alcanza o no puede utilizarse, pero agrega riesgo de hipoglucemia y aumento de peso.",
+      "D": "La insulina premezclada ofrece menor flexibilidad con las comidas y no aporta el beneficio ponderal buscado."
+    },
+    "src": "ADA 2026 · Standards of Care, sección 9, intensificación de la terapia inyectable combinada",
+    "src_url": "https://ucsdim.com/wp-content/uploads/2026/01/ADA-Pharmacologic-Approach-to-Diabetes-2026-1.pdf",
+    "stem": "Una mujer de 58 años con diabetes tipo 2 e IMC de 32 usa metformina y glargina titulada. En ayunas registra 95–120 mg/dl, pero después de las comidas llega a 250 mg/dl y su HbA1c es de 8,7 %. Desea bajar de peso, tiene acceso a un agonista de GLP-1 y no tiene contraindicaciones ni síntomas catabólicos. ¿Qué opción se prefiere antes de iniciar insulina prandial?",
+    "options": [
+      "Aumentar la glargina hasta normalizar las glucemias posprandiales",
+      "Agregar directamente insulina rápida en todas las comidas",
+      "Agregar liraglutida y reevaluar la dosis de insulina basal",
+      "Reemplazar la glargina por insulina premezclada"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:79",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La candidiasis mucocutánea desde la infancia, el hipoparatiroidismo y la insuficiencia suprarrenal primaria forman la tríada clásica del síndrome poliglandular autoinmune tipo 1. La PTH baja explica la hipocalcemia con fósforo alto.",
+    "o": {
+      "A": "Addison explica la hiperpigmentación y la alteración de sodio y potasio, pero no reúne por sí sola el hipoparatiroidismo y la candidiasis crónica.",
+      "C": "La malabsorción puede producir hipocalcemia, pero habitualmente induce aumento compensador de PTH y no explica la ACTH alta con cortisol bajo.",
+      "D": "El síndrome de Cushing implica exceso de cortisol, en sentido contrario al laboratorio.",
+      "E": "El hipertiroidismo puede causar pérdida de peso, pero no explica los déficits paratiroideo y suprarrenal documentados."
+    },
+    "src": "Endotext · Autoimmune Polyglandular Syndromes, presentación de APS-1/APECED",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279152/",
+    "stem": "Una adolescente de 16 años tiene candidiasis oral recurrente desde la infancia, parestesias, calambres e hiperpigmentación. Presenta calcio bajo, fósforo alto, PTH indetectable, hiponatremia e hiperpotasemia. El cortisol matinal está bajo y la ACTH elevada. ¿Qué diagnóstico integra el cuadro?"
+  },
+  {
+    "originalId": "febrero-2025:80",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La colonoscopia diagnóstica con biopsias mucosas convencionales es de bajo riesgo hemorrágico. Se continúa la aspirina de prevención secundaria para evitar una interrupción innecesaria de la protección antitrombótica.",
+    "o": {
+      "A": "Suspenderla dos meses dejaría al paciente sin prevención secundaria durante un período prolongado sin beneficio para esta biopsia.",
+      "B": "La heparina anticoagula, pero no sustituye la acción antiagregante de la aspirina. El puente no corresponde.",
+      "D": "El plasma no revierte la inhibición plaquetaria por aspirina y no está indicado antes de una biopsia convencional."
+    },
+    "src": "BSG/ESGE · Endoscopia en pacientes con antiagregantes o anticoagulantes, actualización 2021, biopsia diagnóstica",
+    "src_url": "https://socgastro.org.br/novo/wp-content/uploads/2022/03/BSG_ESGE-antiplatelet-and-anticoagulant-update-2021.pdf",
+    "stem": "Paciente en monoterapia con aspirina por prevención secundaria. Se planifica colonoscopia diagnóstica con biopsias mucosas convencionales. ¿Qué se hace con la aspirina en condiciones habituales?",
+    "options": [
+      "Suspenderla dos meses",
+      "Cambiarla por heparina",
+      "Continuarla",
+      "Revertirla con plasma"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:81",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "En la cistitis aguda no complicada de una mujer adulta, si no hay alternativas apropiadas, el esquema aprobado con ciprofloxacina de liberación inmediata es 250 mg cada 12 horas durante tres días. Se reserva por sus posibles efectos adversos graves.",
+    "o": {
+      "A": "La monodosis corresponde a otros esquemas, como fosfomicina trometamol, no al de ciprofloxacina elegido.",
+      "C": "Siete días prolongan innecesariamente la exposición en esta infección vesical no complicada.",
+      "D": "Diez días exceden la duración indicada. No hay datos de pielonefritis ni de compromiso sistémico."
+    },
+    "src": "FDA · Ciprofloxacina de liberación inmediata, ficha técnica de CIPRO, secciones 1.11 y 2.1",
+    "src_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/019537s095%2C020780s050lbl.pdf",
+    "stem": "Una mujer de 42 años, no embarazada, tiene disuria y polaquiuria sin fiebre, dolor lumbar ni anomalías urológicas. El cultivo muestra E. coli sensible a ciprofloxacina. Tras revisar alergias, susceptibilidad y disponibilidad, no hay alternativas apropiadas y se elige ciprofloxacina oral de liberación inmediata, 250 mg cada 12 horas. ¿Durante cuánto tiempo?",
+    "options": [
+      "Una sola dosis",
+      "Tres días",
+      "Siete días",
+      "Diez días"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:83",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La flecainida bloquea canales rápidos de sodio y pertenece a la clase Ic de Vaughan Williams. Los agentes de clase II ejercen su efecto antiarrítmico mediante bloqueo betaadrenérgico.",
+    "o": {
+      "A": "El propranolol es un betabloqueante no selectivo y sí pertenece a la clase II.",
+      "B": "El metoprolol bloquea preferentemente receptores beta₁ y se clasifica en el grupo II.",
+      "D": "El esmolol es un betabloqueante beta₁ selectivo intravenoso de acción muy corta, también de clase II."
+    },
+    "src": "EHRA/ESC · Antiarrhythmic drugs: clinical use and clinical decision making, clasificación de los antiarrítmicos",
+    "src_url": "https://www.hrsonline.org/wp-content/uploads/2025/02/2018-EHRA-Antiarrhythmic-Drugs.pdf"
+  },
+  {
+    "originalId": "febrero-2025:84",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La afasia y la debilidad braquial transitorias localizan el episodio en el cerebro. Requiere evaluación urgente por posible AIT con imágenes cerebrales y vasculares y búsqueda de una fuente cardioembólica. Una RM lumbar no estudia ese territorio.",
+    "o": {
+      "A": "El ECG puede detectar fibrilación auricular u otra arritmia relevante para la prevención secundaria.",
+      "B": "El monitoreo del ritmo puede detectar fibrilación auricular paroxística que pasó inadvertida en el ECG inicial.",
+      "D": "Las imágenes del cerebro y de los vasos de cabeza y cuello ayudan a detectar infarto, descartar imitadores e identificar enfermedad arterial tratable."
+    },
+    "src": "Canadian Stroke Best Practices · Acute Stroke Management, evaluación inicial de AIT, neuroimágenes y monitoreo cardíaco",
+    "src_url": "https://www.pratiquesoptimalesavc.ca/-/media/1-stroke-best-practices/acute-stroke-management/csbpr7-acute-stroke-evidence-table2-final.pdf?rev=-1",
+    "stem": "Una mujer de 72 años con hipertensión presentó afasia y debilidad del brazo derecho durante 15 minutos, ya resueltas. No hubo traumatismo, lumbalgia ni síntomas radiculares. En la evaluación urgente por probable AIT, ¿qué estudio carece de indicación para explicar este episodio?",
+    "options": [
+      "Electrocardiograma de 12 derivaciones",
+      "Monitoreo del ritmo cardíaco para buscar fibrilación auricular",
+      "Resonancia magnética de columna lumbar",
+      "Neuroimágenes cerebrales y estudio vascular de cabeza y cuello"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:85",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La fiebre, la disuria, las náuseas y el dolor en flanco derecho orientan a pielonefritis. La puñopercusión dolorosa en el ángulo costovertebral del mismo lado es un hallazgo compatible.",
+    "o": {
+      "B": "El edema periférico puede acompañar retención de líquido o proteinuria importante, pero no localiza una infección renal aguda.",
+      "C": "Un exantema generalizado orienta, entre otras causas, a infección viral o reacción medicamentosa y no es característico de pielonefritis.",
+      "D": "La ictericia sugiere alteración hepatobiliar o hemólisis. No es el hallazgo esperado en este contexto."
+    },
+    "src": "European Association of Urology · Guía de infecciones urológicas 2026, diagnóstico clínico de pielonefritis",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Urological-Infections-2026_2026-04-16-083720_boic.pdf"
+  },
+  {
+    "originalId": "febrero-2025:86",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Las manchas de Koplik son puntos blanquecinos sobre una base eritematosa en la mucosa de las mejillas. Pueden verse al final del pródromo y al comienzo del exantema sarampionoso. Su ausencia no excluye sarampión.",
+    "o": {
+      "A": "Las vesículas del paladar blando orientan a herpangina por enterovirus.",
+      "B": "Las úlceras dolorosas con halo rojo son compatibles con aftas y no constituyen el enantema característico del sarampión.",
+      "D": "La lengua aframbuesada se asocia a escarlatina, cuyo exantema suele comenzar en el tronco y tiene textura de lija."
+    },
+    "src": "Ministerio de Salud de la Provincia de Buenos Aires · Sarampión, período prodrómico y manchas de Koplik",
+    "src_url": "https://www.ms.gba.gov.ar/sitios/media/files/2021/12/Sarampi%C3%B3n-1.pdf",
+    "stem": "Un niño de 6 años sin vacunación documentada presenta fiebre alta, tos, coriza y conjuntivitis, seguidas de un exantema maculopapular que empieza en la cara y desciende al tronco. ¿Qué hallazgo en la boca apoyaría la sospecha de sarampión?"
+  },
+  {
+    "originalId": "febrero-2025:87",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El dolor reproducible con el esfuerzo que cede al detenerse es claudicación. Si la lesión es aortoilíaca, disminuye el flujo que llega a la femoral y puede palparse un pulso menor en la ingle del lado afectado.",
+    "o": {
+      "A": "El edema con fóvea es más propio de enfermedad venosa o sobrecarga de volumen. No localiza una obstrucción arterial proximal.",
+      "B": "Las várices visibles orientan a insuficiencia venosa superficial y no explican la claudicación arterial típica.",
+      "D": "La cianosis distal es inespecífica y no es necesaria en la claudicación estable. No localiza la lesión aortoilíaca."
+    },
+    "src": "ACC/AHA 2024 · Guía de enfermedad arterial periférica, tabla 6, hallazgos en la anamnesis y el examen físico",
+    "src_url": "https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-PAD-guideline-slide-set.pdf?sc_lang=",
+    "stem": "Un hombre de 65 años tiene dolor de glúteo y muslo izquierdos al caminar que cede con el reposo. Se sospecha enfermedad arterial aortoilíaca izquierda. ¿Qué hallazgo apoya mejor esa localización?"
+  },
+  {
+    "originalId": "febrero-2025:88",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "En un fumador con disnea progresiva y tos crónica, una relación VEF₁/CVF posbroncodilatador persistentemente menor de 0,70 demuestra obstrucción y apoya el diagnóstico de EPOC. El patrón se interpreta junto con la clínica y las exposiciones.",
+    "o": {
+      "B": "El asma puede producir obstrucción, incluso persistente. La progresión sostenida, el tabaquismo y la falta de variabilidad clínica favorecen EPOC.",
+      "C": "Las bronquiectasias suelen sugerirse por infecciones recurrentes y expectoración abundante y se demuestran con TC. El cuadro presentado favorece EPOC.",
+      "D": "La fibrosis pulmonar suele producir restricción con relación VEF₁/CVF conservada o aumentada."
+    },
+    "src": "GOLD 2027 · Informe publicado en noviembre de 2026, capítulo de diagnóstico y figura 2.6",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf",
+    "stem": "Un hombre de 65 años con tabaquismo de 45 paquetes-año tiene tos crónica y disnea progresiva durante años, sin variabilidad marcada ni infecciones respiratorias recurrentes. En estabilidad, la relación VEF₁/CVF posbroncodilatador es de 0,54. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Enfermedad pulmonar obstructiva crónica (EPOC)",
+      "Asma bronquial",
+      "Bronquiectasias",
+      "Fibrosis pulmonar"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:90",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La rigidez de nuca y el LCR con neutrofilia, glucosa baja y proteínas elevadas sugieren meningitis bacteriana aguda. Las petequias hacen sospechar enfermedad meningocócica invasiva y exigen tratamiento urgente.",
+    "o": {
+      "B": "En la meningitis viral suelen predominar linfocitos con glucosa conservada. El conjunto del caso favorece etiología bacteriana.",
+      "C": "En la encefalitis predominan alteraciones de la función cerebral como convulsiones, focalidad o trastorno del sensorio. Aquí predomina un síndrome meníngeo con LCR bacteriano.",
+      "D": "La meningitis tuberculosa puede disminuir la glucosa, pero suele tener curso subagudo y predominio linfocitario. Las petequias con inicio febril agudo favorecen otra etiología."
+    },
+    "src": "OMS 2025 · Guidelines on meningitis diagnosis, treatment and care, tabla 3.1",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK614844/table/ch3.tab1/"
+  },
+  {
+    "originalId": "febrero-2025:91",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La troponina cardíaca de alta sensibilidad es el biomarcador de elección. Un ascenso o descenso con al menos un valor sobre el percentilo 99, junto con evidencia de isquemia, sostiene el diagnóstico de infarto. En un IAM con elevación persistente del ST no se espera el resultado para reperfundir.",
+    "o": {
+      "A": "Las enzimas hepáticas no son marcadores específicos de lesión miocárdica.",
+      "B": "El dímero D refleja degradación de fibrina y se usa en algoritmos de tromboembolia, no para confirmar necrosis miocárdica.",
+      "D": "El BNP refleja estrés de pared y puede aportar información pronóstica, pero no documenta infarto."
+    },
+    "src": "ESC 2023 · Guía de síndromes coronarios agudos, sección 3.3.1, biomarcadores",
+    "src_url": "https://www.psmuopisa.it/wp-content/uploads/2024/01/ESC2023_SCA.pdf",
+    "stem": "Un hombre de 55 años tiene dolor torácico isquémico y elevación persistente del ST inferior. Ya se activó la reperfusión. ¿Qué biomarcador se mide para documentar lesión miocárdica sin demorar el tratamiento?"
+  },
+  {
+    "originalId": "febrero-2025:92",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "En un IAM con elevación del ST tratado con fibrinólisis, se asocian aspirina, clopidogrel y anticoagulación parenteral, por ejemplo enoxaparina ajustada según edad y función renal. Estas medidas complementan la reperfusión y el traslado a un centro con hemodinamia.",
+    "o": {
+      "A": "Con saturación normal no se indica oxígeno de rutina. Además, no sustituye la antiagregación y la anticoagulación.",
+      "C": "La nitroglicerina puede aliviar síntomas en pacientes seleccionados, pero no evita la reoclusión tras la fibrinólisis.",
+      "D": "Un betabloqueante intravenoso no sustituye los antitrombóticos y puede ser perjudicial si existe riesgo de shock."
+    },
+    "src": "NHFA/CSANZ 2025 · Comprehensive Australian Clinical Guideline for Acute Coronary Syndromes, terapia antitrombótica junto con fibrinólisis",
+    "src_url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/27eaa826-3ee2-4eae-a5a4-1da05ca08eed/NHFA-CSANZ-Comprehensive%20Australian%20Clinical%20Guideline%20for%20Diagnosing-Managing%20Acute%20Coronary%20Syndromes%202025%20%28April%202025%29.pdf",
+    "stem": "Un hombre de 56 años con IAM con elevación del ST de dos horas de evolución no puede acceder a angioplastia primaria a tiempo. Se inicia fibrinólisis y se organiza el traslado. Está estable, con saturación de 97 %, función renal normal y sin contraindicaciones hemorrágicas. ¿Qué esquema antitrombótico acompaña la fibrinólisis?",
+    "options": [
+      "Oxígeno suplementario como única medida",
+      "Aspirina, clopidogrel y anticoagulación parenteral",
+      "Nitroglicerina sublingual como única medida",
+      "Betabloqueante intravenoso como única medida"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:93",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Ante síntomas y exposición compatibles, una relación VEF₁/CVF baja antes del broncodilatador requiere medición posbroncodilatadora. La persistencia de una relación menor de 0,70 apoya la confirmación de EPOC en ese contexto.",
+    "o": {
+      "A": "La radiografía ayuda a detectar diagnósticos alternativos, pero no mide obstrucción al flujo aéreo.",
+      "B": "La gasometría evalúa oxigenación, ventilación y equilibrio ácido-base. No mide el cociente espirométrico.",
+      "D": "La TC caracteriza enfisema, bronquiectasias u otras lesiones estructurales, pero no reemplaza la confirmación funcional."
+    },
+    "src": "GOLD 2027 · Pocket Guide, figura 2.6, confirmación espirométrica de EPOC",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf",
+    "stem": "Un hombre de 60 años con tabaquismo, tos productiva crónica y disnea progresiva tiene VEF₁/CVF de 0,58 en la espirometría previa al broncodilatador. ¿Qué prueba corresponde para confirmar la obstrucción persistente ante la sospecha de EPOC?"
+  },
+  {
+    "originalId": "febrero-2025:94",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La TC multifásica de abdomen con contraste permite valorar realce, tamaño, extensión local y relación con vasos de una masa renal sólida. La caracterización radiológica orienta el manejo; la confirmación del subtipo histológico requiere tejido.",
+    "o": {
+      "A": "La citología urinaria es más útil para lesiones uroteliales y no caracteriza el realce de una masa del parénquima renal.",
+      "C": "La biopsia permite estudiar tejido en casos seleccionados, pero no reemplaza las imágenes iniciales para definir extensión anatómica.",
+      "D": "La RM es una alternativa valiosa si el contraste yodado está contraindicado o se necesita aclarar invasión venosa. En este escenario se prefiere TC multifásica."
+    },
+    "src": "EAU 2026 · Guidelines on Renal Cell Carcinoma, evaluación diagnóstica y estadificación",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Renal-Cell-Carcinoma-2026.pdf",
+    "stem": "Una ecografía por hematuria muestra una masa sólida en el parénquima renal derecho. El paciente tiene función renal conservada, sin alergia al contraste yodado. ¿Qué estudio de primera elección permite caracterizar el realce y evaluar la extensión local?",
+    "options": [
+      "Citología urinaria",
+      "TC abdominal multifásica con contraste intravenoso",
+      "Biopsia percutánea como primer estudio anatómico",
+      "RM sin contraste como única evaluación inicial"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:95",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Una TC obtenida más de seis horas después del inicio puede pasar por alto una hemorragia subaracnoidea. Si persiste la sospecha, NICE propone considerar punción lumbar al menos 12 horas después del comienzo. La bilirrubina elevada en LCR por espectrofotometría sustenta el diagnóstico.",
+    "o": {
+      "A": "El electroencefalograma estudia la actividad eléctrica cerebral y no detecta bilirrubina en el LCR.",
+      "C": "La angiografía puede identificar un aneurisma, incluso incidental. No es la prueba que busca productos de degradación de la sangre en este algoritmo.",
+      "D": "La resonancia puede aportar datos en situaciones seleccionadas, pero no sustituye el estudio de LCR que recomienda considerar NICE en este escenario."
+    },
+    "src": "NICE NG228 · Hemorragia subaracnoidea, recomendaciones 1.1.12–1.1.15",
+    "src_url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations",
+    "stem": "Una mujer de 30 años presenta cefalea en trueno. La TC de cráneo sin contraste, realizada 14 horas después del inicio, es normal. Persiste alta sospecha de hemorragia subaracnoidea y no hay contraindicación para punción lumbar. Según NICE, ¿qué estudio corresponde considerar para buscar evidencia de sangrado?",
+    "options": [
+      "Electroencefalograma",
+      "Punción lumbar con análisis espectrofotométrico de bilirrubina en LCR",
+      "Angiografía cerebral para buscar un aneurisma incidental",
+      "Resonancia magnética de cerebro como único estudio"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:96",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "En una gestante con hipertensión de nueva aparición después de las 20 semanas, una proteinuria de al menos 300 mg en 24 horas cumple el criterio de proteinuria significativa. También se acepta la relación proteína/creatinina en muestra aislada. Si hay daño orgánico, puede existir preeclampsia sin proteinuria.",
+    "o": {
+      "A": "El hemograma identifica trombocitopenia, pero un recuento plaquetario no cuantifica la pérdida urinaria de proteínas.",
+      "C": "El ácido úrico puede aumentar en preeclampsia, pero no mide proteinuria ni establece el diagnóstico por sí solo.",
+      "D": "El Doppler evalúa la circulación uteroplacentaria o fetal y no cuantifica proteínas en orina."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos del embarazo 2025, diagnóstico de preeclampsia y proteinuria significativa",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Una gestante de 32 semanas, normotensa antes del embarazo, presenta TA de 148/96 mmHg confirmada en controles separados. No tiene signos de gravedad y la tira de orina sugiere proteínas. No está disponible la relación proteína/creatinina. ¿Qué resultado documentaría proteinuria significativa?",
+    "options": [
+      "Hemograma con plaquetas normales",
+      "Proteínas en orina de 24 horas de 300 mg o más",
+      "Ácido úrico sérico elevado",
+      "Doppler de arterias uterinas anormal"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:97",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "Las aftas orales recurrentes junto con uveítis documentada y pseudofoliculitis forman un patrón típico de Behçet. El diagnóstico es clínico y exige considerar otras causas; la disminución visual por inflamación ocular requiere atención especializada.",
+    "o": {
+      "B": "Stevens-Johnson suele producir un cuadro agudo con erosiones mucosas extensas y lesiones cutáneas, a menudo después de un fármaco. No explica la evolución recurrente descrita.",
+      "C": "El lupus puede causar úlceras orales, pero la combinación con pseudofoliculitis y uveítis es más característica de Behçet.",
+      "D": "Crohn puede asociarse con aftas y uveítis. Sin manifestaciones digestivas y con las lesiones cutáneas descritas, Behçet integra mejor el cuadro."
+    },
+    "src": "International Society for Behçet’s Disease · Criterios internacionales, manifestaciones orales, oculares y cutáneas",
+    "src_url": "https://behcetdiseasesociety.org/menu/15/%C4%B1nternational-classification-criteria",
+    "stem": "Una mujer de 32 años tuvo cuatro episodios de aftas orales dolorosas en el último año. Tiene lesiones papulopustulosas tipo pseudofoliculitis y una uveítis confirmada por oftalmología. No tiene diarrea crónica ni recibió fármacos nuevos. ¿Cuál es el diagnóstico más probable?"
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
