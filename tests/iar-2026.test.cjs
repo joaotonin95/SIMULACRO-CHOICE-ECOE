@@ -184,16 +184,17 @@ const answerBlock = [
   ...Array.from('CBCACB', (answer, i) => ['diciembre-2024', 95 + i, answer]),
   ...Array.from('BBBBCBBB', (answer, i) => ['febrero-2025', 1 + i, answer]),
   ...Array.from('CBBBDD', (answer, i) => ['febrero-2025', 10 + i, answer]),
-  ...Array.from('BBBBBDBABBBBCBCBBBBB', (answer, i) => ['febrero-2025', 16 + i, answer])
+  ...Array.from('BBBBBDBABBBBCBCBBBBB', (answer, i) => ['febrero-2025', 16 + i, answer]),
+  ...Array.from('DCCCCDCCDCBCABABBACA', (answer, i) => ['febrero-2025', 36 + i, answer, '2026-11-29'])
 ];
-assert.equal(answerBlock.length, 520);
-for (const [examId, n, answer] of answerBlock) {
+assert.equal(answerBlock.length, 540);
+for (const [examId, n, answer, verifiedOn = '2026-11-27'] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
   const item = selected.qs[index];
   const correction = vm.runInContext('KEY["' + examId + '"][' + n + ']', context);
   assert.equal(correction.originalId, examId + ':' + n);
-  assert.equal(correction.verifiedOn, '2026-11-27');
+  assert.equal(correction.verifiedOn, verifiedOn);
   assert.equal(correction.a, answer, correction.originalId);
   assert.match(correction.src_url, /^https:\/\//);
   assert.equal(Object.keys(correction.o).length, item.o.length - 1);

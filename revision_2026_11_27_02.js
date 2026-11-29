@@ -8383,6 +8383,346 @@
       "Delgadez",
       "Talla baja"
     ]
+  },
+  {
+    "originalId": "febrero-2025:36",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La regurgitación sin esfuerzo en una lactante que crece bien y se alimenta sin dolor es compatible con reflujo fisiológico. Se acompaña la lactancia y se explica cuándo reconsultar, por ejemplo ante vómitos biliosos, sangre o mal progreso de peso.",
+    "o": {
+      "A": "Una serie contrastada puede estudiar anomalías anatómicas, pero no está indicada ante regurgitación aislada con evolución favorable.",
+      "B": "Los inhibidores de la bomba de protones no corrigen la regurgitación fisiológica y no se indican por este síntoma aislado.",
+      "C": "La alergia a la proteína de leche de vaca se reconsideraría ante otros hallazgos, como sangre en las heces. El cuadro no justifica estudiarla de rutina."
+    },
+    "src": "NICE NG1 · Reflujo gastroesofágico en pediatría, recomendaciones 1.1.1 y 1.1.2",
+    "src_url": "https://www.nice.org.uk/guidance/ng1/chapter/Recommendations",
+    "stem": "Una lactante de 4 meses devuelve pequeñas cantidades de leche sin esfuerzo después de las tomas desde las primeras semanas. Toma el pecho sin dolor, crece bien y no tiene vómitos en proyectil, biliosos ni con sangre. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Solicitar una serie esófago-gastro- duodenal.",
+      "Indicar tratamiento con inhibidores de la bomba de protones.",
+      "Solicitar estudios para descartar alergia a la proteína de leche de vaca.",
+      "Continuar la lactancia, explicar el reflujo fisiológico y dar pautas de reconsulta sin pedir estudios"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:37",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La abducción unilateral limitada obliga a investigar displasia del desarrollo de la cadera. A los 7 meses corresponde una radiografía de pelvis para valorar la relación entre la cabeza femoral y el acetábulo, con evaluación por traumatología infantil.",
+    "o": {
+      "A": "La asimetría de pliegues aislada es poco específica, pero aquí se suma limitación de la abducción. Diferir el estudio puede retrasar el diagnóstico.",
+      "B": "Los ejercicios domiciliarios no permiten establecer la anatomía de la cadera ni sustituyen la evaluación especializada.",
+      "D": "La ecografía es especialmente útil antes de la osificación de la cabeza femoral. A esta edad se prefiere la radiografía como estudio inicial."
+    },
+    "src": "ACR Appropriateness Criteria · Developmental Dysplasia of the Hip–Child, evaluación después de los 6 meses",
+    "src_url": "https://acsearch.acr.org/docs/69437/Narrative/"
+  },
+  {
+    "originalId": "febrero-2025:38",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La fatiga y la sudoración durante las tomas, el tiraje y la falta de recuperación del peso de nacimiento, junto con un soplo, hacen sospechar insuficiencia cardíaca. Necesita evaluación hospitalaria urgente y ecocardiografía. La saturación normal no excluye cardiopatía.",
+    "o": {
+      "A": "Esperar 72 horas demora la evaluación de una recién nacida con dificultad respiratoria y alimentaria.",
+      "B": "La sudoración con las tomas y el tiraje asociados a soplo no son hallazgos atribuibles sin más a la adaptación neonatal.",
+      "D": "Una radiografía puede aportar información durante la evaluación hospitalaria, pero pedirla en forma aislada no resuelve el riesgo inmediato."
+    },
+    "src": "Royal Cornwall Hospitals NHS Trust · Heart Murmur Neonatal Clinical Guideline, signos de alarma y evaluación urgente",
+    "src_url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/Neonatal/HeartMurmurNeonatalClinicalGuideline..pdf"
+  },
+  {
+    "originalId": "febrero-2025:39",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El ataque reproduce la migraña habitual salvo por su duración e intensidad, es debilitante y supera las 72 horas. Sin otra causa que lo explique, cumple criterios de estado migrañoso.",
+    "o": {
+      "A": "El aura típica sin cefalea consiste en síntomas neurológicos reversibles sin la fase de dolor que domina este caso.",
+      "B": "La cefalea en racimos produce crisis más breves de dolor unilateral con signos autonómicos o inquietud, no este ataque migrañoso continuo.",
+      "D": "La cefalea tensional no explica un episodio debilitante idéntico al patrón migrañoso previo, salvo por duración e intensidad."
+    },
+    "src": "International Headache Society · ICHD-3, criterio 1.4.1, estado migrañoso",
+    "src_url": "https://ichd-3.org/1-migraine/1-4-complications-of-migraine/1-4-1-status-migrainosus/",
+    "stem": "Adolescente con migraña conocida y ataque debilitante típico salvo duración e intensidad, de 80 horas continuas. No hay sobreuso de medicación ni una causa secundaria. ¿Qué complicación presenta?",
+    "options": [
+      "Aura típica sin cefalea",
+      "Cefalea en racimos",
+      "Estado migrañoso",
+      "Cefalea tensional"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:40",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La combinación de enfermedad respiratoria recurrente, deposiciones grasas y mal crecimiento orienta a fibrosis quística con insuficiencia pancreática exocrina. Corresponde investigarla con determinación de cloruro en sudor.",
+    "o": {
+      "A": "El asma puede causar sibilancias, pero no explica bien la esteatorrea ni el deterioro nutricional.",
+      "B": "La aspiración puede provocar síntomas respiratorios recurrentes, pero no explica la mala digestión de grasas.",
+      "D": "Algunas inmunodeficiencias producen infecciones y diarrea crónica. Las deposiciones aceitosas junto con el patrón respiratorio orientan primero a fibrosis quística."
+    },
+    "src": "Sociedad Argentina de Pediatría · Guía de diagnóstico y tratamiento de pacientes con fibrosis quística, actualización 2021",
+    "src_url": "https://sap.org.ar/docs/pdf/consensos_guia-de-diagnostico-y-tratamiento-de-pacientes-con-fibrosis-quistica-actualizacion-114.pdf",
+    "stem": "Un nene de 3 años tiene episodios respiratorios recurrentes con tos y sibilancias, escaso aumento de peso y deposiciones voluminosas, aceitosas y malolientes. ¿Qué enfermedad explica mejor el conjunto?",
+    "options": [
+      "Asma de difícil control",
+      "Reflujo gastroesofágico con aspiraciones",
+      "Fibrosis quística",
+      "Inmunodeficiencia primaria"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:41",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La dosis de BCG documentada en el carnet se considera válida aunque no haya cicatriz. La ausencia de cicatriz no demuestra pérdida de protección ni justifica repetir la vacuna.",
+    "o": {
+      "A": "La revacunación por ausencia de cicatriz no está indicada si hay constancia de aplicación.",
+      "B": "La PPD sirve para evaluar infección tuberculosa en contextos indicados. No verifica la validez de una dosis documentada.",
+      "C": "La serología no permite certificar la protección conferida por BCG ni está indicada para esta decisión."
+    },
+    "src": "Ministerio de Salud de la Nación · Resolución 195/2007, eliminación del refuerzo de BCG",
+    "src_url": "https://www.argentina.gob.ar/normativa/nacional/125834/texto",
+    "stem": "Un niño sano de 5 años tiene una dosis de BCG registrada en el carnet, sin cicatriz visible, síntomas ni contacto conocido con tuberculosis. ¿Qué le explicás a la familia?",
+    "options": [
+      "Corresponde revacunarlo hoy",
+      "Necesita una PPD antes de decidir si repetir la BCG",
+      "Necesita una serología para comprobar que la vacuna lo protege",
+      "La dosis documentada es válida y no requiere revacunación"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:42",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La quimioterapia reciente con neutrófilos de 200/µl convierte la fiebre en una emergencia por riesgo de infección invasiva. Corresponde evaluación inmediata y antibiótico empírico oportuno aunque inicialmente se vea compensada.",
+    "o": {
+      "A": "Dos días de fiebre por sí solos no definen el riesgo de infección invasiva que implica la neutropenia grave.",
+      "B": "Los vómitos ya resueltos requieren valorar hidratación, pero no explican por sí solos ese riesgo infeccioso.",
+      "D": "La cefalea debe evaluarse, especialmente si hay alteración de conciencia o signos meníngeos. Una cefalea leve aislada no determina el circuito de neutropenia febril."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Fever and suspected or confirmed neutropenia, criterios y manejo urgente",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/febrile_neutropenia/",
+    "stem": "Una niña de 3 años consulta por fiebre de 39 °C, cefalea leve y vómitos ya resueltos. Está alerta y sin signos meníngeos. ¿Cuál de estos datos, si se confirma, obliga a activar de inmediato el manejo de neutropenia febril?",
+    "options": [
+      "La fiebre empezó hace dos días",
+      "Vomita sólo al inicio de los episodios febriles",
+      "Recibió quimioterapia hace una semana y tiene 200 neutrófilos/µl",
+      "Tiene cefalea leve sin focalidad"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:43",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Primero hay que estimar la gravedad de las pérdidas y la perfusión mediante estado general, diuresis, mucosas, frecuencia cardíaca, pulsos y relleno capilar. Esa valoración permite elegir vía y urgencia de la reposición.",
+    "o": {
+      "A": "La rehidratación oral es apropiada en muchos niños, pero la vía y el seguimiento dependen del estado de hidratación y de la tolerancia oral.",
+      "B": "El estudio de materia fecal se reserva para situaciones específicas. No determina si el niño necesita reanimación o rehidratación inmediata.",
+      "D": "Tratar sólo el dolor no corrige la pérdida de agua y electrolitos ni permite reconocer shock."
+    },
+    "src": "NICE CG84 · Gastroenteritis en menores de 5 años, tabla 1 de deshidratación clínica y shock",
+    "src_url": "https://www.nice.org.uk/guidance/cg84/resources/diarrhoea-and-vomiting-caused-by-gastroenteritis-in-under-5s-diagnosis-and-management-975688889029",
+    "stem": "Un nene de 4 años consulta por vómitos y diarrea acuosa de 48 horas. Está despierto y tiene cólicos, sin sangre en las heces, dolor localizado ni defensa. ¿Qué evaluación priorizás antes de elegir la vía de rehidratación?",
+    "options": [
+      "Indicar hidratación oral y citarlo mañana sin evaluar la perfusión",
+      "Solicitar coprocultivo de rutina",
+      "Evaluar hidratación y perfusión con examen clínico, signos vitales y diuresis",
+      "Administrar un antiespasmódico y esperar la respuesta"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:44",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La pérdida es de 150 g sobre 3.200 g, aproximadamente 4,7 %. En una recién nacida sana con buena transferencia observada, diuresis y deposiciones acordes a la edad, corresponde continuar el pecho a demanda y controlar la evolución del peso y las tomas.",
+    "o": {
+      "A": "No hay deshidratación, mala transferencia ni otra indicación clínica de suplementar con fórmula.",
+      "B": "En una recién nacida de término asintomática, de peso adecuado y sin factores de riesgo, este descenso ponderal aislado no indica glucemia de rutina.",
+      "C": "Ya se observó una toma eficaz. Suspender el pecho a la espera de otra evaluación interrumpiría innecesariamente la alimentación."
+    },
+    "src": "Academy of Breastfeeding Medicine · Protocolo clínico 3, suplementación del recién nacido de término sano",
+    "src_url": "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf",
+    "stem": "Zoe nació de término con peso adecuado de 3.200 g y a las 36 horas pesa 3.050 g. Está alerta, sin factores de riesgo de hipoglucemia, con diuresis y deposiciones acordes a su edad. Observás una toma con buen agarre y deglución. ¿Qué plan alimentario indicás?",
+    "options": [
+      "Agregar fórmula después de cada toma",
+      "Suspender las tomas hasta medir la glucemia",
+      "Suspender la lactancia hasta repetir la evaluación de agarre",
+      "Continuar lactancia materna exclusiva a demanda con seguimiento habitual"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:45",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La mucosa traqueal normal está revestida por epitelio cilíndrico pseudoestratificado ciliado. Las células caliciformes producen moco y los cilios lo desplazan hacia la faringe.",
+    "o": {
+      "A": "El epitelio plano simple facilita el intercambio, por ejemplo en alvéolos, pero no es el revestimiento traqueal normal.",
+      "B": "El epitelio cúbico simple aparece en segmentos pequeños de la vía aérea y en túbulos renales. No presenta la arquitectura traqueal característica.",
+      "D": "El epitelio de transición o urotelio permite distensión en las vías urinarias."
+    },
+    "src": "Universidad Carolina, Facultad de Medicina de Pilsen · Special histology, sección Trachea",
+    "src_url": "https://histologie.lfp.cuni.cz/wp-content/uploads/sites/2/2025/03/2_schemes_exam_histology_embryology_microscopic-anatomy_10_2018.pdf"
+  },
+  {
+    "originalId": "febrero-2025:46",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El infiltrado mononuclear con macrófagos y linfocitos, a menudo acompañado de células plasmáticas, es característico. Puede coexistir con destrucción tisular y reparación por fibrosis.",
+    "o": {
+      "A": "El predominio de neutrófilos es típico de inflamación aguda, aunque pueden persistir en algunos procesos crónicos activos.",
+      "C": "El tejido de granulación expresa reparación. No define por sí solo el tipo de infiltrado que caracteriza a la inflamación crónica.",
+      "D": "Los eosinófilos pueden predominar en alergias o parasitosis, pero no son la característica general de este patrón."
+    },
+    "src": "Robbins Basic Pathology · Inflamación y reparación, características morfológicas de la inflamación crónica",
+    "src_url": "https://elsevier-elibrary.com/contents/fullcontent/58994/epubcontent_v2/OEBPS/B9781437717815000027.htm"
+  },
+  {
+    "originalId": "febrero-2025:47",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En la enteropatía celíaca con lesión vellositaria son característicos la atrofia de las vellosidades, la hiperplasia de criptas y el aumento de linfocitos intraepiteliales. El resultado se interpreta junto con serología y exposición al gluten.",
+    "o": {
+      "A": "El aumento de células caliciformes aislado no identifica la enteropatía por gluten.",
+      "B": "Los granulomas orientan a otras causas, entre ellas enfermedad de Crohn o infecciones.",
+      "D": "El depósito extracelular de amiloide corresponde a amiloidosis, no a la lesión duodenal característica de la celiaquía."
+    },
+    "src": "British Society of Gastroenterology 2026 · Diagnóstico de enfermedad celíaca, recomendación 5",
+    "src_url": "https://doi.org/10.1136/gutjnl-2025-337747"
+  },
+  {
+    "originalId": "febrero-2025:48",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La adenopatía indolora y las células de Reed-Sternberg en un fondo inflamatorio, con expresión de CD30 y CD15, orientan al linfoma de Hodgkin clásico. Importan la arquitectura y el inmunofenotipo, ya que pueden verse células similares en otras entidades.",
+    "o": {
+      "B": "Los linfomas no Hodgkin comprenden diversas neoplasias linfoides. El conjunto morfológico e inmunofenotípico descrito favorece Hodgkin clásico.",
+      "C": "Una metástasis de carcinoma mostraría células neoplásicas con diferenciación epitelial, habitualmente positivas para citoqueratinas.",
+      "D": "La tuberculosis ganglionar suele producir inflamación granulomatosa, a menudo con necrosis caseosa."
+    },
+    "src": "National Cancer Institute · Hodgkin Lymphoma Treatment (PDQ), clasificación celular e inmunofenotipo",
+    "src_url": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq",
+    "stem": "Un paciente tiene una adenopatía cervical indolora y progresiva. La biopsia excisional muestra células de Reed-Sternberg CD30 positivas, CD15 positivas y CD45 negativas, dispersas en un fondo inflamatorio mixto. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:49",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La acolia indica que llega poco pigmento biliar al intestino. La coluria y la bilirrubina directa elevada confirman un patrón colestásico. A esta edad es prioritario descartar atresia biliar mediante evaluación especializada urgente.",
+    "o": {
+      "A": "La hemólisis produce sobre todo hiperbilirrubinemia indirecta. Un Coombs negativo no excluye toda hemólisis, pero ésta no explica la acolia.",
+      "C": "La ictericia fisiológica es de predominio indirecto y no causa deposiciones acólicas.",
+      "D": "La deficiencia grave de UGT1A1 causa hiperbilirrubinemia no conjugada, sin el patrón obstructivo del caso."
+    },
+    "src": "American Academy of Pediatrics 2025 · Identifying Infants With Biliary Atresia by 2–4 Weeks of Life",
+    "src_url": "https://publications.aap.org/pediatrics/article/155/3/e2024070077/201020/",
+    "stem": "Un lactante de 3 semanas tiene ictericia persistente, orina oscura y deposiciones blancas. La bilirrubina directa es de 4 mg/dl y el Coombs directo es negativo. ¿Cuál de estas causas es prioritario descartar?",
+    "options": [
+      "Enfermedad hemolítica",
+      "Obstrucción biliar por atresia de vías biliares",
+      "Ictericia fisiológica",
+      "Síndrome de Crigler-Najjar tipo I"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:50",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La aspirina acetila de manera irreversible la COX-1 plaquetaria y disminuye la formación de tromboxano A₂. El efecto persiste durante la vida de la plaqueta afectada.",
+    "o": {
+      "B": "El ibuprofeno ocupa el sitio catalítico de forma reversible.",
+      "C": "El celecoxib inhibe preferentemente COX-2 y no reproduce la acetilación irreversible de COX-1 plaquetaria.",
+      "D": "El paracetamol tiene acción analgésica y antipirética y no produce el efecto antiagregante irreversible característico de la aspirina."
+    },
+    "src": "American College of Cardiology 2026 · Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease, farmacología de aspirina",
+    "src_url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.05.037"
+  },
+  {
+    "originalId": "febrero-2025:51",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La carga de yodo inhibe transitoriamente la organificación y la síntesis hormonal por el efecto Wolff-Chaikoff. Si la tiroides no escapa de ese efecto, puede aparecer hipotiroidismo primario con TSH alta y T4 libre baja.",
+    "o": {
+      "A": "La recaptación aumentada de hormonas tiroideas no explica la inhibición de la síntesis causada por la carga de yodo.",
+      "C": "El bloqueo del receptor de TSH no es el mecanismo farmacológico característico de la amiodarona.",
+      "D": "La amiodarona también disminuye la conversión de T4 a T3. Esto puede bajar la T3 aun con eutiroidismo y no explica por sí solo el patrón de TSH marcadamente alta con T4 libre baja."
+    },
+    "src": "European Thyroid Association · Guidelines for the Management of Amiodarone-Associated Thyroid Dysfunction, hipotiroidismo manifiesto",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869486/",
+    "stem": "Un paciente tratado con amiodarona desde hace seis meses presenta intolerancia al frío, bradicardia, TSH de 28 mUI/l y T4 libre baja. ¿Qué mecanismo tiroideo explica mejor el hipotiroidismo primario manifiesto?",
+    "options": [
+      "Aumento de la recaptación de T3 y T4",
+      "Falta de escape a la inhibición de la síntesis hormonal por exceso de yodo",
+      "Bloqueo de los receptores de TSH",
+      "Disminución aislada de la conversión periférica de T4 a T3"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:52",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "A las seis horas la concentración puede interpretarse con el nomograma según la hora de ingesta. Si alcanza o supera la línea de tratamiento, corresponde iniciar N-acetilcisteína. En este caso el resultado estará disponible antes de las ocho horas.",
+    "o": {
+      "A": "La ipecacuana no tiene un rol en la descontaminación de rutina y provocar vómitos puede causar daño.",
+      "C": "El carbón activado aislado no guía ni reemplaza el antídoto. A las seis horas, en una ingesta convencional sin absorción retardada, no es la prioridad.",
+      "D": "El lavado gástrico no está indicado de rutina y no modifica la necesidad de estratificar el riesgo de hepatotoxicidad."
+    },
+    "src": "Dart y cols. · Management of Acetaminophen Poisoning in the US and Canada, consenso 2023, ingesta aguda de hora conocida",
+    "src_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062",
+    "stem": "Un adulto de 60 kg ingirió 10 g de paracetamol de liberación inmediata en una sola toma hace exactamente seis horas. Está alerta, sin coingestas. La concentración plasmática se informa en 30 minutos. ¿Cuál es la conducta más adecuada?",
+    "options": [
+      "Inducir el vómito con ipecacuana",
+      "Medir paracetamol ahora e iniciar N-acetilcisteína si el valor alcanza o supera la línea de tratamiento del nomograma",
+      "Administrar únicamente carbón activado",
+      "Realizar lavado gástrico"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:53",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La broncorrea y la bradicardia son manifestaciones muscarínicas. La atropina bloquea esos receptores y se titula según la respuesta respiratoria, junto con aspiración de secreciones y soporte ventilatorio cuando corresponde.",
+    "o": {
+      "B": "La naloxona revierte opioides. La miosis aislada no explica el conjunto de broncorrea, sialorrea y exposición a un organofosforado.",
+      "C": "El flumazenil antagoniza benzodiacepinas y no trata el síndrome colinérgico.",
+      "D": "La pralidoxima puede complementar a la atropina al reactivar la acetilcolinesterasa y mejorar el compromiso nicotínico. No sustituye a la atropina para el control inmediato de la broncorrea."
+    },
+    "src": "Ministerio de Salud de Neuquén · Formulario terapéutico provincial, intoxicación con organofosforados",
+    "src_url": "https://salud.neuquen.gob.ar/wp-content/uploads/2024/09/Formulario-Terapeutico-de-Medicamentos-de-la-Provincia-de-Neuquen-Enero-2020-copia.pdf",
+    "stem": "Tras exposición accidental a un insecticida organofosforado, un trabajador presenta miosis, bradicardia, sialorrea y broncorrea profusa. Mientras se asegura la ventilación, ¿qué fármaco se titula para controlar de inmediato las secreciones bronquiales?"
+  },
+  {
+    "originalId": "febrero-2025:54",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El clonus y la hiperreflexia junto con diaforesis y agitación tras una interacción serotoninérgica orientan a toxicidad serotoninérgica. Se suspenden los agentes causales, se brinda sostén y se titula una benzodiacepina para controlar la agitación y la actividad muscular.",
+    "o": {
+      "A": "El carbón activado no controla el clonus ni la agitación. Su posible uso depende de la ingesta, del tiempo transcurrido y de la seguridad de la vía aérea.",
+      "B": "La naloxona trata la depresión respiratoria por opioides, que no explica este cuadro de hiperactividad neuromuscular.",
+      "D": "La fisostigmina puede considerarse en ciertos síndromes antimuscarínicos. La diaforesis y el clonus favorecen un síndrome serotoninérgico."
+    },
+    "src": "Austin Clinical Toxicology Service · Serotonin (5HT) Toxicity, manejo de la excitación neuromuscular",
+    "src_url": "https://www.austin.org.au/Assets/Files/Serotonin%20Toxicity%20Guidelines.March2024.pdf",
+    "stem": "Un adulto que usa sertralina comienza tramadol y desarrolla agitación, diaforesis, hiperreflexia y clonus inducible. Está ventilando adecuadamente, sin hipertermia grave. Además de suspender ambos fármacos y dar sostén, ¿cuál de estas opciones ayuda a controlar la agitación y el clonus?"
+  },
+  {
+    "originalId": "febrero-2025:55",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La aldosterona elevada pese a una renina suprimida orienta a secreción autónoma. La retención de sodio favorece hipertensión y el aumento de la excreción renal de potasio e hidrogeniones explica la hipopotasemia y la alcalosis.",
+    "o": {
+      "B": "La estenosis renal suele activar la renina y producir hiperaldosteronismo secundario, a diferencia del patrón analítico del caso.",
+      "C": "El exceso de cortisol puede tener efectos mineralocorticoides, pero no explica la secreción elevada de aldosterona con renina suprimida.",
+      "D": "Un feocromocitoma produce exceso de catecolaminas y no suele causar esta combinación de aldosterona alta, renina suprimida y pérdida renal de potasio."
+    },
+    "src": "Endocrine Society 2025 · Primary Aldosteronism, interpretación de aldosterona y renina",
+    "src_url": "https://www.sochob.cl/web1/wp-content/uploads/2025/08/Primary-Aldosteronism-An-Endocrine-Society-Clinical-Practice-Guideline.pdf",
+    "stem": "Un hombre de 60 años con hipertensión, hipopotasemia espontánea y alcalosis metabólica es estudiado después de corregir el potasio y revisar la medicación. La aldosterona plasmática está elevada y la renina, suprimida. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Aldosteronismo primario",
+      "Estenosis de la arteria renal",
+      "Síndrome de Cushing",
+      "Feocromocitoma"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
