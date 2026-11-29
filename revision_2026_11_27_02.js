@@ -8723,6 +8723,322 @@
       "Síndrome de Cushing",
       "Feocromocitoma"
     ]
+  },
+  {
+    "originalId": "febrero-2025:56",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La cirrosis, la desorientación y la asterixis tras varios días de constipación sugieren encefalopatía hepática manifiesta. Es un diagnóstico clínico: se buscan precipitantes y otras causas de alteración del sensorio. La asterixis aislada no es específica.",
+    "o": {
+      "B": "La meningitis viral suele acompañarse de cefalea, fiebre o signos meníngeos. Aquí el patrón y el precipitante apuntan a una causa metabólica.",
+      "C": "La encefalitis herpética puede causar confusión, pero la fiebre, las convulsiones o la focalidad aumentarían la sospecha. El caso aporta un contexto más típico de encefalopatía hepática.",
+      "D": "La infiltración meníngea suele tener evolución subaguda y déficits multifocales. No explica tan bien este deterioro fluctuante asociado con constipación."
+    },
+    "src": "American College of Gastroenterology · Guía clínica de encefalopatía hepática, 2026",
+    "src_url": "https://doi.org/10.14309/AJG.0000000000003899",
+    "stem": "Un hombre con cirrosis presenta desorientación fluctuante y asterixis bilateral después de cinco días sin evacuar. Está afebril, sin meningismo ni focalidad. La glucemia, el sodio y la función renal no explican el cuadro y no recibió sedantes. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:57",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Las exacerbaciones moderadas pese a LABA/LAMA y los eosinófilos de 350/µl favorecen agregar un corticoide inhalado y mantener ambos broncodilatadores. En este escalón GOLD utiliza un umbral orientativo de 100 eosinófilos/µl.",
+    "o": {
+      "A": "Ya recibe la dosis de mantenimiento indicada y se comprobó la técnica. Aumentarla por encima de la recomendada no es la estrategia de escalada.",
+      "C": "La teofilina tiene un margen terapéutico estrecho y no es el agregado preferido para prevenir exacerbaciones en este perfil.",
+      "D": "La oxigenoterapia crónica se decide por hipoxemia persistente en estabilidad. No reemplaza la escalada inhalatoria y aquí la saturación es normal."
+    },
+    "src": "GOLD 2027 · Informe publicado en noviembre de 2026, figura 3.9, tratamiento de seguimiento",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf",
+    "stem": "Un paciente con EPOC tiene dos exacerbaciones moderadas en un año pese a buena adherencia y técnica con LABA/LAMA a dosis de mantenimiento. En estabilidad tiene 350 eosinófilos/µl y saturación de 96 % en aire ambiente, sin antecedentes de neumonías recurrentes. ¿Cómo ajustás el tratamiento inhalatorio para prevenir nuevas exacerbaciones?"
+  },
+  {
+    "originalId": "febrero-2025:58",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "En sífilis primaria de duración conocida, el algoritmo argentino indica penicilina G benzatínica 2.400.000 UI intramusculares. La penicilina trata la infección materna y previene la transmisión congénita.",
+    "o": {
+      "B": "La doxiciclina no es el esquema recomendado para tratar la sífilis durante el embarazo.",
+      "C": "La azitromicina no brinda tratamiento fetal confiable y existe resistencia de T. pallidum a macrólidos.",
+      "D": "La ceftriaxona no sustituye al esquema de elección durante el embarazo. Si hay alergia verdadera a penicilina se evalúa desensibilización."
+    },
+    "src": "Ministerio de Salud de la Nación · ETMI-Plus, algoritmo de tratamiento de sífilis en la persona gestante",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/etmi_-plus_algoritmos_d_diag_y_trat_ip_vih_sifilis_vhb_y_chagas_2662024_0.pdf",
+    "stem": "Una embarazada tiene un chancro compatible con sífilis primaria, VDRL reactiva y prueba treponémica positiva. No tiene alergia a penicilina. Según el algoritmo nacional argentino, ¿qué fármaco y vía corresponden?"
+  },
+  {
+    "originalId": "febrero-2025:59",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Un cultivo de esputo positivo con identificación del complejo M. tuberculosis confirma bacteriológicamente la enfermedad pulmonar. En la evaluación inicial se priorizan las pruebas moleculares rápidas cuando están disponibles, sin esperar el resultado del cultivo para actuar.",
+    "o": {
+      "A": "La serología de anticuerpos no confirma enfermedad tuberculosa activa.",
+      "B": "Los granulomas orientan a tuberculosis, pero sin identificación del agente también son compatibles con otras causas.",
+      "D": "La PPD refleja sensibilización inmunitaria y puede ser positiva en infección latente. No distingue por sí sola infección de enfermedad activa."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, quinta edición, diagnóstico bacteriológico",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf",
+    "stem": "Un joven tiene tos productiva, fiebre, sudoración nocturna y pérdida de peso. La radiografía muestra infiltrados apicales y la PPD mide 15 mm. ¿Cuál de estos resultados confirma bacteriológicamente tuberculosis pulmonar activa?",
+    "options": [
+      "Serología positiva de anticuerpos contra tuberculosis",
+      "Granulomas en biopsia ganglionar sin identificación microbiológica",
+      "Cultivo de esputo positivo con identificación del complejo Mycobacterium tuberculosis",
+      "PPD de 15 mm"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:60",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La respuesta se evalúa comparando títulos cuantitativos de la misma prueba no treponémica, idealmente en el mismo laboratorio. Con VDRL basal de 1:64, una caída a 1:16 equivale a dos diluciones, un descenso de cuatro veces.",
+    "o": {
+      "A": "FTA-Abs es treponémica y puede permanecer reactiva aun después de tratamiento exitoso.",
+      "B": "TPHA también es treponémica. La persistencia de anticuerpos no demuestra fracaso terapéutico.",
+      "D": "El inmunoblot detecta anticuerpos treponémicos y no permite vigilar la respuesta mediante los títulos cuantitativos recomendados."
+    },
+    "src": "Ministerio de Salud de la Nación · Abordaje de la sífilis en personas adultas, seguimiento serológico con pruebas no treponémicas",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/abordaje_de_la_sifilis_en_personas_adultas_2662024_0.pdf",
+    "stem": "Un hombre con sífilis secundaria tuvo VDRL basal de 1:64 y prueba treponémica positiva. Recibió penicilina G benzatínica. ¿Qué estudio pedís para comparar la respuesta serológica con su título basal?",
+    "options": [
+      "FTA-Abs",
+      "TPHA",
+      "VDRL cuantitativa",
+      "Inmunoblot treponémico"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:61",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "El dolor isquémico con elevación del ST en las derivaciones contiguas DII, DIII y aVF localiza la lesión en la cara inferior y obliga a activar la evaluación para reperfusión.",
+    "o": {
+      "B": "La angina inestable no explica una elevación persistente y territorial del ST en este contexto.",
+      "C": "En la pericarditis la elevación del ST suele ser difusa y el dolor, pleurítico o posicional.",
+      "D": "La embolia pulmonar puede provocar dolor y alteraciones de sobrecarga derecha, pero no explica tan bien este patrón regional con irradiación al brazo."
+    },
+    "src": "Sociedad Argentina de Cardiología · Consenso de infarto agudo de miocardio con elevación del segmento ST",
+    "src_url": "https://sae-emergencias.org.ar/wp-content/uploads/2021/07/Consenso-SCA-CEST.-SAC-2020.pdf"
+  },
+  {
+    "originalId": "febrero-2025:62",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La proteinuria con hematuria sugiere lesión glomerular. En una paciente con LES, edema e hipertensión hay que cuantificar la proteinuria, medir función renal y examinar el sedimento en busca de acantocitos o cilindros hemáticos.",
+    "o": {
+      "B": "La glucosuria se relaciona con hiperglucemia, fármacos o disfunción tubular y no indica por sí sola glomerulonefritis.",
+      "C": "La cetonuria refleja el metabolismo de cuerpos cetónicos, por ejemplo durante ayuno o descompensación diabética.",
+      "D": "Los cilindros hialinos aislados son inespecíficos y pueden aparecer incluso después del ejercicio o con orina concentrada."
+    },
+    "src": "KDIGO 2024 · Guía de nefritis lúpica, figura 1, evaluación del compromiso renal",
+    "src_url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf"
+  },
+  {
+    "originalId": "febrero-2025:63",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Tras el criterio de entrada de ANA positivos, se requiere al menos una manifestación clínica y una suma de 10 puntos o más. En cada dominio se cuenta sólo el criterio de mayor peso y se descartan manifestaciones mejor explicadas por otra causa.",
+    "o": {
+      "A": "La clasificación no exige cuatro criterios inmunológicos. Sin manifestaciones clínicas no se cumple el requisito.",
+      "B": "Los ANA habilitan la aplicación de los criterios, pero por sí solos no alcanzan para clasificar LES.",
+      "D": "Los anti-ADN de doble cadena pueden sumar puntos, pero no son obligatorios si se alcanza el umbral por otros criterios."
+    },
+    "src": "EULAR/ACR 2019 · Criterios de clasificación de lupus eritematoso sistémico, figura 2",
+    "src_url": "https://ard.bmj.com/content/annrheumdis/78/9/1151.full.pdf?with-ds=yes",
+    "stem": "Según EULAR/ACR 2019, una vez cumplido el criterio de entrada de ANA positivos y excluidas explicaciones más probables, ¿qué se requiere para clasificar lupus sistémico?",
+    "options": [
+      "Cuatro criterios inmunológicos",
+      "ANA aislado",
+      "Al menos un criterio clínico y diez o más puntos ponderados",
+      "Anti-DNA obligatorio"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:64",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La confusión, la ataxia y el trastorno oculomotor en una persona con consumo crónico de alcohol sugieren encefalopatía de Wernicke. Ante la sospecha se administra tiamina parenteral de inmediato para limitar el daño neurológico.",
+    "o": {
+      "A": "La naloxona revierte la depresión respiratoria por opioides y no corrige el déficit de vitamina B1.",
+      "C": "La glucosa por sí sola no trata Wernicke. Si hay hipoglucemia se corrige de inmediato y se administra tiamina cuanto antes.",
+      "D": "El flumazenil antagoniza benzodiacepinas. No repone tiamina ni trata el síndrome neurológico descrito."
+    },
+    "src": "NICE CG100 · Complicaciones físicas por consumo de alcohol, recomendación 1.2.1.4",
+    "src_url": "https://www.nice.org.uk/guidance/cg100/resources/alcoholuse-disorders-diagnosis-and-management-of-physical-complications-pdf-35109322251973"
+  },
+  {
+    "originalId": "febrero-2025:65",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Los macroovalocitos, la hipersegmentación de neutrófilos y la respuesta reticulocitaria baja orientan a anemia megaloblástica. La neuropatía aumenta la sospecha de déficit de B12. Se miden B12 y folato, sin demorar el tratamiento de un déficit de B12 con compromiso neurológico.",
+    "o": {
+      "A": "La serología para VIH puede indicarse según los antecedentes, pero no identifica directamente la carencia sugerida por el frotis.",
+      "B": "La punción lumbar no es el estudio inicial de una polineuropatía acompañada de anemia megaloblástica.",
+      "D": "La colonoscopia puede indicarse por otros motivos, pero no confirma el déficit de cobalamina o folato."
+    },
+    "src": "Manual MSD profesional · Anemias macrocíticas megaloblásticas, evaluación de vitamina B12 y folato",
+    "src_url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias?autoredirectid=37881",
+    "stem": "Un adulto de 56 años presenta astenia, glositis, parestesias y pérdida de sensibilidad vibratoria en los pies. Tiene Hb de 9 g/dl, VCM de 112 fl, reticulocitos bajos, macroovalocitos y neutrófilos hipersegmentados. ¿Qué determinación corresponde pedir inicialmente?"
+  },
+  {
+    "originalId": "febrero-2025:66",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "El dolor torácico abrupto irradiado al dorso exige descartar disección aórtica. La hipertensión aumenta el riesgo y la subluxación del cristalino orienta a una posible enfermedad hereditaria del tejido conectivo con compromiso aórtico.",
+    "o": {
+      "B": "El infarto también es una emergencia, pero el inicio brusco con irradiación dorsal y la posible aortopatía hacen más sugestiva una disección.",
+      "C": "El tromboembolismo pulmonar suele acompañarse de disnea, taquipnea o dolor pleurítico. No se describe un contexto tromboembólico.",
+      "D": "En pericarditis suele predominar dolor pleurítico o posicional. La combinación de dolor súbito dorsal y predisposición aórtica apunta a otro diagnóstico."
+    },
+    "src": "ACC/AHA 2022 · Guía de enfermedad aórtica, presentación y evaluación de síndromes aórticos agudos",
+    "src_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106"
+  },
+  {
+    "originalId": "febrero-2025:67",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "Entre los tipos enumerados, el carcinoma anaplásico tiene el peor pronóstico global. Es indiferenciado, crece rápidamente e invade estructuras cervicales, con riesgo de compromiso de la vía aérea y metástasis tempranas.",
+    "o": {
+      "A": "El carcinoma papilar suele ser diferenciado y de evolución más favorable, especialmente cuando está localizado.",
+      "B": "El folicular puede diseminarse por vía hematógena, pero en conjunto tiene mejor pronóstico que el anaplásico.",
+      "C": "El medular se origina en las células C y su pronóstico depende del estadio. En general no tiene la evolución fulminante típica del anaplásico."
+    },
+    "src": "National Cancer Institute · Thyroid Cancer Treatment (PDQ), carcinoma anaplásico y pronóstico",
+    "src_url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+  },
+  {
+    "originalId": "febrero-2025:68",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El salbutamol estimula receptores beta₂ y relaja rápidamente el músculo liso bronquial. En una exacerbación asmática con sibilancias trata el componente de broncoespasmo. El plan de control del asma debe incluir tratamiento antiinflamatorio.",
+    "o": {
+      "A": "En el derrame pleural el líquido ocupa el espacio pleural y no se elimina con broncodilatación.",
+      "C": "El neumotórax a tensión causa compromiso mecánico y circulatorio y requiere descompresión urgente.",
+      "D": "El edema glótico obstruye la vía aérea superior. El salbutamol no resuelve esa obstrucción ni reemplaza la adrenalina intramuscular si hay anafilaxia."
+    },
+    "src": "GINA 2026 · Summary Guide, broncodilatadores inhalados de acción corta y manejo de exacerbaciones",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
+    "stem": "¿En cuál de estos escenarios el salbutamol inhalado alivia rápidamente el broncoespasmo?",
+    "options": [
+      "Derrame pleural",
+      "Exacerbación de asma con sibilancias",
+      "Neumotórax a tensión",
+      "Edema de glotis como único tratamiento"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:69",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "El contacto con agua dulce que puede estar contaminada con orina animal, seguido de fiebre, mialgias intensas e ictericia, orienta a leptospirosis. La ictericia obliga a evaluar gravedad, incluida la función renal.",
+    "o": {
+      "B": "Una hepatitis viral puede causar ictericia, pero la exposición cutaneomucosa durante el canotaje y las mialgias intensas favorecen leptospirosis.",
+      "C": "La fiebre tifoidea se asocia a ingestión de agua o alimentos contaminados. La combinación clínica descrita es menos característica.",
+      "D": "La malaria se transmite por mosquitos en áreas con transmisión. La inmersión en agua dulce no es su vía de adquisición."
+    },
+    "src": "Ministerio de Salud de la Nación · Leptospirosis, transmisión, síntomas y formas graves",
+    "src_url": "https://www.argentina.gob.ar/salud/glosario/leptospirosis"
+  },
+  {
+    "originalId": "febrero-2025:70",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En insuficiencia cardíaca sintomática con FEVI reducida, la espironolactona disminuye mortalidad y hospitalizaciones. El filtrado mayor de 30 ml/min/1,73 m² y el potasio menor de 5 mmol/l permiten iniciarla con control posterior de ambos.",
+    "o": {
+      "A": "La dosis de diurético de asa se ajusta a la congestión. Intensificarla en un paciente euvolémico no aporta el beneficio pronóstico buscado.",
+      "B": "La digoxina puede reducir internaciones en pacientes seleccionados, pero no demostró reducir la mortalidad.",
+      "D": "El trasplante se considera en insuficiencia avanzada refractaria tras evaluación especializada. Aquí aún falta un tratamiento farmacológico con beneficio pronóstico."
+    },
+    "src": "AHA/ACC/HFSA · Guía de insuficiencia cardíaca, sección 7.3.3, antagonistas mineralocorticoides",
+    "src_url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2021.12.012",
+    "stem": "Un hombre de 65 años con FEVI de 30 % y síntomas NYHA III está estable y euvolémico. Recibe sacubitrilo/valsartán, carvedilol, dapagliflozina y furosemida. No recibe un antagonista mineralocorticoide. Filtrado estimado 56 ml/min/1,73 m² y potasio 4,3 mmol/l. ¿Qué intervención agregarías para reducir la mortalidad?"
+  },
+  {
+    "originalId": "febrero-2025:71",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "Los iSGLT2 con beneficio demostrado reducen el riesgo de internación por insuficiencia cardíaca y favorecen el control glucémico mediante glucosuria. La indicación cardíaca se considera independientemente de la HbA1c.",
+    "o": {
+      "A": "Los IECA son útiles en determinadas indicaciones cardiovasculares y renales, pero no son hipoglucemiantes.",
+      "B": "Los betabloqueantes con evidencia mejoran el pronóstico en insuficiencia cardíaca con FEVI reducida, pero no se usan para bajar la glucemia.",
+      "C": "Los antagonistas mineralocorticoides tienen indicaciones cardíacas o renales específicas. No proporcionan el efecto hipoglucemiante buscado."
+    },
+    "src": "ADA · Standards of Care in Diabetes 2026, sección 9, tratamiento farmacológico en diabetes tipo 2 con insuficiencia cardíaca",
+    "src_url": "https://doi.org/10.2337/dc26-s009",
+    "stem": "Un hombre de 75 años con diabetes tipo 2 e insuficiencia cardíaca crónica confirmada está clínicamente estable. Tiene filtrado estimado de 65 ml/min/1,73 m². ¿Cuál de estas familias ofrece beneficio en insuficiencia cardíaca y además contribuye a bajar la glucemia?"
+  },
+  {
+    "originalId": "febrero-2025:72",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La persona de 42 años reúne varios factores de alto riesgo de progresión: IMC de 37 kg/m², glucemia en ayunas superior a 110 mg/dl y HbA1c mayor de 6 %. En este perfil la ADA recomienda considerar metformina además de cambios de hábitos.",
+    "o": {
+      "A": "Con glucemia y HbA1c normales no se establece prediabetes por esos datos ni se describe el perfil de alto riesgo de la recomendación.",
+      "B": "La diabetes tipo 1 ya establecida requiere insulina y no es el escenario de prevención de diabetes tipo 2.",
+      "C": "La acidosis metabólica activa contraindica la metformina. Corresponde evaluar y tratar la causa de la acidosis."
+    },
+    "src": "ADA · Standards of Care in Diabetes 2026, sección 3, recomendación 3.7",
+    "src_url": "https://doi.org/10.2337/dc26-s003",
+    "stem": "Según ADA 2026, ¿en qué persona con prediabetes se justifica especialmente considerar metformina junto con cambios de hábitos?",
+    "options": [
+      "Adulto con glucemia y HbA1c normales",
+      "Paciente con diabetes tipo 1 establecida",
+      "Paciente con acidosis metabólica activa",
+      "Persona de 42 años con IMC 37, HbA1c 6,2 % y glucemia en ayunas 116 mg/dL sin contraindicaciones"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:73",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La epistaxis recurrente, las telangiectasias en sitios típicos y una malformación arteriovenosa visceral ya reúnen tres criterios de Curaçao para diagnóstico clínico definido. Una madre con diagnóstico confirmado aporta el criterio familiar.",
+    "o": {
+      "A": "La PTI causa sangrado por trombocitopenia, pero no explica las telangiectasias típicas ni una malformación arteriovenosa pulmonar.",
+      "C": "Una vasculitis puede afectar varios órganos, pero este patrón vascular mucocutáneo y familiar favorece una malformación vascular hereditaria.",
+      "D": "La crioglobulinemia suele manifestarse con púrpura palpable, artralgias o compromiso renal, no con este conjunto de malformaciones arteriovenosas."
+    },
+    "src": "GeneReviews · Hereditary Hemorrhagic Telangiectasia, diagnóstico clínico por criterios de Curaçao",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1351/?report=printable",
+    "stem": "Epistaxis recurrentes, telangiectasias en labios y lengua, malformación arteriovenosa pulmonar y madre afectada. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Púrpura trombocitopénica idiopática (PTI)",
+      "Síndrome de Rendu – Osler – Weber (telangiectasia hemorrágica hereditaria – THH)",
+      "Vasculitis sistémica",
+      "Crioglobulinemia mixta"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:74",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La oligoartritis asimétrica de miembros inferiores después de una uretritis, con conjuntivitis y queratodermia blenorrágica, orienta a artritis reactiva. Una infección genitourinaria puede actuar como desencadenante aunque no haya diarrea previa.",
+    "o": {
+      "A": "La artritis reumatoidea suele comprometer en forma simétrica pequeñas articulaciones y no reúne típicamente esta secuencia posinfecciosa.",
+      "B": "La espondilitis anquilosante explica dolor axial inflamatorio, pero no tan bien la oligoartritis tras uretritis con queratodermia.",
+      "C": "La artritis psoriásica puede producir cambios ungueales y artritis periférica. La relación temporal con uretritis y la conjuntivitis acompañante favorecen artritis reactiva."
+    },
+    "src": "StatPearls · Reactive Arthritis, presentación articular y manifestaciones extraarticulares",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK499831/",
+    "stem": "Un adulto de 33 años presentó uretritis por clamidia hace tres semanas y luego conjuntivitis. Ahora tiene artritis asimétrica de rodilla y tobillo y queratodermia blenorrágica en plantas. El líquido sinovial es inflamatorio, sin cristales, con cultivo negativo. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:75",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "Una HbA1c menor de 8 % no garantiza que se haya alcanzado la meta individual. Para muchos adultos no gestantes es razonable una meta menor de 7 %, con ajustes según preferencias, comorbilidades, riesgo de hipoglucemia y carga terapéutica.",
+    "o": {
+      "A": "Individualizar la meta según situación clínica, tratamiento y preferencias concuerda con la recomendación.",
+      "B": "En muchos adultos no gestantes puede buscarse una HbA1c menor de 7 % si se alcanza de forma segura.",
+      "C": "La fragilidad y el riesgo de hipoglucemia son motivos para considerar metas menos estrictas cuando los riesgos superan los beneficios."
+    },
+    "src": "ADA · Standards of Care in Diabetes 2026, sección 6, recomendaciones 6.3a y 6.5 sobre metas de HbA1c",
+    "src_url": "https://doi.org/10.2337/dc26-s006",
+    "stem": "Según la ADA 2026, ¿cuál de estas afirmaciones sobre las metas glucémicas en adultos no gestantes con diabetes tipo 2 es incorrecta?",
+    "options": [
+      "La meta de HbA1c se acuerda de manera individualizada",
+      "Una HbA1c menor de 7 % es una meta razonable para muchos adultos si se alcanza de forma segura",
+      "Se pueden considerar metas menos estrictas ante fragilidad o alto riesgo de hipoglucemia",
+      "Una HbA1c menor de 8 % siempre indica que se alcanzó la meta individual"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
