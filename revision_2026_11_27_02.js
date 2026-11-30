@@ -10443,6 +10443,371 @@
       "Edema generalizado",
       "Trombocitopenia"
     ]
+  },
+  {
+    "originalId": "febrero-2025:158",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La asociación de aftas orales, lesiones papulopustulosas tipo pseudofoliculitis y uveítis orienta a Behçet. Conviene preguntar por recurrencias, úlceras genitales y otros órganos afectados.",
+    "o": {
+      "A": "Stevens-Johnson suele presentarse en forma aguda con compromiso general, erosiones mucosas extensas y lesiones epidérmicas, a menudo tras un fármaco.",
+      "C": "El lupus puede causar úlceras orales, pero la combinación de pseudofoliculitis y uveítis favorece Behçet.",
+      "D": "Crohn también puede asociar aftas y uveítis. Sin síntomas intestinales y con estas lesiones cutáneas, Behçet integra mejor los hallazgos."
+    },
+    "src": "Manual MSD profesional · Enfermedad de Behçet, manifestaciones y diagnóstico",
+    "src_url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/beh%C3%A7et-disease"
+  },
+  {
+    "originalId": "febrero-2025:159",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La TSH alta con T4 libre baja establece hipotiroidismo primario manifiesto. Los anticuerpos anti-TPO apoyan una etiología autoinmune y son los que se recomienda considerar en este contexto.",
+    "o": {
+      "A": "Los anti-tiroglobulina también pueden estar presentes en Hashimoto, pero no son la determinación inicial recomendada por esta guía.",
+      "C": "Los anticuerpos contra el receptor de TSH se solicitan principalmente al evaluar enfermedad de Graves.",
+      "D": "Los anticuerpos antitransglutaminasa se utilizan en la evaluación de enfermedad celíaca."
+    },
+    "src": "NICE NG145 · Thyroid disease, recomendación 1.3.1",
+    "src_url": "https://www.nice.org.uk/guidance/NG145/chapter/recommendations",
+    "stem": "Una mujer de 45 años tiene fatiga, bocio difuso, TSH elevada y T4 libre baja. Según NICE, ¿qué anticuerpo conviene solicitar inicialmente para evaluar una causa autoinmune del hipotiroidismo?",
+    "options": [
+      "Anti-tiroglobulina",
+      "Anti-peroxidasa tiroidea (anti-TPO)",
+      "Anti-receptor de TSH",
+      "Anti-transglutaminasa tisular"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:160",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "Los cuerpos de Nissl contienen retículo endoplasmático rugoso y ribosomas. Allí se sintetizan proteínas que la neurona necesita, entre ellas proteínas de membrana y de secreción.",
+    "o": {
+      "B": "Los neurotransmisores destinados a la liberación se almacenan en vesículas sinápticas.",
+      "C": "El aislamiento del axón depende de la mielina producida por células gliales.",
+      "D": "El impulso se propaga mediante cambios de potencial a través de la membrana del axón."
+    },
+    "src": "StatPearls · Histology, Rough Endoplasmic Reticulum, sustancia de Nissl",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK563126/",
+    "stem": "¿Cuál es la función principal de los cuerpos de Nissl en la neurona?",
+    "options": [
+      "Síntesis de proteínas",
+      "Almacenamiento vesicular de neurotransmisores",
+      "Aislamiento eléctrico del axón",
+      "Conducción del impulso nervioso"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:161",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El borde en cepillo prominente corresponde a las microvellosidades apicales del túbulo proximal, que amplían la superficie de reabsorción. Las mitocondrias sostienen el transporte activo.",
+    "o": {
+      "A": "El túbulo distal tiene epitelio cúbico y mitocondrias, pero carece del borde en cepillo prominente.",
+      "B": "El colector presenta límites celulares más definidos y carece del borde en cepillo típico del proximal.",
+      "D": "La rama delgada tiene epitelio plano simple y la rama ascendente gruesa no exhibe este borde en cepillo."
+    },
+    "src": "Universidad de Michigan · Urinary Tract Histology, comparación entre túbulos proximal y distal",
+    "src_url": "https://open.umich.edu/sites/default/files/downloads/120808.mhortsch.urinarytracthistology.handout.pdf",
+    "stem": "En la corteza renal se observa un túbulo contorneado con epitelio cúbico simple, abundantes mitocondrias y borde en cepillo prominente. ¿Qué estructura es?",
+    "options": [
+      "Túbulo contorneado distal",
+      "Túbulo colector",
+      "Túbulo contorneado proximal",
+      "Asa de Henle"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:162",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En la ficha argentina de GLOBOCAN 2022, próstata ocupa el primer puesto por casos nuevos estimados en varones de todas las edades. El indicador es incidencia, no mortalidad.",
+    "o": {
+      "A": "Pulmón figura tercero en la clasificación masculina por casos.",
+      "B": "El cáncer colorrectal figura segundo en esa clasificación.",
+      "D": "El melanoma cutáneo no encabeza la incidencia estimada en varones."
+    },
+    "src": "IARC · GLOBOCAN 2022, Argentina, principales tumores por número estimado de casos en varones",
+    "src_url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/32-argentina-fact-sheet.pdf",
+    "stem": "Según GLOBOCAN 2022, ¿qué localización ocupó el primer puesto por número estimado de casos nuevos de cáncer en varones en la Argentina, excluido el cáncer de piel no melanoma?",
+    "options": [
+      "Pulmón",
+      "Colorrecto",
+      "Próstata",
+      "Melanoma cutáneo"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:163",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La pérdida de interés o placer es anhedonia. Para diagnosticar un episodio depresivo mayor debe estar presente al menos uno de los dos síntomas centrales: ánimo deprimido o anhedonia, además de los demás criterios.",
+    "o": {
+      "B": "El apetito puede aumentar o disminuir. Ese cambio cuenta como síntoma, pero no es uno de los dos centrales.",
+      "C": "La fatiga es frecuente y puede sumar un criterio, aunque no sustituye a los síntomas centrales.",
+      "D": "La inutilidad y la culpa excesiva pueden formar parte del episodio, pero no definen por sí solas el criterio central."
+    },
+    "src": "VA/DoD · Clinical Practice Guideline for the Management of Major Depressive Disorder, criterios del episodio depresivo mayor",
+    "src_url": "https://www.healthquality.va.gov/guidelines/MH/mdd/VADoDMDDCPGFinal508.pdf",
+    "stem": "Además del ánimo deprimido, ¿cuál de estos síntomas es el otro síntoma central de un episodio depresivo mayor?",
+    "options": [
+      "Pérdida de interés o placer en actividades",
+      "Aumento del apetito",
+      "Fatiga o pérdida de energía",
+      "Sentimientos de culpa o inutilidad"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:1",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Dos filtrados estimados menores de 60 separados por seis meses, en situación estable, documentan enfermedad renal crónica. Ambos valores corresponden a G3b (30–44 mL/min/1,73 m²).",
+    "o": {
+      "A": "Un filtrado persistentemente cercano a 40 está reducido.",
+      "B": "Una lesión renal aguda requiere un cambio reciente de creatinina o diuresis. El caso documenta cronicidad.",
+      "D": "El filtrado aislado no demuestra proteinuria nefrótica ni hipoalbuminemia."
+    },
+    "src": "KDIGO 2024 · Evaluación y manejo de la enfermedad renal crónica, definición, cronicidad y categoría G3b",
+    "src_url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "stem": "Paciente con eGFR de 42 y 40 mL/min/1,73 m² en mediciones separadas por seis meses, estable y sin lesión renal aguda intercurrente. ¿Qué diagnóstico establece esa persistencia?",
+    "options": [
+      "Función renal normal",
+      "Lesión renal aguda de horas",
+      "Enfermedad renal crónica",
+      "Síndrome nefrótico demostrado"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:2",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El dolor lumbar inflamatorio mejora con ejercicio. La columna en caña de bambú por puentes óseos entre vértebras orienta a espondiloartritis axial radiográfica, tradicionalmente llamada espondilitis anquilosante. La uveítis y la psoriasis son manifestaciones asociadas.",
+    "o": {
+      "A": "La artritis reumatoidea suele predominar en articulaciones periféricas y no explica este patrón de anquilosis lumbar.",
+      "C": "El lupus puede causar artritis, pero la columna en caña de bambú no es característica.",
+      "D": "El dolor mecánico de la artrosis suele empeorar con la carga y no integra las manifestaciones oculares y cutáneas."
+    },
+    "src": "NIAMS · Ankylosing Spondylitis, manifestaciones axiales y extraarticulares",
+    "src_url": "https://www.niams.nih.gov/health-topics/ankylosing-spondylitis"
+  },
+  {
+    "originalId": "diciembre-2025:3",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La otorrea por perforación en una otitis media puede inclinar la decisión hacia el antibiótico inmediato. Una vez tomada esa decisión, NICE indica amoxicilina 500 mg por vía oral cada 8 horas durante 5 a 7 días a esta edad, además de analgesia.",
+    "o": {
+      "A": "La analgesia es necesaria, pero no cumple la indicación de antibiótico ya acordada.",
+      "C": "La asociación con clavulanato se reserva como segunda elección ante empeoramiento pese al tratamiento inicial.",
+      "D": "Las gotas anestésicas no sustituyen el antibiótico indicado y deben evitarse cuando hay perforación u otorrea."
+    },
+    "src": "NICE NG91 · Otitis media aguda, tabla 1, antibiótico oral de primera elección entre 5 y 17 años",
+    "src_url": "https://www.nice.org.uk/guidance/ng91/resources/otitis-media-acute-antimicrobial-prescribing-pdf-1837750121413",
+    "stem": "Un adolescente de 17 años presenta otitis media aguda con otorrea por perforación espontánea. Está estable, sin complicaciones ni alergia a penicilina. Se decide iniciar antibiótico oral hoy. Según NICE NG91, ¿cuál es el esquema de primera elección?",
+    "options": [
+      "Solo ibuprofeno y observación",
+      "Amoxicilina 500 mg cada 8 horas durante 5 a 7 días",
+      "Amoxicilina-clavulánico como primera opción sistemática",
+      "Solo gotas óticas anestésicas"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:4",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La inflamación dolorosa localizada sobre el saco lagrimal, en el canto medial, con salida de pus por los puntos lagrimales localiza el foco en el saco. La conjuntivitis puede ser secundaria.",
+    "o": {
+      "A": "Una conjuntivitis aislada causa hiperemia y secreción conjuntival, pero no explica la tumefacción focal del saco.",
+      "B": "La blefaritis afecta los márgenes palpebrales, frecuentemente con costras en las pestañas.",
+      "C": "El orzuelo es un nódulo palpebral localizado y no produce reflujo purulento desde el saco lagrimal."
+    },
+    "src": "Manual MSD · Dacryocystitis, signos y síntomas",
+    "src_url": "https://www.msdmanuals.com/home/eye-disorders/eyelid-and-tearing-disorders/dacryocystitis"
+  },
+  {
+    "originalId": "diciembre-2025:5",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En una persona mayor con prurito intenso y ampollas tensas, la separación subepidérmica y el depósito lineal de IgG y C3 en la membrana basal apoyan penfigoide ampolloso.",
+    "o": {
+      "A": "El pénfigo vulgar presenta acantólisis intraepidérmica y depósitos intercelulares de IgG.",
+      "B": "La dermatitis herpetiforme suele mostrar depósitos granulares de IgA en las papilas dérmicas.",
+      "D": "La psoriasis produce placas eritematoescamosas y no este patrón ampollar inmunológico."
+    },
+    "src": "DermNet · Direct immunofluorescence, patrones de penfigoide ampolloso, pénfigo y dermatitis herpetiforme",
+    "src_url": "https://dermnetnz.org/topics/direct-immunofluorescence",
+    "stem": "Una mujer de 67 años presenta prurito intenso, ampollas tensas y erosiones en tronco y extremidades. La biopsia muestra una ampolla subepidérmica. En piel perilesional se observa depósito lineal de IgG y C3 en la unión dermoepidérmica. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Pénfigo vulgar",
+      "Dermatitis herpetiforme",
+      "Penfigoide ampolloso",
+      "Psoriasis"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:6",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La doxiciclina es una opción preferida para la angiomatosis bacilar no complicada. En personas con VIH, la guía recomienda al menos tres meses de tratamiento para reducir las recaídas.",
+    "o": {
+      "A": "El aciclovir actúa contra determinados herpesvirus y no trata Bartonella.",
+      "C": "El fluconazol es un antifúngico sin indicación para esta infección bacteriana.",
+      "D": "La isoniazida se utiliza contra micobacterias y no es un esquema específico para angiomatosis bacilar."
+    },
+    "src": "NIH · Bartonellosis, guía de infecciones oportunistas en adultos y adolescentes con VIH, tratamiento preferido",
+    "src_url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/bartonellosis-adult-adolescent-oi.pdf",
+    "stem": "Paciente con VIH avanzado y angiomatosis bacilar por Bartonella confirmada. ¿Cuál es un antibiótico específico recomendado para la enfermedad no complicada?",
+    "options": [
+      "Aciclovir",
+      "Doxiciclina",
+      "Fluconazol",
+      "Isoniazida"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:7",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "El patrón de crisis orbitarias breves, intensas, repetidas y con signos autonómicos ipsilaterales orienta a cefalea en racimos. Para abortar una crisis se ofrece oxígeno al 100 % a por lo menos 12 L/min con máscara con reservorio sin reinhalación y/o un triptán subcutáneo o nasal si corresponde.",
+    "o": {
+      "B": "El paracetamol oral actúa demasiado lentamente para esta crisis y no se recomienda como abortivo en racimos.",
+      "C": "El propranolol es preventivo en ciertos pacientes con migraña y no aborta esta crisis.",
+      "D": "La amitriptilina tiene usos preventivos en otras cefaleas y no proporciona alivio inmediato en racimos."
+    },
+    "src": "NICE CG150 · Headaches in over 12s, recomendaciones 1.3.35–1.3.37",
+    "src_url": "https://www.nice.org.uk/guidance/cg150/resources/headaches-in-over-12s-diagnosis-and-management-pdf-35109624582853",
+    "stem": "Un adulto con cefalea en racimos conocida presenta otra crisis idéntica: dolor orbitario unilateral intenso de 45 minutos, inquietud, lagrimeo y congestión nasal ipsilaterales. ¿Qué tratamiento abortivo corresponde?",
+    "options": [
+      "Oxígeno al 100 % de alto flujo y/o sumatriptán subcutáneo si no está contraindicado",
+      "Paracetamol oral y reposo en ambiente oscuro",
+      "Propranolol oral",
+      "Amitriptilina por la noche"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:8",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La desorientación y la asterixis en una persona con cirrosis, luego de evaluar otras causas, son compatibles con encefalopatía hepática manifiesta. La constipación puede precipitarla.",
+    "o": {
+      "A": "Una infección puede precipitar encefalopatía y debe buscarse, pero el caso no aporta datos que establezcan sepsis.",
+      "B": "La hiponatremia puede alterar el sensorio y se comprueba con el sodio sérico. El caso ya excluyó otras causas.",
+      "C": "Un sangrado digestivo puede actuar como precipitante, pero no se describen hematemesis, melena ni otros datos de sangrado."
+    },
+    "src": "Universidad de Washington · Diagnosis and Management of Hepatic Encephalopathy, clínica y factores precipitantes",
+    "src_url": "https://www.hepatitisc.uw.edu/pdf/management-cirrhosis-related-complications/hepatic-encephalopathy-diagnosis-management/core-concept/all",
+    "stem": "Paciente con cirrosis, constipación reciente, desorientación y asterixis. Se descartaron otras causas de alteración de conciencia. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Sepsis",
+      "Hiponatremia",
+      "Hemorragia digestiva",
+      "Encefalopatía hepática"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:9",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La etosuximida es de primera elección para ausencias típicas aisladas. La presencia de otros tipos de crisis cambia la elección porque la etosuximida no los cubre adecuadamente.",
+    "o": {
+      "A": "El valproato puede ser útil en epilepsias generalizadas con varios tipos de crisis, pero no es la primera elección para las ausencias aisladas del caso.",
+      "C": "La carbamazepina puede exacerbar las ausencias.",
+      "D": "La fenitoína tampoco está indicada y puede agravar estas crisis generalizadas."
+    },
+    "src": "NICE NG217 · Epilepsies, apartado 5.3, tratamiento de las crisis de ausencia",
+    "src_url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813",
+    "stem": "Una niña con epilepsia de ausencias infantil tiene exclusivamente ausencias típicas, sin otros tipos de crisis. ¿Qué fármaco se recomienda como primera elección?",
+    "options": [
+      "Ácido valproico",
+      "Etosuximida",
+      "Carbamazepina",
+      "Fenitoína"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:10",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Los episodios de segundos provocados por cambios de posición y el nistagmo torsional con componente vertical superior en Dix-Hallpike identifican VPPB del canal posterior.",
+    "o": {
+      "A": "La neuritis vestibular produce un síndrome vestibular agudo sostenido, no crisis de segundos desencadenadas por posición.",
+      "B": "Ménière suele producir crisis espontáneas más prolongadas asociadas a síntomas auditivos fluctuantes.",
+      "D": "La migraña vestibular puede producir vértigo posicional, pero este nistagmo reproducible en la maniobra es característico del canal posterior."
+    },
+    "src": "AAO-HNSF · Guía clínica de vértigo posicional paroxístico benigno, actualización, diagnóstico del canal posterior",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/28248609/",
+    "stem": "Una mujer de 27 años refiere vértigo de segundos al acostarse o mirar hacia arriba. En la maniobra de Dix-Hallpike aparece vértigo con nistagmo torsional y vertical hacia arriba que cede en menos de un minuto. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Neuronitis vestibular",
+      "Enfermedad de Ménière",
+      "Vértigo posicional paroxístico benigno (VPPB)",
+      "Migraña vestibular"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:11",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La fase catarral seguida de más de dos semanas de tos paroxística con inspiración ruidosa y escasa fiebre sugiere coqueluche. A los 18 días está dentro de la ventana habitual para tratar a un adulto con azitromicina. El beneficio tardío es principalmente reducir la transmisión.",
+    "o": {
+      "A": "La bronquitis viral no se beneficia de amoxicilina y la evolución en fases con accesos orienta a coqueluche.",
+      "B": "Una neumonía resulta menos probable con radiografía normal y sin signos focales. La levofloxacina no es la primera elección para coqueluche.",
+      "D": "El asma puede causar tos nocturna, pero no explica tan bien la secuencia catarral y los paroxismos con inspiración ruidosa. El salbutamol no reduce el contagio."
+    },
+    "src": "Sociedad Argentina de Infectología · Coqueluche, actualización epidemiológica y recomendaciones 2025, diagnóstico y tratamiento",
+    "src_url": "https://www.rehueong.com.ar/sites/default/files/2025-12/Coqueluche%20.2025-2026%20%20Actualizaci%C3%B3n%20epidemiol%C3%B3gica%20y%20recomendaciones%20para%20los%20profesionales%20de%20la%20Salud.pdf"
+  },
+  {
+    "originalId": "diciembre-2025:12",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "Ante una exposición percutánea significativa, se inicia la profilaxis cuanto antes y se completa durante 28 días. Tenofovir disoproxil, lamivudina y dolutegravir constituyen un esquema preferido en una adulta con función renal conservada. Se realiza evaluación basal y seguimiento.",
+    "o": {
+      "B": "Lopinavir potenciado puede ser una alternativa en circunstancias particulares, pero no es el tercer fármaco preferido cuando puede usarse dolutegravir.",
+      "C": "Dos fármacos durante siete días no constituyen el esquema ni la duración recomendados.",
+      "D": "Limitarse al seguimiento omite la oportunidad de prevenir la infección tras una exposición significativa reciente."
+    },
+    "src": "Ministerio de Salud de la Nación · Atención integral de la salud, tabla 10, esquema y dosis de profilaxis posexposición en adultos",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/08/atencion_integral_de_la_salud_ante_situaciones_de_violencias_por_motivos_de_genero_2982024.pdf",
+    "stem": "Una odontóloga adulta con función renal normal sufrió hace una hora una punción profunda con instrumental contaminado con sangre de una persona con VIH y viremia detectable. ¿Cuál es el esquema preferido de profilaxis posexposición si no hay contraindicaciones?",
+    "options": [
+      "Tenofovir 300 mg/día + lamivudina 300 mg/día + dolutegravir 50 mg/día por 28 días",
+      "Tenofovir 300 mg/día + lamivudina 300 mg/día + lopinavir 400 mg/12 hs + ritonavir 100 mg/12 hs por 28 días",
+      "Zidovudina + lamivudina por 7 días",
+      "No iniciar tratamiento y realizar solo seguimiento serológico"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:13",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La difenhidramina atraviesa la barrera hematoencefálica y puede producir somnolencia y menor atención. Se debe evitar conducir si hay sueño, mareo o dificultad para concentrarse.",
+    "o": {
+      "A": "La fibrosis pulmonar no es el efecto habitual que limita la conducción con este antihistamínico.",
+      "B": "La formación de cálculos de urato no explica la advertencia sobre la atención al volante.",
+      "C": "La ototoxicidad irreversible no es el efecto esperado que fundamenta esta precaución."
+    },
+    "src": "NHS · About diphenhydramine, efectos sedantes y conducción",
+    "src_url": "https://www.nhs.uk/medicines/diphenhydramine/about-diphenhydramine/",
+    "stem": "¿Qué efecto adverso de la difenhidramina debe advertirse especialmente antes de conducir?",
+    "options": [
+      "Fibrosis pulmonar habitual",
+      "Nefrolitiasis por uratos",
+      "Ototoxicidad irreversible habitual",
+      "Somnolencia y disminución de la atención"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:14",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El dolor localizado en la tuberosidad tibial durante el crecimiento, que aumenta al saltar y con la extensión resistida, indica apofisitis por tracción del tendón rotuliano. La fragmentación radiográfica apoya el diagnóstico en este contexto.",
+    "o": {
+      "A": "El dolor femoropatelar suele ser perirrotuliano o retropatelar, no focal en la apófisis tibial.",
+      "C": "La tendinopatía rotuliana del saltador suele localizarse en el polo inferior de la rótula. Aquí el máximo dolor y la alteración radiográfica están en la tuberosidad tibial.",
+      "D": "La osteocondritis disecante afecta hueso subcondral articular y puede dar derrame o bloqueo, sin esta lesión apofisaria."
+    },
+    "src": "American Academy of Orthopaedic Surgeons · Lesiones por sobrecarga en niños, enfermedad de Osgood-Schlatter",
+    "src_url": "https://www.orthoinfo.org/es/diseases--conditions/sports-injuries/overuse-injuries-in-children/"
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
