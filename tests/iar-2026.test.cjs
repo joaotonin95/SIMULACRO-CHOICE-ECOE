@@ -301,9 +301,29 @@ const answerBlock = [
   ['area-10', 21, 'B', '2026-11-30', 'pdf-lote2-7:1'],
   ['area-10', 22, 'C', '2026-11-30', 'pdf-lote3b-7:1'],
   ['area-10', 23, 'D', '2026-11-30', 'pdf-lote3b-7:2'],
-  ['area-10', 24, 'D', '2026-11-30', 'pdf-lote3b-7:3']
+  ['area-10', 24, 'D', '2026-11-30', 'pdf-lote3b-7:3'],
+  ['area-10', 25, 'A', '2026-11-30', 'pdf-validado-7:1'],
+  ['area-10', 26, 'D', '2026-11-30', 'pdf-validado-7:2'],
+  ['area-10', 27, 'B', '2026-11-30', 'pdf-validado-7:3'],
+  ['area-11', 1, 'A', '2026-11-30', 'area-11:1'],
+  ['area-11', 2, 'A', '2026-11-30', 'area-11:2'],
+  ['area-11', 3, 'A', '2026-11-30', 'area-11:3'],
+  ['area-11', 4, 'A', '2026-11-30', 'area-11:4'],
+  ['area-11', 5, 'B', '2026-11-30', 'area-11:5'],
+  ['area-11', 6, 'B', '2026-11-30', 'area-11:6'],
+  ['area-11', 7, 'A', '2026-11-30', 'area-11:7'],
+  ['area-11', 8, 'C', '2026-11-30', 'area-11:8'],
+  ['area-11', 9, 'B', '2026-11-30', 'area-11:9'],
+  ['area-11', 10, 'A', '2026-11-30', 'area-11:10'],
+  ['area-11', 11, 'B', '2026-11-30', 'area-11:11'],
+  ['area-11', 12, 'B', '2026-11-30', 'area-11:12'],
+  ['area-11', 13, 'A', '2026-11-30', 'area-11:13'],
+  ['area-11', 14, 'A', '2026-11-30', 'area-11:14'],
+  ['area-11', 15, 'A', '2026-11-30', 'pdf-novas-3:1'],
+  ['area-11', 16, 'D', '2026-11-30', 'pdf-novas-3:2'],
+  ['area-11', 17, 'D', '2026-11-30', 'pdf-novas-3:3']
 ];
-assert.equal(answerBlock.length, 1160);
+assert.equal(answerBlock.length, 1180);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);

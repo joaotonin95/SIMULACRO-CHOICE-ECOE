@@ -20275,6 +20275,396 @@
       "Iniciar dexametasona, solicitar RM urgente de toda la columna y coordinar evaluación oncológica y espinal inmediata.",
       "Iniciar corticoides y observar durante 24 a 48 horas antes de pedir imágenes."
     ]
+  },
+  {
+    "originalId": "pdf-validado-7:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La incapacidad de leer incluso la propia escritura, con escritura al dictado preservada y hemianopsia derecha, orienta a un infarto occipital izquierdo con desconexión de las vías visuales del lenguaje, en territorio de la cerebral posterior izquierda.",
+    "o": {
+      "B": "Una lesión en la cerebral media dominante suele comprometer otras funciones del lenguaje y puede alterar también la escritura.",
+      "C": "La coroidea anterior derecha puede comprometer el campo visual izquierdo y las vías motoras izquierdas. La lateralidad no concuerda.",
+      "D": "La cerebral media derecha puede producir negligencia izquierda, no este patrón de alexia con hemianopsia derecha.",
+      "E": "Un infarto occipital derecho provoca hemianopsia homónima izquierda."
+    },
+    "src": "Alexia sin agrafia y hemianopsia homónima derecha, correlación tomográfica, PMID 7321628",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/7321628/"
+  },
+  {
+    "originalId": "pdf-validado-7:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La ptosis, la diplopía y la midriasis dolorosa sugieren compresión del III par. Un aneurisma de la comunicante posterior debe descartarse de urgencia mediante estudio vascular.",
+    "o": {
+      "A": "La neuropatía oftalmopléjica dolorosa recurrente requiere excluir lesiones estructurales antes de atribuirle el episodio.",
+      "B": "La arteritis de células gigantes ocurre principalmente después de los 50 años y no es la primera explicación de este III par compresivo.",
+      "C": "En racimos puede haber ptosis con miosis y lagrimeo. No es típica la oftalmoplejía con midriasis.",
+      "E": "Una masa pineal suele alterar la mirada vertical. La presentación aguda unilateral exige priorizar una lesión vascular."
+    },
+    "src": "American Academy of Ophthalmology, Diagnosis and Management of Isolated Third Nerve Palsy (2024)",
+    "src_url": "https://www.aao.org/Assets/ec9b7a98-f0c3-4aa4-9013-c18b1ae26fda/638600263784500000/september-2024-ophthalmic-pearls-pdf#page=1",
+    "stem": "Paciente de 45 años con cefalea de inicio brusco, diplopía, ptosis derecha y pupila derecha dilatada e hiporreactiva. ¿Qué lesión vascular debe descartarse de urgencia?",
+    "options": [
+      "Migraña oftalmopléjica.",
+      "Arteritis de la arteria temporal.",
+      "Cefalea en racimos.",
+      "Aneurisma de la arteria comunicante posterior.",
+      "Tumor a nivel de la glándula pineal."
+    ]
+  },
+  {
+    "originalId": "pdf-validado-7:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La contracción cervical sostenida y la protrusión lingual poco después de iniciar un antipsicótico son características de una distonía aguda. Conviene evaluar de inmediato deglución y respiración.",
+    "o": {
+      "A": "La tetania por hipocalcemia suele acompañarse de parestesias y espasmo carpopedal.",
+      "C": "La ansiedad puede provocar hiperventilación, pero explica peor las posturas focales sostenidas tras el fármaco.",
+      "D": "La corea de Huntington es progresiva y produce movimientos irregulares, no este inicio agudo tras una inyección.",
+      "E": "El patrón y la relación temporal respaldan una reacción adversa. No hay evidencia de producción intencional."
+    },
+    "src": "FDA, ficha de olanzapina, reacciones extrapiramidales: distonía como efecto de clase",
+    "src_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020592Orig1s081lbl.pdf#page=23"
+  },
+  {
+    "originalId": "area-11:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El flumazenil antagoniza el efecto de las benzodiacepinas y puede considerarse en esta sobresedación iatrogénica aislada de bajo riesgo. Se mantiene el soporte ventilatorio y la vigilancia por resedación.",
+    "o": {
+      "B": "La naloxona revierte opioides. No se administraron opioides en este caso.",
+      "C": "La atropina bloquea receptores muscarínicos y no revierte el midazolam.",
+      "D": "La acetilcisteína se usa ante intoxicación por paracetamol."
+    },
+    "src": "AHA 2025, circunstancias especiales de reanimación, intoxicación por benzodiacepinas",
+    "src_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+    "stem": "Durante un procedimiento, un adulto sin dependencia de benzodiacepinas, epilepsia ni coingestas presenta depresión respiratoria por midazolam aislado. Ya recibe soporte ventilatorio. ¿Qué antagonista específico puede considerarse en este contexto?",
+    "options": [
+      "Flumazenil",
+      "Naloxona",
+      "Atropina",
+      "N-acetilcisteína"
+    ]
+  },
+  {
+    "originalId": "area-11:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La aparición simultánea de cefalea, vómitos y alteración neurológica en convivientes expuestos a combustión en un ambiente cerrado orienta a monóxido de carbono.",
+    "o": {
+      "B": "Los organofosforados suelen producir miosis, broncorrea y otras manifestaciones colinérgicas. No se describe exposición a plaguicidas.",
+      "C": "El plomo suele producir toxicidad digestiva, hematológica o neurológica con una evolución menos abrupta.",
+      "D": "El cianuro puede causar colapso grave en incendios con humo. Aquí la exposición fue a un calefactor sin incendio."
+    },
+    "src": "CDC, Clinical Guidance for Carbon Monoxide Poisoning, síntomas y exposición compartida",
+    "src_url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "stem": "Una familia estuvo varias horas con un calefactor a gas encendido en una habitación mal ventilada, sin incendio. Varios integrantes presentan cefalea y vómitos; una niña tuvo convulsiones. ¿Qué intoxicación sospechás primero?",
+    "options": [
+      "Monóxido de carbono",
+      "Organofosforados",
+      "Plomo",
+      "Cianuro"
+    ]
+  },
+  {
+    "originalId": "area-11:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En la intoxicación aguda grave por arsénico inorgánico, el dimercaprol es una opción parenteral de quelación. La indicación se coordina con toxicología junto con el soporte hemodinámico.",
+    "o": {
+      "B": "El flumazenil antagoniza benzodiacepinas y no quela arsénico.",
+      "C": "La naloxona antagoniza opioides, sin efecto sobre la carga de arsénico.",
+      "D": "La atropina trata efectos muscarínicos, pero no es un quelante."
+    },
+    "src": "ATSDR, Medical Management Guidelines for Arsenic, chelation therapy",
+    "src_url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1424&toxid=3",
+    "stem": "Un adulto no gestante con intoxicación aguda grave por arsénico inorgánico presenta vómitos persistentes y no tolera medicación oral. Junto con el soporte y la consulta toxicológica, ¿cuál de estos agentes es un quelante parenteral apropiado?",
+    "options": [
+      "Dimercaprol",
+      "Flumazenil",
+      "Naloxona",
+      "Atropina"
+    ]
+  },
+  {
+    "originalId": "area-11:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Detenerse, tirarse al piso y rodar cubriéndose la cara ayuda a sofocar las llamas. Correr favorece su propagación.",
+    "o": {
+      "B": "Buscar agua mientras se corre prolonga la combustión. La consigna pregunta cómo apagar la ropa de inmediato.",
+      "C": "Intentar quitar prendas encendidas demora la extinción y puede lesionar más la piel.",
+      "D": "El hielo no sofoca de manera adecuada una prenda en llamas y puede agravar la lesión cutánea."
+    },
+    "src": "Royal Berkshire Fire and Rescue Service, seguridad contra incendios, Qué hacer si se incendia la ropa",
+    "src_url": "https://www.rbfrs.co.uk/app/uploads/2022/10/spanish-fire-safety-leaflet.pdf#page=19",
+    "stem": "Se prende fuego la ropa de una persona consciente. Sin agua ni matafuegos al alcance inmediato, ¿qué instrucción le das para apagar las llamas?",
+    "options": [
+      "Detenerse, tirarse al piso y rodar cubriéndose la cara.",
+      "Correr hasta encontrar una canilla.",
+      "Quitar la ropa inmediatamente",
+      "Aplicar hielo en las quemaduras"
+    ]
+  },
+  {
+    "originalId": "area-11:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El estridor, la ronquera progresiva y la hipoxemia indican amenaza de obstrucción. Se administra oxígeno de alta concentración mientras un equipo experimentado asegura tempranamente la vía aérea antes de que progrese el edema.",
+    "o": {
+      "A": "El oxígeno es necesario, pero por sí solo no mantiene permeable una vía aérea que se está cerrando.",
+      "C": "La reposición de líquidos es importante por la extensión de la quemadura, pero no corrige la obstrucción.",
+      "D": "El monitoreo puede detectar deterioro, pero no evita la pérdida de la vía aérea."
+    },
+    "src": "Foncerrada y cols., Inhalation Injury in the Burned Patient, control de la vía aérea",
+    "src_url": "https://stacks.cdc.gov/view/cdc/52132/cdc_52132_DS1.pdf#page=8",
+    "stem": "Un adulto presenta quemaduras extensas de cara y cuello, estridor y ronquera progresivos. Ya recibe oxígeno de alta concentración y continúa con dificultad respiratoria. ¿Qué medida asegura la vía aérea?",
+    "options": [
+      "Administración de oxígeno al 100%",
+      "Intubación orotraqueal precoz",
+      "Administración de líquidos IV",
+      "Monitoreo cardíaco"
+    ]
+  },
+  {
+    "originalId": "area-11:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "A las seis horas de una ingesta única de liberación inmediata y hora conocida, la concentración se interpreta según el tiempo en el nomograma. Corresponde acetilcisteína si alcanza o supera la línea de tratamiento.",
+    "o": {
+      "A": "La ipecacuana no mejora el pronóstico y expone a vómitos y aspiración.",
+      "C": "En esta ingesta de liberación inmediata, sin factores de absorción tardía, el carbón a las seis horas no reemplaza la determinación ni el antídoto indicado.",
+      "D": "El lavado gástrico tardío agrega riesgo y no orienta la decisión sobre acetilcisteína."
+    },
+    "src": "Dart y cols., consenso sobre intoxicación por paracetamol, JAMA Network Open 2023, ingesta aguda",
+    "src_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062",
+    "stem": "Un adulto refiere una única ingesta de 10 g de paracetamol de liberación inmediata hace exactamente seis horas. Sin coingestas. El laboratorio puede informar el resultado antes de cumplirse ocho horas. ¿Qué conducta corresponde?",
+    "options": [
+      "Inducir vómito con ipecacuana",
+      "Medir paracetamol plasmático ahora e iniciar acetilcisteína si alcanza o supera la línea de tratamiento del nomograma.",
+      "Administrar carbón activado",
+      "Realizar lavado gástrico"
+    ]
+  },
+  {
+    "originalId": "area-11:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La atropina antagoniza los efectos muscarínicos. Se titula según la mejoría de la broncorrea y la ventilación, en paralelo con el soporte respiratorio.",
+    "o": {
+      "B": "La naloxona puede revertir depresión respiratoria por opioides, pero no el exceso muscarínico de secreciones.",
+      "C": "El flumazenil antagoniza benzodiacepinas y no trata el síndrome colinérgico.",
+      "D": "La pralidoxima puede agregarse para reactivar la colinesterasa. No sustituye la atropina para controlar rápidamente la broncorrea."
+    },
+    "src": "Ministerio de Salud de la Nación, Manual de atención primaria de intoxicaciones, organofosforados y antídotos",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/manual_toxi.pdf#page=36",
+    "stem": "Un trabajador expuesto a un insecticida organofosforado presenta broncorrea intensa, miosis y bradicardia. Junto con soporte respiratorio y descontaminación, ¿qué antídoto se titula de inmediato para controlar las secreciones bronquiales?",
+    "options": [
+      "Atropina",
+      "Naloxona",
+      "Flumazenil",
+      "Pralidoxima"
+    ]
+  },
+  {
+    "originalId": "area-11:8",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La exposición serotoninérgica con clonus, hiperreflexia y diaforesis orienta a toxicidad serotoninérgica. Tras suspender los agentes, una benzodiacepina como diazepam reduce la agitación y la actividad muscular.",
+    "o": {
+      "A": "El carbón activado no controla la excitación neuromuscular y su uso exige valorar tiempo y vía aérea.",
+      "B": "La naloxona revierte depresión por opioides, que típicamente cursa con hipoventilación y miosis.",
+      "D": "La fisostigmina se reserva para casos seleccionados de toxicidad antimuscarínica. La diaforesis y el clonus orientan a otro mecanismo."
+    },
+    "src": "Austin Clinical Toxicology Service, Serotonin Toxicity Guideline (2024)",
+    "src_url": "https://www.austin.org.au/Assets/Files/Serotonin%20Toxicity%20Guidelines.March2024.pdf#page=1",
+    "stem": "Tras aumentar la dosis de un fármaco serotoninérgico, un adulto presenta agitación, diaforesis, hiperreflexia y clonus inducible. Está ventilando adecuadamente. Tras suspender el agente y comenzar el soporte, ¿qué fármaco resulta apropiado para controlar la agitación y la hiperactividad muscular?",
+    "options": [
+      "Carbón activado",
+      "Naloxona",
+      "Diazepam",
+      "Fisostigmina"
+    ]
+  },
+  {
+    "originalId": "area-11:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La confusión, la ataxia y la oftalmoplejía en una persona con consumo crónico de alcohol orientan a Wernicke. Hay que iniciar tiamina parenteral sin esperar confirmación.",
+    "o": {
+      "A": "La naloxona trata la depresión respiratoria por opioides. No repone la vitamina deficitaria.",
+      "C": "Con glucemia normal, la glucosa sola no trata Wernicke. Si hubiera hipoglucemia se corrige sin demora junto con la tiamina.",
+      "D": "El flumazenil no trata el déficit de tiamina y puede precipitar convulsiones en personas susceptibles."
+    },
+    "src": "NICE CG100, encefalopatía de Wernicke, recomendación 1.2.1.4",
+    "src_url": "https://www.nice.org.uk/guidance/cg100/resources/alcoholuse-disorders-diagnosis-and-management-of-physical-complications-pdf-35109322251973#page=9",
+    "stem": "Una persona con consumo crónico de alcohol y malnutrición consulta por confusión, ataxia y oftalmoplejía. Tiene glucemia normal. ¿Qué tratamiento específico iniciás de inmediato?",
+    "options": [
+      "Naloxona IV",
+      "Tiamina (Vitamina B1) IV",
+      "Glucosa IV",
+      "Flumazenil IV"
+    ]
+  },
+  {
+    "originalId": "area-11:10",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La recurrencia de bradipnea tras bolos eficaces indica que persiste el efecto del opioide. Una infusión IV titulada mantiene ventilación adecuada, con monitoreo y bolos de rescate según respuesta.",
+    "o": {
+      "B": "La intubación corresponde si no puede sostenerse la ventilación o protegerse la vía aérea. Ahora ambas se recuperaron tras el bolo.",
+      "C": "Un bolo IM aislado es menos titulable y no resuelve la necesidad demostrada de antagonismo sostenido.",
+      "D": "Una hora de observación sin tratamiento es insuficiente ante recurrencias por un opioide de acción prolongada."
+    },
+    "src": "RCEM y NPIS, Acute Opioid Toxicity Best Practice Guideline (2024), recurrencia tras naloxona",
+    "src_url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf#page=6",
+    "stem": "Tras una sobredosis de un opioide de acción prolongada, un adulto volvió a presentar bradipnea en dos oportunidades después de responder a bolos de naloxona IV. Ahora ventila y protege la vía aérea tras el último bolo. ¿Qué estrategia permite sostener la reversión bajo monitoreo?",
+    "options": [
+      "Iniciar infusión continua de naloxona",
+      "Intubación y UTI",
+      "Nueva dosis de naloxona IM",
+      "Observación en guardia por 1 hora"
+    ]
+  },
+  {
+    "originalId": "area-11:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El bicarbonato de 14 indica un componente metabólico acidótico. La PaCO₂ esperada por Winter es aproximadamente 29 ± 2 mmHg. La medida de 20 es aún menor: hay alcalosis respiratoria primaria asociada, con pH final alcalémico.",
+    "o": {
+      "A": "Una compensación aislada daría una PaCO₂ cercana a 29 mmHg; la medida está por debajo de ese intervalo.",
+      "C": "En una alcalosis metabólica pura se esperaría bicarbonato elevado.",
+      "D": "La acidosis respiratoria requiere retención de CO₂. La PaCO₂ está baja."
+    },
+    "src": "Royal Children’s Hospital Melbourne, Salicylates poisoning, alteraciones ácido-base",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Salicylates_Posioning/",
+    "stem": "Tras ingerir salicilatos, un adulto presenta pH arterial 7,47, HCO₃⁻ 14 mEq/L y PaCO₂ 20 mmHg. ¿Qué trastorno ácido-base explica estos valores?",
+    "options": [
+      "Acidosis metabólica con compensación respiratoria",
+      "Trastorno mixto: alcalosis respiratoria + acidosis metabólica",
+      "Alcalosis metabólica pura",
+      "Acidosis respiratoria"
+    ]
+  },
+  {
+    "originalId": "area-11:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La demora de 12 horas y los signos de lesión hepática justifican iniciar acetilcisteína sin esperar la concentración. Los vómitos persistentes favorecen la vía IV. Se controlan paracetamol, transaminasas, INR y evolución clínica.",
+    "o": {
+      "A": "La observación sin antídoto pierde tiempo ante una intoxicación con lesión hepática.",
+      "C": "El aumento de transaminasas y del INR por sí solo no indica diálisis inmediata.",
+      "D": "El carbón tardío tiene escasa utilidad en este escenario y los vómitos hacen poco fiable la vía oral."
+    },
+    "src": "Dart y cols., consenso sobre intoxicación por paracetamol, JAMA Network Open 2023, acetilcisteína y monitoreo",
+    "src_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062",
+    "stem": "Una adolescente consulta 12 horas después de una ingesta aguda de paracetamol de liberación inmediata. Tiene vómitos persistentes, AST 560 U/L, ALT 610 U/L e INR 1,7. ¿Qué tratamiento iniciás mientras se obtiene la concentración plasmática?",
+    "options": [
+      "Observación en sala general",
+      "Iniciar N-Acetilcisteína intravenosa",
+      "Iniciar diálisis de urgencia",
+      "Carbón activado y N-Acetilcisteína oral"
+    ]
+  },
+  {
+    "originalId": "area-11:13",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La agitación, taquicardia, midriasis e hipertermia conforman un síndrome simpaticomimético. La CK muy elevada indica rabdomiólisis y el aumento de creatinina sugiere lesión renal aguda.",
+    "o": {
+      "B": "No puede identificarse un adulterante por el examen clínico. Además, la elevación de CK demuestra una complicación concreta.",
+      "C": "La metadona suele producir miosis, somnolencia e hipoventilación.",
+      "D": "La hipertermia maligna se asocia clásicamente con determinados anestésicos o succinilcolina. No hubo exposición perioperatoria."
+    },
+    "src": "SRLF/SFMU, Management of pharmaceutical and recreational drug poisoning, tabla de complicaciones de estimulantes",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7683636/",
+    "stem": "Después de consumir un estimulante en una fiesta, un joven presenta agitación, taquicardia, midriasis e hipertermia de 40,5 °C. La CK es de 12.000 U/L y la creatinina subió de 0,9 a 2,4 mg/dL. ¿Cuál es el diagnóstico sindromático con su complicación?",
+    "options": [
+      "Síndrome simpaticomimético con rabdomiólisis y lesión renal aguda.",
+      "Efecto de un adulterante específico, sin daño muscular.",
+      "Intoxicación por metadona",
+      "Hipertermia maligna"
+    ]
+  },
+  {
+    "originalId": "area-11:14",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La cooximetría en sangre venosa o arterial mide carboxihemoglobina. Conviene obtener la muestra temprano, sin demorar el oxígeno, porque el nivel disminuye al cesar la exposición.",
+    "o": {
+      "B": "Una gasometría convencional sin cooximetría puede mostrar PaO₂ normal: mide oxígeno disuelto y no cuantifica carboxihemoglobina.",
+      "C": "La TC torácica no mide la exposición a monóxido de carbono.",
+      "D": "La oximetría convencional de dos longitudes de onda puede dar una saturación falsamente tranquilizadora."
+    },
+    "src": "CDC, Clinical Guidance for Carbon Monoxide Poisoning, pruebas confirmatorias",
+    "src_url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "stem": "Un adulto expuesto a monóxido de carbono tiene cefalea, vómitos y confusión, con saturación de 98 % por oximetría convencional. ¿Qué medición de laboratorio confirma la exposición?",
+    "options": [
+      "Carboxihemoglobina por cooximetría en sangre.",
+      "PaO₂ en gasometría arterial convencional sin cooximetría.",
+      "TC de tórax",
+      "Oximetría de pulso"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-3:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una fractura anterior de base de cráneo que compromete la lámina cribosa puede permitir el pasaje intracraneal de una sonda introducida a ciegas por la nariz. Si se necesita acceso gástrico se evalúa la vía orogástrica.",
+    "o": {
+      "B": "Una fractura mandibular aislada no crea por sí misma esa comunicación con la cavidad craneal.",
+      "C": "Una epistaxis puede modificar la conducta por riesgo de sangrado, pero no demuestra una brecha de base de cráneo.",
+      "D": "Una fractura aislada del piso orbitario comunica con el seno maxilar. No equivale a una lesión de la lámina cribosa."
+    },
+    "src": "StatPearls, Nasogastric Tube Insertion, contraindicaciones",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556063/",
+    "stem": "Tras un traumatismo craneofacial, ¿qué lesión contraindica colocar a ciegas una sonda por vía nasal por riesgo de introducirla en la cavidad craneal?",
+    "options": [
+      "Fractura de base anterior de cráneo con lesión de la lámina cribosa.",
+      "Fractura mandibular aislada.",
+      "Epistaxis anterior sin lesión ósea.",
+      "Fractura del piso de orbita"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-3:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Una moneda metálica es radiopaca. Las radiografías simples permiten localizarla y valorar número, forma y tamaño para orientar la conducta.",
+    "o": {
+      "A": "Forzar agua no establece la localización y puede ocasionar aspiración si hay obstrucción.",
+      "B": "Un antiespasmódico no demuestra el sitio de impactación ni descarta una complicación.",
+      "C": "La RM no es el estudio inicial de un objeto metálico ingerido y no ofrece una ventaja frente a la radiografía simple."
+    },
+    "src": "ESGE, Removal of foreign bodies in the upper gastrointestinal tract in adults, recomendación de radiografía simple",
+    "src_url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2016_s_0042_100456.pdf#page=3",
+    "stem": "Adulto estable que refiere haber tragado una moneda metálica. Sin obstrucción de la vía aérea, sialorrea ni signos de perforación. ¿Qué estudio inicial localiza el objeto radiopaco antes de decidir su extracción?",
+    "options": [
+      "Ingesta forzada de agua",
+      "Prueba terapéutica con antiespasmódico",
+      "RM corporal",
+      "Radiografías simples que incluyan cuello, tórax y abdomen según la localización sospechada"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-3:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La cadena comienza con reconocimiento y activación del sistema de emergencias. Siguen RCP de calidad, desfibrilación precoz, reanimación avanzada, cuidados posparo y recuperación. Con varios rescatistas, el pedido de ayuda y la búsqueda del DEA pueden hacerse en paralelo con las compresiones.",
+    "o": {
+      "A": "Comenzar por desfibrilar omite el reconocimiento del paro y demora las compresiones mientras llega el DEA.",
+      "B": "Abrir la vía aérea y pasar directamente a desfibrilar deja fuera la RCP de calidad.",
+      "C": "Postergar la activación de emergencias hasta después de ventilar y desfibrilar retrasa la llegada de ayuda y del DEA."
+    },
+    "src": "American Heart Association 2025, Systems of Care, figura 1: Chain of Survival",
+    "src_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care",
+    "stem": "Según la cadena de supervivencia de la AHA 2025, ¿cuál es la secuencia de eslabones para un paro cardíaco extrahospitalario?",
+    "options": [
+      "Desfibrilación inmediata pedir ayuda maniobras de soporte vital cuidados post resucitación",
+      "Abrir la via aerea pedir ayuda desfribilacion cuidados post resucitacion",
+      "ventilación boca a boca compresiones toracicas intermitentes desfibrilacion solicitar ayuda cuidados post resucitacion",
+      "Reconocimiento y activación de emergencias, RCP de calidad, desfibrilación, reanimación avanzada, cuidados posparo y recuperación."
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
