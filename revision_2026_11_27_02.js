@@ -14205,6 +14205,414 @@
       "Tuberculosis",
       "Linfangitis carcinomatosa"
     ]
+  },
+  {
+    "originalId": "pdf-novas-11:9",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Critical Care Management of Severe Asthma Exacerbations, indicaciones de ventilación invasiva",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856115/",
+    "why": "El deterioro del sensorio, la respiración cada vez más débil y el tórax silente pese al tratamiento indican falla ventilatoria inminente. Se requiere intubación por personal entrenado y ventilación invasiva, mientras continúa el tratamiento del broncoespasmo.",
+    "o": {
+      "A": "La gasometría puede documentar hipercapnia, pero esperar el resultado ante deterioro de conciencia y ventilación ineficaz demora el soporte vital.",
+      "B": "El salbutamol sigue indicado, pero administrarlo como única medida no sostiene la ventilación de una paciente agotada.",
+      "D": "El corticoide ya fue administrado y tarda horas en actuar. No corrige la falla ventilatoria inmediata."
+    },
+    "stem": "Mujer de 21 años con asma que, pese a oxígeno, salbutamol repetido, ipratropio y corticoide sistémico, pasa de la agitación a la somnolencia. Presenta respiración superficial cada vez más lenta, agotamiento y tórax silente. ¿Qué medida inmediata requiere?",
+    "options": [
+      "Esperar la gasometría antes de tratar",
+      "Continuar solo con salbutamol nebulizado",
+      "Intubación endotraqueal y ventilación mecánica invasiva",
+      "Esperar el efecto del corticoide sistémico"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:10",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Management of Respiratory Emergencies in Chronic Neuromuscular Disease, debilidad muscular y alteración del intercambio gaseoso",
+    "src_url": "https://pure.rug.nl/ws/portalfiles/portal/826183393/Management_of_Respiratory_Emergencies_in_Chronic_Neuromuscular_Disease.pdf",
+    "why": "La debilidad de la bomba ventilatoria reduce la ventilación alveolar y eleva la PaCO₂. Las bases atelectásicas siguen perfundidas con poca o ninguna ventilación y agravan la hipoxemia.",
+    "o": {
+      "A": "La paciente respira aire ambiente a nivel del mar. No hay reducción de la fracción inspirada de oxígeno ni indicios de una enfermedad primaria de la membrana alveolocapilar.",
+      "B": "Una alteración de difusión puede producir hipoxemia, pero no explica la retención de CO₂ en este contexto de debilidad muscular.",
+      "C": "La hipoventilación explica la hipercapnia. La FiO₂ ambiental es normal y esta opción omite el efecto de las atelectasias."
+    },
+    "stem": "Mujer de 58 años con debilidad muscular progresiva, disfagia y sensibilidad conservada. La radiografía muestra bajos volúmenes pulmonares y atelectasias laminares bibasales. Al aire ambiente y a nivel del mar tiene pH 7,39, PaCO₂ 48 mmHg, PaO₂ 63 mmHg y bicarbonato 28 mmol/L. ¿Qué combinación explica mejor la gasometría?",
+    "options": [
+      "Disminución de FiO₂ y defecto de difusión",
+      "Defecto de difusión y alteración ventilación/perfusión",
+      "Hipoventilación alveolar y disminución de FiO₂",
+      "Alteración ventilación/perfusión e hipoventilación alveolar"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:11",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ERJ Open Research 2026 · Beyond spirometry: understanding COPD origins to support a new diagnostic approach",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13093653/",
+    "why": "El humo puede inducir inflamación, tapones mucosos y remodelado bronquiolar antes de que el cociente VEF1/CVF caiga por debajo del umbral de obstrucción.",
+    "o": {
+      "A": "El derrame pleural no es una consecuencia obligada del tabaquismo ni un marcador temprano de obstrucción bronquial.",
+      "B": "La parálisis diafragmática es un problema neuromuscular y no caracteriza la lesión precoz por humo de tabaco.",
+      "D": "La enfermedad tromboembólica crónica afecta la circulación pulmonar y no es un hallazgo universal en fumadores."
+    },
+    "stem": "En personas que fuman, ¿qué alteración pulmonar puede aparecer antes de que se detecte obstrucción persistente por espirometría convencional?",
+    "options": [
+      "Derrame pleural obligatorio",
+      "Parálisis diafragmática",
+      "Enfermedad de las pequeñas vías aéreas",
+      "Embolia pulmonar crónica como hallazgo universal"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:13",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Emergency chest radiology: chest wall, pleura, lungs and diaphragm, signos radiográficos de neumotórax",
+    "src_url": "https://academic.oup.com/imaging/article/18/3/111/7640222",
+    "why": "La línea fina marca el borde del pulmón retraído. La ausencia de vasos entre ese borde y la pared corresponde a aire en el espacio pleural.",
+    "o": {
+      "A": "El líquido pleural loculado genera una opacidad delimitada y no una banda hiperlúcida sin vasos.",
+      "C": "La sangre en la pleura produce una opacidad líquida, a menudo con borramiento del ángulo costofrénico.",
+      "D": "La atelectasia produce pérdida de volumen y aumento de densidad del pulmón afectado."
+    },
+    "stem": "En una radiografía de tórax de pie se observa una fina línea pleural visceral en el vértice, con una pequeña banda hiperlúcida sin trama vascular entre esa línea y la pared. ¿Qué diagnóstico sugiere?",
+    "options": [
+      "Derrame pleural loculado",
+      "Neumotórax apical pequeño",
+      "Hemotórax",
+      "Atelectasia pulmonar"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:14",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ERS/ATS · Technical standard on interpretive strategies for routine lung function tests, clasificación de patrones",
+    "src_url": "https://doi.org/10.1183/13993003.01499-2021",
+    "why": "El cociente posbroncodilatador medido (0,82) supera el límite inferior de normalidad (0,70). No hay patrón obstructivo espirométrico. Un VEF1 bajo aislado requiere interpretar los demás volúmenes y la calidad de la prueba.",
+    "o": {
+      "A": "Un VEF1 del 76 % del predicho por sí solo no define obstrucción moderada. Primero debe demostrarse un cociente reducido.",
+      "B": "Tampoco hay un cociente bajo que permita clasificar el defecto como obstructivo grave.",
+      "D": "La espirometría no diagnostica fibrosis. Si se sospecha restricción se mide la capacidad pulmonar total y se estudia su causa."
+    },
+    "stem": "En una espirometría válida, el VEF1 posbroncodilatador es del 76 % del predicho y el cociente VEF1/CVF medido es 0,82 (límite inferior de normalidad 0,70). ¿Qué conclusión permiten estos datos?",
+    "options": [
+      "Obstrucción moderada",
+      "Obstrucción grave",
+      "No se demuestra obstrucción espirométrica",
+      "Diagnóstico de fibrosis pulmonar"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:15",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ATS/ERS · Standardization of Spirometry 2019 Update, maniobra de espiración forzada",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/",
+    "why": "El VEF1 mide el volumen que se expulsa durante el primer segundo de la espiración forzada. Se expresa en litros y puede compararse con valores de referencia.",
+    "o": {
+      "A": "La CVF es todo el volumen espirado en la maniobra forzada desde una inspiración máxima, no solo el del primer segundo.",
+      "C": "El volumen de reserva espiratorio es el que aún puede espirarse después de una espiración corriente.",
+      "D": "El volumen residual permanece en el pulmón después de una espiración máxima y no se mide con espirometría simple."
+    },
+    "stem": "En un paciente asmático, ¿qué parámetro espirométrico cuantifica el volumen espirado durante el primer segundo de una espiración forzada?",
+    "options": [
+      "Capacidad vital forzada.",
+      "Volumen espiratorio forzado en el primer segundo (VEF1).",
+      "Volumen de reserva espiratorio.",
+      "Volumen residual."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:16",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Sociedad Argentina de Emergencias · Edema agudo de pulmón, presentación clínica",
+    "src_url": "https://sae-emergencias.org.ar/wp-content/uploads/2024/04/Edema-agudo-de-pulmon-SAE.pdf",
+    "why": "La disnea súbita, los crepitantes bilaterales ascendentes y el edema con fóvea en una persona con insuficiencia cardíaca orientan a edema agudo de pulmón cardiogénico.",
+    "o": {
+      "A": "Un IAM puede desencadenar la descompensación y debe investigarse aun sin dolor, pero no es el síndrome que describen los signos de congestión.",
+      "C": "Una endocarditis puede complicarse con insuficiencia valvular, pero no hay datos infecciosos ni un soplo nuevo que la sugieran como primera explicación.",
+      "D": "La neumonía suele dar fiebre, tos y hallazgos focales. La distribución bilateral ascendente y el edema periférico favorecen congestión."
+    },
+    "stem": "Paciente de 72 años con insuficiencia cardíaca e hipertensión. Consulta por disnea súbita y ortopnea, sin fiebre ni dolor precordial. Presenta crepitantes bilaterales en marea ascendente y edemas con fóvea en ambas piernas. ¿Cuál es el diagnóstico sindromático más probable?",
+    "options": [
+      "IAM",
+      "Edema agudo de pulmón",
+      "Endocarditis",
+      "NAC"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:18",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NICE NG250 · Neumonía adquirida en la comunidad, cuadro 1: CRB65",
+    "src_url": "https://www.nice.org.uk/guidance/NG250/chapter/recommendations",
+    "why": "El CRB-65 suma un punto por cada criterio. La FR de exactamente 30 y la edad de exactamente 65 años ya puntúan. Ayuda a estimar riesgo y se interpreta junto con el estado clínico.",
+    "o": {
+      "B": "La taquicardia puede tener valor clínico, pero no sustituye la frecuencia respiratoria en el CRB-65.",
+      "C": "Los crepitantes y la saturación ayudan a evaluar la neumonía, pero no reemplazan la confusión ni la presión arterial en el puntaje.",
+      "D": "La creatinina y la frecuencia cardíaca no integran el CRB-65. El CURB-65 agrega urea, no creatinina."
+    },
+    "stem": "En atención primaria, ¿qué cuatro componentes suman puntos en el CRB-65 de una persona adulta con neumonía adquirida en la comunidad?",
+    "options": [
+      "Confusión nueva, FR ≥30/min, TAS <90 o TAD ≤60 mmHg, edad ≥65 años",
+      "Confusión nueva, FC >100/min, TAS <90 o TAD ≤60 mmHg, edad ≥65 años",
+      "Crepitantes, FR ≥30/min, saturación <95 %, edad ≥65 años",
+      "Creatinina elevada, FC >100/min, TAS <90 o TAD ≤60 mmHg, edad ≥65 años"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-11:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ATS/IDSA · Neumonía adquirida en la comunidad en adultos, pregunta 9 y tabla 4",
+    "src_url": "https://doi.org/10.1164/rccm.201908-1581ST",
+    "why": "La ceftriaxona aporta cobertura para neumococo y otros patógenos habituales, y la azitromicina agrega cobertura para atípicos. Es una combinación recomendada por ATS/IDSA para internación no grave sin riesgo de SAMR o Pseudomonas.",
+    "o": {
+      "A": "La cefalexina sola no es el betalactámico recomendado para este escenario y no agrega cobertura de atípicos.",
+      "B": "La vancomicina cubre SAMR cuando está indicada. No es un esquema empírico completo de NAC no grave ni cubre atípicos.",
+      "D": "El meropenem ofrece cobertura innecesariamente amplia para este perfil y, usado solo, no cubre adecuadamente los atípicos."
+    },
+    "stem": "Adulto internado en sala por neumonía adquirida en la comunidad no grave, sin alergias, QT prolongado ni factores de riesgo para MRSA o Pseudomonas. ¿Qué esquema empírico combina un betalactámico y cobertura de atípicos según ATS/IDSA?",
+    "options": [
+      "Cefalexina sola",
+      "Vancomicina sola",
+      "Ceftriaxona más azitromicina",
+      "Meropenem solo"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-11:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "GINA 2026 · Tratamiento inicial en adultos y adolescentes, vía preferida, escalones 1 y 2",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
+    "why": "La budesonida/formoterol a dosis baja a demanda combina alivio rápido con corticoide inhalado en cada uso y reduce el riesgo de exacerbaciones frente al uso de SABA solo.",
+    "o": {
+      "A": "La budesonida sola es antiinflamatoria, pero no proporciona un broncodilatador rápido como inhalador único de alivio.",
+      "C": "Formoterol/tiotropio combina broncodilatadores sin corticoide. No cubre la inflamación del asma.",
+      "D": "El formoterol como monoterapia carece de corticoide inhalado y no debe utilizarse solo en el asma."
+    },
+    "stem": "Adulta de 22 años con asma confirmada, síntomas aproximadamente una vez por semana, sin despertares nocturnos ni exacerbaciones y con función pulmonar normal. Usa solo salbutamol. Según la vía preferida de GINA, ¿qué inhalador debe usar a demanda?",
+    "options": [
+      "Budesonida sola",
+      "Budesonida/formoterol a dosis baja",
+      "Formoterol/tiotropio",
+      "Formoterol solo"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-11:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NICE NG120 · Cough (acute): antimicrobial prescribing, recomendaciones 1.1.1–1.1.9",
+    "src_url": "https://www.nice.org.uk/guidance/ng120/resources/cough-acute-antimicrobial-prescribing-pdf-66141652166341",
+    "why": "La tos tras una bronquitis puede durar tres a cuatro semanas. Con mejoría progresiva y examen normal, corresponde explicar la evolución y reevaluar si empeora, aparece disnea o fiebre, o supera el plazo esperado.",
+    "o": {
+      "A": "No hay rinitis alérgica ni datos que justifiquen loratadina. Los antihistamínicos no acortan habitualmente la tos de una bronquitis aguda.",
+      "C": "La radiografía se justifica si se sospecha neumonía u otra causa. El paciente está estable, mejora y no tiene hallazgos focales.",
+      "D": "Cambiar a levofloxacina no trata la tos residual y agrega riesgos sin evidencia de infección bacteriana."
+    },
+    "stem": "Adulto sano de 35 años con tos seca en disminución a los 17 días de una bronquitis aguda. Ya recibió amoxicilina. Está afebril, sin disnea, con signos vitales y auscultación normales. ¿Qué conducta corresponde?",
+    "options": [
+      "Loratadina por tres días",
+      "Explicar el curso esperable y dar pautas de reevaluación",
+      "Radiografía de tórax de rutina",
+      "Iniciar levofloxacina"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-11:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Bacterial Pneumonia in Older Adults, presentación clínica y diferencias en pacientes mayores",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127502/",
+    "why": "En una persona mayor frágil, la infección puede manifestarse por confusión aguda fluctuante o deterioro funcional, incluso con pocos síntomas respiratorios. Hay que evaluar oxigenación y buscar otras causas concomitantes de delirium.",
+    "o": {
+      "B": "La ausencia de fiebre no excluye neumonía en esta población.",
+      "C": "La tos productiva puede faltar. La presentación clínica puede ser menos típica que en adultos jóvenes.",
+      "D": "La desorientación de inicio agudo no debe atribuirse al envejecimiento. Un cambio respecto del estado basal requiere evaluación."
+    },
+    "stem": "Una persona mayor frágil con neumonía presenta pocos síntomas respiratorios. ¿Qué afirmación describe una presentación clínica reconocida en esta población?",
+    "options": [
+      "Puede debutar con delirium",
+      "Sin fiebre se descarta la infección",
+      "La tos productiva siempre está presente",
+      "La desorientación aguda se explica por la edad y no requiere evaluación"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-11:5",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "NICE NG98 · Hearing loss in adults, recomendación 1.1.1",
+    "src_url": "https://www.nice.org.uk/guidance/ng98/resources/hearing-loss-in-adults-assessment-and-management-pdf-1837761878725",
+    "why": "La otoscopía permite revisar el conducto y el tímpano, identificar cerumen u otitis y orientar la evaluación audiológica posterior.",
+    "o": {
+      "A": "La audiometría caracteriza la hipoacusia. Primero se examina el oído para identificar causas tratables, como un tapón de cerumen.",
+      "B": "La evaluación audiológica y la rehabilitación pueden seguir al examen inicial. La derivación sola omite buscar una causa local reversible.",
+      "C": "La dificultad persistente para comprender conversaciones merece evaluación porque afecta la comunicación."
+    },
+    "stem": "Mujer de 74 años con dificultad auditiva bilateral, gradual y persistente, especialmente en reuniones. Sin inicio súbito, otalgia ni síntomas neurológicos. Después de la anamnesis, ¿qué paso del examen corresponde primero?",
+    "options": [
+      "Solicitar audiometría.",
+      "Solicitar interconsulta con fonoaudiología.",
+      "Conducta expectante y evaluar evolución.",
+      "Realizar otoscopía"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-11:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ERS 2025 · Clinical practice guideline for the management of adult bronchiectasis, definición clínica y radiológica",
+    "src_url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.01126-2025",
+    "why": "El cambio estructural es la dilatación bronquial permanente en la TC. La inflamación, la alteración del aclaramiento mucociliar y las infecciones pueden perpetuar el daño de la pared.",
+    "o": {
+      "A": "Un proceso fibrótico rápidamente reversible con corticoides no define una bronquiectasia.",
+      "C": "La hipertrofia de arterias bronquiales puede acompañar la enfermedad y contribuir a la hemoptisis, pero no la define.",
+      "D": "La lesión característica compromete los bronquios y es crónica. Un proceso alveolar agudo describe otra entidad."
+    },
+    "stem": "¿Qué hallazgo estructural caracteriza a las bronquiectasias en un adulto con tos productiva crónica e infecciones respiratorias recurrentes?",
+    "options": [
+      "Fibrosis rápidamente reversible con corticoides",
+      "Dilatación bronquial anormal y permanente en la tomografía",
+      "Aumento aislado de la vasculatura pulmonar distal",
+      "Inflamación aguda limitada a los alvéolos"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-11:1",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "src": "British Thoracic Society 2023 · Pleural disease, criterios de Light y evaluación de la infección pleural",
+    "src_url": "https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease",
+    "why": "El cociente proteínas pleura/suero de 0,7 supera 0,5 y el de LDH de 0,8 supera 0,6. Con un solo criterio alcanza para clasificar el líquido como exudado; en el contexto de neumonía es probable que sea paraneumónico.",
+    "o": {
+      "A": "El empiema se reconoce por pus macroscópico. Un pH de 7,30 requiere interpretar el resto de los hallazgos para valorar infección complicada, pero no demuestra pus.",
+      "B": "Para identificar quilo se estudian quilomicrones o triglicéridos pleurales. Los cocientes de Light no diagnostican quilotórax.",
+      "C": "El hidroneumotórax implica líquido y aire en la pleura y se identifica por imágenes. El análisis informado no demuestra aire.",
+      "D": "El trasudado no cumple ninguno de los criterios de Light. Acá se superan dos umbrales."
+    },
+    "stem": "Paciente con neumonía y derrame pleural homolateral. La toracocentesis obtiene líquido amarillo no purulento, pH 7,30, LDH 400 U/L, cociente LDH pleura/suero 0,8 y cociente proteínas pleura/suero 0,7. Según los criterios de Light, ¿cómo se clasifica?",
+    "options": [
+      "Empiema",
+      "Quilotórax",
+      "Hidroneumotórax",
+      "Trasudado",
+      "Exudado"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-11:4",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "src": "VA/DoD 2026 · Management of COPD, recomendación 16: oxigenoterapia prolongada",
+    "src_url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf",
+    "why": "La PaO₂ estable de 57 mmHg y el cor pulmonale cumplen criterios para oxigenoterapia prolongada. Debe titularse y usarse al menos 15 horas al día para obtener el beneficio de supervivencia demostrado en pacientes con hipoxemia crónica grave o complicada.",
+    "o": {
+      "A": "Entre 56 y 59 mmHg también puede haber indicación cuando existen complicaciones de la hipoxemia crónica, como cor pulmonale.",
+      "B": "La PaCO₂ de 35 mmHg no indica hipercapnia. La oxigenoterapia se titula y se controla su efecto.",
+      "C": "El cor pulmonale asociado a hipoxemia refuerza la indicación. No constituye una contraindicación al oxígeno.",
+      "D": "El beneficio pronóstico corresponde al uso prolongado en hipoxemia crónica seleccionada, no al empleo exclusivo durante las exacerbaciones."
+    },
+    "stem": "Varón de 70 años con EPOC y cor pulmonale crónico. Está estable con tratamiento optimizado y sin exacerbación reciente. Dos gasometrías en reposo y aire ambiente confirman PaO₂ de 57 mmHg, con PaCO₂ de 35 mmHg. ¿Está indicada la oxigenoterapia domiciliaria prolongada?",
+    "options": [
+      "No, porque la PaO₂ supera 55 mmHg",
+      "No, porque ya tiene hipercapnia",
+      "No, porque tiene cor pulmonale",
+      "Sí, pero solo durante una exacerbación",
+      "Sí, por la hipoxemia persistente con cor pulmonale"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-11:7",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "NCI · Non-Small Cell Lung Cancer Treatment (PDQ), tablas TNM, AJCC versión 9",
+    "src_url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+    "why": "Más de 4 cm y hasta 5 cm inclusive corresponde a T2b. El ganglio paratraqueal izquierdo es mediastínico contralateral respecto del tumor derecho y determina N3, aunque también esté afectada la estación subcarinal. No hay metástasis a distancia: M0.",
+    "o": {
+      "A": "Un tumor de 5 cm supera el límite de 3 cm para T1. El ganglio mediastínico contralateral tampoco corresponde a N2.",
+      "B": "Sin invasión local adicional, el diámetro de exactamente 5 cm no alcanza T3 por tamaño. N2 subestima la afectación contralateral.",
+      "D": "T2b es correcto por tamaño, pero el compromiso paratraqueal contralateral eleva la categoría ganglionar a N3.",
+      "E": "N3 es correcto, pero el límite inferior para T3 por tamaño es mayor de 5 cm, no igual a 5 cm."
+    },
+    "stem": "Paciente con carcinoma pulmonar no microcítico del lóbulo superior derecho de exactamente 5,0 cm, sin invasión local que aumente T ni otros nódulos. Se confirma compromiso ganglionar subcarinal y paratraqueal izquierdo. El estudio de extensión no muestra metástasis. ¿Qué TNM corresponde según la 9.ª edición?",
+    "options": [
+      "T1c N2 M0",
+      "T3 N2 M0",
+      "T2b N3 M0",
+      "T2b N2 M0",
+      "T3 N3 M0"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-11:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Manual MSD Profesional · Pleural Effusion, signos clínicos",
+    "src_url": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion",
+    "why": "El líquido pleural produce matidez y atenúa el murmullo vesicular y las vibraciones vocales. Una opacidad basal con menisco en la radiografía apoya el diagnóstico de derrame.",
+    "o": {
+      "A": "El neumotórax puede abolir el murmullo y las vibraciones, pero causa hiperresonancia a la percusión en lugar de matidez.",
+      "B": "Una condensación con bronquio permeable suele aumentar la transmisión de las vibraciones vocales y puede producir soplo tubario.",
+      "D": "La atelectasia también puede causar matidez, pero se esperan signos de pérdida de volumen. El menisco orienta al espacio pleural.",
+      "E": "El aire mediastínico puede producir enfisema subcutáneo o crujido precordial. No explica la matidez con menisco basal."
+    },
+    "stem": "Paciente de 72 años con disnea, matidez basal derecha y abolición de las vibraciones vocales y del murmullo vesicular en esa zona. La radiografía muestra opacidad basal con menisco y sin pérdida de volumen. ¿Cuál es el diagnóstico sindromático?",
+    "options": [
+      "Neumotórax",
+      "Síndrome de condensación",
+      "Derrame pleural",
+      "Atelectasia",
+      "Neumomediastino"
+    ]
+  },
+  {
+    "originalId": "area-4:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NENC Hepatology Network · Abnormal liver blood tests, elevación aislada de fosfatasa alcalina",
+    "src_url": "https://ntag.nhs.uk/wp-content/uploads/2024/08/Abnormal-Liver-blood-test-Guidelines-NENC-Hepatology-Network-V3.1-01-08-2024.pdf",
+    "why": "Ante una elevación aislada y persistente de fosfatasa alcalina con GGT normal, conviene investigar un origen óseo, por ejemplo aumento del recambio óseo. El patrón orienta el estudio y no establece por sí solo la causa.",
+    "o": {
+      "A": "La pancreatitis crónica suele evaluarse por dolor, insuficiencia pancreática e imágenes. No es la primera explicación de este perfil enzimático aislado.",
+      "C": "La hepatitis viral suele elevar predominantemente las aminotransferasas, normales en este caso.",
+      "D": "En la hepatitis asociada al alcohol suele haber alteración de aminotransferasas y con frecuencia de GGT. La elevación aislada de fosfatasa alcalina orienta primero a otra fuente."
+    },
+    "stem": "Varón adulto con elevación aislada y persistente de fosfatasa alcalina. La GGT, las aminotransferasas y la bilirrubina son normales. ¿Qué origen conviene investigar primero entre estas opciones?",
+    "options": [
+      "Pancreatitis crónica",
+      "Enfermedad ósea",
+      "Hepatitis viral",
+      "Hepatitis alcohólica"
+    ]
+  },
+  {
+    "originalId": "area-4:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Tokyo Guidelines 2018 · Diagnostic criteria and severity grading of acute cholangitis, papel de la tríada de Charcot",
+    "src_url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.512/full",
+    "why": "La tríada de Charcot reúne dolor en hipocondrio derecho, fiebre e ictericia. Puede estar incompleta: los criterios de Tokio integran inflamación sistémica, colestasis e imagen compatible para evaluar la colangitis.",
+    "o": {
+      "A": "La acolia puede acompañar la obstrucción biliar, pero no reemplaza a la ictericia en la tríada clásica.",
+      "C": "La coluria refleja bilirrubina conjugada en la orina. No sustituye al dolor en hipocondrio derecho.",
+      "D": "Los vómitos pueden acompañar el cuadro, pero esta opción omite la fiebre."
+    },
+    "stem": "¿Qué combinación integra la tríada de Charcot clásica de la colangitis aguda?",
+    "options": [
+      "Fiebre, dolor en hipocondrio derecho y acolia",
+      "Dolor en hipocondrio derecho, fiebre e ictericia",
+      "Ictericia, fiebre y coluria",
+      "Dolor en hipocondrio derecho, ictericia y vómitos"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
