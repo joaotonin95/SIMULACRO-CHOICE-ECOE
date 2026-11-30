@@ -18784,6 +18784,373 @@
       "Trastorno facticio autoimpuesto por el niño",
       "Reacción adversa espontánea a fármacos"
     ]
+  },
+  {
+    "originalId": "pdf-lote2-9:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Está reactivo, bien perfundido y con diuresis conservada, sin signos clínicos de deshidratación. Se mantiene la lactancia a libre demanda y se ofrece el pecho con mayor frecuencia, además de orientar sobre reposición de pérdidas y signos de alarma.",
+    "o": {
+      "B": "Un episodio breve de diarrea en un lactante previamente sano no justifica retirar la leche materna ni indicar de rutina una fórmula sin lactosa.",
+      "C": "La solución de rehidratación oral puede reponer pérdidas y se administra además del pecho. No es motivo para suspender la alimentación.",
+      "D": "El cambio a fórmula no mejora la evolución de la diarrea y priva al lactante de los beneficios de la lactancia."
+    },
+    "src": "Sociedad Argentina de Pediatría · Diarrea aguda en la infancia, plan de hidratación y alimentación del niño sin deshidratación",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consenso-de-diarreas-agudas-en-la-infancia.pdf#page=10"
+  },
+  {
+    "originalId": "pdf-lote2-9:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Seis días de fiebre y cuatro manifestaciones principales —exantema, conjuntivitis bilateral no purulenta, cambios orales y cambios en extremidades— sustentan Kawasaki clásico. Requiere evaluación pediátrica y cardíaca urgente.",
+    "o": {
+      "A": "Una erupción por amoxicilina puede coincidir con fiebre, pero no explica adecuadamente la combinación de fiebre persistente, conjuntivitis no exudativa, labios fisurados y eritema palmar.",
+      "C": "La escarlatina suele acompañar una faringitis estreptocócica y puede dar exantema áspero y lengua aframbuesada. La conjuntivitis bilateral y los cambios acrales favorecen Kawasaki.",
+      "D": "En sarampión son habituales tos, coriza y conjuntivitis antes del exantema. El conjunto de cambios mucocutáneos y la fiebre persistente orienta más a Kawasaki."
+    },
+    "src": "American Heart Association · Update on Diagnosis and Management of Kawasaki Disease (2024), presentación clínica clásica",
+    "src_url": "https://indiansocietyofkawasakidisease.org/pdf/KD-Guidelines/jone-et-al-2024-update-on-diagnosis-and-management-of-kawasaki-disease-a-scientific-statement-from-the-american-heart.pdf#page=3",
+    "stem": "Niño de 18 meses con seis días de fiebre de 39,8 °C pese a recibir amoxicilina por presunta faringitis. Presenta exantema polimorfo, conjuntivitis bilateral sin secreción, labios rojos y fisurados y eritema palmar. ¿Qué diagnóstico integra mejor el cuadro?",
+    "options": [
+      "Alergia a los antibióticos.",
+      "Síndrome de Kawasaki.",
+      "Escarlatina.",
+      "Sarampión."
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-9:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La atresia biliar produce colestasis obstructiva progresiva y es la principal indicación de trasplante hepático pediátrico. La portoenterostomía temprana puede preservar el hígado nativo, aunque muchos pacientes progresan a cirrosis.",
+    "o": {
+      "B": "La hiperoxaluria primaria tipo I puede requerir trasplante en casos seleccionados por el defecto metabólico hepático, pero es mucho menos frecuente.",
+      "C": "El síndrome de Alagille puede causar colestasis grave y requerir trasplante, aunque no encabeza las indicaciones pediátricas.",
+      "D": "Crigler-Najjar tipo I puede requerir trasplante por hiperbilirrubinemia no conjugada grave. Es una enfermedad infrecuente."
+    },
+    "src": "Registro de atresia biliar: primer informe en Argentina, introducción y relevancia para el trasplante pediátrico",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12659002/"
+  },
+  {
+    "originalId": "pdf-lote2-9:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Con Glasgow 15, examen normal y sin factores de riesgo, puede indicarse alta con adulto responsable, frío local y analgesia si precisa. Debe volver ante vómitos repetidos, cefalea creciente, somnolencia anormal, convulsión o cambios de conducta.",
+    "o": {
+      "A": "Una radiografía simple no descarta lesión intracraneal. La internación sistemática no se justifica con mecanismo leve, evolución normal y vigilancia domiciliaria confiable.",
+      "C": "La TC implica radiación y se reserva para hallazgos de riesgo o deterioro. Un hematoma frontal aislado en este contexto no la indica.",
+      "D": "El oxígeno no aporta beneficio en un niño que ventila bien, sin hipoxemia ni compromiso circulatorio."
+    },
+    "src": "Royal Children’s Hospital · Head injury, traumatismo leve sin factores de riesgo y criterios de alta",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Head_injury/",
+    "stem": "Niño de 4 años tras caída desde su propia altura, con pequeño hematoma frontal. Glasgow 15, conducta y examen neurológico normales, sin pérdida de conciencia, vómitos, cefalea intensa, signos de fractura ni trastorno de coagulación. Tolera líquidos y tiene un adulto confiable para observarlo. ¿Qué conducta corresponde?",
+    "options": [
+      "Internar y solicitar radiografía de cráneo",
+      "Alta con pautas de alarma, frío local y analgesia si precisa",
+      "TC cerebral e interconsulta neurológica de rutina",
+      "Oxígeno suplementario de rutina"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-9:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La hipoacusia es una secuela importante y frecuente, incluso si el niño parece oír al conversar. La OMS recomienda tamizaje audiológico formal antes del alta o, si no es posible, dentro de las cuatro semanas posteriores.",
+    "o": {
+      "B": "Puede haber secuelas cognitivas y deben buscarse en el seguimiento del desarrollo. Una audiometría no evalúa la cognición.",
+      "C": "La hidrocefalia es una posible complicación neurológica que se evalúa según clínica e imágenes, no mediante tamizaje auditivo.",
+      "D": "El compromiso visual requiere examen oftalmológico según hallazgos. No es el objetivo del estudio audiológico."
+    },
+    "src": "OMS · Guidelines on meningitis diagnosis, treatment and care (2025), sección C.4, secuelas auditivas",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/",
+    "stem": "Un niño se recupera de una meningitis bacteriana. ¿Qué secuela frecuente justifica un estudio audiológico formal aunque la familia no advierta dificultades?",
+    "options": [
+      "Hipoacusia",
+      "Compromiso cognitivo",
+      "Hidrocefalia",
+      "Déficit visual"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-9:6",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La púrpura típica de la vasculitis por IgA no se debe a trombocitopenia. Un descenso significativo de plaquetas obliga a reconsiderar el diagnóstico diferencial. El dolor abdominal intenso también requiere descartar complicaciones como invaginación.",
+    "o": {
+      "A": "La artralgia o artritis de tobillos y rodillas es una manifestación habitual de la vasculitis por IgA.",
+      "B": "La hematuria puede indicar afectación glomerular. Corresponde controlar orina y presión arterial aun cuando inicialmente predominen los síntomas cutáneos.",
+      "D": "La vasculitis intestinal puede causar sangrado oculto o visible y dolor cólico. Este hallazgo sí apoya compromiso digestivo."
+    },
+    "src": "Asociación Española de Pediatría · Vasculitis IgA, criterios EULAR/PRINTO/PRES y afectación digestiva y renal",
+    "src_url": "https://static.aeped.es/20_vasculitis_iga_d3a4dfa3cd.pdf#page=7"
+  },
+  {
+    "originalId": "pdf-lote4-9:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El síndrome de Down se debe a material adicional del cromosoma 21, habitualmente por trisomía libre. También existen formas por translocación y mosaicismo.",
+    "o": {
+      "A": "El mielomeningocele es un defecto del cierre del tubo neural. No designa el cuadro producido por una copia adicional del cromosoma 21.",
+      "C": "La parálisis cerebral describe trastornos motores por alteraciones del cerebro en desarrollo. No corresponde a una trisomía específica.",
+      "D": "La hipoacusia neurosensorial tiene diversas causas. Puede coexistir con una condición genética, pero no es el nombre del síndrome cromosómico."
+    },
+    "src": "CDC · Down Syndrome, causas cromosómicas",
+    "src_url": "https://www.cdc.gov/birth-defects/about/down-syndrome.html",
+    "stem": "¿Qué entidad se debe habitualmente a una copia adicional del cromosoma 21?",
+    "options": [
+      "Mielomeningocele",
+      "Síndrome de Down",
+      "Parálisis cerebral",
+      "Hipoacusia neurosensorial"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-9:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La obesidad infantil es una enfermedad crónica multifactorial. Su evaluación integra crecimiento, antecedentes, hábitos, entorno y posibles comorbilidades, con un abordaje familiar sin estigmatizar.",
+    "o": {
+      "A": "La antropometría permite interpretar el crecimiento y el IMC para edad y sexo, pero la evaluación nutricional también incluye historia clínica, alimentación y contexto.",
+      "B": "La predisposición genética puede influir en el peso, pero no determina por sí sola el estado nutricional.",
+      "D": "Un peso elevado al nacer, por sí solo, no indica que la lactancia exclusiva sea insuficiente ni que haya que agregar fórmula de rutina."
+    },
+    "src": "Sociedad Argentina de Pediatría · Guías de práctica clínica para la prevención, el diagnóstico y el tratamiento de la obesidad, actualización 2024",
+    "src_url": "https://www.sap.org.ar/docs/pdf/consensos_guias-de-practica-clinica-para-la-prevencion-el-diagnostico-y-el-tratamiento-de-la-obesidad-actualizacion-2024-150.pdf#page=2",
+    "stem": "¿Qué afirmación sobre la evaluación nutricional y la obesidad infantil es correcta?",
+    "options": [
+      "Una única medición antropométrica siempre determina por completo el estado nutricional",
+      "La genética familiar determina por sí sola el estado nutricional",
+      "La obesidad infantil es multifactorial y requiere una evaluación clínica, familiar y del entorno",
+      "Todo recién nacido de peso elevado necesita fórmula además de la lactancia"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-9:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "A los diez meses, una crisis generalizada, única en 24 horas, de cinco minutos y con recuperación completa en un cuadro febril cumple las características de una convulsión febril simple. Se evalúa la causa de la fiebre.",
+    "o": {
+      "A": "Una crisis única asociada con fiebre en este grupo etario no basta para diagnosticar epilepsia.",
+      "B": "La meningitis debe considerarse ante signos meníngeos, mal estado general o alteración de conciencia persistente. La rápida recuperación y el examen normal favorecen una crisis febril simple.",
+      "D": "La encefalitis suele asociarse con alteración persistente del sensorio, cambios de conducta o focalidad. No es la hipótesis principal tras esta recuperación completa.",
+      "E": "Los espasmos infantiles son breves y suelen agruparse en salvas. No corresponden a una crisis tónico-clónica generalizada aislada de cinco minutos."
+    },
+    "src": "American Academy of Pediatrics · Convulsiones febriles en niños, características de la crisis simple",
+    "src_url": "https://www.healthychildren.org/Spanish/health-issues/conditions/fever/Paginas/Febrile-Seizures.aspx",
+    "stem": "Lactante de 10 meses, previamente sano, con catarro, fiebre de 39,2 °C y una única convulsión tónico-clónica generalizada de cinco minutos en las últimas 24 horas. Cedió espontáneamente. Está de nuevo alerta, sin signos meníngeos ni focalidad. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Debut epiléptico",
+      "Meningitis",
+      "Convulsión febril típica",
+      "Encefalitis",
+      "Síndrome de west"
+    ]
+  },
+  {
+    "originalId": "area-9:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Chlamydia trachomatis causa el tracoma. Las infecciones oculares reiteradas pueden cicatrizar la conjuntiva y llevar a triquiasis y daño corneal.",
+    "o": {
+      "A": "Staphylococcus aureus puede causar blefaritis y conjuntivitis bacteriana, pero no es el agente del tracoma.",
+      "C": "Neisseria gonorrhoeae se asocia con conjuntivitis purulenta hiperaguda, un cuadro distinto.",
+      "D": "Los adenovirus pueden causar queratoconjuntivitis epidémica, pero no tracoma."
+    },
+    "src": "OMS · Tracoma, agente causal y enfermedad ocular",
+    "src_url": "https://www.who.int/en/news-room/fact-sheets/detail/trachoma",
+    "stem": "¿Qué agente causa el tracoma?",
+    "options": [
+      "Staphylococcus aureus",
+      "Chlamydia trachomatis",
+      "Neisseria gonorrhoeae",
+      "Adenovirus"
+    ]
+  },
+  {
+    "originalId": "area-9:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Campylobacter jejuni puede causar fiebre, dolor abdominal y diarrea que se vuelve sanguinolenta. Entre estas opciones es la que mejor encaja; la clínica sola no identifica con certeza el agente.",
+    "o": {
+      "A": "La intoxicación por enterotoxina estafilocócica suele ser de inicio brusco con vómitos prominentes. La fiebre y la diarrea sanguinolenta no son su patrón habitual.",
+      "B": "El cólera suele producir diarrea acuosa abundante, sin el patrón inflamatorio descrito.",
+      "D": "El rotavirus se asocia principalmente con vómitos y diarrea acuosa, en particular en niños pequeños. La sangre orienta a otro diagnóstico."
+    },
+    "src": "CDC · Clinical Overview of Campylobacter, presentación clínica",
+    "src_url": "https://www.cdc.gov/campylobacter/hcp/clinical-overview/",
+    "stem": "Paciente con fiebre, dolor abdominal y diarrea aguda con moco y sangre. Entre los siguientes agentes, ¿cuál es el más compatible con una enterocolitis inflamatoria?",
+    "options": [
+      "Enterotoxina de Staphylococcus aureus",
+      "Vibrio cholerae toxigénico",
+      "Campylobacter jejuni",
+      "Rotavirus"
+    ]
+  },
+  {
+    "originalId": "area-9:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La combinación de leucopenia y trombocitopenia es característica en el contexto clínico adecuado. La eritrosedimentación puede ser baja. El patrón apoya la sospecha, pero no es confirmatorio.",
+    "o": {
+      "B": "La elevación de leucocitos y plaquetas es opuesta al patrón habitual de la enfermedad.",
+      "C": "La anemia no es un componente obligatorio del patrón temprano y una VSG elevada no es el dato clásico.",
+      "D": "Una cifra normal de plaquetas no descarta por sí sola la enfermedad, pero no describe la asociación hematológica más característica."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso sobre enfermedades infecciosas regionales en la Argentina, fiebre hemorrágica argentina y diagnóstico diferencial",
+    "src_url": "https://www.sap.org.ar/storage/app/media/pdf/consenso-sobre-enfermedades-infecciosas-regionales-en-la-argentina.pdf#page=126"
+  },
+  {
+    "originalId": "area-9:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La nistatina en suspensión oral durante 7–14 días es una opción tópica para candidiasis orofaríngea leve. Se revisa la técnica del corticoide inhalado y se aconseja enjuagar la boca después de usarlo.",
+    "o": {
+      "A": "El fluconazol oral se prefiere en cuadros orofaríngeos moderados a graves o ante sospecha de compromiso esofágico. No es necesario como primera medida en este episodio leve y localizado.",
+      "C": "La amoxicilina con clavulanato actúa sobre bacterias y no trata las placas por Candida.",
+      "D": "El aciclovir trata herpesvirus. Las placas removibles sin vesículas ni úlceras orientan a candidiasis."
+    },
+    "src": "IDSA · Clinical Practice Guideline for the Management of Candidiasis, recomendaciones 122–124 sobre candidiasis orofaríngea",
+    "src_url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+    "stem": "Mujer de 45 años que usa corticoide inhalado por asma. Tiene molestias bucales leves y placas blancas removibles con base eritematosa. Sin disfagia, odinofagia, inmunosupresión sistémica ni episodios previos. ¿Qué opción local corresponde para esta candidiasis orofaríngea?",
+    "options": [
+      "Fluconazol vía oral",
+      "Nistatina local",
+      "Amoxicilina-clavulánico",
+      "Aciclovir"
+    ]
+  },
+  {
+    "originalId": "area-9:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En esa definición histórica, para un recinto mayor de 400.000 pies cúbicos por planta se requería proximidad dentro de seis pies durante al menos 15 minutos acumulados en 24 horas mientras el caso era infeccioso. Los minutos podían sumar varios encuentros.",
+    "o": {
+      "B": "Vivir en la misma ciudad no establece coincidencia en el recinto, proximidad ni duración.",
+      "C": "Cruzar una calle al aire libre sin acercamiento no reúne las condiciones de exposición en ese espacio interior.",
+      "D": "Compartir edificio en horarios distintos no constituye los minutos de proximidad simultánea exigidos por esa definición."
+    },
+    "src": "California Department of Public Health · Isolation and Quarantine Q&A, definición histórica de contacto cercano, agosto de 2023",
+    "src_url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/COVID-19/Isolation-Quarantine-QA-8-21-23.aspx",
+    "stem": "Según la definición epidemiológica histórica de California de agosto de 2023 para grandes ambientes interiores de más de 400.000 pies cúbicos por planta, ¿qué exposición calificaba como contacto cercano con un caso infeccioso de COVID-19?",
+    "options": [
+      "Estar a menos de 6 pies durante al menos 15 minutos acumulados en 24 horas",
+      "Vivir en la misma ciudad",
+      "Cruzar la calle al aire libre sin acercamiento",
+      "Compartir edificio sin coincidencia temporal"
+    ]
+  },
+  {
+    "originalId": "area-9:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La identificación del virus Junín en este cuadro establece fiebre hemorrágica argentina. La fiebre, la leucopenia, la trombocitopenia y la procedencia de una zona endémica orientan la sospecha clínica.",
+    "o": {
+      "B": "La hantavirosis puede asociarse con exposición rural y trombocitopenia, pero está causada por hantavirus, no por Junín.",
+      "C": "La leptospirosis es una zoonosis bacteriana. No explica una prueba específica positiva para virus Junín.",
+      "D": "El dengue puede causar leucopenia y trombocitopenia, pero lo producen los virus del dengue. El hallazgo etiológico del caso permite diferenciarlos."
+    },
+    "src": "Ministerio de Salud de la Nación · Boletín Epidemiológico Nacional, semana 39 de 2026, fiebre hemorrágica argentina",
+    "src_url": "https://www.argentina.gob.ar/node/517597",
+    "stem": "Un trabajador rural del norte bonaerense presenta fiebre, petequias, leucopenia y plaquetopenia tras exposición a roedores. Se detecta ARN del virus Junín. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Fiebre hemorrágica argentina",
+      "Hantavirosis",
+      "Leptospirosis",
+      "Dengue"
+    ]
+  },
+  {
+    "originalId": "area-9:7",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Se aconseja permanecer en casa y evitar contactos hasta que los síntomas mejoren y lleve al menos 24 horas sin fiebre sin antitérmicos. Los síntomas son compatibles con varias infecciones respiratorias y no confirman COVID-19.",
+    "o": {
+      "A": "Los síntomas respiratorios leves en una persona sin factores de riesgo no obligan a concurrir a una unidad febril para hisopado. La necesidad de prueba depende del contexto clínico y epidemiológico.",
+      "B": "Esperar sin tomar precauciones facilita el contagio. Si aparece dificultad respiratoria u otro signo de alarma corresponde consultar sin demora.",
+      "D": "La serología no es el estudio indicado para diagnosticar el episodio respiratorio agudo ni debe demorar las medidas preventivas."
+    },
+    "src": "Ministerio de Salud de la Nación · Guía para la vigilancia, prevención y control de infecciones respiratorias agudas, recomendaciones para personas sintomáticas",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/guia_para_la_vigilancia_prevencion_y_control_ira-2024.pdf#page=47",
+    "stem": "Adulto sin factores de riesgo con fiebre y tos de inicio reciente, sin disnea ni signos de alarma. Según las recomendaciones argentinas para infecciones respiratorias, ¿qué medida inicial reduce el riesgo de transmitir la infección?",
+    "options": [
+      "Concurrir obligatoriamente a una unidad febril para hisopado",
+      "Esperar 48 horas sin modificar los contactos",
+      "Permanecer en casa, evitar contactos y vigilar la evolución",
+      "Solicitar serología antes de adoptar precauciones"
+    ]
+  },
+  {
+    "originalId": "area-9:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Un contacto estrecho requiere evaluación clínica y radiografía de tórax para buscar enfermedad, además de prueba de infección tuberculosa según el protocolo. La BCG previa no exime del estudio. Con los resultados se decide la indicación de tratamiento preventivo.",
+    "o": {
+      "B": "La isoniacida sola no debe iniciarse sin evaluar enfermedad activa y revisar el riesgo individual y la sensibilidad del caso fuente.",
+      "C": "La BCG no impide todas las infecciones ni descarta tuberculosis en un contacto adulto.",
+      "D": "El estudio del esputo es importante si hay síntomas o imágenes compatibles. Como única medida no completa el estudio de una persona asintomática expuesta."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, 5.ª edición (2026), estudio de contactos",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf",
+    "stem": "Mujer de 55 años que cuidó diariamente a una persona con tuberculosis pulmonar bacilífera. Está asintomática, recibió BCG en la infancia y aún no fue evaluada por este contacto. ¿Cuál es el primer abordaje?",
+    "options": [
+      "Evaluación clínica, radiografía de tórax y prueba de infección tuberculosa según protocolo",
+      "Iniciar isoniacida sin estudiar enfermedad activa",
+      "No estudiarla porque recibió BCG",
+      "Solicitar solo baciloscopía de esputo"
+    ]
+  },
+  {
+    "originalId": "area-9:9",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La ceftriaxona 500 mg IM en dosis única cubre gonorrea en un adulto de menos de 150 kg. Se añade doxiciclina 100 mg por boca cada 12 horas durante siete días mientras no se haya descartado clamidia.",
+    "o": {
+      "B": "La ciprofloxacina no es una elección empírica fiable frente a gonococo sin susceptibilidad demostrada.",
+      "C": "Añadir azitromicina no vuelve apropiado el uso empírico de ciprofloxacina sin conocer sensibilidad.",
+      "D": "Ceftriaxona 250 mg con azitromicina corresponde a un esquema anterior. La pauta citada utiliza 500 mg de ceftriaxona y cubre clamidia con doxiciclina cuando corresponde."
+    },
+    "src": "CDC · STI Treatment Guidelines, gonorrea uretral no complicada y cobertura de clamidia no descartada",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+    "stem": "Varón de 70 kg con secreción uretral purulenta, sin alergias ni signos de infección diseminada. Se toman muestras para gonococo y clamidia y se indica cobertura empírica para ambos según CDC. ¿Qué esquema corresponde?",
+    "options": [
+      "Ceftriaxona 500 mg IM una vez más doxiciclina 100 mg oral cada 12 horas por 7 días",
+      "Ciprofloxacina sola por 7 días",
+      "Ciprofloxacina más azitromicina",
+      "Ceftriaxona 250 mg IM más azitromicina 1 g oral"
+    ]
+  },
+  {
+    "originalId": "area-9:10",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La penicilina G sódica intravenosa administrada a la madre durante el trabajo de parto es la profilaxis de primera elección para reducir enfermedad neonatal temprana por estreptococo del grupo B.",
+    "o": {
+      "A": "La cefazolina es una alternativa en determinadas alergias a penicilina de bajo riesgo. No es la primera elección en ausencia de alergia.",
+      "C": "La vancomicina se reserva para situaciones específicas de alergia de alto riesgo cuando no corresponde clindamicina. No se indica sistemáticamente.",
+      "D": "El metronidazol actúa principalmente contra anaerobios y no es profilaxis intraparto adecuada frente a este estreptococo."
+    },
+    "src": "Ministerio de Salud de Neuquén · Prevención, diagnóstico y tratamiento de la infección precoz por estreptococo del grupo B, profilaxis intraparto",
+    "src_url": "https://salud.neuquen.gob.ar/wp-content/uploads/2024/08/Ministerio-Salud-Neuquen_Salud-de-la-embarazada-EGB-actualizacion-revisado-2019.pdf#page=4",
+    "stem": "Gestante con cultivo positivo para estreptococo del grupo B, en trabajo de parto y sin alergia a betalactámicos. ¿Cuál es el antibiótico de primera elección para profilaxis intraparto de enfermedad neonatal precoz?",
+    "options": [
+      "Cefalosporinas de primera generación EV",
+      "Penicilina sódica endovenosa",
+      "Vancomicina endovenosa",
+      "Metronidazol endovenoso"
+    ]
+  },
+  {
+    "originalId": "area-9:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El etambutol puede causar neuropatía óptica con alteración de la discriminación rojo-verde y disminución de agudeza visual. Requiere evaluación urgente, suspender el fármaco sospechoso y coordinar el ajuste del esquema con el equipo tratante.",
+    "o": {
+      "A": "La pirazinamida se asocia, entre otros efectos, con hepatotoxicidad, hiperuricemia y artralgias. La discromatopsia no es su toxicidad característica.",
+      "C": "La rifampicina puede teñir de anaranjado secreciones y orina. Ese fenómeno no explica una dificultad nueva para distinguir colores.",
+      "D": "La estreptomicina puede provocar toxicidad auditiva o vestibular y renal. No es la causa típica de la alteración visual descrita."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, 5.ª edición (2026), toxicidad óptica y discriminación cromática",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf#page=142"
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
