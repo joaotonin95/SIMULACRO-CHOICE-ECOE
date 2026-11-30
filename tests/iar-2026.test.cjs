@@ -246,9 +246,15 @@ const answerBlock = [
   ...Array.from('BBDAAB', (answer, i) => ['area-7', 27 + i, answer, '2026-11-30']),
   ...Array.from('ABAAACBDBDBBDB', (answer, i) => ['area-7', 33 + i, answer, '2026-11-30', 'pdf-novas-4:' + (1 + i)]),
   ...Array.from('BCBBBABDCABBCBCABD', (answer, i) => ['area-7', 47 + i, answer, '2026-11-30', 'pdf-novas-4:' + (15 + i)]),
-  ...Array.from('AD', (answer, i) => ['area-7', 65 + i, answer, '2026-11-30', 'pdf-lote2-4:' + (1 + i)])
+  ...Array.from('AD', (answer, i) => ['area-7', 65 + i, answer, '2026-11-30', 'pdf-lote2-4:' + (1 + i)]),
+  ...Array.from('DCDABC', (answer, i) => ['area-7', 67 + i, answer, '2026-11-30', 'pdf-lote2-4:' + (3 + i)]),
+  ...Array.from('BCE', (answer, i) => ['area-7', 73 + i, answer, '2026-11-30', 'pdf-lote3b-4:' + (1 + i)]),
+  ['area-7', 76, 'E', '2026-11-30', 'pdf-lote4-4:1'],
+  ['area-7', 77, 'D', '2026-11-30', 'pdf-lote4-4:3'],
+  ['area-7', 78, 'B', '2026-11-30', 'pdf-lote4-4:4'],
+  ...Array.from('ABAAAAAA', (answer, i) => ['area-8', 1 + i, answer, '2026-11-30'])
 ];
-assert.equal(answerBlock.length, 1000);
+assert.equal(answerBlock.length, 1020);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);

@@ -17238,6 +17238,394 @@
       "Preservativo externo",
       "Diafragma con espermicida"
     ]
+  },
+  {
+    "originalId": "pdf-lote2-4:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Con ambos fetos cefálicos, sin discordancia significativa ni complicaciones y con progreso normal, corresponde acompañar el parto vaginal elegido. Se vigilan ambos fetos con monitoreo continuo y se dispone de atención obstétrica inmediata.",
+    "o": {
+      "A": "La gemelaridad bicorial no obliga a una cesárea urgente. No hay compromiso fetal, presentación desfavorable del primer gemelo ni otra contraindicación para el parto vaginal.",
+      "B": "La inducción inicia el trabajo de parto. Esta paciente ya está en fase activa espontánea.",
+      "C": "La estimulación con oxitocina no está indicada de rutina cuando la dinámica es adecuada y la dilatación progresa."
+    },
+    "src": "NICE · NG137, Twin and triplet pregnancy, secciones 1.10 y 1.11 (vía de nacimiento y monitoreo intraparto)",
+    "src_url": "https://www.nice.org.uk/guidance/ng137/chapter/recommendations",
+    "stem": "Primigesta de 38 semanas con embarazo gemelar bicorial biamniótico, sin discordancia significativa de peso. Ambos fetos están cefálicos y sus trazados son normales. Eligió parto vaginal y no hay contraindicaciones. La dilatación progresa espontáneamente hasta 7 cm con dinámica adecuada. ¿Cuál es la conducta?",
+    "options": [
+      "Realizar cesárea de urgencia",
+      "Inducir el trabajo de parto",
+      "Estimular de rutina con oxitocina",
+      "Continuar el trabajo de parto espontáneo con vigilancia materna y monitoreo de ambos fetos"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-4:4",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La línea de base habitual es de 110 a 160 latidos por minuto. Se estima en un tramo estable del registro, sin contar aceleraciones ni desaceleraciones, y se interpreta junto con la variabilidad y el resto del trazado.",
+    "o": {
+      "A": "Este intervalo incluye valores inferiores a la línea de base habitual y excluye valores normales superiores a 140.",
+      "B": "Incluye frecuencias superiores a 160 y deja fuera parte del rango normal inferior.",
+      "D": "Una línea de base de 60 a 90 indica bradicardia y requiere evaluación inmediata, incluida la comprobación de que no se está registrando el pulso materno."
+    },
+    "src": "NICE · NG229, Fetal monitoring in labour, evaluación de la línea de base",
+    "src_url": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations",
+    "stem": "En un feto de término durante el trabajo de parto, ¿cuál es el intervalo habitual de la frecuencia cardíaca fetal basal en el registro cardiotocográfico?",
+    "options": [
+      "100-140 latidos por minuto.",
+      "120-170 latidos por minuto.",
+      "110-160 latidos por minuto.",
+      "60-90 latidos por minuto."
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-4:5",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Se requiere internación, antibióticos de amplio espectro por vía EV y proceder al nacimiento con evaluación y estabilización maternas. La vía depende de las condiciones obstétricas. La infección aislada no obliga a cesárea.",
+    "o": {
+      "A": "La fiebre de 39 °C y el líquido fétido hacen inseguro el seguimiento ambulatorio. Los antitérmicos no controlan el foco.",
+      "B": "La uteroinhibición prolonga la exposición al foco infeccioso. No corresponde demorar el nacimiento para completar corticoides ante infección clínica.",
+      "C": "El manejo expectante hasta las 34 semanas solo se considera en escenarios seleccionados sin infección. Esta paciente ya tiene signos de infección intraamniótica."
+    },
+    "src": "FASGO · Actualización del consenso de rotura prematura de membranas, indicaciones de interrupción y corioamnionitis",
+    "src_url": "https://fasgo.org.ar/images/Actualizacion_Consenso_de_RPM.pdf"
+  },
+  {
+    "originalId": "pdf-lote2-4:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La ecografía transabdominal brinda una visión global de la pelvis y la transvaginal detalla útero y anexos. El Doppler complementa la evaluación vascular. Un flujo conservado no excluye torsión si la clínica es sugestiva.",
+    "o": {
+      "B": "La radiografía ofrece poco detalle de los anexos y no caracteriza adecuadamente una masa ni su vascularización.",
+      "C": "La TC sin contraste no es la primera elección sistemática ante una sospecha anexial. Su utilidad depende del diagnóstico diferencial y de la posibilidad de embarazo.",
+      "D": "La PET-TC se emplea en contextos oncológicos seleccionados. No resuelve la evaluación inicial de dolor pélvico agudo."
+    },
+    "src": "ACR Appropriateness Criteria · Acute Pelvic Pain in the Reproductive Age Group, variantes 1 y 2",
+    "src_url": "https://acsearch.acr.org/docs/69503/Narrative/",
+    "stem": "Mujer estable en edad fértil con dolor pélvico agudo y sospecha de origen anexial. ¿Qué estrategia de imagen inicial recomienda el ACR?",
+    "options": [
+      "Ecografía pélvica transabdominal y transvaginal con Doppler",
+      "Radiografía simple",
+      "TC sin contraste como única primera elección",
+      "PET-TC"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-4:7",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La tumorectomía con márgenes adecuados permite conservar la mama. La biopsia del ganglio centinela estadifica la axila clínicamente negativa. El grado 3 queda fuera del grupo de bajo riesgo para el que ASCO permite omitirla.",
+    "o": {
+      "A": "El caso ya fue seleccionado para cirugía inicial. La neoadyuvancia se considera según subtipo, carga tumoral y objetivos, y no constituye el procedimiento quirúrgico solicitado.",
+      "C": "En una axila clínicamente negativa no se indica disección axilar completa de entrada. Aumentaría el riesgo de linfedema sin haber demostrado compromiso ganglionar.",
+      "D": "La mastectomía radical modificada extirpa la mama y realiza disección axilar. No se justifica cuando la lesión es resecable con conservación y la paciente eligió esa vía."
+    },
+    "src": "ASCO · Sentinel Lymph Node Biopsy in Early-Stage Breast Cancer: Guideline Update (2025), selección para estadificación axilar",
+    "src_url": "https://ascopubs.org/doi/10.1200/JCO-25-00099",
+    "stem": "Paciente posmenopáusica de 57 años con carcinoma ductal invasor unifocal de 2 cm, grado 3, receptores hormonales positivos y HER2 negativo. Axila negativa al examen y a la ecografía, sin metástasis. Se acordó cirugía inicial conservadora, seguida de radioterapia. ¿Qué procedimiento corresponde?",
+    "options": [
+      "Quimioterapia neoadyuvante",
+      "Tumorectomía con ganglio centinela",
+      "Tumorectomía con linfadenectomía axilar",
+      "Mastectomía radical modificada"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-4:8",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La biopsia percutánea guiada por mamografía, preferentemente asistida por vacío, permite obtener tejido del foco. La radiografía de los especímenes verifica la inclusión de las calcificaciones.",
+    "o": {
+      "A": "El control a seis meses se utiliza en lesiones probablemente benignas. No es suficiente para calcificaciones clasificadas como sospechosas.",
+      "B": "Una ecografía sin correlato no descarta malignidad en calcificaciones visibles solo en la mamografía.",
+      "D": "La resección quirúrgica no es el primer paso si el blanco es accesible por vía percutánea. Se reserva según histología, concordancia o imposibilidad de muestreo adecuado."
+    },
+    "src": "EUSOBI · Ask the breast imaging expert, elección de guía para biopsia de microcalcificaciones",
+    "src_url": "https://www.eusobi.org/ask-the-breast-imaging-expert/",
+    "stem": "Paciente de 45 años con microcalcificaciones agrupadas y finamente pleomorfas, confirmadas en mamografía diagnóstica con magnificación, BI-RADS 4. No tienen correlato ecográfico y son accesibles a biopsia percutánea. ¿Cuál es la conducta?",
+    "options": [
+      "Control mamográfico en seis meses",
+      "Dar por terminado el estudio si la ecografía es normal",
+      "Biopsia percutánea guiada por estereotaxia o tomosíntesis",
+      "Cuadrantectomía inicial sin diagnóstico histológico"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-4:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El clotrimazol es un azol activo frente a Candida albicans. Para candidiasis no complicada, el CDC incluye crema intravaginal al 1 %, 5 g diarios durante 7 a 14 días.",
+    "o": {
+      "A": "El imipenem es antibacteriano. No trata una vulvovaginitis causada por una levadura.",
+      "C": "El metronidazol se utiliza en vaginosis bacteriana y tricomoniasis. Carece de actividad terapéutica contra Candida.",
+      "D": "La ampicilina actúa sobre bacterias y no elimina la levadura.",
+      "E": "Los fenamatos son antiinflamatorios. No tienen acción antifúngica."
+    },
+    "src": "CDC · STI Treatment Guidelines, esquemas intravaginales para candidiasis vulvovaginal no complicada",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm"
+  },
+  {
+    "originalId": "pdf-lote3b-4:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Tras cirugía inicial de un triple negativo de 3 cm con ganglios comprometidos y sin quimioterapia previa, corresponde quimioterapia adyuvante. El esquema se individualiza según el riesgo y las comorbilidades.",
+    "o": {
+      "A": "La observación sola deja sin tratar el riesgo de recaída sistémica de un tumor triple negativo con ganglios positivos.",
+      "B": "La radioterapia puede integrar el tratamiento locorregional según la cirugía y los ganglios. No reemplaza el tratamiento sistémico.",
+      "D": "Al faltar receptores de estrógeno y progesterona, la hormonoterapia no ofrece el beneficio esperado en tumores hormonodependientes.",
+      "E": "La supresión ovárica es una estrategia endocrina. No sustituye la quimioterapia en un tumor sin receptores hormonales."
+    },
+    "src": "SEOM-GEICAM-SOLTI · Guía de cáncer de mama temprano, actualización 2025, tratamiento sistémico del triple negativo",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790541/",
+    "stem": "Mujer operada de carcinoma mamario invasor triple negativo de 3 cm con ganglios axilares positivos, sin metástasis ni tratamiento preoperatorio y apta para tratamiento sistémico. ¿Qué modalidad sistémica adyuvante corresponde entre las opciones?",
+    "options": [
+      "Observación y controles periodicos",
+      "Radioterapia sobre lecho mamario",
+      "Quimioterapia adyuvante",
+      "Hormonoterapia adyuvante",
+      "Castración quirúrgica"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-4:3",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "why": "Las dos glucemias cumplen criterio de diabetes manifiesta detectada durante el embarazo. Se inicia manejo inmediato con el equipo de diabetes y obstetricia, plan alimentario, automonitoreo y evaluación pronta de insulinoterapia. El momento de detección no determina por sí solo cuándo comenzó la enfermedad.",
+    "o": {
+      "A": "Dos glucemias plasmáticas en ayunas de 126 mg/dL o más ya documentan diabetes. Una carga de 100 g no aporta confirmación necesaria.",
+      "B": "No se necesitan cargas sucesivas de glucosa una vez superado y confirmado el umbral de diabetes manifiesta.",
+      "C": "El test de O’Sullivan sirve para tamizaje. Aquí la alteración ya es diagnóstica y no corresponde esperar.",
+      "D": "Se dispone de dos resultados en días diferentes. Postergar la intervención hasta las semanas 24 a 28 prolongaría la exposición a hiperglucemia."
+    },
+    "src": "OMS · Diagnostic criteria and classification of hyperglycaemia first detected in pregnancy, recomendación 2",
+    "src_url": "https://iris.who.int/bitstream/handle/10665/85975/WHO_NMH_MND_13.2_eng.pdf?sequence=1",
+    "stem": "Primigesta de 22 semanas, sin diabetes conocida, con glucemias plasmáticas de laboratorio en ayunas de 148 y 152 mg/dL en días distintos. ¿Cómo deben interpretarse y qué conducta inicial corresponde?",
+    "options": [
+      "Confirmar con una carga oral de 100 g",
+      "Realizar primero una carga de 75 g y después otra de 100 g",
+      "Esperar al tamizaje con el test de O’Sullivan",
+      "Repetir la glucemia recién entre las semanas 24 y 28",
+      "Reconocer diabetes manifiesta e iniciar evaluación y tratamiento sin esperar otra prueba de carga"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-4:1",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "why": "La hipertensión de nueva aparición después de las 20 semanas con proteinuria es compatible con preeclampsia. Las cifras graves persistentes y los síntomas neurológicos y epigástricos exigen evaluación y tratamiento urgentes.",
+    "o": {
+      "A": "La embolia de líquido amniótico suele producir deterioro cardiorrespiratorio brusco y coagulopatía alrededor del parto. No explica este patrón hipertensivo con proteinuria.",
+      "B": "La muerte fetal retenida puede asociarse a coagulopatía de consumo, pero no explica como primera hipótesis la hipertensión de novo y la cefalea.",
+      "C": "El desprendimiento suele causar dolor uterino, hipertonía y posible sangrado. No hay datos que demuestren un desprendimiento extenso.",
+      "D": "La aloinmunización puede producir anemia e hidropesía fetal. No explica estos hallazgos maternos como diagnóstico principal."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo (2025), preeclampsia con compromiso severo",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Gestante de 26 semanas previamente normotensa con TA persistente de 168/112 mmHg, proteinuria de nueva aparición, cefalea persistente y dolor epigástrico. ¿Qué diagnóstico integra estos hallazgos?",
+    "options": [
+      "Embolismo de líquido amniótico",
+      "Muerte fetal con paso de sustancias tromboplasticas a la circulación materna",
+      "Desprendimiento prematuro de placenta superior al 50%",
+      "Isoinmunizacion eritrocitaria con transfusión feto-materna",
+      "Preeclampsia severa"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-4:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Se debe estabilizar de inmediato a la madre, tratar la hipertensión grave y mantener la profilaxis anticonvulsiva mientras se prepara cesárea urgente. El trazado patológico persiste y el parto vaginal no es inminente.",
+    "o": {
+      "A": "La ausencia de variabilidad junto con desaceleraciones tardías recurrentes y el deterioro materno ya justifican intervenir. Un perfil biofísico demoraría la resolución.",
+      "B": "Hay que tratar la hipertensión grave, pero esperar una inducción con cuello cerrado prolongaría el compromiso fetal persistente.",
+      "C": "No corresponde realizar amniocentesis para madurez pulmonar cuando hay indicación maternofetal urgente de nacimiento.",
+      "E": "El diazepam no sustituye al magnesio como profilaxis de primera línea y una eventual mejoría de la TA no elimina el compromiso fetal."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo (2025), estabilización y finalización de la gestación",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Gestante de 35 semanas con preeclampsia, bajo tratamiento con antihipertensivos y sulfato de magnesio. Presenta TA de 180/120 mmHg, oliguria, cefalea intensa y epigastralgia. El monitoreo muestra variabilidad ausente y desaceleraciones tardías recurrentes que persisten pese a medidas iniciales. Cuello cerrado. ¿Cuál es la conducta?",
+    "options": [
+      "Demorar la decisión hasta obtener un perfil biofísico",
+      "Prolongar el trabajo de parto mediante inducción mientras persista el trazado",
+      "Realizar amniocentesis para confirmar madurez pulmonar",
+      "Estabilización materna inmediata y cesárea urgente",
+      "Administrar nitritos y diazepam y continuar la gestación si baja la TA"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-4:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El cáncer de mama actual es categoría 4 para anticoncepción hormonal combinada: el riesgo se considera inaceptable.",
+    "o": {
+      "A": "Una sistólica confirmada de 140 mmHg sin otros factores se clasifica como categoría 3 para combinados. El umbral de categoría 4 por cifras es sistólica ≥160 o diastólica ≥100 mmHg.",
+      "C": "La nuliparidad por sí sola es categoría 1 y no impide indicar una píldora combinada.",
+      "D": "La neoplasia intraepitelial cervical es categoría 2 para combinados. No comparte la clasificación del cáncer de mama actual."
+    },
+    "src": "CDC · U.S. MEC 2024, apéndice D, anticoncepción hormonal combinada: cáncer de mama, hipertensión y neoplasia cervical intraepitelial",
+    "src_url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html",
+    "stem": "Según los criterios médicos de elegibilidad de CDC, ¿cuál de estas condiciones aisladas es categoría 4 para iniciar una píldora anticonceptiva combinada?",
+    "options": [
+      "TA confirmada de 140/80 mmHg",
+      "Cáncer de mama actual",
+      "Nuliparidad",
+      "Neoplasia intraepitelial cervical"
+    ]
+  },
+  {
+    "originalId": "area-8:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La fiebre con púrpura que no blanquea, progresa en horas y se acompaña de hipoperfusión obliga a sospechar enfermedad meningocócica invasiva. Se activa el manejo de sepsis y se indican antibióticos parenterales urgentes sin esperar confirmación.",
+    "o": {
+      "B": "La trombocitopenia inmune suele causar petequias en un niño por lo demás en buen estado. El deterioro circulatorio con fiebre exige priorizar sepsis.",
+      "C": "La leucemia puede causar fiebre y trombocitopenia, pero el shock con púrpura rápidamente progresiva obliga a tratar primero una infección invasiva.",
+      "D": "La vasculitis por IgA suele producir púrpura en miembros inferiores con recuento plaquetario conservado. La trombocitopenia grave y la hipoperfusión no son su presentación habitual."
+    },
+    "src": "NICE · NG240, reconocimiento de enfermedad meningocócica, signos de alarma",
+    "src_url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029",
+    "stem": "Niña de 6 años con fiebre alta y petequias que en pocas horas confluyen en púrpura generalizada que no desaparece a la presión. Está somnolienta, con extremidades frías, relleno capilar de 5 segundos y plaquetas de 25.000/mm³. ¿Qué diagnóstico debe sospecharse y tratarse de inmediato?",
+    "options": [
+      "Meningococcemia",
+      "Púrpura trombocitopénica idiopática",
+      "Leucemia aguda",
+      "Henoch-Schönlein"
+    ]
+  },
+  {
+    "originalId": "area-8:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En el recién nacido de término sano, la ictericia fisiológica aparece después de las primeras 24 horas, predomina la bilirrubina no conjugada y el cuadro es transitorio. La bilirrubina se interpreta según las horas de vida y los factores de riesgo.",
+    "o": {
+      "A": "La ictericia en las primeras 24 horas o el predominio de bilirrubina directa requieren evaluación por una causa patológica.",
+      "C": "El predominio de la fracción conjugada sugiere colestasis y los signos sistémicos obligan a buscar enfermedad.",
+      "D": "La ictericia fisiológica no exige suspender la lactancia. Corresponde evaluar la ingesta, el peso y la evolución."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso de hiperbilirrubinemia del primer trimestre de la vida, fracción no conjugada",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consensos_consenso-de-hiperbilirrubinemia-del-primer-trimestre-de-la-vida-99.pdf",
+    "stem": "¿Qué patrón es compatible con ictericia fisiológica en un recién nacido de término?",
+    "options": [
+      "Ictericia desde las primeras horas con predominio de bilirrubina directa",
+      "Ictericia transitoria después de las 24 horas, con predominio indirecto y buen estado general",
+      "Ictericia con predominio directo, coluria y acolia",
+      "Ictericia que exige suspender la lactancia materna"
+    ]
+  },
+  {
+    "originalId": "area-8:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una fontanela no palpable no equivale a fusión de las suturas. Se valoran forma craneal, suturas y curva seriada del perímetro cefálico. Con crecimiento, forma y desarrollo normales corresponde seguimiento clínico.",
+    "o": {
+      "B": "No se puede diagnosticar craneosinostosis por la fontanela aislada. Una forma craneal característica o una trayectoria anormal justificarían evaluación especializada.",
+      "C": "La microcefalia se define por el perímetro cefálico para edad y sexo, no por el tamaño de la fontanela.",
+      "D": "La TC no se solicita de rutina por este hallazgo aislado cuando el examen y la trayectoria de crecimiento son normales."
+    },
+    "src": "American Academy of Pediatrics · Identifying the Misshapen Head: Craniosynostosis and Related Disorders, cierre precoz de la fontanela",
+    "src_url": "https://publications.aap.org/pediatrics/article/146/3/e2020015511/36647/Identifying-the-Misshapen-Head-Craniosynostosis",
+    "stem": "En el control de un lactante de tres meses no se palpa la fontanela anterior. El cráneo es simétrico, sin deformidades, el perímetro cefálico sigue su percentilo y el desarrollo es adecuado. ¿Cómo se interpreta este hallazgo?",
+    "options": [
+      "Documentar la forma y el crecimiento craneal y continuar controles seriados",
+      "Diagnosticar craneosinostosis por el cierre de la fontanela",
+      "Diagnosticar microcefalia aunque el perímetro sea normal",
+      "Solicitar TC de cráneo de rutina en todos los casos"
+    ]
+  },
+  {
+    "originalId": "area-8:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La constipación seguida de succión débil, hipotonía y debilidad motora en un menor de un año orienta a botulismo del lactante. La exposición a miel refuerza la sospecha. Requiere evaluación hospitalaria urgente, incluida la función respiratoria.",
+    "o": {
+      "B": "El síndrome de Guillain-Barré suele causar debilidad ascendente con hiporreflexia. La constipación inicial seguida de debilidad bulbar es más característica de botulismo.",
+      "C": "La miastenia puede producir debilidad bulbar fatigable, pero la constipación como manifestación inicial y esta secuencia clínica favorecen botulismo.",
+      "D": "Una gastroenteritis alimentaria común suele producir vómitos o diarrea. No explica la parálisis flácida progresiva con alteración de la succión."
+    },
+    "src": "Ministerio de Salud de la Nación · Manual de normas y procedimientos de vigilancia y control de ENO, botulismo del lactante",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2019/10/msal-manual_de_normas_y_procedimientos_de_vigilancia_y_control_de_eno_2022.pdf",
+    "stem": "Lactante de 11 meses con constipación de varios días seguida de llanto débil, dificultad para succionar e hipotonía progresiva. La familia refiere que le ofreció miel. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Botulismo del lactante",
+      "Síndrome de Guillain-Barré",
+      "Miastenia gravis",
+      "Gastroenteritis alimentaria aguda"
+    ]
+  },
+  {
+    "originalId": "area-8:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La tríada clásica comprende fiebre, faringitis y adenopatías cervicales posteriores. La esplenomegalia puede acompañar el cuadro, pero no es necesaria para reconocer esa tríada.",
+    "o": {
+      "B": "Puede haber compromiso hepático, pero la ictericia no suele dominar la presentación y esta opción omite la faringitis y las adenopatías típicas.",
+      "C": "El exantema y las artralgias no forman la tríada clásica. Su presencia obliga a considerar otros diagnósticos según el contexto.",
+      "D": "Puede haber exantema y elevación de transaminasas, pero esta combinación no sustituye la tríada clínica característica."
+    },
+    "src": "American Family Physician · Infectious Mononucleosis: Rapid Evidence Review (2023), presentación clínica",
+    "src_url": "https://www.aafp.org/afp/2023/0100/infectious-mononucleosis",
+    "stem": "Mateo, de 9 años, consulta por un cuadro compatible con mononucleosis infecciosa. ¿Cuál es la tríada clínica clásica?",
+    "options": [
+      "Fiebre, faringitis y adenopatías cervicales posteriores",
+      "Fiebre, ictericia y hepatomegalia",
+      "Exantema, artralgias y adenopatías",
+      "Faringitis, exantema y hepatitis"
+    ]
+  },
+  {
+    "originalId": "area-8:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El eritema intenso de ambas mejillas tras un pródromo febril, seguido de exantema reticulado, es característico del eritema infeccioso por parvovirus B19.",
+    "o": {
+      "B": "La trombocitopenia provoca petequias o equimosis que no blanquean, sin el patrón reticulado típico.",
+      "C": "Las lesiones traumáticas pueden causar equimosis, pero no explican el pródromo febril ni la evolución a un exantema simétrico reticulado.",
+      "D": "La psoriasis suele dar placas delimitadas y descamativas. No sigue esta secuencia de pródromo, eritema malar y exantema en encaje."
+    },
+    "src": "CDC · About Parvovirus B19, eritema infeccioso y evolución del exantema",
+    "src_url": "https://www.cdc.gov/parvovirus-b19/about/index.html",
+    "stem": "Niña de 5 años que tuvo fiebre y cefalea. Al mejorar aparece eritema intenso y simétrico en ambas mejillas y luego un exantema reticulado en los brazos. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Enfermedad viral por parvovirus B19",
+      "Púrpura trombocitopénica",
+      "Maltrato infantil",
+      "Psoriasis"
+    ]
+  },
+  {
+    "originalId": "area-8:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Las erosiones superficiales con costras color miel, especialmente en la cara, son características del impétigo no ampollar. Puede deberse a Staphylococcus aureus o a estreptococo del grupo A.",
+    "o": {
+      "B": "El prurigo causa pápulas muy pruriginosas que pueden excoriarse. Las costras melicéricas dominantes orientan a infección bacteriana.",
+      "C": "El pénfigo produce ampollas y erosiones por un mecanismo autoinmune. No es la causa típica de estas lesiones costrosas superficiales en un niño.",
+      "D": "El vitiligo causa máculas acrómicas sin exudado ni costras."
+    },
+    "src": "CDC · Clinical Guidance for Group A Streptococcal Impetigo, diagnóstico clínico del impétigo no ampollar",
+    "src_url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+  },
+  {
+    "originalId": "area-8:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Los vómitos posprandiales progresivos no biliosos a esta edad, con oliva palpable y alcalosis por pérdida de ácido gástrico, orientan a estenosis hipertrófica del píloro. Se confirma por ecografía y se corrigen la deshidratación y los electrolitos antes de operar.",
+    "o": {
+      "B": "El reflujo suele causar regurgitación sin esfuerzo y no explica una oliva palpable ni la alcalosis de una obstrucción progresiva.",
+      "C": "La atresia duodenal suele manifestarse desde el nacimiento, a menudo con vómitos biliosos según el sitio de obstrucción, sin oliva pilórica.",
+      "D": "El vólvulo por malrotación suele presentarse con vómitos biliosos y requiere evaluación quirúrgica urgente. El patrón progresivo no bilioso con oliva orienta al píloro."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Clinical Practice Guidelines: Pyloric stenosis, presentación y evaluación",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/",
+    "stem": "Lactante de seis semanas con vómitos posprandiales no biliosos, cada vez más intensos. Se palpa una pequeña masa firme en epigastrio y presenta alcalosis metabólica hipoclorémica. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Estenosis pilórica",
+      "Reflujo gastroesofágico",
+      "Atresia duodenal",
+      "Vólvulo intestinal"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
