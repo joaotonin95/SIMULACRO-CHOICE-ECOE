@@ -11573,6 +11573,399 @@
       "C": "La hemocromatosis se caracteriza por sobrecarga de hierro. No explica la combinación de panmielosis, EPO baja y prurito tras el baño.",
       "D": "En la leucemia mieloide crónica predominan la leucocitosis granulocítica y la alteración BCR::ABL1. Aquí domina la eritrocitosis con EPO suprimida."
     }
+  },
+  {
+    "originalId": "diciembre-2025:55",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Guía de práctica clínica: abordaje inicial de la endometriosis, tratamiento hormonal del dolor",
+    "src_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/390000-394999/393253/res3795.pdf",
+    "why": "La dismenorrea intensa, el dolor cíclico y las lesiones extrauterinas son compatibles con endometriosis. Si el objetivo actual es aliviar el dolor y no busca embarazo, se puede ofrecer un anticonceptivo combinado o un progestágeno según preferencias y contraindicaciones. La supresión hormonal no trata la infertilidad mientras se busca concebir.",
+    "o": {
+      "A": "La enfermedad inflamatoria pélvica suele manifestarse con dolor a la movilización cervical o anexial y un contexto infeccioso; los antibióticos no tratan estos implantes.",
+      "B": "Los miomas son tumores del músculo uterino y no explican los implantes peritoneales.",
+      "D": "Un quiste funcional aislado no explica las lesiones distribuidas fuera del útero ni el patrón de dolor recurrente."
+    },
+    "stem": "Una mujer de 29 años con dismenorrea intensa y dolor pélvico cíclico tiene implantes peritoneales compatibles con endometriosis en una laparoscopía previa. Tiene antecedente de infertilidad, pero actualmente desea postergar el embarazo y prioriza aliviar el dolor. ¿Qué diagnóstico y opción médica inicial corresponden?",
+    "options": [
+      "Enfermedad inflamatoria pélvica y antibióticos",
+      "Miomatosis uterina y miomectomía",
+      "Endometriosis y anticonceptivo combinado o progestágeno",
+      "Quiste ovárico funcional y observación como única medida"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:56",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "KDIGO 2024 · Lupus Nephritis, figura 1, evaluación del compromiso renal en lupus",
+    "src_url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf",
+    "why": "La proteinuria requiere cuantificación y evaluación del sedimento y del filtrado glomerular. Anti-ADN de doble cadena y complemento ayudan a valorar actividad en el contexto clínico. Los resultados orientan la evaluación nefrológica y la eventual biopsia, sin reemplazarla cuando está indicada.",
+    "o": {
+      "B": "El factor reumatoideo y la VSG no cuantifican la proteinuria ni caracterizan el sedimento.",
+      "C": "La tomografía no mide la actividad glomerular ni sustituye los estudios de sangre y orina.",
+      "D": "Las serologías pueden ser pertinentes en el diagnóstico diferencial o antes de inmunosuprimir, pero no evalúan por sí solas una nefritis lúpica."
+    },
+    "stem": "Una paciente con lupus eritematoso sistémico, artralgias y eritema malar tiene proteinuria nueva en la tira reactiva. ¿Qué estudios iniciales permiten evaluar el posible compromiso renal mientras se coordina la derivación?",
+    "options": [
+      "Creatinina y filtrado estimado, orina con sedimento, relación proteína/creatinina urinaria, anti-ADN de doble cadena y C3/C4",
+      "Solo factor reumatoideo y VSG",
+      "TC de tórax y abdomen sin laboratorio",
+      "Solo serologías para VIH y hepatitis"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:57",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "European Society for the Study of Coeliac Disease · Guía actualizada 2025, parte 2, enfermedad refractaria y linfoma asociado a enteropatía",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13097674/",
+    "why": "La malabsorción, la serología celíaca positiva con IgA total normal y la atrofia vellositaria apoyan enfermedad celíaca. El linfoma T asociado a enteropatía es una complicación infrecuente pero grave, particularmente relacionada con la enfermedad refractaria tipo II.",
+    "o": {
+      "A": "Las fístulas son propias de la inflamación transmural de Crohn y no explican bien la serología específica con atrofia duodenal.",
+      "B": "El intestino irritable no causa atrofia vellositaria ni carencias nutricionales por malabsorción.",
+      "D": "La insuficiencia pancreática puede causar esteatorrea, pero no explica la combinación de anti-transglutaminasa positivos y lesión vellositaria."
+    },
+    "stem": "Un hombre de 30 años con diarrea crónica, pérdida de peso y esteatorrea tiene IgA anti-transglutaminasa positiva, IgA total normal y biopsias duodenales con atrofia vellositaria mientras consume gluten. ¿Qué par diagnóstico–complicación neoplásica reconocida corresponde?",
+    "options": [
+      "Enfermedad de Crohn → fístulas intestinales",
+      "Síndrome de intestino irritable → dolor funcional crónico",
+      "Enfermedad celíaca → riesgo aumentado de linfoma intestinal (linfoma T asociado a enteropatía)",
+      "Insuficiencia pancreática exocrina → cáncer pancreático"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:58",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "JCEM · Diagnostic Tests for Cushing Syndrome, pruebas bioquímicas iniciales",
+    "src_url": "https://www.endocrine.org/journals/jcem/diagnostic-tests-for-cushing-syndrome",
+    "why": "Las estrías violáceas anchas y la debilidad muscular proximal aumentan la sospecha de hipercortisolismo. Tras descartar glucocorticoides exógenos, la supresión nocturna con 1 mg de dexametasona es una prueba inicial válida. Un resultado anormal requiere corroboración bioquímica antes de localizar la causa.",
+    "o": {
+      "A": "El hipotiroidismo puede causar aumento de peso, pero no explica bien las estrías anchas y la miopatía proximal con hiperglucemia.",
+      "C": "El síndrome metabólico puede coexistir, pero un perfil lipídico no estudia el exceso de cortisol.",
+      "D": "El feocromocitoma suele producir crisis adrenérgicas. Las metanefrinas no evalúan la secreción de cortisol."
+    },
+    "stem": "Una mujer de 50 años tiene hipertensión, obesidad centrípeta, miopatía proximal, cara redondeada, estrías violáceas anchas e hiperglucemia. Niega uso de glucocorticoides por cualquier vía. ¿Cuál es la sospecha y una prueba bioquímica inicial apropiada?",
+    "options": [
+      "Hipotiroidismo y TSH",
+      "Síndrome de Cushing y prueba nocturna con 1 mg de dexametasona",
+      "Síndrome metabólico y perfil lipídico como único estudio",
+      "Feocromocitoma y metanefrinas plasmáticas"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:59",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "GOLD · Pocket Guide 2027, disponible en noviembre de 2026, tratamiento farmacológico inicial del grupo B",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf",
+    "why": "La exposición al tabaco y la relación VEF1/CVF posbroncodilatador menor de 0,70 apoyan EPOC. La disnea significativa sin exacerbaciones moderadas o graves recientes corresponde al grupo B. Se recomienda LABA más LAMA, junto con apoyo para dejar de fumar y enseñanza de la técnica inhalatoria.",
+    "o": {
+      "A": "Sin datos de asma concomitante, un corticoide inhalado solo no es el tratamiento inicial de este perfil de EPOC.",
+      "C": "La insuficiencia cardíaca puede producir disnea, pero no explica la obstrucción persistente con hiperinsuflación.",
+      "D": "La neumonía no explica la obstrucción crónica y no hay datos que indiquen antibióticos prolongados."
+    },
+    "stem": "Un fumador de 68 años presenta disnea mMRC 2, hiperinsuflación y VEF1/CVF posbroncodilatador de 0,58. No tiene asma ni exacerbaciones moderadas o graves en el último año. Nunca recibió tratamiento inhalado de mantenimiento. ¿Qué estrategia inicial corresponde?",
+    "options": [
+      "Asma y corticoide inhalado solo",
+      "EPOC y broncodilatación prolongada con LABA más LAMA, junto con cesación tabáquica",
+      "Insuficiencia cardíaca y diurético",
+      "Neumonía y antibiótico prolongado"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:60",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Endocrine Society · Primary Aldosteronism, guía 2025, lateralización y tratamiento quirúrgico",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2",
+    "why": "La aldosterona alta con renina suprimida orienta a producción autónoma. Con secreción unilateral documentada, una paciente operable que elige cirugía puede tratarse con adrenalectomía laparoscópica del lado responsable. El perfil hormonal solo no distingue enfermedad unilateral de bilateral.",
+    "o": {
+      "A": "En el feocromocitoma se evalúa exceso de catecolaminas mediante metanefrinas. No explica el patrón de aldosterona y renina.",
+      "B": "No se documentó hipercortisolismo ni una fuente hipofisaria que justifique cirugía selar.",
+      "D": "En la estenosis de arteria renal se espera activación de renina, en contraste con la renina suprimida del caso."
+    },
+    "stem": "Una paciente de 39 años con hipertensión resistente e hipopotasemia tiene hiperaldosteronismo primario confirmado. El muestreo venoso suprarrenal demuestra secreción unilateral izquierda. Es candidata quirúrgica y elige cirugía. ¿Qué tratamiento corresponde?",
+    "options": [
+      "Bloqueo alfa y cirugía por feocromocitoma",
+      "Resección hipofisaria por enfermedad de Cushing",
+      "Adrenalectomía laparoscópica izquierda por hiperaldosteronismo primario lateralizado",
+      "Angioplastia de arteria renal"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:61",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Sociedad Argentina de Cardiología · Consenso de insuficiencia cardíaca, tratamiento de la insuficiencia cardíaca con fracción de eyección reducida",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/COMPLETO-H_22082023.pdf",
+    "why": "La FEVI de 30 % con síntomas identifica insuficiencia cardíaca con fracción de eyección reducida. El tratamiento de base integra bloqueo del sistema renina-angiotensina, betabloqueante con evidencia, antagonista mineralocorticoide e inhibidor SGLT2. Se inicia y titula según presión, función renal, potasio y tolerancia.",
+    "o": {
+      "B": "Una FEVI de 30 % no es preservada. Los diuréticos alivian congestión, pero no sustituyen el tratamiento que modifica el pronóstico.",
+      "C": "No se aportan hallazgos de constricción pericárdica y los AINE pueden empeorar la retención hidrosalina.",
+      "D": "La disfunción sistólica posinfarto no sugiere miocardiopatía hipertrófica. La digoxina no constituye el tratamiento de base para mejorar la supervivencia."
+    },
+    "stem": "Meses después de un infarto, un hombre de 60 años presenta disnea de esfuerzo y FEVI de 30 %. Está estable, euvolémico, normotenso, con función renal y potasio compatibles con tratamiento completo. ¿Qué diagnóstico y esquema de base mejoran el pronóstico?",
+    "options": [
+      "IC con FE reducida: ARNI (o IECA/ARA II si no puede usarse), betabloqueante con evidencia, antagonista mineralocorticoide e inhibidor SGLT2",
+      "IC con FE preservada y diurético como única terapia",
+      "Pericarditis constrictiva y AINE",
+      "Miocardiopatía hipertrófica y digoxina"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:62",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "American College of Gastroenterology · Guía 2025 de colitis ulcerosa en adultos, inducción en colitis izquierda leve a moderada",
+    "src_url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/",
+    "why": "La inflamación superficial y continua desde el recto favorece colitis ulcerosa. En enfermedad izquierda leve a moderada, la mesalazina oral asociada a mesalazina rectal permite tratar tanto el segmento distal como el resto del colon afectado. La gravedad y la respuesta orientan el escalamiento.",
+    "o": {
+      "A": "En Crohn suele haber lesiones discontinuas y puede existir afectación transmural. Metotrexato no es la inducción apropiada para este cuadro.",
+      "C": "Con evolución subaguda, biopsia compatible y estudios infecciosos negativos, no corresponden antibióticos empíricos como tratamiento de la colitis ulcerosa.",
+      "D": "El intestino irritable no causa sangrado ni inflamación endoscópica e histológica."
+    },
+    "stem": "Un adulto de 29 años presenta diarrea con sangre y estudios de infección negativos, incluido C. difficile. La colonoscopía y la biopsia muestran inflamación crónica superficial continua desde el recto hasta el colon descendente. La actividad es leve a moderada y no hay toxicidad sistémica. ¿Cuál es el diagnóstico y la inducción inicial más apropiada?",
+    "options": [
+      "Crohn y metotrexato",
+      "Colitis ulcerosa izquierda y mesalazina oral más rectal",
+      "Colitis infecciosa y antibióticos empíricos",
+      "Intestino irritable y antiespasmódicos"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:63",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Endocrine Society · Pheochromocytoma and Paraganglioma, preparación farmacológica preoperatoria",
+    "src_url": "https://academic.oup.com/jcem/article/99/6/1915/2537399",
+    "why": "Las crisis adrenérgicas, las metanefrinas elevadas y la masa suprarrenal sugieren feocromocitoma funcionante. Antes de la resección se controla la presión con bloqueo alfa. Si persiste taquicardia, el betabloqueante se agrega solo después de establecer el bloqueo alfa para evitar vasoconstricción no contrarrestada.",
+    "o": {
+      "A": "La hiperplasia suprarrenal congénita no explica la producción de metanefrinas por una masa medular funcional.",
+      "C": "El adenoma productor de aldosterona suele dar renina baja y puede generar hipopotasemia. No explica el exceso de metanefrinas.",
+      "D": "El síndrome de Cushing requiere demostrar exceso de cortisol; no hay evidencia de origen hipofisario en este caso."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:64",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "AHA/ACC y sociedades colaboradoras · Guía 2026 de embolia pulmonar aguda, estratificación y tratamiento inicial",
+    "src_url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/top-things-to-know",
+    "why": "La angio-TC confirma un TEP segmentario sintomático. Se inicia anticoagulación terapéutica si no hay contraindicación y se administra oxígeno por la hipoxemia. La presión, el estado respiratorio, los biomarcadores y la función del ventrículo derecho orientan la vigilancia y el nivel de cuidados.",
+    "o": {
+      "A": "La hipoxemia requiere atención, pero en ausencia de shock, deterioro hemodinámico o falla ventricular derecha no justifica fibrinólisis sistémica de rutina.",
+      "C": "Sin evidencia de infección, los antibióticos no tratan la obstrucción vascular.",
+      "D": "Los broncodilatadores y corticoides inhalados tratan enfermedad de la vía aérea; no impiden la progresión del trombo."
+    },
+    "stem": "Un hombre de 55 años tiene disnea súbita, dolor pleurítico y PaO₂ de 55 mmHg. La angio-TC confirma TEP segmentario. Está normotenso, bien perfundido, sin disfunción del ventrículo derecho ni contraindicación para anticoagular. ¿Cuál es el manejo inicial?",
+    "options": [
+      "Fibrinólisis sistémica de rutina",
+      "Oxígeno, anticoagulación terapéutica pronta y valoración de gravedad para definir vigilancia",
+      "Antibióticos de amplio espectro",
+      "Broncodilatadores y corticoides inhalados"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:65",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Guía europea de hiponatremia · Evaluación de osmolaridad urinaria y sodio urinario en hiponatremia hipotónica",
+    "src_url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+    "why": "Las pérdidas extrarrenales reducen el volumen circulante efectivo. La vasopresina se libera pese a la hipotonicidad y concentra la orina. El riñón conserva sodio, por eso el sodio urinario es bajo. El ortostatismo y las mucosas secas apoyan la depleción.",
+    "o": {
+      "A": "La polidipsia aislada con supresión apropiada de vasopresina suele acompañarse de orina muy diluida, no de 480 mOsm/kg.",
+      "B": "En el SIADH se espera euvolemia y, con ingesta habitual, sodio urinario generalmente superior a 30 mmol/L. Los datos favorecen pérdidas digestivas.",
+      "C": "La pseudohiponatremia no explica una osmolaridad plasmática medida baja junto con signos de hipovolemia."
+    },
+    "stem": "Paciente con pérdidas digestivas, ortostatismo y mucosas secas. Sodio 122 mmol/L, osmolaridad plasmática baja, orina de 480 mOsm/kg y sodio urinario de 12 mmol/L. Sin diuréticos. ¿Qué mecanismo integra los hallazgos?",
+    "options": [
+      "Polidipsia con orina máximamente diluida",
+      "SIADH con euvolemia",
+      "Pseudohiponatremia",
+      "Hiponatremia hipovolémica con liberación no osmótica de vasopresina"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:66",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "NICE NG85 · Pancreatic cancer in adults, recomendaciones 1.1.1 y 1.1.2",
+    "src_url": "https://www.nice.org.uk/guidance/ng85/resources/pancreatic-cancer-in-adults-diagnosis-and-management-pdf-1837696373701",
+    "why": "La ictericia obstructiva indolora con adelgazamiento y dilatación biliar sin litiasis obliga a evaluar una lesión de cabeza de páncreas. En el paciente estable sin colangitis corresponde TC con protocolo pancreático antes del drenaje. Si persisten dudas puede requerir ecoendoscopía con muestra. El CA 19-9 también puede elevarse en colestasis benigna.",
+    "o": {
+      "A": "En hepatitis aguda predomina el daño hepatocelular y la dilatación biliar orienta a obstrucción mecánica.",
+      "B": "Una ecografía negativa no excluye cálculos en el colédoco, pero la presentación progresiva, indolora y con pérdida de peso obliga a caracterizar una posible masa antes de una CPRE.",
+      "C": "La pancreatitis crónica también puede causar estenosis, pero faltan antecedentes o hallazgos característicos y hay que descartar malignidad."
+    },
+    "stem": "Un varón de 52 años consulta por ictericia progresiva indolora, coluria, acolia y pérdida de peso. La ecografía muestra dilatación biliar sin cálculos y el CA 19-9 está elevado. Está estable y no presenta colangitis. ¿Qué diagnóstico prioritario y estudio inicial corresponden?",
+    "options": [
+      "Hepatitis viral y serologías como único estudio",
+      "Coledocolitiasis y CPRE diagnóstica inmediata",
+      "Pancreatitis crónica y control sin estudiar una posible masa",
+      "Cáncer de cabeza de páncreas y TC contrastada con protocolo pancreático"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:67",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "International Menopause Society · Recomendaciones 2026, terapia hormonal en insuficiencia ovárica prematura",
+    "src_url": "https://www.imsociety.org/wp-content/uploads/2026/03/IMS-Recommendations-Full-Document.pdf",
+    "why": "En insuficiencia ovárica antes de los 40 años, el reemplazo estrogénico sistémico alivia los sofocos y ayuda a preservar masa ósea. Con útero se agrega progestágeno para proteger el endometrio. Si no hay contraindicaciones se suele mantener al menos hasta la edad habitual de menopausia y luego reevaluar.",
+    "o": {
+      "A": "Los bisfosfonatos no alivian los síntomas vasomotores ni reemplazan los estrógenos faltantes en esta situación.",
+      "C": "Asegurar calcio y vitamina D contribuye a la salud ósea, pero no trata los sofocos ni corrige el hipoestrogenismo.",
+      "D": "El raloxifeno no alivia los sofocos y puede agravarlos."
+    },
+    "stem": "Una mujer de 39 años con insuficiencia ovárica prematura confirmada, útero conservado, sofocos intensos y baja densidad mineral ósea no tiene contraindicaciones para terapia hormonal. ¿Qué tratamiento aborda tanto los síntomas vasomotores como la protección ósea?",
+    "options": [
+      "Bisfosfonato como único tratamiento",
+      "Estrógeno sistémico con progestágeno para protección endometrial",
+      "Calcio y vitamina D como único tratamiento",
+      "Raloxifeno para controlar los sofocos"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:68",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Argentina · Cuadernillo de lactancia, prendida y evaluación de alimentación al pecho",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/lactancia_cuadernillo.pdf",
+    "why": "Mateo ya recuperó el peso de nacimiento y progresa 27 g por día. Observar una toma permite valorar posición, prendida, deglución y las dudas de la madre. Con buen estado clínico y diuresis adecuada corresponde acompañar la lactancia exclusiva a libre demanda y controlar la evolución.",
+    "o": {
+      "A": "La preocupación materna merece evaluación, pero con transferencia y crecimiento adecuados no hay indicación automática de fórmula.",
+      "C": "El destete no aporta un beneficio a este recién nacido y reduce el estímulo para la producción de leche.",
+      "D": "El recién nacido amamantado no necesita agua ni té. Pueden desplazar tomas nutritivas."
+    },
+    "stem": "Mateo tiene 15 días, nació de 37 semanas y 5 días y recibe solo leche materna. Recuperó el peso de nacimiento, aumenta 27 g por día, moja al menos seis pañales por día y está clínicamente bien. Su mamá teme que quede con hambre. ¿Cuál es la primera conducta?",
+    "options": [
+      "Indicar fórmula complementaria inmediata",
+      "Evaluar técnica de lactancia y continuar lactancia materna exclusiva",
+      "Iniciar destete progresivo",
+      "Indicar agua o té entre tomas"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:69",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "American Academy of Pediatrics · Physical Development in Girls: What to Expect During Puberty, telarca y estirón",
+    "src_url": "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/pages/Physical-Development-Girls-What-to-Expect.aspx",
+    "why": "La secuencia más frecuente comienza con el botón mamario, seguido de la aparición de vello pubiano. El pico de velocidad de crecimiento suele ocurrir antes de la menarca. Hay variación individual, en particular en el momento de la pubarca.",
+    "o": {
+      "A": "El vello puede preceder a la telarca en algunas niñas, pero ubicar el pico de crecimiento después de la menarca no describe el patrón habitual.",
+      "C": "La menarca no suele preceder al desarrollo mamario y del vello pubiano.",
+      "D": "La primera menstruación es un hito relativamente tardío y no suele iniciar la pubertad."
+    },
+    "stem": "¿Qué secuencia describe el patrón más frecuente del desarrollo puberal femenino, admitiendo variaciones individuales?",
+    "options": [
+      "Vello pubiano → botón mamario → menarca → pico de crecimiento",
+      "Botón mamario → vello pubiano → pico de crecimiento → menarca",
+      "Pico de crecimiento → menarca → botón mamario → vello pubiano",
+      "Menarca → botón mamario → vello pubiano → pico de crecimiento"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:70",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · PROSANE, análisis antropométrico de escolares de 5 a 13 años, puntos de corte de IMC/edad según OMS",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2025/01/anuario_prosane_2023_532025.pdf",
+    "why": "En escolares evaluados con la referencia OMS, la obesidad corresponde a un IMC para edad y sexo superior a +2 desvíos estándar. Se especifican edad y referencia porque los puntos de corte difieren en menores de cinco años y entre sistemas.",
+    "o": {
+      "A": "El promedio de la referencia es el puntaje Z cero, no el umbral de obesidad.",
+      "B": "Superar +1 DE es el umbral de sobrepeso en esta referencia y no basta para clasificar obesidad.",
+      "D": "Un valor inferior a −2 DE indica delgadez, en el extremo opuesto de la distribución."
+    },
+    "stem": "En un escolar de ocho años evaluado con la referencia OMS de IMC para edad y sexo utilizada por PROSANE en Argentina, ¿cuál es el punto de corte para obesidad?",
+    "options": [
+      "Z igual a 0",
+      "Z mayor de +1 DE",
+      "Z mayor de +2 DE",
+      "Z menor de −2 DE"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:71",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Pediatría en Red, Ministerio de Salud de la Provincia de Buenos Aires · Evaluación de baja estatura, rango genético y velocidad de crecimiento",
+    "src_url": "https://www.ms.gba.gov.ar/ssps/repositorio/libros/elec187.pdf",
+    "why": "Una talla de −2,3 DE cumple el criterio poblacional de talla baja. La trayectoria paralela a su canal, velocidad conservada y concordancia con la talla familiar apoyan una variante familiar. Se mantiene el seguimiento longitudinal y se reevalúa si cambia la velocidad o aparecen signos de enfermedad.",
+    "o": {
+      "A": "La talla baja poblacional no implica siempre enfermedad. Importan la trayectoria y el contexto familiar.",
+      "B": "Estar dentro del rango familiar no cambia que la talla esté por debajo de −2 DE respecto de la población.",
+      "D": "Una medición baja no demuestra desaceleración grave; los controles seriados muestran velocidad conservada."
+    },
+    "stem": "Pablo tiene siete años y mide −2,3 DE para su edad y sexo. Su talla es compatible con la talla blanco parental. Crece con velocidad normal, sin descenso de canal, con examen clínico y edad ósea acordes. ¿Cuál es la mejor interpretación?",
+    "options": [
+      "Baja talla patológica siempre",
+      "Talla normal para la edad",
+      "Baja talla para la población, dentro del rango familiar (variación normal)",
+      "Retraso de crecimiento severo"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:72",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Manual de cánula nasal de alto flujo, tabla 1, puntaje de Tal modificado",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2022-04/Manual-CNAF-2022.pdf",
+    "why": "En la versión del manual argentino se puntúan frecuencia cardíaca, frecuencia respiratoria, sibilancias y retracciones. Las sibilancias se caracterizan según su presencia durante el ciclo respiratorio y las retracciones por su intensidad.",
+    "o": {
+      "A": "La temperatura y el peso son datos clínicos útiles, pero no forman parte de esta tabla.",
+      "B": "La diuresis y la presión arterial orientan sobre hidratación y perfusión y no son las variables respiratorias solicitadas.",
+      "D": "El apetito y la fiebre pueden influir en la valoración global del lactante, pero no integran este puntaje."
+    },
+    "stem": "En el Tal modificado del manual argentino de cánula nasal de alto flujo, además de frecuencia cardíaca y respiratoria, ¿qué variables se puntúan?",
+    "options": [
+      "Temperatura y peso",
+      "Diuresis y tensión arterial",
+      "Sibilancias y retracciones",
+      "Apetito y fiebre"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:73",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NICE NG250 · Pneumonia: diagnosis and management, evolución esperada y reevaluación en niños",
+    "src_url": "https://www.nice.org.uk/guidance/NG250/chapter/recommendations",
+    "why": "A las 36 horas, la ausencia de mejoría sin deterioro no demuestra fracaso terapéutico. Corresponde continuar la amoxicilina y acordar un control cercano. Si empeora antes o no empieza a mejorar en unas 72 horas, se reevalúan diagnóstico, complicaciones y necesidad de cambiar el manejo.",
+    "o": {
+      "A": "Cambiar de antibiótico solo por el tiempo transcurrido expone a tratamiento innecesario sin investigar una causa de fracaso.",
+      "C": "La persistencia aislada a las 36 horas, con adecuada oxigenación, hidratación y seguimiento, no obliga a internar.",
+      "D": "Los corticoides no son un agregado de rutina en una neumonía pediátrica no complicada."
+    },
+    "stem": "Un niño sano de ocho años lleva 36 horas de amoxicilina correctamente indicada por neumonía adquirida en la comunidad. Aún no hay mejoría clara, pero está lúcido y bien hidratado, con saturación de 97 % en aire ambiente, sin tiraje ni deterioro. La familia puede volver a control. ¿Qué conducta corresponde?",
+    "options": [
+      "Suspender antibiótico y cambiar esquema inmediatamente",
+      "Continuar mismo tratamiento y reevaluar en 24 h si estable clínicamente",
+      "Internación obligatoria",
+      "Agregar corticoides"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:74",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Guía rápida para el recupero de esquemas de vacunación, tabla de edades y componente pertussis celular",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2018/02/guia-rapida-para-el-recupero-de-esquemas-de-vacunacion-en-ninasninos-y-adolescentes-2024.pdf",
+    "why": "Para el recupero del esquema, la vacuna con componente pertussis celular puede aplicarse hasta el día anterior al séptimo cumpleaños: 6 años, 11 meses y 29 días según la guía nacional. El límite de uso es distinto de la edad programada para el refuerzo.",
+    "o": {
+      "A": "El año de vida no es el límite superior para usar el componente celular.",
+      "B": "Después de los dos años aún puede corresponder el componente celular según el esquema y las dosis previas.",
+      "D": "A los diez años ya se superó el límite para la formulación celular; corresponde seleccionar la formulación indicada para la edad."
+    },
+    "stem": "Según la guía argentina de recupero de esquemas, ¿cuál es la edad máxima de uso de la triple bacteriana celular (DPT)?",
+    "options": [
+      "1 año",
+      "2 años",
+      "6 años, 11 meses y 29 días",
+      "10 años"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
