@@ -9370,6 +9370,340 @@
     "src": "International Society for Behçet’s Disease · Criterios internacionales, manifestaciones orales, oculares y cutáneas",
     "src_url": "https://behcetdiseasesociety.org/menu/15/%C4%B1nternational-classification-criteria",
     "stem": "Una mujer de 32 años tuvo cuatro episodios de aftas orales dolorosas en el último año. Tiene lesiones papulopustulosas tipo pseudofoliculitis y una uveítis confirmada por oftalmología. No tiene diarrea crónica ni recibió fármacos nuevos. ¿Cuál es el diagnóstico más probable?"
+  },
+  {
+    "originalId": "febrero-2025:98",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La TSH elevada con T4 libre baja establece hipotiroidismo primario manifiesto. Los anti-TPO apoyan la etiología autoinmune y son los anticuerpos que se recomienda considerar ante una TSH elevada.",
+    "o": {
+      "A": "Los anticuerpos antitransglutaminasa se usan en la evaluación de celiaquía. No identifican autoinmunidad tiroidea.",
+      "C": "Los TRAb se utilizan principalmente para identificar enfermedad de Graves en pacientes con tirotoxicosis.",
+      "D": "Los anticuerpos contra el factor intrínseco orientan a gastritis autoinmune con déficit de vitamina B12."
+    },
+    "src": "NICE NG145 · Thyroid disease, recomendación 1.3.1",
+    "src_url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+    "stem": "Una mujer de 45 años con bocio difuso, fatiga y piel seca tiene TSH elevada y T4 libre baja. ¿Qué anticuerpo recomienda considerar NICE para evaluar si el hipotiroidismo es de origen autoinmune?",
+    "options": [
+      "Anticuerpos antitransglutaminasa",
+      "Anticuerpos antiperoxidasa tiroidea (anti-TPO)",
+      "Anticuerpos contra el receptor de TSH (TRAb)",
+      "Anticuerpos contra el factor intrínseco"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:99",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Los cuerpos de Nissl son agrupaciones de retículo endoplásmico rugoso y ribosomas del soma y las dendritas. Sus ribosomas traducen ARN mensajero para producir proteínas.",
+    "o": {
+      "A": "La conducción del impulso depende de canales iónicos de la membrana, especialmente a lo largo del axón.",
+      "C": "La reserva de neurotransmisores listos para la liberación se encuentra en vesículas presinápticas.",
+      "D": "El aislamiento eléctrico lo proporciona la mielina, producida por células gliales."
+    },
+    "src": "Snell · Clinical Neuroanatomy, capítulo 2, sustancia de Nissl",
+    "src_url": "https://bpb-us-e1.wpmucdn.com/sites.uw.edu/dist/b/8770/files/2022/09/Richard_S_Snell_Clinical_Neuroanatomy_7-1.pdf"
+  },
+  {
+    "originalId": "febrero-2025:100",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El borde en cepillo está formado por microvellosidades apicales que amplían la superficie de reabsorción del túbulo proximal. Sus mitocondrias aportan energía al transporte de solutos.",
+    "o": {
+      "A": "El túbulo distal también tiene epitelio cúbico y mitocondrias, pero carece de un borde en cepillo prominente.",
+      "B": "El colector presenta límites celulares bien definidos y no tiene el borde en cepillo típico del túbulo proximal.",
+      "D": "La rama delgada del asa tiene epitelio plano y la ascendente gruesa carece de un borde en cepillo desarrollado."
+    },
+    "src": "Digital Histology · Túbulos y sistema colector, comparación de túbulos corticales",
+    "src_url": "https://digitalhistology.org/organs-systems/urinary/tubules-and-collecting-system/tubules-and-collecting-system-3/"
+  },
+  {
+    "originalId": "febrero-2025:101",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "El carcinoma papilar es el tipo más frecuente de cáncer de tiroides. Se origina en las células foliculares y pertenece al grupo de carcinomas diferenciados.",
+    "o": {
+      "B": "El carcinoma folicular también es diferenciado, pero es menos frecuente que el papilar.",
+      "C": "El medular deriva de las células C productoras de calcitonina y representa una proporción menor de los tumores tiroideos.",
+      "D": "El anaplásico es particularmente agresivo, pero infrecuente."
+    },
+    "src": "National Cancer Institute · Thyroid Cancer, descripción de los tipos histológicos",
+    "src_url": "https://www.cancer.gov/types/thyroid"
+  },
+  {
+    "originalId": "febrero-2025:102",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El antecedente de displasia del desarrollo de la cadera en un familiar de primer grado justifica una evaluación por imágenes antes de los seis meses, aun con examen neonatal normal. También importan la presentación pelviana y la inestabilidad clínica previa.",
+    "o": {
+      "A": "La presentación cefálica habitual no aporta el riesgo asociado a la presentación pelviana.",
+      "B": "Haber nacido de término no constituye por sí solo una indicación de imagen selectiva por displasia.",
+      "D": "La lactancia exclusiva no aumenta el riesgo de displasia ni modifica la indicación de imágenes."
+    },
+    "src": "AAOS · Detection and Nonoperative Management of Pediatric Developmental Dysplasia of the Hip, evaluación de lactantes con factores de riesgo",
+    "src_url": "https://new.aaos.org/globalassets/quality-and-practice-resources/pddh/pddhcpg.pdf",
+    "stem": "Un recién nacido tiene examen de caderas normal. Según la AAOS, ¿cuál de estos antecedentes justifica una imagen selectiva antes de los seis meses?",
+    "options": [
+      "Presentación cefálica durante todo el tercer trimestre",
+      "Nacimiento a las 39 semanas",
+      "Madre tratada en la infancia por displasia del desarrollo de la cadera",
+      "Lactancia materna exclusiva"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:103",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "A los siete meses, la limitación unilateral de la abducción amerita estudiar la cadera. La radiografía de pelvis permite valorar el acetábulo y la posición del fémur proximal. Corresponde además evaluación por traumatología infantil.",
+    "o": {
+      "A": "Diferir la evaluación pese a la limitación de abducción puede demorar el diagnóstico.",
+      "B": "Los ejercicios en casa no establecen el diagnóstico ni reemplazan la evaluación de una cadera posiblemente displásica.",
+      "D": "La ecografía es especialmente útil en los primeros meses, cuando predominan las estructuras cartilaginosas. A esta edad la radiografía es el estudio inicial de elección."
+    },
+    "src": "ACR Appropriateness Criteria · Developmental Dysplasia of the Hip–Child, sospecha clínica después de los seis meses",
+    "src_url": "https://acsearch.acr.org/docs/69437/Narrative/",
+    "stem": "Un lactante de siete meses presenta asimetría de pliegues glúteos y limitación de la abducción de la cadera derecha. ¿Qué estudio inicial indicás ante la sospecha de displasia del desarrollo?",
+    "options": [
+      "Control clínico diferido sin imágenes",
+      "Ejercicios domiciliarios sin imágenes",
+      "Radiografía de pelvis",
+      "Ecografía bilateral de caderas"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:104",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La hipertrofia pilórica obstruye la salida del estómago antes de la desembocadura biliar. Por eso los vómitos posprandiales son no biliosos y se vuelven progresivamente más enérgicos, a veces en proyectil.",
+    "o": {
+      "A": "La diarrea explosiva no se explica por una obstrucción de la salida gástrica.",
+      "B": "El vómito verde bilioso obliga a evaluar urgentemente otras causas de obstrucción intestinal.",
+      "D": "Puede haber distensión gástrica, pero la distensión abdominal generalizada no es el hallazgo típico de presentación."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Pyloric stenosis, presentación clínica",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/"
+  },
+  {
+    "originalId": "febrero-2025:105",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La dosis neonatal de hepatitis B debe administrarse dentro de las primeras 12 horas para prevenir la transmisión perinatal. La BCG también corresponde al recién nacido, pero su plazo en el calendario es antes del egreso de la maternidad.",
+    "o": {
+      "B": "La primera dosis de triple viral corresponde a los 12 meses.",
+      "C": "La quíntuple o pentavalente inicia su esquema a los dos meses. No sustituye la dosis neonatal monovalente de hepatitis B.",
+      "D": "La vacuna contra rotavirus se inicia a los dos meses."
+    },
+    "src": "Ministerio de Salud de la Nación · Calendario Nacional de Vacunación 2026, recién nacidos",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2025-12-23_infografia_calendario_vacunas.pdf",
+    "stem": "Según el Calendario Nacional de Vacunación argentino de 2026, ¿qué vacuna tiene como plazo explícito las primeras 12 horas de vida?",
+    "options": [
+      "Hepatitis B monovalente",
+      "Triple viral",
+      "Quíntuple o pentavalente",
+      "Rotavirus"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:106",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "En el lactante pequeño la infección urinaria puede presentarse sólo con fiebre. Es una causa bacteriana frecuente que requiere análisis de orina y urocultivo con una muestra apropiada, dentro de la evaluación urgente según edad y riesgo.",
+    "o": {
+      "B": "La meningitis es una posibilidad grave. Se evalúa según edad, examen y marcadores de riesgo, pero es menos frecuente que la infección urinaria.",
+      "C": "La otitis se diagnostica por hallazgos otoscópicos y aquí la otoscopia es normal.",
+      "D": "Una infección viral también puede causar fiebre, pero no es una causa bacteriana y su presencia no descarta infección urinaria."
+    },
+    "src": "Canadian Paediatric Society · Management of well-appearing febrile young infants aged ≤90 days, evaluación inicial e infección urinaria",
+    "src_url": "https://cps.ca/en/documents/position/management-of-well-appearing-febrile-young-infants-aged-90-days",
+    "stem": "Un lactante de término de 45 días tiene fiebre rectal de 38,4 °C sin foco al examen, incluida otoscopia normal. Está en buen estado general. ¿Qué causa bacteriana frecuente puede manifestarse así y debe investigarse aun sin síntomas urinarios?"
+  },
+  {
+    "originalId": "febrero-2025:107",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La fiebre con una erupción que no blanquea, especialmente si hay lesiones purpúricas, obliga a evaluar de inmediato enfermedad meningocócica y sepsis. No hace falta esperar rigidez de nuca para actuar.",
+    "o": {
+      "A": "La irritabilidad transitoria que cede al consuelo es inespecífica. La irritabilidad persistente o la alteración del sensorio sí requieren atención.",
+      "B": "Un llanto breve al iniciar una toma no identifica por sí solo enfermedad meningocócica.",
+      "D": "El pulso puede subir con fiebre o llanto. La taquicardia persistente en reposo y la mala perfusión serían señales adicionales de alarma."
+    },
+    "src": "NICE NG143 · Fever in under 5s, recomendación 1.2.18",
+    "src_url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+    "stem": "Un niño de 3 años tiene fiebre. ¿Cuál de estos hallazgos obliga a sospechar especialmente enfermedad meningocócica y a realizar una evaluación inmediata?",
+    "options": [
+      "Irritabilidad breve que cede al consuelo",
+      "Llanto breve al iniciar una toma",
+      "Petequias y lesiones purpúricas que no blanquean con la presión",
+      "Pulso que aumenta mientras llora y se normaliza al calmarse"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:108",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "Cuando la otitis media aguda requiere antibiótico, la amoxicilina oral es la primera elección si no hubo exposición reciente al fármaco, conjuntivitis purulenta ni alergia. También corresponde analgesia para el dolor.",
+    "o": {
+      "B": "La ciprofloxacina sistémica no es la opción inicial habitual para una otitis media aguda no complicada.",
+      "C": "La azitromicina no es de primera elección en un niño que tolera betalactámicos, entre otros motivos por resistencia de patógenos respiratorios.",
+      "D": "Los corticoides no erradican la infección del oído medio ni reemplazan el antibiótico indicado."
+    },
+    "src": "CDC · Outpatient Clinical Care for Pediatric Populations, sección Acute otitis media",
+    "src_url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html",
+    "stem": "Un niño de 18 meses tiene otitis media aguda bilateral con tímpanos abombados y otalgia. No tiene alergia a penicilina, conjuntivitis purulenta ni uso de amoxicilina en los últimos 30 días. Además de analgesia, ¿qué antibiótico indicás de primera elección?"
+  },
+  {
+    "originalId": "febrero-2025:109",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Mycoplasma pneumoniae puede producir cuadros respiratorios de evolución gradual y brotes escolares. Carece de pared celular, de modo que los antibióticos que actúan sobre el peptidoglucano no son eficaces contra este agente.",
+    "o": {
+      "A": "El neumococo posee pared de peptidoglucano. Aunque es una causa frecuente de neumonía, no cumple el rasgo microbiológico preguntado.",
+      "C": "Haemophilus influenzae es un cocobacilo gramnegativo con pared celular y membrana externa.",
+      "D": "Staphylococcus aureus es un coco grampositivo con pared celular y puede causar neumonía, por ejemplo después de influenza."
+    },
+    "src": "CDC · Clinical Overview of Mycoplasma pneumoniae Infection, actualización de mayo de 2026",
+    "src_url": "https://www.cdc.gov/mycoplasma/hcp/clinical-overview/index.html",
+    "stem": "Escolar con neumonía subaguda y tos prolongada durante un brote escolar. ¿Qué agente atípico carece de pared celular?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Mycoplasma pneumoniae",
+      "Haemophilus influenzae",
+      "Staphylococcus aureus"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:110",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La pérdida de proteínas en rango nefrótico se asocia con hipoalbuminemia y retención de líquido. El edema suele empezar alrededor de los ojos y puede extenderse a extremidades y abdomen.",
+    "o": {
+      "A": "La hematuria macroscópica orienta más a un cuadro nefrítico. No define el síndrome nefrótico.",
+      "B": "La hipertensión puede coexistir y debe medirse, pero es menos característica que el edema generalizado.",
+      "D": "La poliuria no forma parte de la definición. Cuando hay retención de líquido, la diuresis incluso puede disminuir."
+    },
+    "src": "KDIGO 2025 · Guía de síndrome nefrótico en niños, figura 1, definiciones clínicas",
+    "src_url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Guideline-for-Nephrotic-Syndrome-in-Children.pdf"
+  },
+  {
+    "originalId": "febrero-2025:111",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "En la primera consulta se explica que el niño no lo hace a propósito y se acuerdan micciones regulares, ingesta de líquidos suficiente durante el día y refuerzo positivo por las conductas que puede controlar. Si estas medidas no alcanzan, se considera una alarma u otra intervención según preferencias.",
+    "o": {
+      "A": "La desmopresina es útil cuando se necesita sequedad rápida o la alarma no es adecuada. El caso pregunta por las medidas iniciales antes de un fármaco.",
+      "B": "La imipramina se reserva para situaciones refractarias con supervisión especializada por sus riesgos, incluida la toxicidad en sobredosis.",
+      "C": "La oxibutinina no se usa como monoterapia inicial en la enuresis monosintomática sin síntomas diurnos."
+    },
+    "src": "NICE CG111 · Bedwetting in under 19s, consejo inicial, alarmas y desmopresina",
+    "src_url": "https://www.nice.org.uk/guidance/cg111/ifp/chapter/Initial-treatment",
+    "stem": "Un niño de 7 años con enuresis nocturna primaria no tiene síntomas diurnos, constipación, poliuria ni otros signos de enfermedad. Es su primera consulta y no busca sequedad inmediata. ¿Qué medida inicial se conversa con la familia antes de indicar alarma o medicación?",
+    "options": [
+      "Iniciar desmopresina todas las noches",
+      "Iniciar imipramina",
+      "Iniciar oxibutinina",
+      "Acordar hábitos de ingesta y micción, refuerzo positivo y ausencia de castigos"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:112",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La aparición reproducible de habones pruriginosos minutos después de ingerir leche sugiere alergia inmediata a sus proteínas. La historia orienta el estudio alergológico; la dermatitis atópica aislada no basta para atribuir síntomas a la leche.",
+    "o": {
+      "A": "Los vómitos biliosos obligan a descartar de forma urgente una obstrucción intestinal. No son un signo típico de alergia inmediata.",
+      "B": "La constipación puede asociarse a otros cuadros, incluso a algunas reacciones tardías. No es el patrón cutáneo inmediato que se pregunta.",
+      "D": "La ictericia expresa acumulación de bilirrubina y no es una manifestación habitual de hipersensibilidad inmediata a leche."
+    },
+    "src": "NICE CG116 · Food allergy in children and young people, signos de alergia alimentaria mediada por IgE",
+    "src_url": "https://www.nice.org.uk/guidance/cg116/resources/full-guideline-pdf-136470061",
+    "stem": "En un lactante con sospecha de alergia a proteínas de leche de vaca, ¿qué manifestación reproducible pocos minutos después de tomar fórmula orienta a un mecanismo mediado por IgE?",
+    "options": [
+      "Vómitos verdes biliosos",
+      "Constipación de varias semanas",
+      "Urticaria aguda con habones pruriginosos",
+      "Ictericia"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:113",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Después de los primeros meses crecen los requerimientos de hierro. Una dieta con escasos alimentos ricos en hierro y exceso de leche de vaca que desplaza otras comidas favorece el déficit y la anemia microcítica.",
+    "o": {
+      "A": "La inflamación crónica puede producir anemia por restricción del hierro disponible, pero el caso no aporta datos inflamatorios.",
+      "B": "La malabsorción es una causa posible de ferropenia, especialmente si no hay respuesta al hierro, pero no es lo que sugiere esta historia alimentaria.",
+      "D": "Las pérdidas digestivas pueden agotar las reservas. Sin datos de sangrado y con una dieta claramente deficitaria, la baja ingesta es la primera hipótesis."
+    },
+    "src": "Sociedad Argentina de Pediatría · Deficiencia de hierro y anemia ferropénica, factores alimentarios y prevención",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consensos_deficiencia-de-hierro-y-anemia-ferropenica-guia-para-su-prevencion-diagnostico-y-tratamiento--71.pdf",
+    "stem": "Un niño de 20 meses tiene anemia microcítica y ferritina baja. Toma grandes cantidades de leche de vaca, casi no come carnes, legumbres ni alimentos fortificados y no presenta signos de inflamación, diarrea ni sangrado. ¿Qué factor de su historia explica mejor la ferropenia?"
+  },
+  {
+    "originalId": "febrero-2025:114",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La trombocitopenia inmune infantil suele manifestarse con sangrado cutáneo o mucoso, como petequias y moretones, en un niño por lo demás en buen estado. La trombocitopenia aislada y el frotis ayudan a orientar el diagnóstico.",
+    "o": {
+      "A": "Las adenopatías generalizadas obligan a considerar infecciones o enfermedades hematológicas alternativas.",
+      "B": "La esplenomegalia significativa no es típica de PTI primaria y requiere buscar otra causa.",
+      "D": "El dolor articular sugiere otras enfermedades, como vasculitis por IgA si se acompaña de púrpura palpable."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Immune thrombocytopenic purpura, presentación y signos de alarma",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/immune_thrombocytopenic_purpura/"
+  },
+  {
+    "originalId": "febrero-2025:115",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El salbutamol inhalado mediante aerosol dosificador y aerocámara relaja rápidamente el músculo liso bronquial. En la guardia se reevalúa el trabajo respiratorio, la entrada de aire y la saturación para ajustar el tratamiento a la respuesta.",
+    "o": {
+      "A": "Los corticoides sistémicos pueden ser necesarios según gravedad y respuesta, pero su efecto antiinflamatorio no produce broncodilatación inmediata.",
+      "C": "Los antibióticos no revierten el broncoespasmo y no se indican de rutina en una exacerbación asmática.",
+      "D": "El oxígeno trata la hipoxemia si existe. No revierte el estrechamiento bronquial y este niño tiene saturación normal."
+    },
+    "src": "GINA 2026 · Global Strategy for Asthma Management and Prevention, manejo inicial de exacerbaciones pediátricas",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
+    "stem": "Un niño de 8 años con asma presenta sibilancias y disnea en la guardia. Está alerta, habla en frases completas y satura 97 % en aire ambiente. ¿Qué tratamiento inhalado de rescate se usa para revertir rápidamente el broncoespasmo?",
+    "options": [
+      "Corticoide oral",
+      "Salbutamol inhalado con aerocámara",
+      "Antibiótico oral",
+      "Oxígeno suplementario"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:116",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La lesión de la mucosa del intestino delgado puede causar malabsorción. En la presentación clásica infantil pueden coexistir diarrea crónica, distensión abdominal y escaso progreso de peso después de la incorporación del gluten.",
+    "o": {
+      "A": "La constipación puede aparecer en presentaciones no clásicas, pero no es el patrón de malabsorción que se pregunta.",
+      "B": "El peso normal o elevado no excluye celiaquía, pero el aumento de peso no caracteriza la forma malabsortiva clásica.",
+      "D": "La hiperactividad aislada es inespecífica y no permite reconocer el síndrome intestinal clásico."
+    },
+    "src": "Ministerio de Salud de la Nación · Guía de práctica clínica sobre diagnóstico y tratamiento de enfermedad celíaca, forma clásica",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2018-10/0000000634cnt-guia_enfermedad_celiaca_2016_web.pdf",
+    "stem": "¿Qué combinación es más característica de la presentación intestinal clásica con malabsorción de la enfermedad celíaca en la infancia?"
+  },
+  {
+    "originalId": "febrero-2025:117",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Un familiar de primer grado con diabetes tipo 1 aumenta el riesgo de autoinmunidad de los islotes y diabetes tipo 1. El antecedente orienta la estimación de riesgo, aunque la mayoría de los niños que debutan no tienen un familiar afectado conocido.",
+    "o": {
+      "A": "La obesidad se vincula estrechamente con insulinorresistencia, pero no es el antecedente familiar específico de riesgo autoinmune preguntado.",
+      "B": "El sedentarismo favorece riesgo cardiometabólico e insulinorresistencia. No identifica la predisposición familiar a diabetes tipo 1.",
+      "D": "Una dieta rica en grasas no establece por sí sola un riesgo familiar de autoinmunidad contra células beta."
+    },
+    "src": "ISPAD 2024 · Screening, Staging, and Strategies to Preserve Beta-Cell Function, riesgo en familiares de primer grado",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11854978/",
+    "stem": "En la entrevista pediátrica, ¿qué antecedente identifica específicamente a un niño de mayor riesgo familiar de diabetes tipo 1 autoinmune?",
+    "options": [
+      "Obesidad del niño",
+      "Actividad física insuficiente",
+      "Padre o hermano con diabetes tipo 1",
+      "Dieta rica en grasas"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
