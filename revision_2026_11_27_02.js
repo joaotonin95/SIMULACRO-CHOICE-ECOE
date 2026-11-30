@@ -14992,6 +14992,367 @@
       "Recuento de leucocitos",
       "Ecografía abdominal"
     ]
+  },
+  {
+    "originalId": "pdf-novas-2:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ACG 2024 · Alcohol-Associated Liver Disease, criterios clínicos de hepatitis probable",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/",
+    "why": "La ictericia reciente tras consumo intenso y prolongado, la bilirrubina mayor de 3 mg/dL y el predominio de AST sobre ALT (cociente mayor de 1,5, ambas por debajo de 400 UI/L) apoyan hepatitis asociada al alcohol probable una vez excluidas otras causas.",
+    "o": {
+      "B": "El síndrome de Gilbert causa hiperbilirrubinemia predominantemente indirecta con aminotransferasas normales.",
+      "C": "La hepatitis A aguda requiere evidencia específica, como IgM anti-VHA. No se demuestra por el patrón de aminotransferasas.",
+      "D": "La obstrucción por un cálculo suele producir colestasis con hallazgos de obstrucción en las imágenes, ausentes aquí."
+    },
+    "stem": "Varón con consumo de 90 g de alcohol por día durante dos años, hasta hace una semana. Presenta ictericia de inicio reciente, bilirrubina de 8 mg/dL, AST de 210 y ALT de 82 UI/L. Se excluyeron hepatitis virales, toxicidad farmacológica y obstrucción biliar. ¿Cuál es el diagnóstico clínico más probable?",
+    "options": [
+      "Hepatitis asociada al alcohol",
+      "Síndrome de Gilbert",
+      "Hepatitis A aguda demostrada",
+      "Coledocolitiasis obstructiva"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ASGE · Acute colonic pseudo-obstruction and colonic volvulus, algoritmo de descompresión",
+    "src_url": "https://www.asge.org/docs/default-source/guidelines/american-society-for-gastrointestinal-endoscopy-guideline-on-the-role-of-endoscopy-in-the-management-of-acute-colonic-pseudo-obstruction-and-colonic-volvulus-2020-february-gie.pdf",
+    "why": "Tras el fracaso del manejo conservador y con contraindicación para neostigmina, corresponde descompresión colonoscópica por personal experimentado. Se vigilan perforación y recurrencia.",
+    "o": {
+      "A": "La cecostomía es una alternativa en casos seleccionados y refractarios. No se prefiere antes de intentar descompresión endoscópica factible.",
+      "C": "La laparotomía se reserva para complicaciones como perforación, isquemia o fracaso de alternativas menos invasivas.",
+      "D": "Sin necrosis ni perforación, no hay indicación inicial de resecar el colon derecho."
+    },
+    "stem": "Adulto con pseudoobstrucción colónica aguda que persiste tras 72 horas de tratamiento conservador. Se descartaron obstrucción mecánica, isquemia y perforación. La neostigmina está contraindicada por bloqueo AV avanzado. ¿Qué intervención corresponde si hay experiencia endoscópica?",
+    "options": [
+      "Cecostomía guiada por imágenes",
+      "Descompresión por videocolonoscopía",
+      "Laparotomía exploradora",
+      "Hemicolectomía derecha"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Manual de cuidados paliativos para atención primaria, constipación inducida por opioides",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2019/04/manual_de_cuidados_paliativos_para_atencion_primaria_de_la_salud.pdf",
+    "why": "La relación temporal con la morfina sugiere constipación por opioides. Conviene evaluar impactación rectal y tratarla si está presente. Si no hay fecaloma ni obstrucción, se pauta un laxante osmótico o estimulante y se ajusta según respuesta.",
+    "o": {
+      "A": "Reducir la morfina de entrada puede hacer reaparecer el dolor. Primero se evalúa y trata la constipación.",
+      "C": "Un procinético para síntomas digestivos altos no es la medida inicial para la constipación por opioides.",
+      "D": "El cáncer aumenta el riesgo de obstrucción. La eliminación de gases, la ausencia de vómitos o distensión y el examen benigno permiten iniciar evaluación clínica y reservar la TC para signos de alarma o evolución desfavorable."
+    },
+    "stem": "Paciente de 88 años con cáncer de colon metastásico y dolor controlado con morfina. Lleva tres días sin evacuar, continúa eliminando gases, no vomita y tiene abdomen blando, indoloro y sin distensión. No hay contraindicación para el tacto rectal. ¿Qué conducta inicial corresponde?",
+    "options": [
+      "Reducir de entrada la morfina a la mitad",
+      "Evaluar si hay fecaloma y tratarlo si corresponde; si se descarta impactación u obstrucción, iniciar un laxante pautado",
+      "Indicar solo un procinético",
+      "Solicitar TC urgente antes de examinarla por presunta obstrucción completa"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Mayo Clinic · Small intestinal bacterial overgrowth, pruebas diagnósticas",
+    "src_url": "https://www.mayoclinic.org/diseases-conditions/small-intestinal-bacterial-overgrowth/diagnosis-treatment/drc-20370172",
+    "why": "La histología de una biopsia intestinal no confirma el sobrecrecimiento. En pacientes seleccionados se utilizan pruebas de aliento o el estudio microbiológico del líquido aspirado del intestino delgado; ambos tienen limitaciones.",
+    "o": {
+      "B": "En casos con malabsorción de vitamina B12 puede aparecer anemia. No es un requisito diagnóstico.",
+      "C": "Algunas cirugías generan segmentos con estasis que predisponen al sobrecrecimiento.",
+      "D": "La diarrea y la distensión son manifestaciones posibles, aunque inespecíficas."
+    },
+    "stem": "Respecto del sobrecrecimiento bacteriano del intestino delgado, ¿cuál de estas afirmaciones es incorrecta?",
+    "options": [
+      "Se confirma por histología de una biopsia intestinal de rutina",
+      "Puede acompañarse de anemia por déficit de vitamina B12",
+      "Puede asociarse a cirugías que favorecen estasis intestinal",
+      "Puede causar diarrea y distensión"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:8",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Acta Gastroenterológica Latinoamericana 2025 · Diagnóstico y tratamiento de la esofagitis eosinofílica",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12659005/",
+    "why": "La atopia y la disfagia con impactaciones recurrentes, anillos múltiples y surcos orientan a esofagitis eosinofílica. Se confirma con biopsias esofágicas compatibles (al menos 15 eosinófilos por campo de gran aumento) y evaluación de otras causas.",
+    "o": {
+      "A": "El esófago de Barrett es una metaplasia asociada a reflujo crónico. No explica de manera típica las impactaciones recurrentes en este joven atópico.",
+      "B": "El anillo de Schatzki puede causar disfagia intermitente e impactación de sólidos. Los surcos longitudinales y anillos múltiples, sumados a la atopia, favorecen esofagitis eosinofílica.",
+      "C": "La esofagitis infecciosa suele manifestarse con odinofagia, especialmente en personas inmunocomprometidas."
+    },
+    "stem": "Paciente de 18 años con asma y rinitis alérgica que presenta impactaciones alimentarias recurrentes. Tras resolver por endoscopía urgente un episodio en el que no podía tragar saliva, se observan varios anillos concéntricos y surcos longitudinales. ¿Qué diagnóstico debe investigarse con biopsias?",
+    "options": [
+      "Esófago de Barrett",
+      "Anillo distal único de Schatzki",
+      "Esofagitis infecciosa",
+      "Esofagitis eosinofílica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:9",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Vanderbilt Global Surgical Atlas · Approach to Upper Gastrointestinal Hemorrhage, úlcera bulbar posterior",
+    "src_url": "https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Section-%20Upper%20Gastrointestinal%20Bleed%20%28Complete%29.pdf",
+    "why": "La arteria gastroduodenal pasa por detrás de la primera porción del duodeno. Una úlcera profunda de la pared posterior del bulbo puede erosionarla y causar hemorragia importante.",
+    "o": {
+      "A": "Forrest Ib indica sangrado activo en napa. Es un estigma de alto riesgo y requiere hemostasia endoscópica.",
+      "B": "Ante resangrado suele intentarse una nueva hemostasia endoscópica. La embolización y la cirugía se consideran según el resultado y los recursos.",
+      "D": "La vagotomía troncular no es obligatoria. El objetivo de una eventual intervención es controlar el sangrado y luego tratar la causa de la úlcera."
+    },
+    "stem": "En una hemorragia digestiva alta, la endoscopía identifica una úlcera en la pared posterior del bulbo duodenal con sangrado activo en napa (Forrest Ib). Se logra hemostasia con adrenalina diluida y un clip. ¿Qué afirmación es correcta?",
+    "options": [
+      "El riesgo de resangrado es bajo por tratarse de Forrest Ib",
+      "Todo resangrado exige cirugía inmediata",
+      "La úlcera puede erosionar la arteria gastroduodenal",
+      "Siempre se requiere vagotomía troncular si se opera"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:10",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "AGA · Clinical Practice Update on the Diagnosis and Management of Atrophic Gastritis, histología de la gastritis autoinmune",
+    "src_url": "https://socgastro.org.br/novo/wp-content/uploads/2024/07/GASTRITES-2021.pdf",
+    "why": "La identificación de H. pylori demuestra infección concomitante, no un rasgo histológico propio de la autoinmunidad. Ambas causas de gastritis pueden coexistir y corresponde investigar la infección.",
+    "o": {
+      "B": "La mucosa fúndica atrófica puede presentar metaplasia intestinal.",
+      "C": "La pérdida de secreción ácida aumenta la gastrina y estimula la hiperplasia de células enterocromafines similares (ECL).",
+      "D": "La destrucción de glándulas oxínticas causa atrofia del cuerpo y fondo, pérdida de células parietales y menor producción de factor intrínseco."
+    },
+    "stem": "Paciente con anemia perniciosa, déficit de vitamina B12 y anticuerpos contra el factor intrínseco. ¿Cuál de los siguientes hallazgos en una biopsia de cuerpo gástrico NO es atribuible por sí mismo a la gastritis atrófica autoinmune?",
+    "options": [
+      "Identificación de Helicobacter pylori en la superficie mucosa",
+      "Metaplasia intestinal",
+      "Hiperplasia de células ECL",
+      "Atrofia de glándulas oxínticas"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:11",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "AGA · Gastrointestinal evaluation of iron deficiency anemia, estudio endoscópico en mujeres posmenopáusicas",
+    "src_url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+    "why": "En una mujer posmenopáusica con anemia ferropénica se debe investigar pérdida digestiva. Con endoscopía alta sin fuente, la videocolonoscopía completa el estudio bidireccional, además de tratar la ferropenia.",
+    "o": {
+      "A": "Reponer hierro es apropiado, pero diferir la investigación puede retrasar el diagnóstico de una lesión colónica sangrante.",
+      "B": "Un IBP puede aliviar la pirosis. No explica ni resuelve la pérdida de hierro, y la endoscopía no identificó una fuente alta.",
+      "C": "La cápsula estudia principalmente intestino delgado y se reserva para situaciones seleccionadas después de evaluar el colon y el tracto superior."
+    }
+  },
+  {
+    "originalId": "pdf-novas-2:12",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "BSG · Guidelines on the management of functional dyspepsia, diagnóstico",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9380508/",
+    "why": "La mayoría de las personas con dispepsia no presentan una lesión estructural que explique los síntomas tras la evaluación apropiada. La plenitud posprandial, la saciedad precoz y el dolor o ardor epigástrico son manifestaciones de dispepsia funcional.",
+    "o": {
+      "A": "El alcohol puede agravar síntomas digestivos, pero no explica la mayoría de los cuadros dispépticos investigados.",
+      "B": "La úlcera péptica es una causa orgánica importante, aunque menos frecuente que la dispepsia funcional.",
+      "D": "Los AINE pueden causar dispepsia y úlcera. La exposición debe interrogarse, pero no constituye la causa predominante en la población general."
+    }
+  },
+  {
+    "originalId": "pdf-novas-2:13",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "AGA/ACG 2023 · Pharmacological Management of Chronic Idiopathic Constipation, laxantes osmóticos",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10544839/",
+    "why": "El polietilenglicol se absorbe mínimamente y retiene agua en la luz intestinal por ósmosis. Aumenta la hidratación de las heces y facilita su evacuación.",
+    "o": {
+      "A": "Los formadores de masa, como el psyllium, aportan fibra que aumenta el volumen fecal. El PEG es un polímero osmótico.",
+      "B": "Los estimulantes, como el bisacodilo, aumentan la actividad secretora y motora intestinal por un mecanismo distinto.",
+      "C": "El aceite mineral lubrica la materia fecal. El efecto principal del PEG es retener agua."
+    }
+  },
+  {
+    "originalId": "pdf-lote2-2:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Rao y cols. · CT diagnosis of mesenteric adenitis, hallazgos tomográficos",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/8988204/",
+    "why": "La agrupación de ganglios en fosa ilíaca derecha con apéndice normal y sin otro foco inflamatorio es característica de adenitis mesentérica. El antecedente de enteritis apoya un origen reactivo.",
+    "o": {
+      "A": "La enfermedad de Crohn puede dar ileítis y adenopatías reactivas, pero la TC no muestra engrosamiento ni inflamación intestinal asociados.",
+      "C": "La visualización completa de un apéndice normal y sin cambios inflamatorios periapendiculares hace improbable una apendicitis.",
+      "D": "El linfoma puede producir adenopatías, pero el patrón regional en un cuadro agudo posinfeccioso sin otras lesiones favorece adenitis."
+    },
+    "stem": "Paciente con dolor en fosa ilíaca derecha tras una infección intestinal. La TC identifica el apéndice completo de calibre normal y un grupo de ganglios mesentéricos aumentados en el cuadrante inferior derecho, sin otra lesión. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Enfermedad de Crohn",
+      "Adenitis mesentérica",
+      "Apendicitis aguda",
+      "Linfoma abdominal"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-2:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "European Society of Radiology · Rolling Stones: Radiological Diagnosis of Gallstone Ileus, tríada de Rigler",
+    "src_url": "https://epos.myesr.org/poster/esr/ecr2023/C-11796/Findings%20and%20procedure%20details",
+    "why": "La obstrucción mecánica de intestino delgado asociada a aerobilia en un adulto mayor sugiere que un cálculo pasó por una fístula biliodigestiva y se impactó. La demostración del cálculo ectópico completa la tríada de Rigler.",
+    "o": {
+      "B": "Una fístula entre estómago, yeyuno y colon puede causar diarrea y malnutrición. No comunica por sí misma el intestino con la vía biliar.",
+      "C": "La colecistitis gangrenosa es una complicación inflamatoria vesicular. No explica bien el patrón de obstrucción mecánica de delgado más aerobilia.",
+      "D": "La perforación de un cáncer de colon puede producir neumoperitoneo, distinto del aire dentro de los conductos biliares."
+    }
+  },
+  {
+    "originalId": "pdf-lote2-2:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ACG · Guidelines for the Diagnosis and Management of GERD, indicación de endoscopía ante disfagia y signos de alarma",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/",
+    "why": "La disfagia a sólidos y el adelgazamiento involuntario son signos de alarma. La endoscopía alta permite detectar una estenosis, una neoplasia u otra lesión y tomar biopsias.",
+    "o": {
+      "A": "El colon por enema no evalúa el sitio de la disfagia ni permite obtener biopsias esofagogástricas.",
+      "C": "Esperar tres meses con cambios dietarios demoraría el estudio de una posible lesión obstructiva.",
+      "D": "La ecografía es útil para evaluar la vía biliar, pero no permite valorar adecuadamente la luz esofágica ni tomar biopsias."
+    }
+  },
+  {
+    "originalId": "pdf-lote2-2:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "AAEEH · Guía argentina de hepatocarcinoma, diagnóstico no invasivo en población de riesgo",
+    "src_url": "https://sahe.org.ar/wp-content/uploads/2025/03/GUIA-DE-HCC-AAEEH-v.CORTA-con-citas-3.4.2020.pdf",
+    "why": "En la cirrosis, un nódulo de tamaño adecuado con hiperrealce arterial no periférico y lavado no periférico en fase portal o tardía puede diagnosticarse como hepatocarcinoma por TC o RM multifásica con contraste.",
+    "o": {
+      "A": "En una persona con cirrosis que pertenece a la población de riesgo y una lesión con patrón radiológico característico, no se exige biopsia de rutina.",
+      "C": "La alfafetoproteína puede elevarse por otras causas o ser normal en un hepatocarcinoma. Un valor aislado no establece el diagnóstico.",
+      "D": "La TC y la RM dinámicas permiten estudiar realce y lavado. No es necesaria una arteriografía para demostrar vascularización."
+    },
+    "stem": "En un adulto con cirrosis por hepatitis C y un nódulo hepático de 2,5 cm, ¿qué afirmación sobre el diagnóstico de hepatocarcinoma es correcta?",
+    "options": [
+      "La biopsia es obligatoria en todos los casos",
+      "Puede diagnosticarse mediante TC o RM multifásica si presenta el patrón característico",
+      "Una alfafetoproteína superior a 100 ng/mL confirma por sí sola el diagnóstico",
+      "Solo la arteriografía permite evaluar el realce arterial"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-2:1",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "ACG · Diagnosis and Management of Achalasia, presentación y confirmación diagnóstica",
+    "src_url": "https://gi.org/guideline/diagnosis-and-management-of-achalasia",
+    "why": "La dificultad para sólidos y líquidos desde el inicio, la regurgitación y el adelgazamiento sugieren falla de relajación de la unión esofagogástrica. La endoscopía permite excluir obstrucción o pseudoacalasia y la manometría de alta resolución confirma el trastorno.",
+    "o": {
+      "A": "El espasmo esofágico puede causar disfagia y dolor torácico intermitente. La evolución progresiva con retención y regurgitación favorece acalasia.",
+      "B": "La disfagia progresiva y la pérdida de peso requieren investigar causas orgánicas antes de considerar un trastorno funcional.",
+      "C": "La estenosis péptica suele comenzar con dificultad para sólidos, en un contexto de reflujo crónico. La disfagia para líquidos desde el comienzo orienta a dismotilidad.",
+      "E": "Un tumor también puede causar disfagia y pérdida de peso y debe descartarse por endoscopía. La edad y la dificultad temprana para líquidos favorecen acalasia."
+    },
+    "stem": "Paciente de 25 años con disfagia progresiva, tanto para sólidos como para líquidos desde el comienzo, con regurgitación de alimentos sin digerir y pérdida de peso. ¿Cuál es el diagnóstico presuntivo más probable?",
+    "options": [
+      "Espasmo difuso del esófago",
+      "Enfermedad psicosomática",
+      "Estenosis péptica del esófago",
+      "Acalasia",
+      "Carcinoma de esófago"
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-2:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Guía para el diagnóstico y tratamiento de la infección por los virus de las hepatitis B y C",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2022-02/hepatitis-virales-guia-infeccion-hepatitis-b-c.pdf",
+    "why": "La hepatitis B o C crónica puede producir inflamación persistente, fibrosis progresiva y cirrosis. La proporción de casos atribuibles a cada etiología varía entre poblaciones.",
+    "o": {
+      "A": "La tuberculosis puede comprometer el hígado, pero es una causa infrecuente de cirrosis.",
+      "C": "La sífilis puede ocasionar hepatitis, pero no constituye una causa frecuente de cirrosis.",
+      "D": "Los AINE pueden producir lesión hepática medicamentosa, generalmente aguda. No son una causa habitual de cirrosis."
+    },
+    "stem": "Además de la enfermedad hepática asociada al alcohol y la enfermedad hepática esteatósica metabólica, ¿qué etiología constituye una causa frecuente de cirrosis?",
+    "options": [
+      "Tuberculosis hepática",
+      "Hepatitis viral crónica por VHB o VHC",
+      "Sífilis",
+      "Uso de AINE"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-2:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "NCBI MedGen · Blind loop syndrome, definición clínica C0005750",
+    "src_url": "https://www.ncbi.nlm.nih.gov/medgen/600",
+    "why": "La estasis en un segmento de intestino delgado favorece proliferación bacteriana excesiva, con desconjugación de sales biliares y posible malabsorción de grasas y vitamina B12.",
+    "o": {
+      "A": "Puede existir lesión secundaria de la mucosa, pero el mecanismo central no es una degeneración primaria del borde en cepillo.",
+      "B": "Una comunicación anormal entre dos segmentos es una fístula. Un asa con tránsito deficiente puede existir sin fístula.",
+      "D": "Puede aparecer por alteraciones anatómicas o de motilidad del intestino delgado. No requiere cirugía previa del colon.",
+      "E": "La formación de una fístula cutánea no es un rasgo definitorio del síndrome de asa ciega."
+    }
+  },
+  {
+    "originalId": "area-5:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Consenso internacional 2024 · Hyperglycaemic crises in adults with diabetes, apartado Bicarbonate",
+    "src_url": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+    "why": "El consenso recomienda considerar bicarbonato cuando la acidemia es grave, con pH menor de 7,0. Se individualiza y se vigilan especialmente el pH y el potasio.",
+    "o": {
+      "A": "La acidosis es parte de la cetoacidosis diabética. En la mayoría de los adultos mejora con líquidos e insulina, con manejo del potasio según controles.",
+      "C": "Un bicarbonato normal no es indicación de alcalinización.",
+      "D": "Una concentración de bicarbonato mayor de 7 mmol/L, aislada, no determina la indicación. La decisión se basa en la gravedad de la acidemia y el contexto."
+    },
+    "stem": "En un adulto con cetoacidosis diabética, además de la reposición de volumen, la insulinoterapia y el manejo del potasio, ¿en qué situación recomienda el consenso internacional considerar bicarbonato EV?",
+    "options": [
+      "En cualquier grado de acidosis",
+      "Cuando el pH es menor de 7,0",
+      "Cuando el bicarbonato es normal",
+      "Siempre que el bicarbonato supere 7 mmol/L"
+    ]
+  },
+  {
+    "originalId": "area-5:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ADA 2026 · Diagnosis and Classification of Diabetes, tabla 2.2",
+    "src_url": "https://diabetesjournals.org/care/article-pdf/49/Supplement_1/S27/848854/dc26s002.pdf",
+    "why": "Una glucemia plasmática de 118 mg/dL tras al menos ocho horas de ayuno cae en el rango de 100 a 125 mg/dL: glucemia alterada en ayunas, una categoría de prediabetes.",
+    "o": {
+      "A": "Según la ADA, la glucemia plasmática en ayunas normal está por debajo de 100 mg/dL.",
+      "C": "El umbral en ayunas para diabetes es 126 mg/dL. En ausencia de hiperglucemia inequívoca se requiere confirmación.",
+      "D": "Una glucemia de 118 mg/dL está por encima del umbral de alerta de hipoglucemia, que es menor de 70 mg/dL."
+    },
+    "stem": "Adulto asintomático con glucemia plasmática en ayunas de 118 mg/dL. Según ADA 2026, ¿cómo se clasifica la medición?",
+    "options": [
+      "Ayuno normal",
+      "Glucemia alterada en ayunas",
+      "Diabetes confirmada",
+      "Hipoglucemia"
+    ]
+  },
+  {
+    "originalId": "area-5:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NICE NG145 · Thyroid disease: assessment and management, recomendación 1.2.8",
+    "src_url": "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-ssessment-and-management-pdf-66141781496773",
+    "why": "En un adulto sin sospecha de enfermedad hipofisaria, la TSH es el análisis inicial de función tiroidea. Si está elevada se mide T4 libre, y si está baja se agregan T4 libre y T3 libre.",
+    "o": {
+      "B": "La calcitonina se usa en contextos seleccionados de sospecha de carcinoma medular. No evalúa inicialmente la producción de hormonas tiroideas.",
+      "C": "La tiroglobulina puede utilizarse en el seguimiento de ciertos cánceres tiroideos. No clasifica la función tiroidea en la evaluación inicial del bocio.",
+      "D": "La PTH regula el metabolismo fosfocálcico y se utiliza para evaluar la función paratiroidea."
+    },
+    "stem": "Adulto con bocio y sospecha de disfunción tiroidea primaria, sin enfermedad aguda ni sospecha hipofisaria. ¿Qué análisis se solicita inicialmente para valorar la función?",
+    "options": [
+      "TSH sérica",
+      "Calcitonina",
+      "Tiroglobulina",
+      "PTH"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
