@@ -18019,6 +18019,392 @@
       "Reevaluar en 6 meses",
       "Realizar evaluación de la audición y lenguaje"
     ]
+  },
+  {
+    "originalId": "area-8:29",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Un cociente proteína/creatinina urinario ≥2 mg/mg indica proteinuria en rango nefrótico. Junto con el edema y la hipoalbuminemia permite reconocer el síndrome. Se prefiere la primera orina de la mañana.",
+    "o": {
+      "B": "La radiografía puede mostrar derrame pleural si hay sobrecarga, pero no mide la pérdida renal de proteínas.",
+      "C": "La presión arterial es indispensable para valorar gravedad y orientar el diagnóstico diferencial, pero no establece el rango de proteinuria.",
+      "D": "Los antecedentes familiares orientan a posibles causas hereditarias. No documentan la pérdida de proteínas del episodio actual."
+    },
+    "src": "KDIGO · Guía de síndrome nefrótico en pediatría (2025), figura 1: definición de proteinuria en rango nefrótico",
+    "src_url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Guideline-for-Nephrotic-Syndrome-in-Children.pdf",
+    "stem": "Niña de 12 años con edema generalizado de tres semanas, oliguria e hipoalbuminemia. Además de valorar presión arterial, volemia y función renal, ¿qué dato permite documentar el componente urinario de un síndrome nefrótico?",
+    "options": [
+      "Cociente proteína/creatinina en una muestra de orina",
+      "Radiografía de tórax",
+      "Presión arterial",
+      "Antecedentes familiares de enfermedad renal"
+    ]
+  },
+  {
+    "originalId": "area-8:30",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Hay compromiso de las tres series. Con 3.200 leucocitos/µL y 5 % de neutrófilos, el recuento absoluto es de aproximadamente 160/µL. Requiere evaluación pediátrica hospitalaria urgente y consulta con hematología para estudiar falla o infiltración medular, entre otras causas.",
+    "o": {
+      "A": "La hemólisis puede causar anemia, pero no explica por sí sola el descenso simultáneo de leucocitos y plaquetas. Estudiarla de manera aislada demoraría la evaluación de la pancitopenia.",
+      "B": "Buscar malabsorción de hierro no resuelve la neutropenia grave ni la trombocitopenia. El hemograma obliga a revisar el diagnóstico inicial.",
+      "D": "Aumentar el hierro sin aclarar estas citopenias puede retrasar el diagnóstico de una enfermedad medular grave."
+    },
+    "src": "Sharma y Nalepa · Evaluation and Management of Chronic Pancytopenia, Pediatrics in Review, evaluación inicial de las citopenias múltiples",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4764024/",
+    "stem": "Niña de 3 años tratada con hierro por presunta anemia carencial. Está afebril. Un hemograma confirmado muestra Hb 7,9 g/dL, VCM 89 fL, leucocitos 3.200/µL con 5 % de neutrófilos totales y plaquetas 50.000/µL. ¿Qué conducta tiene prioridad?",
+    "options": [
+      "Estudiar únicamente hemólisis",
+      "Investigar primero malabsorción de hierro en forma ambulatoria",
+      "Evaluación hospitalaria urgente con hematología pediátrica",
+      "Aumentar el hierro y repetir el hemograma en un mes"
+    ]
+  },
+  {
+    "originalId": "area-8:31",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La microcitosis y la ferritina disminuida documentan anemia con depleción de los depósitos de hierro. La escasa ingesta de alimentos ricos en hierro refuerza el diagnóstico.",
+    "o": {
+      "A": "A los dos años, una Hb de 8,5 g/dL indica anemia y un VCM de 65 fL indica microcitosis.",
+      "B": "En la hemólisis suelen encontrarse reticulocitosis y otros signos de destrucción eritrocitaria. No es la mejor explicación de una ferritina baja con microcitosis.",
+      "C": "La aplasia medular suele comprometer más de una serie y produce reticulocitopenia. La microcitosis con depósitos de hierro bajos orienta a otra causa."
+    },
+    "src": "Sociedad Argentina de Pediatría · Deficiencia de hierro y anemia ferropénica, diagnóstico clínico y de laboratorio",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consensos_deficiencia-de-hierro-y-anemia-ferropenica-guia-para-su-prevencion-diagnostico-y-tratamiento--71.pdf",
+    "stem": "Niño de 2 años con palidez y dieta pobre en hierro. Hb 8,5 g/dL, Hto 25 %, VCM 65 fL y ferritina baja, sin inflamación. Leucocitos y plaquetas normales. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Valores normales para la edad",
+      "Anemia hemolítica",
+      "Anemia aplásica",
+      "Anemia ferropénica"
+    ]
+  },
+  {
+    "originalId": "area-8:32",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El Apgar asigna 0 a 2 puntos a la frecuencia cardíaca, el esfuerzo respiratorio, el tono muscular, la respuesta refleja al estímulo y el color. Se evalúa el esfuerzo respiratorio, no solo el número de respiraciones.",
+    "o": {
+      "A": "El pulso aporta la frecuencia cardíaca, pero la saturación, la presión arterial y el aspecto del cordón no se puntúan.",
+      "C": "La temperatura y la presión arterial son datos clínicos que pueden medirse por separado. No integran el puntaje, y tampoco el color del cordón.",
+      "D": "La edad gestacional y las pupilas no reciben puntos en el Apgar. En esta lista faltan frecuencia cardíaca y respuesta refleja al estímulo."
+    },
+    "src": "American Academy of Pediatrics · Apgar Scores, cinco parámetros de la evaluación neonatal",
+    "src_url": "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/apgar-scores.aspx",
+    "stem": "¿Qué cinco parámetros se puntúan en el test de Apgar?",
+    "options": [
+      "Saturación, pulso, presión arterial, reflejos primitivos y color del cordón",
+      "Frecuencia cardíaca, esfuerzo respiratorio, tono muscular, respuesta refleja y coloración",
+      "Temperatura, tono muscular, coloración, presión arterial y aspecto del cordón",
+      "Edad gestacional, frecuencia respiratoria, tono muscular, coloración y pupilas"
+    ]
+  },
+  {
+    "originalId": "area-8:33",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La combinación de enfermedad respiratoria recurrente, deposiciones voluminosas y grasas y retraso del crecimiento orienta a fibrosis quística con insuficiencia pancreática. Corresponde estudiarla con prueba del sudor en un centro capacitado.",
+    "o": {
+      "A": "El asma puede causar sibilancias recurrentes, pero no suele producir deposiciones grasas por malabsorción.",
+      "B": "El reflujo con aspiración puede causar tos y escasa ganancia de peso. La esteatorrea orienta a insuficiencia pancreática exocrina.",
+      "D": "Algunas inmunodeficiencias asocian infecciones y diarrea. El patrón de esteatorrea junto con síntomas respiratorios crónicos favorece fibrosis quística entre las opciones."
+    },
+    "src": "Sociedad Argentina de Pediatría · Guía de diagnóstico y tratamiento de pacientes con fibrosis quística, presentación clínica y prueba del sudor",
+    "src_url": "https://sap.org.ar/docs/pdf/consensos_guia-de-diagnostico-y-tratamiento-de-pacientes-con-fibrosis-quistica-actualizacion-114.pdf",
+    "stem": "Niño de 3 años con tos y sibilancias recurrentes, deposiciones voluminosas, grasosas y malolientes y mala progresión de peso y talla. ¿Qué enfermedad unifica mejor estos hallazgos?",
+    "options": [
+      "Asma infantil de difícil control",
+      "Reflujo gastroesofágico con aspiraciones",
+      "Fibrosis quística con insuficiencia pancreática exocrina",
+      "Inmunodeficiencia primaria"
+    ]
+  },
+  {
+    "originalId": "area-8:34",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La rigidez cervical y el compromiso de conciencia junto con fiebre y cefalea constituyen una combinación de alarma para meningitis bacteriana. Requiere atención urgente, incluso si faltara alguno de los signos clásicos.",
+    "o": {
+      "A": "La rinorrea clara aislada es frecuente en infecciones respiratorias y no es un signo meníngeo.",
+      "B": "Conservar el apetito no refuerza la sospecha de infección del sistema nervioso central.",
+      "D": "Un buen estado general entre episodios no es un signo de irritación meníngea. La evolución y el examen completo siguen siendo importantes."
+    },
+    "src": "NICE · NG240, reconocimiento de meningitis bacteriana, recomendaciones 1.1.4 y 1.1.5",
+    "src_url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029",
+    "stem": "En una niña de 3 años con fiebre, vómitos y cefalea, ¿qué hallazgo asociado refuerza particularmente la sospecha de meningitis y exige evaluación urgente?",
+    "options": [
+      "Rinorrea clara aislada",
+      "Apetito conservado",
+      "Rigidez de nuca y alteración de conciencia",
+      "Buen estado general entre episodios"
+    ]
+  },
+  {
+    "originalId": "area-8:35",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El estado general, los signos vitales, la perfusión, las mucosas y la diuresis permiten reconocer deshidratación o shock y elegir de inmediato el plan de rehidratación.",
+    "o": {
+      "A": "La solución de rehidratación oral es adecuada para muchos niños. Antes de elegir la vía y el seguimiento hay que determinar la perfusión, la hidratación y la tolerancia oral.",
+      "B": "Los estudios de materia fecal se seleccionan según la clínica, por ejemplo ante disentería o sospecha de brote. No sustituyen la valoración inicial.",
+      "D": "Los antiespasmódicos no corrigen el déficit de agua y electrolitos ni son prioritarios en la gastroenteritis infantil."
+    },
+    "src": "Sociedad Argentina de Pediatría · Diarrea aguda en la infancia, evaluación clínica de la hidratación",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consenso-de-diarreas-agudas-en-la-infancia.pdf",
+    "stem": "Niño de 4 años con vómitos y diarrea de 48 horas, fiebre inicial y dolor cólico. Al recibirlo en la guardia, ¿qué evaluación debe realizarse antes de elegir el plan de rehidratación?",
+    "options": [
+      "Indicar hidratación oral y citar en 24 horas sin examinarlo",
+      "Solicitar análisis de materia fecal",
+      "Valorar estado general, perfusión, signos vitales y signos de deshidratación",
+      "Administrar analgésicos y antiespasmódicos como única medida"
+    ]
+  },
+  {
+    "originalId": "area-8:36",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La displasia en una hermana es un antecedente de primer grado. Aun con maniobras clínicas normales, respalda realizar pesquisa por imágenes antes de los seis meses y continuar los controles clínicos.",
+    "o": {
+      "A": "Un esguince de tobillo en la madre no es un antecedente familiar de displasia de cadera.",
+      "B": "Una fractura traumática de fémur en el padre no implica una alteración del desarrollo acetabular.",
+      "D": "La artrosis de rodilla en un abuelo no es un factor familiar específico para esta pesquisa."
+    },
+    "src": "AAOS · Detection and Nonoperative Management of Pediatric Developmental Dysplasia of the Hip (2022), imágenes en lactantes con factores de riesgo",
+    "src_url": "https://new.aaos.org/globalassets/quality-and-practice-resources/pddh/pddhcpg.pdf",
+    "stem": "Recién nacido con examen de caderas normal. ¿Cuál de estos antecedentes familiares apoya pesquisa selectiva por imagen de displasia de cadera?",
+    "options": [
+      "Madre con esguince de tobillo",
+      "Padre con fractura traumática de fémur",
+      "Hermana tratada por displasia del desarrollo de cadera",
+      "Abuelo con artrosis de rodilla"
+    ]
+  },
+  {
+    "originalId": "area-8:37",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Después de los seis meses se prefiere radiografía de pelvis para evaluar la relación de la cabeza femoral con el acetábulo. La sospecha clínica también requiere derivación oportuna a ortopedia infantil.",
+    "o": {
+      "A": "La limitación de abducción a los siete meses es un hallazgo de alarma. Los pliegues aislados son poco específicos, pero aquí corresponde estudiar las caderas.",
+      "B": "Los ejercicios empíricos no establecen el diagnóstico ni sustituyen la evaluación ortopédica.",
+      "D": "La ecografía es particularmente útil antes de que progrese la osificación. A los siete meses la radiografía es la imagen inicial recomendada."
+    },
+    "src": "ACR Appropriateness Criteria · Developmental Dysplasia of the Hip–Child, variante 5: mayores de 6 meses",
+    "src_url": "https://acsearch.acr.org/docs/69437/Narrative/"
+  },
+  {
+    "originalId": "area-8:38",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El calendario argentino indica la dosis neonatal de hepatitis B dentro de las primeras 12 horas para reducir el riesgo de transmisión perinatal.",
+    "o": {
+      "B": "La triple viral se inicia más adelante en la infancia. No es una vacuna neonatal del calendario.",
+      "C": "La pentavalente integra el esquema de los primeros meses. No sustituye la dosis neonatal monovalente contra hepatitis B.",
+      "D": "La vacuna oral contra rotavirus se inicia después del período neonatal, no en las primeras 12 horas."
+    },
+    "src": "Ministerio de Salud de la Nación · Las primeras vacunas del bebé, vacunas del recién nacido",
+    "src_url": "https://www.argentina.gob.ar/node/236000",
+    "stem": "Según calendario argentino, ¿qué vacuna corresponde dentro de las primeras 12 horas de vida?",
+    "options": [
+      "Hepatitis B.",
+      "Triple viral",
+      "Pentavalente",
+      "Rotavirus"
+    ]
+  },
+  {
+    "originalId": "area-8:39",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El salbutamol inhalado es un agonista beta-2 de acción corta. En la guardia se utiliza para aliviar rápidamente el broncoespasmo y se reevalúan el trabajo respiratorio y la respuesta.",
+    "o": {
+      "A": "Los corticoides sistémicos se agregan precozmente cuando la gravedad lo indica, pero su efecto antiinflamatorio demora y no produce broncodilatación inmediata.",
+      "C": "La mayoría de las exacerbaciones no requiere antibióticos. Estos no revierten la obstrucción bronquial.",
+      "D": "El oxígeno corrige la hipoxemia cuando está presente, pero no relaja el músculo bronquial."
+    },
+    "src": "Sociedad Argentina de Pediatría · Asma bronquial en niños de 6 años o más (2021), tratamiento de la exacerbación",
+    "src_url": "https://www.sap.org.ar/docs/grupos%20de%20trabajo/Pediatras%20en%20Formaci%C3%B3n/files_crisis-asmatica-y-sama-cronica-sap-2021_1683717258.pdf",
+    "stem": "Escolar de 8 años con exacerbación asmática y sibilancias. Mientras se evalúa la gravedad, ¿qué fármaco inhalado de rescate permite lograr broncodilatación rápida en la guardia?",
+    "options": [
+      "Prednisona oral",
+      "Salbutamol inhalado con aerocámara",
+      "Antibiótico oral",
+      "Oxígeno suplementario"
+    ]
+  },
+  {
+    "originalId": "area-8:40",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La lesión del intestino delgado por celiaquía puede causar diarrea crónica y distensión abdominal, a menudo con retraso del crecimiento. Esta combinación justifica estudiar celiaquía mientras el niño sigue consumiendo gluten.",
+    "o": {
+      "A": "La constipación puede ser una manifestación de celiaquía, pero aislada no describe su presentación malabsortiva clásica.",
+      "B": "En la presentación malabsortiva preocupa la falta de ganancia de peso o su descenso. El aumento ponderal aislado no caracteriza ese cuadro.",
+      "D": "La hiperactividad aislada no caracteriza el síndrome de malabsorción."
+    },
+    "src": "Ministerio de Salud de la Nación · Enfermedad celíaca, manifestaciones clínicas",
+    "src_url": "https://www.argentina.gob.ar/salud/celiaquia/quees/sintomas",
+    "stem": "¿Qué combinación caracteriza la presentación intestinal clásica con malabsorción de la enfermedad celíaca en la infancia?",
+    "options": [
+      "Estreñimiento",
+      "Aumento de peso",
+      "Distensión abdominal y diarrea crónica",
+      "Hiperactividad"
+    ]
+  },
+  {
+    "originalId": "area-8:41",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El dolor intermitente con flexión de piernas y vómitos en un lactante, junto con la imagen ecográfica en diana, sugiere telescopaje de un segmento intestinal dentro de otro. Requiere atención urgente.",
+    "o": {
+      "B": "El vólvulo puede causar obstrucción y vómitos biliosos. Su signo ecográfico típico es el remolino de los vasos mesentéricos, no los anillos intestinales concéntricos descritos.",
+      "C": "Una hernia inguinal incarcerada suele presentar una masa inguinal dolorosa. No explica mejor la diana intestinal en este contexto.",
+      "D": "La estenosis pilórica suele manifestarse en las primeras semanas con vómitos posprandiales no biliosos y engrosamiento pilórico, sin cólicos intestinales paroxísticos típicos."
+    },
+    "src": "Royal Children’s Hospital · Intussusception, presentación clínica y diagnóstico por ecografía",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception_guideline/"
+  },
+  {
+    "originalId": "area-8:42",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El virus sincicial respiratorio es una causa principal de infección respiratoria baja en lactantes. El pródromo catarral seguido de taquipnea, tiraje y sibilancias difusas favorece este agente; la clínica no identifica el virus con certeza.",
+    "o": {
+      "B": "El neumococo es una causa importante de neumonía bacteriana. El cuadro obstructivo difuso precedido por catarro orienta más a infección viral.",
+      "C": "Haemophilus influenzae puede causar infección bacteriana. No es el agente viral predominante en este patrón.",
+      "D": "Mycoplasma pneumoniae se asocia más a neumonía en escolares y adolescentes. Es menos probable a los dos meses."
+    },
+    "src": "Ministerio de Salud de la Nación · Virus sincicial respiratorio, infección respiratoria baja en lactantes",
+    "src_url": "https://www.argentina.gob.ar/salud/vacunas/virus-sincicial-respiratorio-vsr",
+    "stem": "Lactante de 2 meses en temporada de circulación del VSR, con catarro seguido de tos, taquipnea, tiraje y sibilancias bilaterales. Entre los agentes propuestos, ¿cuál es la causa más probable de esta infección respiratoria baja adquirida en la comunidad?",
+    "options": [
+      "Virus sincicial respiratorio",
+      "Streptococcus pneumoniae",
+      "Haemophilus influenzae",
+      "Mycoplasma pneumoniae"
+    ]
+  },
+  {
+    "originalId": "area-8:43",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La fiebre alta, la tos y la conjuntivitis seguidas de manchas de Koplik y exantema orientan a sarampión. Corresponden aislamiento respiratorio y notificación ante la sospecha, sin esperar el resultado del laboratorio.",
+    "o": {
+      "B": "La varicela suele causar vesículas pruriginosas en brotes con lesiones en distintas etapas, no manchas de Koplik.",
+      "C": "La rubéola suele cursar con fiebre más leve y adenopatías retroauriculares o suboccipitales. El pródromo intenso y las manchas de Koplik favorecen sarampión.",
+      "D": "En el exantema súbito la erupción aparece típicamente al ceder la fiebre alta. No son características las manchas de Koplik."
+    },
+    "src": "Ministerio de Salud de la Nación · Comunicación epidemiológica sobre sarampión, febrero de 2025, sospecha clínica y acciones inmediatas",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/actualizacion_casos_de_sarampion_20250223.pdf",
+    "stem": "Lactante de 9 meses con tres días de fiebre alta, tos y conjuntivitis. Aparecen puntos blanquecinos sobre base roja en la mucosa yugal frente a los molares y luego un exantema maculopapular que comienza en la cara. ¿Qué enfermedad debe sospecharse?",
+    "options": [
+      "Sarampión",
+      "Varicela",
+      "Rubéola",
+      "Exantema súbito"
+    ]
+  },
+  {
+    "originalId": "area-8:44",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La ascitis del síndrome nefrótico puede infectarse. La fiebre con dolor abdominal difuso obliga a sospechar peritonitis bacteriana y a evaluar y tratar con urgencia; el neumococo es un agente relevante.",
+    "o": {
+      "B": "El síndrome nefrótico también aumenta el riesgo de trombosis, pero esta no es una complicación infecciosa y no explica mejor la combinación de fiebre y ascitis dolorosa.",
+      "C": "Una lesión renal aguda puede acompañar una infección o la hipovolemia. No identifica el foco infeccioso sospechado.",
+      "D": "La hipertensión arterial no es un foco infeccioso ni explica el dolor abdominal febril."
+    },
+    "src": "IPNA · Recomendaciones para síndrome nefrótico corticosensible en niños, peritonitis y tratamiento de infecciones",
+    "src_url": "https://theipna.org/wp-content/uploads/2023/01/IPNA.GL_.SSNS_.PedNeph22.pdf",
+    "stem": "Niño con síndrome nefrótico presenta fiebre y dolor abdominal difuso con ascitis. ¿Qué complicación infecciosa debe sospecharse?",
+    "options": [
+      "Peritonitis bacteriana espontánea.",
+      "Trombosis venosa",
+      "IRA",
+      "HTA"
+    ]
+  },
+  {
+    "originalId": "area-8:45",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El neumococo es una causa bacteriana predominante de neumonía adquirida en la comunidad en esta edad. La consolidación lobar orienta a neumonía, pero no permite identificar por sí sola el microorganismo.",
+    "o": {
+      "A": "El VSR puede causar neumonía, pero es viral. Las sibilancias y el compromiso difuso son frecuentes en sus cuadros de vía aérea pequeña.",
+      "C": "Haemophilus influenzae también puede causar neumonía. La vacunación contra Hib reduce el riesgo de enfermedad invasiva por ese serotipo, sin eliminar otros tipos.",
+      "D": "La neumonía por Chlamydia trachomatis suele aparecer en lactantes más pequeños, con tos en staccato, poca o ninguna fiebre y un patrón más difuso."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso IRAB (2021), neumonía aguda bacteriana de la comunidad",
+    "src_url": "https://sap.org.ar/docs/pdf/consensos_consenso-irab-2021-121.pdf",
+    "stem": "Lactante de 8 meses con vacunación acorde a la edad, fiebre, rechazo del alimento, tiraje y consolidación lobar. Si se considera una neumonía bacteriana típica adquirida en la comunidad, ¿cuál es el agente más probable entre estas opciones?",
+    "options": [
+      "Virus sincicial respiratorio",
+      "Streptococcus pneumoniae",
+      "Haemophilus influenzae",
+      "Chlamydia trachomatis"
+    ]
+  },
+  {
+    "originalId": "area-8:46",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Cinco días de fiebre con conjuntivitis bilateral no exudativa, cambios orales, exantema polimorfo y adenopatía cervical de al menos 1,5 cm reúnen cuatro criterios principales. Se requiere evaluación pediátrica y cardíaca urgente por el riesgo coronario.",
+    "o": {
+      "A": "La escarlatina puede producir lengua aframbuesada y exantema áspero, pero la conjuntivitis bilateral no exudativa y el conjunto de hallazgos favorecen Kawasaki.",
+      "C": "El sarampión puede dar fiebre, conjuntivitis y exantema, pero se esperan tos, coriza y eventualmente manchas de Koplik. La lengua aframbuesada y la adenopatía unilateral grande apoyan Kawasaki.",
+      "D": "El eritema infeccioso suele dar eritema malar y exantema reticulado en un niño con mejor estado general. No explica este patrón mucocutáneo febril persistente."
+    },
+    "src": "American Heart Association · Update on Diagnosis and Management of Kawasaki Disease (2024), criterios diagnósticos",
+    "src_url": "https://indiansocietyofkawasakidisease.org/pdf/KD-Guidelines/jone-et-al-2024-update-on-diagnosis-and-management-of-kawasaki-disease-a-scientific-statement-from-the-american-heart.pdf",
+    "stem": "Niño de 6 años con cinco días de fiebre, conjuntivitis bilateral no purulenta, labios fisurados y lengua aframbuesada, exantema polimorfo y una adenopatía cervical unilateral de 2 cm. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Escarlatina",
+      "Kawasaki",
+      "Sarampión",
+      "Eritema infeccioso"
+    ]
+  },
+  {
+    "originalId": "area-8:47",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En un primer episodio típico de síndrome nefrótico idiopático a esta edad, KDIGO recomienda iniciar prednisona o prednisolona oral y controlar la remisión de la proteinuria.",
+    "o": {
+      "B": "La furosemida puede utilizarse con cautela en situaciones seleccionadas de edema, tras evaluar la volemia. No induce remisión y puede agravar la hipovolemia.",
+      "C": "La ciclosporina se utiliza en determinados cuadros corticorresistentes o como ahorradora de corticoides. No es primera línea en un debut típico.",
+      "D": "La presión arterial es normal. Un antihipertensivo no constituye el tratamiento de inducción de este episodio."
+    },
+    "src": "KDIGO · Guía de síndrome nefrótico en pediatría (2025), glucocorticoides para el primer episodio",
+    "src_url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Guideline-for-Nephrotic-Syndrome-in-Children.pdf",
+    "stem": "Niño de 7 años con primer episodio de edema, proteinuria en rango nefrótico e hipoalbuminemia. TA y función renal normales, sin hematuria macroscópica, infección activa ni signos de enfermedad sistémica. ¿Qué tratamiento se indica para inducir remisión?",
+    "options": [
+      "Prednisona oral",
+      "Furosemida IV",
+      "Ciclosporina",
+      "Terapia antihipertensiva"
+    ]
+  },
+  {
+    "originalId": "area-8:48",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El criterio tensional del CGRN es una PIO mayor de 21 mmHg. Para clasificar glaucoma infantil se integran al menos dos criterios, como aumento del diámetro corneal o cambios papilares. La buftalmía con fotofobia y epífora requiere evaluación oftalmológica urgente.",
+    "o": {
+      "A": "El valor de 17 mmHg no es el umbral de presión establecido por la clasificación CGRN. Un valor aislado requiere interpretar técnica y hallazgos oculares.",
+      "C": "Una PIO normal en una medición aislada no cumple el criterio de hipertensión ocular ni basta para excluir glaucoma, especialmente bajo anestesia.",
+      "D": "El reflejo rojo no es una medición de PIO. Un reflejo anormal exige estudio oftalmológico por distintas causas."
+    },
+    "src": "American Academy of Ophthalmology · Glaucoma: Definitions and Classification, criterios del Childhood Glaucoma Research Network",
+    "src_url": "https://www.aao.org/education/disease-review/glaucoma-definitions-classification",
+    "stem": "Lactante de 7 meses con fotofobia, epífora y aumento del diámetro corneal. En la clasificación del Childhood Glaucoma Research Network, ¿cuál es el umbral de presión intraocular (PIO) que constituye uno de los criterios de glaucoma pediátrico?",
+    "options": [
+      "PIO mayor de 17 mmHg",
+      "PIO mayor de 21 mmHg",
+      "Cualquier valor de PIO dentro del rango normal",
+      "Ausencia de reflejo rojo"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
