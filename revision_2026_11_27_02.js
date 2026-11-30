@@ -15725,6 +15725,374 @@
       "Nefritis membranosa",
       "Necrosis tubular aguda"
     ]
+  },
+  {
+    "originalId": "area-6:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Royal Children’s Hospital Melbourne · Hypernatraemia, clasificación pediátrica",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Hypernatraemia/",
+    "why": "Un sodio de 150 mmol/L corresponde a hipernatremia moderada en pediatría. En la deshidratación, la pérdida de agua en exceso de solutos explica la sed y puede producir irritabilidad.",
+    "o": {
+      "B": "El potasio de 3,8 mmol/L está dentro del rango habitual. La hipopotasemia no explica el sodio elevado.",
+      "C": "El calcio ionizado es normal. No hay datos de tetania ni hipocalcemia documentada.",
+      "D": "El pH y el bicarbonato se normalizaron, por lo que el laboratorio no muestra acidosis metabólica persistente."
+    },
+    "stem": "Niño de 5 años con pérdidas gastrointestinales, deshidratación, sed intensa e irritabilidad. Tras la atención inicial presenta sodio de 150 mmol/L, potasio de 3,8 mmol/L, calcio ionizado normal, pH 7,39 y bicarbonato de 24 mmol/L. ¿Qué alteración persiste?",
+    "options": [
+      "Hipernatremia",
+      "Hipopotasemia",
+      "Hipocalcemia",
+      "Acidosis metabólica persistente"
+    ]
+  },
+  {
+    "originalId": "area-6:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NCCN · Small Cell Lung Cancer, síndromes paraneoplásicos endocrinos",
+    "src_url": "https://jnccn.org/downloadpdf/view/journals/jnccn/19/12/article-p1441.pdf",
+    "why": "La hiponatremia hipotónica con euvolemia, orina concentrada y sodio urinario elevado indica antidiuresis inapropiada tras excluir causas endocrinas y renales. El carcinoma de células pequeñas puede producir vasopresina ectópica.",
+    "o": {
+      "A": "Las metástasis pueden alterar el sensorio y requieren evaluación según la clínica. Por sí solas no caracterizan la alteración del manejo renal de agua demostrada en este caso.",
+      "C": "La hipercalcemia puede causar confusión, pero el calcio es normal y no explicaría este perfil osmótico.",
+      "D": "La obstrucción de la cava superior produce edema facial y circulación colateral torácica, sin explicar la retención de agua libre."
+    },
+    "stem": "Paciente con carcinoma pulmonar de células pequeñas y confusión. Está clínicamente euvolémico, sin diuréticos. Sodio de 118 mmol/L, osmolalidad plasmática de 260 mOsm/kg, urinaria de 500 mOsm/kg y sodio urinario de 52 mmol/L. Calcio y funciones renal, tiroidea y suprarrenal normales. ¿Qué síndrome explica la hiponatremia?",
+    "options": [
+      "Metástasis cerebrales",
+      "SIADH",
+      "Hipercalcemia",
+      "Síndrome de vena cava superior"
+    ]
+  },
+  {
+    "originalId": "area-6:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "KDIGO 2024 · Lupus Nephritis, figura 1: evaluación del compromiso renal",
+    "src_url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf",
+    "why": "La hematuria asociada a proteinuria en una paciente con lupus sugiere lesión glomerular. Los acantocitos o cilindros hemáticos refuerzan la sospecha. Corresponde cuantificar la proteinuria y evaluar función renal y necesidad de biopsia.",
+    "o": {
+      "B": "La glucosuria aislada orienta a hiperglucemia o a alteraciones del transporte tubular. Es poco específica para inflamación glomerular lúpica.",
+      "C": "La cetonuria refleja utilización de grasas, por ejemplo durante ayuno o déficit de insulina. No localiza una lesión glomerular.",
+      "D": "Los cilindros hialinos pueden aparecer con orina concentrada o ejercicio y no constituyen sedimento inflamatorio específico."
+    }
+  },
+  {
+    "originalId": "area-6:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Manual MSD Profesional · Causes of Metabolic Acidosis, clasificación según brecha aniónica",
+    "src_url": "https://www.msdmanuals.com/professional/multimedia/table/causes-of-metabolic-acidosis",
+    "why": "En la cetoacidosis se acumulan aniones no medidos, principalmente beta-hidroxibutirato y acetoacetato. Se consume bicarbonato y aumenta la brecha aniónica.",
+    "o": {
+      "A": "La alcalosis respiratoria resulta de una caída primaria de la PaCO₂. El descenso compensador del bicarbonato no equivale a una acidosis metabólica con brecha elevada.",
+      "C": "Las acidosis tubulares renales típicas producen acidosis hiperclorémica con brecha normal.",
+      "D": "La pérdida intestinal de bicarbonato por diarrea suele causar acidosis hiperclorémica con brecha normal. Una hipoperfusión concomitante podría agregar acidosis láctica."
+    }
+  },
+  {
+    "originalId": "area-6:7",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Guía europea de hiponatremia · Criterios de antidiuresis inadecuada y diagnóstico diferencial",
+    "src_url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+    "why": "La orina permanece concentrada pese a la hipotonicidad plasmática. La euvolemia y el sodio urinario mayor de 30 mmol/L, sin diuréticos ni insuficiencia renal, tiroidea o suprarrenal, favorecen SIAD. El antecedente de EPOC por sí solo no establece la causa.",
+    "o": {
+      "A": "El déficit de cortisol puede imitar este cuadro, pero la evaluación suprarrenal es normal.",
+      "C": "La diabetes insípida sin tratamiento produce orina muy diluida y tendencia a hipernatremia si no se repone agua.",
+      "D": "La pérdida cerebral de sal suele asociarse a enfermedad neurológica y depleción de volumen. Aquí no se describen ninguna de las dos."
+    },
+    "stem": "Paciente con EPOC y sodio de 121 mmol/L. Tiene osmolalidad plasmática de 258 mOsm/kg, urinaria de 460 mOsm/kg y sodio urinario de 55 mmol/L con ingesta de sal habitual. Está euvolémico, no usa diuréticos y tiene función renal, tiroidea y suprarrenal normales. ¿Cuál es la causa más probable?",
+    "options": [
+      "Insuficiencia suprarrenal",
+      "SIADH",
+      "Diabetes insípida con hiponatremia dilucional",
+      "Síndrome de depleción de sal cerebral"
+    ]
+  },
+  {
+    "originalId": "area-6:8",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Management of Hyponatremia in Heart Failure: Practical Considerations, hiponatremia dilucional",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9865833/",
+    "why": "La insuficiencia cardíaca descompensada reduce el volumen arterial efectivo pese a la congestión. La liberación de vasopresina limita la eliminación de agua libre y explica la hiponatremia hipotónica con orina concentrada.",
+    "o": {
+      "A": "El déficit suprarrenal primario suele producir depleción de volumen e hipotensión. No explica la congestión pulmonar con disfunción sistólica marcada.",
+      "B": "El SIAD suele presentarse con euvolemia clínica. Los edemas y la ingurgitación yugular indican expansión del volumen extracelular.",
+      "D": "La cirrosis avanzada también puede causar hiponatremia dilucional. El antecedente de alcohol por sí solo no demuestra cirrosis y predominan hallazgos de congestión cardíaca."
+    },
+    "stem": "Paciente con antecedente de consumo excesivo de alcohol, ortopnea, ingurgitación yugular, crepitantes y edemas periféricos. Ecocardiograma con FEVI del 25 %. Presenta hiponatremia hipotónica (Na 122 mmol/L) y orina concentrada. No hay signos de hepatopatía avanzada. ¿Qué diagnóstico explica mejor la hiponatremia?",
+    "options": [
+      "Insuficiencia suprarrenal",
+      "SIADH",
+      "Insuficiencia cardíaca congestiva",
+      "Cirrosis hepática"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-10:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Sodium and chloride transport in the proximal tubule, capítulo 28: reabsorción de sodio y cloro",
+    "src_url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780128153895000502",
+    "why": "El túbulo proximal recupera la mayor fracción de la carga filtrada de sodio y cloruro, aproximadamente el 60–65 % en condiciones habituales. El agua acompaña la reabsorción.",
+    "o": {
+      "B": "La rama descendente delgada es especialmente permeable al agua. No realiza la mayor reabsorción de NaCl.",
+      "C": "La rama ascendente gruesa reabsorbe una fracción importante mediante el cotransportador Na-K-2Cl, pero menor que la proximal.",
+      "D": "El túbulo distal ajusta una fracción menor de la carga filtrada mediante transportadores como el cotransportador Na-Cl."
+    },
+    "stem": "En una nefrona normal, ¿en qué segmento se reabsorbe la mayor fracción del cloruro de sodio filtrado, cercana al 60 %?",
+    "options": [
+      "Túbulo proximal",
+      "Rama descendente del asa de Henle",
+      "Rama ascendente del asa de Henle",
+      "Túbulo contorneado distal"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-10:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "UCSF Hospital Handbook · Acute Interstitial Nephritis, evaluación clínica y urinaria",
+    "src_url": "https://hospitalhandbook.ucsf.edu/03-acute-interstitial-nephritis/03-acute-interstitial-nephritis",
+    "why": "La relación temporal con los fármacos, la lesión renal aguda, la piuria estéril, la proteinuria no nefrótica y los signos de hipersensibilidad orientan a nefritis intersticial medicamentosa. La eosinofilia apoya la sospecha, sin confirmar el diagnóstico por sí sola.",
+    "o": {
+      "A": "Una lesión tubular tóxica puede causar oliguria, pero son más característicos los cilindros granulosos pardos. No integra tan bien la fiebre, el exantema y la piuria estéril.",
+      "B": "La embolización de colesterol puede causar eosinofilia, pero suele seguir a manipulación arterial y asociarse a livedo o dedos azules.",
+      "C": "La oclusión arterial renal suele comenzar bruscamente con dolor en el flanco. No explica el síndrome de hipersensibilidad tras iniciar medicación."
+    },
+    "stem": "Mujer de 68 años que inicia tratamiento antituberculoso con un esquema que incluye rifampicina. Doce días después presenta fiebre, exantema, artralgias, oliguria y aumento de creatinina. Hay eosinofilia, piuria con urocultivo negativo y proteinuria de 1,2 g/día. ¿Qué lesión renal es más probable?",
+    "options": [
+      "Lesión tubular aguda por toxicidad directa",
+      "Enfermedad ateroembólica",
+      "Oclusión trombótica de la arteria renal principal",
+      "Nefritis tubulointersticial aguda"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-10:3",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "EAU 2026 · Non-muscle-invasive Bladder Cancer, capítulo Diagnosis: hematuria y cistoscopía",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Non-muscle-invasive-Bladder-Cancer-2026.pdf",
+    "why": "La hematuria macroscópica indolora es una presentación característica del cáncer de vejiga. Corresponde evaluación urológica con cistoscopía y estudio de la vía superior según el contexto.",
+    "o": {
+      "A": "La hiperplasia prostática puede sangrar, pero no debe aceptarse como causa sin estudiar una hematuria visible indolora.",
+      "B": "El cáncer de próstata puede dar hematuria, sobre todo en enfermedad avanzada. Esta presentación obliga especialmente a investigar el urotelio.",
+      "D": "La litiasis puede producir hematuria incluso sin dolor, pero el patrón típico incluye cólico. La posibilidad de un cálculo no excluye neoplasia."
+    },
+    "stem": "Varón de 60 años, fumador, con hematuria macroscópica indolora, sin infección ni instrumentación reciente. Entre estas opciones, ¿qué diagnóstico debe descartarse especialmente durante la evaluación urológica?",
+    "options": [
+      "Hiperplasia prostática benigna",
+      "Adenocarcinoma de próstata",
+      "Carcinoma de vejiga",
+      "Litiasis renal"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-10:4",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Guideline on the Use of Iodinated Contrast Media in Patients With Kidney Disease, embolización de colesterol después del cateterismo",
+    "src_url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-19-0783/_pdf/-char/ja",
+    "why": "El deterioro renal diferido y las lesiones violáceas en los dedos tras un procedimiento arterial sugieren embolización de cristales de colesterol desde placas ateromatosas. Los pulsos pueden conservarse porque se ocluyen arterias pequeñas.",
+    "o": {
+      "A": "La hipertensión puede acompañar al daño renal, pero la presión aislada no explica las lesiones distales tras manipulación arterial.",
+      "B": "La lesión asociada a contraste suele aparecer durante los primeros días y no produce los típicos dedos azules por microembolias.",
+      "C": "La glomerulonefritis rápidamente progresiva suele producir un sedimento glomerular activo. No integra tan bien los signos isquémicos cutáneos poscateterismo."
+    },
+    "stem": "Varón de 78 años, tres semanas después de una coronariografía con angioplastia. Presenta deterioro renal progresivo, creatinina de 5,8 mg/dL y dedos violáceos dolorosos en ambos pies con pulsos pedios conservados. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hipertensión maligna como única causa",
+      "Lesión tubular por contraste",
+      "Glomerulonefritis rápidamente progresiva",
+      "Enfermedad renal ateroembólica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-10:5",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "CDC · Clinical Guidelines for Post-Streptococcal Glomerulonephritis, latencia, sedimento y complemento",
+    "src_url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html",
+    "why": "La latencia tras faringitis estreptocócica, la hematuria glomerular, el edema, la hipertensión, la oliguria y el C3 bajo apoyan glomerulonefritis postestreptocócica. La creatinina inicialmente normal no la excluye.",
+    "o": {
+      "A": "En la nefropatía por IgA la hematuria suele coincidir con la infección respiratoria o aparecer en los primeros días. La latencia de dos semanas y el C3 bajo favorecen otra etiología.",
+      "B": "Un cálculo suele causar hematuria no glomerular y dolor cólico. No explica los hematíes dismórficos, el edema y la caída de C3.",
+      "C": "La cistitis suele producir disuria y polaquiuria. No explica el síndrome nefrítico hipertensivo ni la hipocomplementemia."
+    },
+    "stem": "Paciente de 18 años con orina rojiza, edema facial, oliguria e hipertensión 15 días después de una faringitis estreptocócica documentada. Presenta hematíes dismórficos y C3 bajo. ¿Cuál es la primera sospecha diagnóstica?",
+    "options": [
+      "Nefropatía por IgA",
+      "Litiasis ureteral",
+      "Cistitis aguda",
+      "Glomerulonefritis postestreptocócica"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-10:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "KDIGO 2024 · CKD Guideline, recomendación 3.6.1 y punto de práctica 3.6.2",
+    "src_url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
+    "why": "La albuminuria persistente de categoría A3 establece daño renal pese al filtrado conservado. En ERC G2 A3 sin diabetes se recomienda un IECA o un ARA II, titulado según tolerancia. Se controlan presión, creatinina y potasio dentro de las 2–4 semanas del inicio o aumento de dosis.",
+    "o": {
+      "B": "Combinar IECA y ARA II aumenta el riesgo de hiperpotasemia y lesión renal aguda sin aportar el beneficio buscado.",
+      "C": "Una estatina puede estar indicada para prevención cardiovascular, pero no reemplaza el tratamiento antihipertensivo y antiproteinúrico.",
+      "D": "Un filtrado de 75 no descarta ERC cuando hay albuminuria persistente. La nefroprotección no debe demorarse hasta que caiga por debajo de 60."
+    },
+    "stem": "Mujer de 68 años con HTA, sin diabetes. Tiene filtrado estimado de 75 mL/min/1,73 m² y cociente albúmina/creatinina de 400 mg/g confirmado en muestras separadas por cuatro meses. Potasio normal, sin contraindicación al bloqueo del sistema renina-angiotensina. Además del manejo global del riesgo cardiovascular, ¿qué intervención farmacológica ofrece nefroprotección?",
+    "options": [
+      "Iniciar un IECA o un ARA II y controlar creatinina y potasio",
+      "Combinar un IECA y un ARA II",
+      "Usar una estatina como único tratamiento de la hipertensión y la albuminuria",
+      "Diferir el tratamiento hasta que el filtrado sea menor de 60"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-10:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Manual MSD Profesional · Overview of Nephritic Syndrome, sedimento y presentación",
+    "src_url": "https://www.msdmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephritic-syndrome",
+    "why": "La hematuria con cilindros hemáticos, oliguria, hipertensión y deterioro renal define un síndrome nefrítico. La presión de 190/110 mmHg y la lesión renal requieren evaluación urgente.",
+    "o": {
+      "A": "El síndrome nefrótico se define por proteinuria intensa con hipoalbuminemia. Los cilindros hemáticos orientan en cambio a inflamación glomerular.",
+      "C": "Un traumatismo urológico puede producir hematuria, pero no causa típicamente cilindros hemáticos, que se forman dentro del túbulo.",
+      "D": "La infección urinaria baja suele causar disuria y polaquiuria, sin cilindros hemáticos ni caída del filtrado en este patrón.",
+      "E": "La pielonefritis se asocia con fiebre, dolor lumbar y piuria, a veces con cilindros leucocitarios. El sedimento aquí es glomerular."
+    }
+  },
+  {
+    "originalId": "pdf-validado-10:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Manual MSD Profesional · Urinary Diagnostic Indices in Prerenal Acute Kidney Injury and Acute Tubular Injury",
+    "src_url": "https://www.msdmanuals.com/professional/multimedia/table/urinary-diagnostic-indices-in-prerenal-acute-kidney-injury-and-acute-tubular-injury",
+    "why": "La caída de perfusión activa la retención tubular de sodio y agua. En el cuadro clásico hay oliguria, poco sodio urinario y orina concentrada. Los índices se interpretan junto con la clínica.",
+    "o": {
+      "A": "Con hipoperfusión y función tubular preservada el riñón retiene sodio, por lo que no se espera un sodio urinario alto.",
+      "B": "Aunque puede haber lesión prerrenal sin oliguria, una orina diluida no es el patrón esperado ante hipovolemia con capacidad de concentración intacta.",
+      "D": "Conservar la capacidad de concentrar orina no explica la natriuresis alta que propone esta opción.",
+      "E": "Cuando los túbulos responden a la hipovolemia, la fracción excretada de sodio suele ser baja. Los diuréticos pueden modificar este índice."
+    },
+    "stem": "En un adulto con lesión renal aguda por hipovolemia reciente, sin diuréticos, enfermedad renal crónica ni lesión tubular, ¿cuál es el patrón urinario clásico?",
+    "options": [
+      "Oliguria, sodio alto y osmolaridad alta en orina",
+      "Oliguria o no, sodio bajo y osmolaridad baja en orina",
+      "Oliguria, sodio bajo y osmolaridad alta en orina",
+      "Oliguria o no, sodio alto y osmolaridad alta en orina",
+      "Oliguria con excreción fraccional de sodio alta"
+    ]
+  },
+  {
+    "originalId": "area-7:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Algoritmo de manejo de infecciones ginecológicas, vaginosis bacteriana y criterios de Amsel",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-de-infecciones-ginecoloigica.pdf",
+    "why": "El flujo homogéneo grisáceo, el pH superior a 4,5 y el olor a aminas reúnen tres criterios de Amsel y orientan a vaginosis bacteriana.",
+    "o": {
+      "B": "La candidiasis suele dar prurito y flujo grumoso con pH vaginal conservado. No suele dar prueba de aminas positiva.",
+      "C": "La tricomoniasis también puede elevar el pH, pero suele producir flujo inflamatorio y a veces espumoso. La combinación descrita favorece vaginosis.",
+      "D": "La cervicitis gonocócica suele producir exudado mucopurulento endocervical o sangrado por contacto. Estos hallazgos vaginales favorecen otro diagnóstico."
+    }
+  },
+  {
+    "originalId": "area-7:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "OSECAC · Guía de práctica clínica de miomas uterinos, tratamiento quirúrgico",
+    "src_url": "https://registro.osecac.org.ar/documentos/guias_medicas/GPC%202008/Ginecologia/Gin-70%20Miomas%20Uterinos_v0-14.pdf",
+    "why": "La histerectomía ofrece tratamiento definitivo del sangrado y del efecto de masa porque extirpa el útero. En esta paciente la elección responde a sus síntomas y preferencias, tras discutir alternativas.",
+    "o": {
+      "B": "La miomectomía conserva el útero y es útil cuando se desea preservarlo. Pueden desarrollarse nuevos miomas.",
+      "C": "Los análogos de GnRH pueden disminuir transitoriamente el volumen y el sangrado, por ejemplo antes de una cirugía. Su efecto no es una solución definitiva.",
+      "D": "La embolización es una alternativa de preservación uterina. Puede mejorar los síntomas, pero a veces requiere una intervención posterior."
+    },
+    "stem": "Paciente de 44 años con sangrado menstrual abundante persistente, anemia y síntomas compresivos por múltiples miomas, con útero hasta el ombligo. Fracasó el manejo médico. Tras discutir las alternativas, solicita tratamiento quirúrgico definitivo sin conservar el útero y es apta para cirugía. ¿Qué opción cumple ese objetivo?",
+    "options": [
+      "Histerectomía total",
+      "Miomectomía",
+      "Análogos de GnRH",
+      "Embolización de arterias uterinas"
+    ]
+  },
+  {
+    "originalId": "area-7:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Ministerio de Salud de la Nación · Métodos anticonceptivos: guía práctica para profesionales de la salud, anticonceptivos hormonales combinados",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-08/Guia_MAC_2023_8_8_1082023.pdf",
+    "why": "Antes de indicar estrógeno y progestágeno se evalúan antecedentes relevantes (por ejemplo, migraña con aura o trombosis), posibilidad de embarazo y presión arterial. Con esos datos se valoran los criterios de elegibilidad.",
+    "o": {
+      "A": "La presión arterial es importante, pero no se indica hepatograma de rutina a una paciente sana sin sospecha de hepatopatía. También deben relevarse antecedentes.",
+      "B": "La anamnesis permite identificar contraindicaciones. Un hepatograma no sustituye la medición de la presión arterial.",
+      "C": "La ecografía ginecológica no es un requisito sistemático para iniciar anticoncepción hormonal combinada en una paciente asintomática."
+    },
+    "stem": "En una paciente sana y asintomática que solicita iniciar anticonceptivos orales combinados, ¿qué evaluación clínica de estas opciones se recomienda de rutina?",
+    "options": [
+      "Control de TA, hepatograma",
+      "Anamnesis, hepatograma",
+      "Control de TA, ecografía ginecológica",
+      "Anamnesis, control de TA"
+    ]
+  },
+  {
+    "originalId": "area-7:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Occult breast cancer: Where are we at?, definición y evaluación por imágenes",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7599122/",
+    "why": "Una metástasis axilar compatible con origen mamario, sin primario identificable en la evaluación clínica y por imágenes de la mama, corresponde a la presentación clásica de carcinoma mamario oculto.",
+    "o": {
+      "B": "Un nódulo palpable es clínicamente evidente aunque la mamografía resulte negativa. Requiere estudio dirigido.",
+      "C": "El método que detecta la adenopatía no define el diagnóstico. Hay que demostrar compromiso metastásico compatible con origen mamario y buscar el primario.",
+      "D": "Un primario visto en mamografía es detectable por imágenes aunque no se palpe. Se trata de una lesión no palpable, no de este cuadro."
+    },
+    "stem": "¿Qué presentación corresponde a un carcinoma de mama oculto con compromiso axilar?",
+    "options": [
+      "Metástasis axilar confirmada compatible con origen mamario, sin primario visible en el examen, mamografía, ecografía ni resonancia mamaria",
+      "Nódulo mamario palpable no visible en mamografía",
+      "Adenopatía axilar detectada por mamografía sin estudio histológico",
+      "Lesión primaria mamaria no palpable pero identificada por mamografía"
+    ]
+  },
+  {
+    "originalId": "area-7:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Cáncer de cuello de útero, vacunación y tamizaje",
+    "src_url": "https://www.argentina.gob.ar/salud/cancer/tipos/cancer-de-cuello-de-utero-ccu",
+    "why": "La vacunación contra el VPH previene infecciones por tipos oncogénicos incluidos en la vacuna y reduce el riesgo posterior de lesiones precursoras y cáncer. Es prevención primaria y no sustituye el tamizaje.",
+    "o": {
+      "A": "El Papanicolaou detecta alteraciones celulares ya existentes. Es una herramienta de tamizaje y prevención secundaria.",
+      "C": "La colposcopía permite estudiar hallazgos sospechosos y dirigir biopsias. No evita la adquisición de VPH.",
+      "D": "El tacto vaginal no previene la infección ni es una prueba de tamizaje de lesiones precursoras cervicales."
+    }
+  },
+  {
+    "originalId": "area-7:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "CMQCC · Diagnostic criteria for preeclampsia, apéndice B basado en el boletín ACOG 222",
+    "src_url": "https://opqic.org/wp-content/uploads/2025/12/MOD_CMQCC_LDA_Toolkit_110425.pdf",
+    "why": "Después de las 20 semanas, una presión sistólica de al menos 140 o una diastólica de al menos 90 mmHg, confirmada en dos mediciones separadas por al menos cuatro horas, más proteinuria de 300 mg o más en 24 horas, cumple criterios. También puede diagnosticarse sin proteinuria si hay disfunción orgánica compatible. La hipertensión grave se confirma en minutos para tratarla sin demora.",
+    "o": {
+      "B": "Exigir 160 mmHg de sistólica o 3 g de proteinuria dejaría fuera casos que ya cumplen criterios. La proteinuria masiva no es indispensable.",
+      "C": "El edema aislado es frecuente en embarazos normales y no reemplaza la hipertensión ni demuestra disfunción orgánica.",
+      "D": "La proteinuria aislada merece estudio, pero sin hipertensión no cumple esta definición de preeclampsia."
+    },
+    "stem": "Embarazada previamente normotensa, de 30 semanas, sin enfermedad renal previa. Según los criterios ACOG, ¿qué combinación de hallazgos es suficiente para diagnosticar preeclampsia con proteinuria?",
+    "options": [
+      "TAS ≥140 o TAD ≥90 mmHg en dos mediciones separadas por al menos 4 horas y proteinuria ≥300 mg/24 h",
+      "Se requieren siempre TAS ≥160 mmHg y proteinuria ≥3 g/24 h",
+      "Edema de miembros inferiores con presión arterial normal",
+      "Proteinuria aislada de 300 mg/24 h con presión arterial normal"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
