@@ -15353,6 +15353,378 @@
       "Tiroglobulina",
       "PTH"
     ]
+  },
+  {
+    "originalId": "area-5:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ADA 2026 · Prevention or Delay of Diabetes, recomendación 3.7",
+    "src_url": "https://doi.org/10.2337/dc26-s003",
+    "why": "La glucemia y la HbA1c están en rango de prediabetes. Corresponde ofrecer un programa de alimentación, actividad física y reducción de peso. Por la edad, el IMC de 36, la glucemia de 118 y la HbA1c de 6,1 %, también corresponde considerar metformina junto con el paciente.",
+    "o": {
+      "A": "Esperar sin seguimiento ni intervención estructurada pierde una oportunidad de prevenir o retrasar la diabetes en una persona de alto riesgo.",
+      "C": "La glucemia en ayunas no alcanza 126 mg/dL ni la HbA1c llega a 6,5 %. Estos datos no establecen diabetes.",
+      "D": "Ambos marcadores ya están alterados. Un consejo aislado sobre el peso no reemplaza un programa preventivo con seguimiento."
+    },
+    "stem": "Varón de 54 años con IMC de 36 kg/m², glucemia plasmática en ayunas de 118 mg/dL y HbA1c de 6,1 % persistentes. Está asintomático y tiene función renal conservada. Según ADA 2026, ¿qué estrategia preventiva corresponde discutir?",
+    "options": [
+      "Esperar sin intervención estructurada ni seguimiento",
+      "Ofrecer cambios intensivos de hábitos y considerar metformina por su alto riesgo",
+      "Diagnosticar diabetes tipo 2 e iniciar tratamiento como tal",
+      "Considerar ambos valores normales y dar solo un consejo sobre el peso"
+    ]
+  },
+  {
+    "originalId": "area-5:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Guía nacional de diabetes mellitus tipo 2, criterios diagnósticos",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2021-01/guia-nacional-practica-clinica-diabetes-mellitius-tipo2_version-abreviada.pdf",
+    "why": "Las determinaciones de 153 y 136 mg/dL en días distintos superan el umbral de 126 mg/dL. El valor intermedio de 118 no invalida las otras dos mediciones realizadas en condiciones adecuadas.",
+    "o": {
+      "A": "La PTOG puede aclarar situaciones dudosas, pero no es necesaria cuando ya hay dos glucemias plasmáticas en ayunas en rango diagnóstico.",
+      "C": "La insulinemia y el péptido C no se utilizan para confirmar hiperglucemia diagnóstica. El péptido C tiene indicaciones seleccionadas para valorar la secreción de insulina.",
+      "D": "La HbA1c puede aportar un valor basal para el seguimiento. No se requiere una tercera prueba para confirmar estos resultados."
+    },
+    "stem": "Varón de 58 años sin síntomas ni enfermedad aguda. En tres días distintos se obtienen glucemias plasmáticas de laboratorio, siempre tras al menos ocho horas de ayuno, de 153, 118 y 136 mg/dL. ¿Qué conclusión corresponde?",
+    "options": [
+      "Solicitar PTOG con 75g de glucosa",
+      "Confirmar diagnóstico de diabetes mellitus",
+      "Solicitar insulinemia basal o péptido C",
+      "Solicitar HbA1c para confirmar diagnóstico"
+    ]
+  },
+  {
+    "originalId": "area-5:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NHS Scotland · Drug specific monitoring document: Lithium, manejo de la disfunción tiroidea",
+    "src_url": "https://www.rightdecisions.scot.nhs.uk/media/pdgan5bs/lithium-drug-specific-monitoring-document.pdf",
+    "why": "Una TSH elevada con T4 libre baja indica hipotiroidismo primario manifiesto. Se inicia levotiroxina y se controla la TSH. Si el litio es eficaz y no hay toxicidad u otra indicación de suspenderlo, puede mantenerse.",
+    "o": {
+      "B": "Interrumpir el litio y esperar deja sin tratar un hipotiroidismo manifiesto y puede desestabilizar el trastorno del ánimo.",
+      "C": "La alteración tiroidea tratable no obliga por sí sola a sustituir un estabilizador eficaz por quetiapina.",
+      "D": "El reemplazo tiroideo está indicado, pero la suspensión automática del litio no lo está."
+    },
+    "stem": "Paciente con trastorno bipolar estable bajo litio, sin toxicidad ni otra indicación de retirarlo. Presenta cansancio, TSH de 12 mUI/L y T4 libre por debajo del rango de referencia. ¿Qué estrategia corresponde?",
+    "options": [
+      "Iniciar levotiroxina sin suspender litio",
+      "Suspender litio y controlar niveles tiroideos en un mes",
+      "Suspender litio, rotar a quetiapina e iniciar levotiroxina",
+      "Suspender litio e iniciar levotiroxina"
+    ]
+  },
+  {
+    "originalId": "area-5:7",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ATA · Diagnosis and Management of Hyperthyroidism, interpretación de la captación tiroidea",
+    "src_url": "https://journals.sagepub.com/doi/full/10.1089/thy.2016.0229",
+    "why": "La tirotoxicosis con múltiples nódulos hipercaptantes y supresión del tejido entre ellos orienta a bocio multinodular tóxico.",
+    "o": {
+      "A": "Graves suele producir captación aumentada de distribución difusa. Aquí se describen varios focos autónomos que coinciden con nódulos.",
+      "C": "La tiroiditis destructiva libera hormona preformada y habitualmente presenta captación global baja.",
+      "D": "El adenoma tóxico suele mostrar un único foco hipercaptante con supresión del resto de la glándula."
+    },
+    "stem": "Paciente con intolerancia al calor, pérdida de peso y bocio nodular. TSH de 0,02 mUI/L, T3 y T4 libre elevadas, TRAb negativos. El centellograma muestra varios nódulos hipercaptantes con supresión del tejido entre ellos. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Enfermedad de Graves",
+      "Bocio nodular tóxico",
+      "Tiroiditis subaguda",
+      "Adenoma tóxico"
+    ]
+  },
+  {
+    "originalId": "area-5:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ADA 2026 · Diagnosis and Classification of Diabetes, criterios diagnósticos y diabetes tipo 1",
+    "src_url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+    "why": "Los síntomas clásicos con glucemia plasmática al azar mayor de 200 mg/dL permiten diagnosticar diabetes. La evolución catabólica y los autoanticuerpos anti-GAD positivos apoyan diabetes tipo 1. Se inicia insulina y se evalúan de inmediato cetonas, equilibrio ácido-base, electrolitos e hidratación.",
+    "o": {
+      "B": "La hiperglucemia sintomática ya establece diabetes y no requiere una PTOG. Dieta y ejercicio solos no corrigen el déficit de insulina.",
+      "C": "La glucemia está elevada, no disminuida. Administrar glucosa no trata el cuadro.",
+      "D": "El fenotipo catabólico y la autoinmunidad orientan a diabetes tipo 1. La metformina sola dejaría sin corregir la insulinopenia."
+    },
+    "stem": "Mujer de 22 años con poliuria, polidipsia y pérdida rápida de peso. Tiene glucemia plasmática al azar de 320 mg/dL y anticuerpos anti-GAD positivos. ¿Qué interpretación y conducta inicial corresponden?",
+    "options": [
+      "Diabetes tipo 1: evaluar de inmediato si hay cetoacidosis e iniciar insulinoterapia según el estado clínico",
+      "Síndrome metabólico: confirmar con PTOG e indicar solo dieta y ejercicio",
+      "Hipoglucemia reactiva: administrar glucosa",
+      "Diabetes tipo 2: iniciar metformina como única intervención"
+    ]
+  },
+  {
+    "originalId": "area-5:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ADA · Glycemic Goals and Hypoglycemia, cuadro de criterios diagnósticos de crisis hiperglucémicas",
+    "src_url": "https://diabetesjournals.org/clinical/article/doi/10.2337/cd25-a006/158045/Section-6-Glycemic-Goals-and-Hypoglycemia",
+    "why": "La glucemia mayor de 600 mg/dL con osmolalidad total mayor de 320 mOsm/kg, sin cetonemia significativa ni acidosis, corresponde a estado hiperosmolar hiperglucémico. La diuresis osmótica favorece deshidratación y deterioro del sensorio.",
+    "o": {
+      "A": "La cetoacidosis requiere cetosis y acidosis metabólica. El beta-hidroxibutirato bajo, el pH normal y el bicarbonato conservado no cumplen esos criterios.",
+      "C": "La hipoglucemia puede alterar el sensorio, pero la medición documenta hiperglucemia marcada.",
+      "D": "La diabetes insípida causa pérdida de agua libre, sin explicar por sí misma una glucemia de 670 mg/dL."
+    },
+    "stem": "Mujer con diabetes tipo 2, letargo, poliuria y deshidratación. Glucemia de 670 mg/dL, osmolalidad sérica total de 340 mOsm/kg, beta-hidroxibutirato de 0,5 mmol/L, pH venoso de 7,38 y bicarbonato de 24 mmol/L. ¿Qué crisis metabólica presenta?",
+    "options": [
+      "Cetoacidosis diabética",
+      "Estado hiperosmolar hiperglucémico",
+      "Hipoglucemia",
+      "Diabetes insípida"
+    ]
+  },
+  {
+    "originalId": "area-5:10",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Endocrine Society · Primary Adrenal Insufficiency, recomendaciones diagnósticas",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+    "why": "El déficit de cortisol eleva la ACTH y favorece la hiperpigmentación. El déficit mineralocorticoide contribuye a la pérdida de sodio y al ortostatismo. El conjunto orienta a insuficiencia suprarrenal primaria.",
+    "o": {
+      "A": "El hipotiroidismo puede producir fatiga e hiponatremia, pero no explica bien la hiperpigmentación de mucosas y la pérdida de peso.",
+      "C": "La ferropenia puede causar cansancio y mareos, pero se asocia a palidez y no explica la hiponatremia con hiperpigmentación.",
+      "D": "El exceso de cortisol suele causar aumento de peso, hipertensión y debilidad proximal. El patrón clínico apunta a déficit hormonal."
+    }
+  },
+  {
+    "originalId": "area-5:11",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Endocrine Society 2025 · Primary Aldosteronism, interpretación de aldosterona y renina",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2",
+    "why": "La aldosterona elevada pese a renina suprimida orienta a producción autónoma. La retención de sodio favorece la hipertensión y el aumento de las pérdidas renales de potasio y protones explica la hipopotasemia con alcalosis.",
+    "o": {
+      "B": "La hipoperfusión renal por estenosis suele estimular renina y producir hiperaldosteronismo secundario.",
+      "C": "El hipercortisolismo intenso puede imitar un exceso mineralocorticoide, pero no explica la secreción autónoma de aldosterona documentada.",
+      "D": "El exceso de catecolaminas suele acompañarse de crisis de palpitaciones, cefalea y sudoración. No da típicamente este perfil de aldosterona y renina."
+    },
+    "stem": "Paciente con hipertensión, debilidad muscular, hipopotasemia espontánea y alcalosis metabólica. Tras corregir el potasio y contemplar la interferencia farmacológica, se confirma aldosterona elevada con renina suprimida. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hiperaldosteronismo primario",
+      "Estenosis de la arteria renal",
+      "Síndrome de Cushing",
+      "Feocromocitoma"
+    ]
+  },
+  {
+    "originalId": "area-5:12",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "NICE NG145 · Thyroid disease, pruebas ante sospecha de disfunción tiroidea y tirotoxicosis",
+    "src_url": "https://www.nice.org.uk/guidance/NG145/chapter/recommendations",
+    "why": "La TSH suprimida con aumento de T4 libre y/o T3 documenta tirotoxicosis primaria. Los TRAb ayudan después a confirmar que la causa es Graves.",
+    "o": {
+      "A": "La glucemia no mide producción de hormona tiroidea y no confirma tirotoxicosis.",
+      "B": "Cortisol y ACTH evalúan el eje suprarrenal, no el tiroideo.",
+      "D": "El ECG puede identificar taquicardia o fibrilación auricular, pero no confirma la alteración hormonal."
+    },
+    "stem": "Mujer de 28 años con palpitaciones, pérdida de peso, temblor y exoftalmos. Antes de establecer la etiología, ¿qué estudio permite documentar bioquímicamente la tirotoxicosis?",
+    "options": [
+      "Glucemia plasmática",
+      "Cortisol y ACTH",
+      "TSH y, si está baja, T4 libre y T3 libre",
+      "Electrocardiograma"
+    ]
+  },
+  {
+    "originalId": "area-5:13",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "NCI · Thyroid Cancer Treatment (PDQ), carcinoma anaplásico, características y pronóstico",
+    "src_url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+    "why": "El anaplásico es indiferenciado, invade rápidamente estructuras cervicales y suele presentarse con enfermedad avanzada. Es el de peor pronóstico entre los cuatro tipos propuestos.",
+    "o": {
+      "A": "El carcinoma papilar es diferenciado y suele tener buen pronóstico, en particular cuando está localizado.",
+      "B": "El folicular puede diseminarse por vía hematógena, pero su evolución habitual es más favorable que la del anaplásico.",
+      "C": "El carcinoma medular deriva de células C y su pronóstico depende del estadio. No es el de peor pronóstico global entre estas opciones."
+    }
+  },
+  {
+    "originalId": "area-5:14",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NICE NG243 · Adrenal insufficiency, tabla 2: reemplazo corticoideo en adultos",
+    "src_url": "https://www.nice.org.uk/guidance/ng243/resources/adrenal-insufficiency-identification-and-management-pdf-66143954919877",
+    "why": "Para el reemplazo glucocorticoide habitual en un adulto estable con insuficiencia suprarrenal primaria se prefiere hidrocortisona oral fraccionada. Si hay déficit de aldosterona también se repone mineralocorticoide con fludrocortisona.",
+    "o": {
+      "A": "La DHEA puede considerarse en situaciones seleccionadas con síntomas persistentes. No reemplaza el cortisol.",
+      "C": "La insulina no repone hormonas suprarrenales y puede agravar la hipoglucemia.",
+      "D": "La levotiroxina está indicada para hipotiroidismo. Si coexisten ambos déficits, se asegura primero la cobertura glucocorticoide."
+    },
+    "stem": "Paciente de 46 años con insuficiencia suprarrenal primaria confirmada. Está estable, tolera la vía oral y no presenta crisis. ¿Cuál es el glucocorticoide de primera elección para el reemplazo habitual?",
+    "options": [
+      "DHEA",
+      "Hidrocortisona",
+      "Insulina",
+      "Levotiroxina"
+    ]
+  },
+  {
+    "originalId": "area-5:15",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Guía nacional de diabetes mellitus tipo 2, diagnóstico",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2021-01/guia-nacional-practica-clinica-diabetes-mellitius-tipo2_version-abreviada.pdf",
+    "why": "La glucemia en ayunas supera 126 mg/dL en dos determinaciones. La HbA1c de 7,4 % también es compatible con diabetes. La instalación gradual, la obesidad y los antecedentes familiares apoyan el tipo 2 como hipótesis más probable.",
+    "o": {
+      "B": "Puede coexistir síndrome metabólico, pero no corresponde clasificarlo como síndrome metabólico sin diabetes cuando se cumplen criterios glucémicos.",
+      "C": "La diabetes autoinmune puede debutar en adultos. En este caso la evolución gradual sin cetosis ni adelgazamiento y el contexto metabólico favorecen tipo 2.",
+      "D": "La resistencia renal a la vasopresina causa poliuria con orina diluida, pero no explica la hiperglucemia persistente ni la HbA1c elevada."
+    },
+    "stem": "Varón de 58 años con poliuria y visión borrosa de aparición gradual, IMC de 32, hipertensión y familiares con diabetes tipo 2. Sin cetosis ni pérdida de peso. Dos glucemias plasmáticas en ayunas de 142 y 145 mg/dL y HbA1c de 7,4 %. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Diabetes mellitus tipo 2",
+      "Síndrome metabólico sin DBT",
+      "DM tipo 1",
+      "Diabetes insípida nefrogénica"
+    ]
+  },
+  {
+    "originalId": "area-5:16",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Insulinización oportuna en el primer nivel de atención, clasificación de insulinas",
+    "src_url": "https://iah.msal.gov.ar/doc/Insunulizacion%20oportuna%20en%20el%20primer%20nivel%20de%20atenci%C3%B3n.pdf",
+    "why": "La insulina aspart convencional es un análogo de acción rápida utilizado para la cobertura prandial. No aporta la cobertura basal sostenida de las otras opciones.",
+    "o": {
+      "A": "La degludec es un análogo basal de acción ultraprolongada.",
+      "C": "La glargina tiene acción prolongada y se utiliza como insulina basal.",
+      "D": "El detemir es un análogo basal de acción prolongada. La duración puede variar según dosis y paciente."
+    }
+  },
+  {
+    "originalId": "area-5:17",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NIDDK · Hashimoto’s Disease, diagnóstico y anticuerpos anti-TPO",
+    "src_url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease?dkrd=www2.niddk.nih.gov",
+    "why": "La TSH elevada y la T4 libre baja indican hipotiroidismo primario manifiesto. Los anti-TPO positivos apoyan la etiología autoinmune de Hashimoto.",
+    "o": {
+      "B": "El hipercortisolismo puede causar aumento de peso, pero no explica la combinación de déficit de T4 libre, TSH elevada y anti-TPO positivos.",
+      "C": "La anemia puede dar cansancio, pero no explica el patrón hormonal tiroideo.",
+      "D": "El hipogonadismo puede alterar el peso y la energía, pero no justifica las pruebas tiroideas ni los autoanticuerpos."
+    },
+    "stem": "Mujer de 42 años con aumento de peso, cansancio, constipación, TSH elevada, T4 libre baja y anti-TPO positivos. ¿Diagnóstico más probable?",
+    "options": [
+      "Hipotiroidismo primario por tiroiditis de Hashimoto.",
+      "Síndrome de Cushing",
+      "Anemia crónica",
+      "Hipogonadismo"
+    ]
+  },
+  {
+    "originalId": "area-5:18",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Fifth International Workshop · Evaluation and Management of Primary Hyperparathyroidism, criterios diagnósticos",
+    "src_url": "https://onlinelibrary.wiley.com/doi/full/10.1002%2Fjbmr.4677",
+    "why": "La hipercalcemia confirmada con PTH elevada es PTH-dependiente. La litiasis renal recurrente apoya hiperparatiroidismo primario. La evaluación incluye función renal y excreción urinaria de calcio según el contexto.",
+    "o": {
+      "B": "En la hipercalcemia por metástasis óseas la PTH endógena debería estar suprimida.",
+      "C": "El hipoparatiroidismo suele producir hipocalcemia con PTH baja o inapropiadamente normal.",
+      "D": "La nefropatía diabética no explica este patrón con función renal conservada. El hiperparatiroidismo secundario de la enfermedad renal crónica suele cursar con calcio normal o bajo."
+    },
+    "stem": "Paciente de 50 años con litiasis renal recurrente, debilidad y constipación. En dos determinaciones separadas por tres semanas presenta calcio corregido elevado y PTH elevada, con función renal conservada. No recibe litio ni tiazidas. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hiperparatiroidismo primario",
+      "Hipercalcemia secundaria a metástasis óseas",
+      "Hipoparatiroidismo",
+      "Nefropatía diabética"
+    ]
+  },
+  {
+    "originalId": "area-5:19",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Sociedad Argentina de Hipertensión Arterial · Consenso, criterios de síndrome metabólico",
+    "src_url": "https://www.saha.org.ar/documentos/publicaciones/guiasyconsensos/CONSENSO-SAHA-1.pdf",
+    "why": "La asociación de adiposidad abdominal, presión elevada, triglicéridos altos, HDL bajo y glucemia en ayunas alterada cumple criterios de síndrome metabólico. Alcanza con tres de sus cinco componentes.",
+    "o": {
+      "A": "Una glucemia en ayunas de 110 mg/dL no alcanza el umbral diagnóstico de diabetes. Los datos aportados no demuestran diabetes tipo 2.",
+      "C": "La resistencia a la insulina es un mecanismo frecuente del cuadro, pero el diagnóstico clínico que reúne los cinco componentes es síndrome metabólico.",
+      "D": "Una dislipidemia familiar puede elevar los lípidos, pero no integra por sí sola hipertensión, adiposidad central y glucemia alterada."
+    },
+    "stem": "Varón de 50 años con cintura de 110 cm, presión arterial de 140/90 mmHg, glucemia en ayunas de 110 mg/dL, triglicéridos de 210 mg/dL y HDL de 36 mg/dL. ¿Qué síndrome clínico definen estos hallazgos?",
+    "options": [
+      "Diabetes mellitus tipo 2",
+      "Síndrome metabólico",
+      "Resistencia a la insulina",
+      "Hiperlipoproteinemia familiar"
+    ]
+  },
+  {
+    "originalId": "area-5:20",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NICE NG145 · Thyroid disease, recomendación 1.3.1: anticuerpos anti-TPO",
+    "src_url": "https://www.nice.org.uk/guidance/NG145/chapter/recommendations",
+    "why": "La TSH elevada y la T4 libre baja ya demuestran hipotiroidismo primario. Los anti-TPO son los anticuerpos de primera elección para apoyar una etiología autoinmune.",
+    "o": {
+      "A": "Los anti-tiroglobulina también pueden aparecer en Hashimoto, pero no constituyen la prueba inicial recomendada para investigar la causa autoinmune de una TSH elevada.",
+      "C": "Los TRAb se utilizan sobre todo para investigar enfermedad de Graves en una persona con tirotoxicosis.",
+      "D": "Los anti-transglutaminasa se solicitan ante sospecha de enfermedad celíaca. No identifican autoinmunidad tiroidea."
+    },
+    "stem": "Mujer de 45 años con fatiga, piel seca y bocio difuso. Presenta TSH elevada y T4 libre baja. ¿Qué anticuerpo se recomienda medir inicialmente para evaluar si el hipotiroidismo primario tiene causa autoinmune?",
+    "options": [
+      "Anticuerpos anti-tiroglobulina",
+      "Anticuerpos anti-TPO.",
+      "Anticuerpos anti-receptores de TSH (TRAb)",
+      "Anticuerpos anti-transglutaminasa"
+    ]
+  },
+  {
+    "originalId": "area-5:21",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "ANMAT · Disposición 5255/2023, prospecto de Forxiga: indicaciones terapéuticas",
+    "src_url": "https://boletin.anmat.gob.ar/julio_2023/Dispo_5255-23.pdf",
+    "why": "La diabetes insípida refleja déficit de vasopresina o resistencia a su acción. La dapagliflozina induce glucosuria al inhibir SGLT2 y no es tratamiento de ese trastorno.",
+    "o": {
+      "A": "La dapagliflozina está indicada para mejorar el control glucémico en personas seleccionadas con diabetes tipo 2.",
+      "B": "La insuficiencia cardíaca crónica sintomática es una indicación aprobada en adultos, incluso sin diabetes tipo 2.",
+      "C": "La enfermedad renal crónica es otra indicación en adultos. Se evalúan función renal y condiciones de uso antes de prescribir."
+    }
+  },
+  {
+    "originalId": "area-6:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "CDC · Clinical Guidelines for Post-Streptococcal Glomerulonephritis, latencia, presentación y laboratorio",
+    "src_url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html",
+    "why": "Edema, hipertensión, oliguria y hematuria glomerular constituyen un síndrome nefrítico. La latencia después de la faringitis estreptocócica y el consumo de C3 apoyan glomerulonefritis postestreptocócica.",
+    "o": {
+      "B": "El síndrome nefrótico se caracteriza por proteinuria intensa e hipoalbuminemia. El sedimento con cilindros hemáticos y la hipocomplementemia orientan a nefritis.",
+      "C": "La exposición a amoxicilina o ibuprofeno obliga a considerar nefritis intersticial, pero esta suele acompañarse de piuria. El sedimento glomerular y el C3 bajo favorecen la causa postinfecciosa.",
+      "D": "La lesión tubular aguda se asocia con células epiteliales tubulares y cilindros granulosos pardos. No explica bien los cilindros hemáticos ni la caída del complemento."
+    },
+    "stem": "Adolescente de 17 años con edema, oliguria y presión de 150/100 mmHg doce días después de una faringitis por estreptococo del grupo A tratada con amoxicilina. También tomó ibuprofeno. Presenta creatinina elevada, hematíes dismórficos, cilindros hemáticos y C3 bajo. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "IRA secundaria a glomerulonefritis postinfecciosa",
+      "Síndrome nefrótico",
+      "Nefritis intersticial aguda",
+      "Necrosis tubular aguda"
+    ]
+  },
+  {
+    "originalId": "area-6:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Manual MSD Profesional · Acute Tubular Necrosis, sedimento urinario y diagnóstico diferencial",
+    "src_url": "https://www.msdmanuals.com/professional/nephrology/tubulointerstitial-diseases/acute-tubular-necrosis-atn",
+    "why": "La hipovolemia prolongada puede evolucionar de azotemia prerrenal a lesión tubular isquémica. El AINE puede agravar la caída de perfusión. Las células tubulares y los cilindros granulosos pardos apoyan lesión tubular aguda, tradicionalmente llamada necrosis tubular aguda.",
+    "o": {
+      "A": "En una glomerulonefritis son más característicos los hematíes dismórficos y los cilindros hemáticos. El sedimento descrito localiza la lesión en el túbulo.",
+      "B": "La lesión posrenal requiere investigar obstrucción al flujo urinario. La ecografía y el sedimento orientan a otro mecanismo.",
+      "C": "La nefropatía membranosa suele presentarse con proteinuria de rango nefrótico. No es la explicación típica de oliguria aguda tras hipoperfusión con cilindros epiteliales."
+    },
+    "stem": "Paciente de 24 años con gastroenteritis y pérdidas intensas, hipotensión prolongada y consumo de ibuprofeno. Tras corregir la volemia persiste oligúrico, con creatinina de 3,4 mg/dL. El sedimento muestra células epiteliales tubulares y cilindros granulosos pardos. La ecografía no muestra dilatación de la vía urinaria. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Glomerulonefritis",
+      "Fracaso obstructivo",
+      "Nefritis membranosa",
+      "Necrosis tubular aguda"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
