@@ -261,9 +261,29 @@ const answerBlock = [
   ['area-8', 77, 'C', '2026-11-30', 'pdf-validado-9:1'],
   ...Array.from('BCABAACAABB', (answer, i) => ['area-9', 1 + i, answer, '2026-11-30']),
   ...Array.from('BACCAAADABDAC', (answer, i) => ['area-9', 12 + i, answer, '2026-11-30']),
-  ...Array.from('BCBDBDB', (answer, i) => ['area-9', 25 + i, answer, '2026-11-30', 'pdf-novas-6:' + (1 + i)])
+  ...Array.from('BCBDBDB', (answer, i) => ['area-9', 25 + i, answer, '2026-11-30', 'pdf-novas-6:' + (1 + i)]),
+  ['area-9', 32, 'C', '2026-11-30', 'pdf-novas-6:8'],
+  ['area-9', 33, 'D', '2026-11-30', 'pdf-novas-6:9'],
+  ['area-9', 34, 'B', '2026-11-30', 'pdf-novas-6:10'],
+  ['area-9', 35, 'D', '2026-11-30', 'pdf-novas-6:11'],
+  ['area-9', 36, 'C', '2026-11-30', 'pdf-novas-6:12'],
+  ['area-9', 37, 'D', '2026-11-30', 'pdf-novas-6:13'],
+  ['area-9', 38, 'C', '2026-11-30', 'pdf-novas-6:14'],
+  ['area-9', 39, 'A', '2026-11-30', 'pdf-novas-6:15'],
+  ['area-9', 40, 'B', '2026-11-30', 'pdf-novas-11:2'],
+  ['area-9', 41, 'C', '2026-11-30', 'pdf-novas-11:12'],
+  ['area-9', 42, 'A', '2026-11-30', 'pdf-novas-11:17'],
+  ['area-9', 43, 'B', '2026-11-30', 'pdf-lote2-6:1'],
+  ['area-9', 44, 'A', '2026-11-30', 'pdf-lote2-6:2'],
+  ['area-9', 45, 'D', '2026-11-30', 'pdf-lote2-6:3'],
+  ['area-9', 46, 'A', '2026-11-30', 'pdf-lote3b-6:1'],
+  ['area-9', 47, 'E', '2026-11-30', 'pdf-lote4-6:1'],
+  ['area-10', 1, 'A', '2026-11-30', 'area-10:1'],
+  ['area-10', 2, 'A', '2026-11-30', 'area-10:2'],
+  ['area-10', 3, 'B', '2026-11-30', 'area-10:3'],
+  ['area-10', 4, 'A', '2026-11-30', 'area-10:4']
 ];
-assert.equal(answerBlock.length, 1120);
+assert.equal(answerBlock.length, 1140);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);

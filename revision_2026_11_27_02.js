@@ -19530,6 +19530,367 @@
       "Espectinomicina más clindamicina",
       "Cefixima más metronidazol"
     ]
+  },
+  {
+    "originalId": "pdf-novas-6:8",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La orina sin sangre visible no se clasifica como fluido potencialmente infeccioso para VIH en la evaluación ocupacional.",
+    "o": {
+      "A": "El LCR se considera potencialmente infeccioso aun cuando sea claro.",
+      "B": "Las secreciones vaginales pueden contener VIH aun sin sangre visible.",
+      "D": "El líquido pleural integra el grupo de líquidos potencialmente infecciosos."
+    },
+    "src": "USPHS, exposición ocupacional al VIH (2025), definición de exposición",
+    "src_url": "https://stacks.cdc.gov/view/cdc/183609/cdc_183609_DS1.pdf#page=6",
+    "stem": "En la evaluación de una exposición ocupacional al VIH, ¿cuál de estos líquidos corporales se considera sin riesgo de transmisión si no presenta sangre visible?",
+    "options": [
+      "Líquido cefalorraquídeo",
+      "Secreciones vaginales",
+      "Orina",
+      "Liquido pleural"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:9",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El curso agudo, el predominio linfocitario y la glucorraquia relativamente conservada favorecen enterovirus entre las opciones. La proteinorraquia puede aumentar. La PCR en LCR permite confirmar la etiología.",
+    "o": {
+      "A": "El meningococo suele dar predominio neutrofílico y descenso más marcado de la glucorraquia.",
+      "B": "La tuberculosis suele seguir un curso subagudo y bajar la glucosa del LCR. El ADA aislado no la excluye.",
+      "C": "En la meningitis neumocócica son más típicos los neutrófilos y la hipoglucorraquia."
+    },
+    "src": "Manual MSD, Hallazgos del líquido cefalorraquídeo en la meningitis",
+    "src_url": "https://www.msdmanuals.com/professional/multimedia/table/cerebrospinal-fluid-findings-in-meningitis?ruleredirectid=749mredirectid%3D2498",
+    "stem": "Un adulto presenta fiebre, cefalea y rigidez de nuca de 48 horas de evolución. El LCR es claro, con 280 células/µL (89 % linfocitos), proteínas de 85 mg/dL y glucosa de 60 mg/dL con glucemia de 98 mg/dL. Entre estos agentes, ¿cuál es el más probable?",
+    "options": [
+      "Neisseria meningitidis.",
+      "Mycobacterium tuberculosis.",
+      "Streptococcus pneumoniae.",
+      "Enterovirus"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:10",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La sífilis primaria confirmada, con chancro reciente, corresponde a sífilis temprana en la vigilancia argentina.",
+    "o": {
+      "A": "La sífilis congénita se adquiere por transmisión vertical.",
+      "C": "El chancro demuestra enfermedad sintomática primaria, incompatible con una fase latente tardía.",
+      "D": "La lesión y la confirmación diagnóstica documentan infección activa."
+    },
+    "src": "Ministerio de Salud de la Nación, BEN 782, VIII.5.A, definiciones de caso",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2025/01/ben_782_se_45.pdf#page=88",
+    "stem": "Una paciente no gestante tiene un chancro típico de inicio reciente y confirmación de sífilis primaria. ¿En qué categoría clínica de vigilancia se encuadra la infección?",
+    "options": [
+      "Sífilis congénita",
+      "Sífilis temprana",
+      "Sífilis latente tardía",
+      "Control serológico sin infección activa"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:11",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Los diplococos gramnegativos en LCR orientan al meningococo. Las petequias refuerzan esa sospecha en el adolescente febril con meningismo.",
+    "o": {
+      "A": "La infiltración neoplásica puede bajar la glucorraquia, pero no produce diplococos.",
+      "B": "El enterovirus puede causar meningitis, pero no explica bacterias visibles en el Gram.",
+      "C": "El VIH agudo puede dar un síndrome meníngeo aséptico. Los diplococos orientan a una causa bacteriana."
+    },
+    "src": "CDC, Clinical Overview of Meningococcal Disease, causa y presentación",
+    "src_url": "https://www.cdc.gov/meningococcal/hcp/clinical/",
+    "stem": "En un adolescente con fiebre, rigidez de nuca y petequias, el LCR tiene predominio neutrofílico, glucosa baja y diplococos gramnegativos. ¿Cuál es la etiología más probable?",
+    "options": [
+      "Meningitis neoplásica",
+      "Enterovirus",
+      "Infección aguda por VIH",
+      "Neisseria meningitidis"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:12",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La proteína transportadora de la conjugada permite la cooperación de linfocitos T y la formación de células B de memoria específicas. El polisacárido sin conjugar induce principalmente una respuesta independiente de T.",
+    "o": {
+      "A": "La reactogenicidad local no explica la diferencia en memoria inmunológica.",
+      "B": "La inmunosupresión puede reducir la respuesta a ambas vacunas. No define una inferioridad general de la conjugada.",
+      "D": "El costo varía y las dos plataformas sí difieren en su mecanismo inmunológico."
+    },
+    "src": "ACIP, Pneumococcal Vaccine for Adults (2023), mecanismos inmunológicos",
+    "src_url": "https://www.cdc.gov/mmwr/volumes/72/rr/rr7203a1.htm"
+  },
+  {
+    "originalId": "pdf-novas-6:13",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La infección superficial produce una placa roja, caliente, dolorosa y edematosa, con un borde elevado que permite delimitarla.",
+    "o": {
+      "A": "La descamación no es el rasgo dominante de la placa aguda.",
+      "B": "El edema concuerda, pero el límite poco definido es más propio de la celulitis profunda.",
+      "C": "Ni la descamación predominante ni el borde impreciso caracterizan la lesión clásica."
+    },
+    "src": "Manual MSD, Erisipela, signos y síntomas",
+    "src_url": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/erysipelas"
+  },
+  {
+    "originalId": "pdf-novas-6:14",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La tríada clásica incluye fiebre, faringoamigdalitis y adenopatías, sobre todo cervicales posteriores.",
+    "o": {
+      "A": "El exantema puede aparecer, pero no reemplaza a la faringitis en la tríada.",
+      "B": "La hepatomegalia es posible, pero esta combinación omite el compromiso faríngeo.",
+      "D": "La hepatoesplenomegalia puede acompañar el cuadro. La tríada clásica incluye fiebre."
+    },
+    "src": "AAFP, Infectious Mononucleosis: Rapid Evidence Review (2023), presentación clínica",
+    "src_url": "https://www.aafp.org/pubs/afp/issues/2023/0100/infectious-mononucleosis.html"
+  },
+  {
+    "originalId": "pdf-novas-6:15",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Un ganglio supraclavicular palpable en un adulto amerita evaluación por su asociación con enfermedad torácica o abdominal, incluida neoplasia. La localización por sí sola no establece la causa.",
+    "o": {
+      "B": "Una infección conjuntival puede producir adenopatía preauricular reactiva.",
+      "C": "Los ganglios axilares pueden reaccionar a infecciones del brazo o a una vacuna reciente.",
+      "D": "Pueden palparse ganglios inguinales pequeños en adultos sanos."
+    },
+    "src": "AAFP, Lymphadenopathy: Evaluation and Differential Diagnosis (2025)",
+    "src_url": "https://www.aafp.org/afp/2025/0900/lymphadenopathy",
+    "stem": "En un adulto, ¿qué localización de un ganglio palpable constituye por sí misma un signo de alarma que justifica investigar la causa?",
+    "options": [
+      "Región supraclavicular",
+      "Región preauricular",
+      "Región axilar",
+      "Región inguinal"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La secreción nasal purulenta con obstrucción o dolor facial que lleva al menos diez días sin mejorar cumple el criterio clínico de persistencia para rinosinusitis bacteriana aguda.",
+    "o": {
+      "A": "Cinco días de síntomas sin agravamiento posterior ni presentación grave son compatibles con una infección viral.",
+      "C": "Ocho días de dolor aislado no cumplen el criterio de persistencia ni documentan los síntomas nasales requeridos.",
+      "D": "El cuadro persistente de la segunda alternativa sí cumple el criterio."
+    },
+    "src": "AAO-HNSF, Adult Sinusitis Update (2025), recomendación 1A",
+    "src_url": "https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf#page=1",
+    "stem": "En un adulto sin presentación grave ni empeoramiento después de una mejoría inicial, ¿qué cuadro cumple el criterio de persistencia para diagnosticar rinosinusitis bacteriana aguda?",
+    "options": [
+      "Un cuadro de 5 días de evolución acompañado de cefalea frontal, congestión nasal, malestar general.",
+      "Secreción nasal purulenta, obstrucción y dolor facial durante diez días sin mejoría.",
+      "Un cuadro que persiste 8 días con dolor facial",
+      "Ninguna de las alternativas"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:12",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "En una otitis externa difusa no complicada se trata el dolor y se indican gotas antimicrobianas. Si los detritos impiden el paso de las gotas, corresponde despejar el conducto bajo visión directa o colocar una mecha según el caso.",
+    "o": {
+      "A": "La otitis externa limitada al conducto no requiere cirugía inicial.",
+      "B": "Sin extensión fuera del conducto ni factores de riesgo, el antibiótico sistémico no es el tratamiento inicial.",
+      "D": "Las gotas solas no resuelven la barrera que impide su llegada ni cubren la necesidad de analgesia."
+    },
+    "src": "AAO-HNSF, Acute Otitis Externa, analgesia, tratamiento tópico y administración de gotas",
+    "src_url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/",
+    "stem": "Adulto inmunocompetente con otitis externa difusa dolorosa limitada al conducto. Los detritos obstruyen el paso de las gotas. ¿Cuál es el tratamiento inicial más completo?",
+    "options": [
+      "Quirúrgico",
+      "Antibiótico y analgésico ambos vía oral",
+      "Facilitar la llegada de las gotas mediante limpieza bajo visión directa o mecha, indicar antimicrobiano tópico y analgesia.",
+      "Antibiótico tópicos"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:17",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En un adulto con diagnóstico confirmado, penicilina V 500 mg por vía oral cada 12 horas durante diez días es uno de los esquemas recomendados.",
+    "o": {
+      "B": "Una dosis oral aislada no completa el tratamiento. El esquema monodosis corresponde a penicilina G benzatínica intramuscular.",
+      "C": "Una toma semanal de 250 mg no mantiene la exposición necesaria para tratar este episodio.",
+      "D": "Dos días de tratamiento no completan el esquema de penicilina V."
+    },
+    "src": "IDSA, Group A Streptococcal Pharyngitis, tabla 2, penicilina V oral",
+    "src_url": "https://doi.org/10.1093/CID/CIS629",
+    "stem": "Adulto con faringitis por estreptococo del grupo A confirmada, sin alergias y con buena adherencia. ¿Cuál es el esquema oral de penicilina V recomendado?",
+    "options": [
+      "500 mg cada 12 h por 10 días",
+      "500 mg en dosis única",
+      "250 mg una vez por semana",
+      "500 mg diarios por 48 h"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-6:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La infusión rápida de vancomicina puede provocar liberación de histamina con prurito y eritema de cara, cuello y tronco. La relación con la velocidad orienta a una reacción a la infusión.",
+    "o": {
+      "A": "Piperacilina-tazobactam puede causar hipersensibilidad, pero no es la asociación característica con esta reacción dependiente de la velocidad.",
+      "C": "La cefepima puede producir alergia como otras cefalosporinas. No es la causa clásica del patrón descripto.",
+      "D": "El meropenem puede producir reacciones alérgicas, pero la reacción típica del caso se asocia a vancomicina."
+    },
+    "src": "UCSF, Management of Vancomycin Infusion Reaction (2024)",
+    "src_url": "https://idmp.ucsf.edu/sites/g/files/tkssra4251/f/Management%20of%20Vancomycin%20Infusion%20Reaction%20Guideline_2024_Final.pdf#page=1",
+    "stem": "Durante la infusión rápida de un antibiótico IV, un adulto presenta prurito y eritema de cara, cuello y tronco, sin dificultad respiratoria ni hipotensión. ¿Con qué fármaco se asocia clásicamente esta reacción dependiente de la velocidad?",
+    "options": [
+      "Piperacilina-tazobactam",
+      "vancomicina",
+      "cefepima",
+      "meropenem"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-6:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Tras la BCG suele aparecer una lesión local que evoluciona lentamente, puede ulcerarse de manera superficial y finalmente cicatriza. Es una evolución esperada.",
+    "o": {
+      "B": "Un absceso en el sitio de aplicación constituye una complicación local.",
+      "C": "Una ulceración que persiste más allá de la evolución habitual merece evaluación.",
+      "D": "Una adenitis regional importante o supurada constituye una complicación y no la evolución local típica."
+    },
+    "src": "Ministerio de Salud de la Nación, Normas técnicas de tuberculosis, vacunación BCG y evolución local",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2018-10/0000000278cnt-normas-tecnicas-2013-tuberculosis.pdf#page=61",
+    "stem": "¿Cuál es la evolución local esperada después de aplicar la vacuna BCG?",
+    "options": [
+      "Nódulo local que puede ulcerarse superficialmente, formar costra y cicatrizar.",
+      "Formación de abscesos en el sitio de la aplicación.",
+      "Ulceración prolongada.",
+      "Adenopatías locales."
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-6:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La BCG se aplica en la dermis. La formación inmediata de una pequeña pápula indica el depósito intradérmico.",
+    "o": {
+      "A": "La triple viral no se aplica por vía intradérmica en el calendario habitual.",
+      "B": "La vacuna contra hepatitis B del calendario se administra por vía intramuscular.",
+      "C": "La vacuna antineumocócica conjugada se administra por vía intramuscular."
+    },
+    "src": "Ministerio de Salud de la Nación, Normas técnicas de tuberculosis, técnica de aplicación de BCG",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2018-10/0000000278cnt-normas-tecnicas-2013-tuberculosis.pdf#page=61"
+  },
+  {
+    "originalId": "pdf-lote3b-6:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El trofozoíto de Giardia tiene dos núcleos y un disco de adhesión ventral. La exposición a agua sin tratar y la diarrea con grasa son compatibles con giardiasis.",
+    "o": {
+      "B": "Ascaris es un nematodo y sus huevos o adultos no tienen esa morfología.",
+      "C": "Enterobius suele producir prurito perianal. No forma trofozoítos.",
+      "D": "Taenia elimina proglótides o huevos, sin un estadio de trofozoíto binucleado.",
+      "E": "En la toxocariasis humana migran larvas por los tejidos. No se observan estos trofozoítos en materia fecal."
+    },
+    "src": "CDC, DPDx Giardiasis, ciclo y morfología de los trofozoítos",
+    "src_url": "https://www.cdc.gov/dpdx/giardiasis/index.html",
+    "stem": "Tras beber agua de arroyo sin tratar, un joven presenta meteorismo y diarrea grasosa y maloliente. En heces se observan trofozoítos binucleados con disco ventral. ¿Cuál es el agente?",
+    "options": [
+      "Giardia lamblia.",
+      "Ascaris lumbricoides.",
+      "Oxiuros.",
+      "Taenia saginata.",
+      "Toxocara canis."
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-6:1",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "why": "La fiebre persistente después de la faringoamigdalitis y el cordón cervical doloroso sugieren tromboflebitis séptica yugular interna. Es la sepsis postanginosa o síndrome de Lemierre.",
+    "o": {
+      "A": "El flemón periamigdalino suele causar asimetría faríngea y trismo. No explica bien el cordón yugular.",
+      "B": "La mononucleosis explica fiebre y adenopatías, pero no es típica la tromboflebitis yugular.",
+      "C": "La angina de Vincent se caracteriza por lesión ulceronecrótica local.",
+      "D": "La angina de Ludwig afecta el piso de la boca y puede elevar la lengua."
+    },
+    "src": "NCBI MedGen, síndrome de Lemierre, definición clínica",
+    "src_url": "https://www.ncbi.nlm.nih.gov/medgen/83364"
+  },
+  {
+    "originalId": "area-10:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una fractura temporal puede desgarrar la arteria meníngea media, la fuente clásica del hematoma epidural traumático temporoparietal.",
+    "o": {
+      "B": "Hay hematomas epidurales venosos, pero la vena meníngea media no es la fuente arterial típica de esta localización.",
+      "C": "Un seno dural puede sangrar ante una fractura que lo atraviese. El seno sagital superior se ubica en la línea media.",
+      "D": "La arteria cerebral media discurre en el espacio subaracnoideo y no es el vaso meníngeo lesionado típicamente."
+    },
+    "src": "StatPearls, Epidural Hematoma, etiología",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK518982/?report=reader",
+    "stem": "Tras un traumatismo con fractura temporal, la TC muestra un hematoma epidural temporoparietal. ¿Cuál es la fuente arterial más frecuente?",
+    "options": [
+      "Arteria meníngea media",
+      "Vena meníngea media",
+      "Seno sagital superior",
+      "Arteria cerebral media"
+    ]
+  },
+  {
+    "originalId": "area-10:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La cefalea que alcanza su máxima intensidad de inmediato, con vómitos, meningismo y somnolencia, obliga a sospechar hemorragia subaracnoidea. La TC urgente busca sangre y la angiografía evalúa el origen aneurismático.",
+    "o": {
+      "B": "La meningitis puede producir rigidez de nuca y alteración del sensorio, pero es menos típico el inicio explosivo.",
+      "C": "Un infarto puede explicar la hemiparesia. La cefalea en trueno con meningismo orienta primero a sangrado.",
+      "D": "Una primera cefalea explosiva con deterioro de conciencia requiere descartar una hemorragia antes de atribuirla a migraña."
+    },
+    "src": "NICE NG228, hemorragia subaracnoidea aneurismática, reconocimiento y diagnóstico",
+    "src_url": "https://www.nice.org.uk/guidance/ng228/resources/subarachnoid-haemorrhage-caused-by-a-ruptured-aneurysm-diagnosis-and-management-pdf-66143842385605#page=8"
+  },
+  {
+    "originalId": "area-10:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Las crisis orbitarias unilaterales muy intensas de 30 a 60 minutos, con lagrimeo y congestión nasal del mismo lado, encajan con cefalea en racimos.",
+    "o": {
+      "A": "La neuralgia trigeminal suele dar descargas faciales de segundos, precipitadas por estímulos leves.",
+      "C": "En adultos las crisis migrañosas típicas sin tratar duran horas a días. La duración y los signos autonómicos ipsilaterales favorecen racimos.",
+      "D": "La neuralgia glosofaríngea da accesos breves en garganta, base de la lengua u oído, a menudo al tragar."
+    },
+    "src": "International Headache Society, ICHD-3, criterio 3.1 Cefalea en racimos",
+    "src_url": "https://ichd-3.org/3-trigeminal-autonomic-cephalalgias/3-1-cluster-headache/",
+    "stem": "Un hombre de 44 años tuvo diez crisis de dolor orbitario izquierdo muy intenso, de 30 a 60 minutos sin tratamiento, dos veces al día, con lagrimeo y congestión nasal izquierdos. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Neuralgia del trigémino",
+      "Cefalea en racimos",
+      "Migraña sin aura",
+      "Neuralgia del glosofaríngeo"
+    ]
+  },
+  {
+    "originalId": "area-10:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La maniobra de Epley reposiciona los otolitos del canal semicircular posterior hacia el utrículo y está indicada en el VPPB de ese canal.",
+    "o": {
+      "B": "En Ménière hay crisis espontáneas con síntomas auditivos. Epley no trata la enfermedad.",
+      "C": "La neuritis vestibular provoca un síndrome vestibular agudo sostenido sin otolitos desplazados como mecanismo.",
+      "D": "El vértigo central requiere identificar y tratar la causa neurológica. El reposicionamiento no corrige esa lesión."
+    },
+    "src": "AAO-HNSF, Benign Paroxysmal Positional Vertigo, reposicionamiento del canal posterior",
+    "src_url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/",
+    "stem": "¿En cuál de estas entidades se indica la maniobra de reposicionamiento de Epley para tratar el compromiso del canal posterior?",
+    "options": [
+      "Vértigo posicional paroxístico benigno (VPPB)",
+      "Enfermedad de Ménière",
+      "Neuritis vestibular",
+      "Vértigo central"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
