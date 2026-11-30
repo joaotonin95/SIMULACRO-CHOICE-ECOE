@@ -18405,6 +18405,385 @@
       "Cualquier valor de PIO dentro del rango normal",
       "Ausencia de reflejo rojo"
     ]
+  },
+  {
+    "originalId": "pdf-novas-9:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Una vez superada la pérdida fisiológica inicial, la ganancia media ronda los 28 g/día durante el primer mes. Se interpreta la tendencia en la curva junto con la alimentación y el examen.",
+    "o": {
+      "A": "Doce o quince gramos diarios quedan por debajo de la ganancia media durante esta etapa y no son metas fijas según sexo.",
+      "C": "Puede haber períodos breves de mayor ganancia, pero 40–50 g/día no es el promedio de referencia.",
+      "D": "Una meseta sostenida después de recuperar el peso de nacimiento obliga a evaluar ingesta y crecimiento."
+    },
+    "src": "American Academy of Pediatrics · Your Baby’s First Month: Growth & Physical Appearance, ganancia ponderal",
+    "src_url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/First-Month-Physical-Appearance-and-Growth.aspx",
+    "stem": "En un recién nacido sano de término que ya recuperó el peso de nacimiento, ¿qué intervalo incluye la ganancia diaria media durante el resto del primer mes?",
+    "options": [
+      "12 g/día en niñas y 15 g/día en niños",
+      "20–30 g/día",
+      "40–50 g/día",
+      "Se mantiene constante"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La tríada clásica de toxoplasmosis congénita combina coriorretinitis, hidrocefalia y calcificaciones intracraneales. También puede haber convulsiones. La ausencia de la tríada completa no excluye la infección.",
+    "o": {
+      "B": "La hipoacusia y la microcefalia obligan a considerar otras infecciones congénitas, en particular citomegalovirus. No forman esta tríada.",
+      "C": "La asociación de cardiopatía, cataratas e hipoacusia orienta más a rubéola congénita.",
+      "D": "La ictericia, las petequias y la hepatoesplenomegalia son manifestaciones sistémicas compartidas por varias infecciones congénitas. No identifican la tríada ocular y neurológica."
+    },
+    "src": "Universidad de Buenos Aires, Facultad de Medicina · Toxoplasmosis, manifestaciones neonatales y tríada de Sabin",
+    "src_url": "https://www.fmed.uba.ar/sites/default/files/2020-03/Te%C3%B3rico%2015%20Toxoplasmosis.pdf#page=33",
+    "stem": "¿Qué conjunto corresponde a la tríada clásica descrita en la toxoplasmosis congénita sintomática?",
+    "options": [
+      "Coriorretinitis, hidrocefalia y calcificaciones intracraneales",
+      "Hipoacusia, microcefalia y hepatomegalia",
+      "Cardiopatía congénita, hipoacusia y cataratas",
+      "Ictericia, hepatoesplenomegalia y petequias"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Una despedida breve y afectuosa y la práctica de separaciones cortas con una persona conocida favorecen la adaptación. Un objeto familiar apropiado puede ayudar mientras el bebé está despierto y supervisado.",
+    "o": {
+      "A": "Evitar toda separación dificulta la familiarización gradual con el otro cuidador. El llanto a esta edad puede ser parte del desarrollo normal.",
+      "B": "Prolongar repetidamente la despedida puede aumentar la angustia. Es preferible una rutina breve y previsible.",
+      "C": "Irse a escondidas impide que el bebé anticipe la separación y vuelva a reconocer una rutina de despedida."
+    },
+    "src": "NHS · Separation anxiety, medidas para acompañar la separación del cuidador",
+    "src_url": "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/",
+    "stem": "Un bebé sano de 8 meses llora al separarse de su madre y luego se calma con un cuidador conocido. ¿Qué orientación darías a la familia?",
+    "options": [
+      "Evitar toda separación hasta que deje de llorar",
+      "Prolongar la despedida hasta que se duerma",
+      "Salir siempre a escondidas",
+      "Hacer despedidas breves y previsibles y practicar separaciones cortas con el cuidador conocido"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La saturación persistentemente en 89 % en aire ambiente y el tiraje marcado indican hipoxemia y dificultad respiratoria. Corresponde administrar oxígeno, internar, evaluar hidratación y alimentación y vigilar la respuesta para escalar el soporte si hace falta.",
+    "o": {
+      "B": "Una serie de beta-2 con dexametasona no corrige de forma fiable la hipoxemia y no es tratamiento sistemático del primer episodio típico de bronquiolitis.",
+      "C": "La hidrocortisona EV y las nebulizaciones repetidas con salbutamol no sustituyen el oxígeno ni el soporte en este lactante.",
+      "D": "La meprednisona oral no aporta un beneficio sistemático en bronquiolitis. Repetir beta-2 sin atender la saturación demoraría el tratamiento prioritario."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso IRAB (2021), bronquiolitis en menores de dos años",
+    "src_url": "https://www.sap.org.ar/storage/app/media/pdf/consensos_consenso-irab-2021-121.pdf#page=9",
+    "stem": "Lactante de 5 meses con catarro previo y primer episodio de sibilancias, tiraje intercostal y subcostal marcado. Saturación persistente de 89 % en aire ambiente con señal confiable. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Administrar oxígeno, internar y brindar soporte clínico, sin salbutamol ni corticoides de rutina",
+      "Realizar serie de beta-2 y administrar dexametasona IM como único tratamiento",
+      "Nebulizar con salbutamol cada 20 minutos y administrar hidrocortisona EV sin oxígeno",
+      "Dar beta-2 y meprednisona oral y enviarlo a casa"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Iniciar el antibiótico adecuado dentro de los nueve días desde el comienzo de los síntomas previene fiebre reumática. Con el diagnóstico ya confirmado corresponde tratar sin demoras intencionales.",
+    "o": {
+      "A": "Iniciar el día 17 excede la ventana respaldada para prevención primaria de fiebre reumática por este episodio.",
+      "C": "El inicio en las primeras 48 horas está dentro de la ventana, pero no es su límite máximo.",
+      "D": "El cuarto día también está dentro del período eficaz; no es el último día respaldado."
+    },
+    "src": "Canadian Paediatric Society · Group A streptococcal pharyngitis: A practical guide, ventana de prevención de fiebre reumática",
+    "src_url": "https://cps.ca/en/documents/position/group-a-streptococcal",
+    "stem": "En un escolar con faringitis confirmada por estreptococo del grupo A, ¿cuál es el plazo máximo clásico desde el comienzo de los síntomas para iniciar un esquema antibiótico eficaz en la prevención de fiebre reumática?",
+    "options": [
+      "17 días.",
+      "9 días.",
+      "2 días.",
+      "4 días."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La polisomnografía nocturna registra flujo, esfuerzo respiratorio, oxigenación y sueño. Permite confirmar y graduar el síndrome de apnea obstructiva que sugieren ronquidos, pausas e hipertrofia amigdalina.",
+    "o": {
+      "A": "El ecocardiograma puede evaluar repercusión cardiovascular en casos seleccionados, pero no registra obstrucciones respiratorias durante el sueño.",
+      "C": "La espirometría estudia flujos y volúmenes durante la vigilia. No cuantifica apneas nocturnas.",
+      "D": "La endoscopía puede caracterizar la anatomía de la vía aérea, pero no reemplaza la medición de eventos respiratorios durante el sueño."
+    },
+    "src": "Guía de práctica clínica · Prevención, diagnóstico y tratamiento oportuno de apnea obstructiva del sueño en pediatría, polisomnografía",
+    "src_url": "https://cenetec-difusion.com/CMGPC/SS-117-08/RR.pdf#page=4"
+  },
+  {
+    "originalId": "pdf-novas-9:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El pus macroscópico en el espacio pleural define un empiema. En este contexto es una complicación de la neumonía y requiere antibióticos y manejo del espacio pleural.",
+    "o": {
+      "B": "La neumonía necrotizante afecta al parénquima pulmonar y se reconoce por áreas de necrosis o cavitación. Puede coexistir con empiema, pero no nombra el hallazgo pleural.",
+      "C": "Una fístula broncopleural comunica la vía aérea con el espacio pleural y suele manifestarse por fuga de aire persistente.",
+      "D": "El neumatocele es una cavidad intrapulmonar de pared fina, habitualmente con aire. No es una colección pleural de pus."
+    },
+    "src": "IDSA/PIDS · Guía 2026 de neumonía adquirida en la comunidad en mayores de 3 meses, derrames paraneumónicos y empiema",
+    "src_url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/cap-2026/the-management-of-community-acquired-pneumonia-in-infants-and-children-older-than-3-months-of-age-topic-manuscript.pdf#page=1",
+    "stem": "Una niña con neumonía presenta derrame pleural. Al drenar se extrae material francamente purulento del espacio pleural. ¿Qué complicación tiene?",
+    "options": [
+      "Empiema.",
+      "Neumonía necrotizante.",
+      "Fístula broncopleural.",
+      "Neumatocele."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:8",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Corresponde cronometrar, proteger de golpes sin sujetar a la fuerza, evaluar vía aérea, ventilación y circulación, controlar glucemia y aportar oxígeno o ventilación según necesidad. Si continúa a los cinco minutos se administra una benzodiazepina de rescate.",
+    "o": {
+      "A": "Sentarlo a la fuerza durante la crisis no protege la vía aérea. La glucosa EV se indica si hay hipoglucemia, no como medida sistemática con glucemia normal.",
+      "B": "Una benzodiazepina no se administra sistemáticamente al primer minuto de una crisis breve con soporte vital conservado y sin un plan que indique lo contrario.",
+      "C": "La inmovilización forzada puede lesionar y el diazepam IM tiene absorción poco predecible. No es el rescate habitual."
+    },
+    "src": "Royal Children’s Hospital · Seizures: acute management, evaluación inicial y umbral de tratamiento",
+    "src_url": "https://www.rch.org.au/afebrile_seizures/",
+    "stem": "Niño de 4 años con convulsión generalizada iniciada hace un minuto, sin plan individual de rescate y con respiración espontánea. ¿Qué secuencia inicial es la más adecuada?",
+    "options": [
+      "Sentarlo y administrar glucosa EV aunque la glucemia sea normal",
+      "Administrar siempre una benzodiazepina al primer minuto",
+      "Inmovilizarlo y dar diazepam intramuscular",
+      "Protegerlo, cronometrar, evaluar ABC y glucemia, colocarlo de lado cuando sea posible y dar rescate si continúa a los cinco minutos"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:9",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Si la hipertensión pulmonar invierte el flujo de un ductus persistente, sangre desaturada pasa de la arteria pulmonar a la aorta descendente. Se conservan rosadas las zonas preductales y aparece cianosis en las piernas.",
+    "o": {
+      "A": "La tetralogía de Fallot puede causar cianosis central, que también afecta labios y manos. No explica bien una diferencia sostenida entre miembros superiores e inferiores.",
+      "B": "La coartación aislada se reconoce por pulsos femorales débiles y gradiente de presión. No produce por sí sola mezcla de sangre desaturada en la aorta descendente.",
+      "D": "Un cortocircuito invertido a nivel ventricular vierte sangre en la circulación sistémica antes de las ramas del arco y suele producir cianosis generalizada."
+    },
+    "src": "Manual Merck profesional · Patent Ductus Arteriosus, anatomía y hemodinamia del cortocircuito",
+    "src_url": "https://www.merckmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/patent-ductus-arteriosus-pda?media=full"
+  },
+  {
+    "originalId": "pdf-novas-9:10",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "En la mayoría de los lactantes de término el reflujo alcanza su pico a los cuatro o cinco meses y desaparece hacia los nueve a doce meses. Regurgitar sin esfuerzo y crecer bien apoya esta interpretación.",
+    "o": {
+      "A": "Un pico a los ocho meses seguido de regurgitación hasta los tres años no es la evolución habitual del reflujo fisiológico del lactante.",
+      "B": "Los episodios pueden empezar en las primeras semanas, pero a los dos meses todavía no suelen haber alcanzado su pico.",
+      "C": "El reflujo fisiológico suele mejorar durante el segundo semestre. Que persista hasta los dos o tres años no debe presentarse como el curso esperado."
+    },
+    "src": "American Academy of Pediatrics · Gastroesophageal Reflux and Gastroesophageal Reflux Disease, evolución del reflujo fisiológico",
+    "src_url": "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/GERD-Reflux.aspx",
+    "stem": "Lactante de término de 2 meses con pequeñas regurgitaciones sin esfuerzo tras las tomas. Crece bien, sin bilis, sangre, dolor ni vómitos proyectivos. ¿Qué evolución es la más frecuente?",
+    "options": [
+      "Pico a los 8 meses y resolución entre los 2 y 3 años",
+      "Pico a los 2 meses con persistencia habitual hasta los 2 años",
+      "Pico a los 6 meses con persistencia habitual hasta los 3 años",
+      "Pico alrededor de los 4–5 meses y resolución hacia los 9–12 meses en la mayoría"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El parvovirus B19, causa del eritema infeccioso o quinta enfermedad, puede afectar precursores eritroides fetales. La anemia grave puede causar insuficiencia cardíaca de alto gasto e hidropesía. La sospecha requiere evaluación por medicina fetal.",
+    "o": {
+      "A": "La escarlatina es una infección estreptocócica. No es la explicación característica de anemia fetal grave tras exposición a un exantema malar infantil.",
+      "C": "La varicela produce un exantema vesicular; el síndrome de varicela congénita puede incluir lesiones cutáneas y de extremidades, sin este patrón típico de anemia.",
+      "D": "El sarampión suele acompañarse de fiebre, tos y conjuntivitis. El antecedente de eritema malar y la anemia fetal orientan más a parvovirus."
+    },
+    "src": "Society for Maternal-Fetal Medicine · Human Parvovirus B19 in Pregnancy, anemia fetal e hidropesía",
+    "src_url": "https://www.smfm.org/parvovirus-b19"
+  },
+  {
+    "originalId": "pdf-novas-9:12",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una fractura diafisaria cerrada sin amenaza cutánea ni compromiso neurovascular suele tratarse con analgesia y cabestrillo por unas dos a tres semanas o hasta que esté cómodo, con control según desplazamiento y evolución.",
+    "o": {
+      "B": "El yeso toracobraquial no es necesario para la mayoría de estas fracturas infantiles y limita innecesariamente la movilidad.",
+      "C": "Aunque la consolidación espontánea es habitual, al comienzo se requiere analgesia, sostén del miembro e indicaciones de seguimiento.",
+      "D": "La férula de abducción no es el método de sostén recomendado para una fractura simple del tercio medio de la clavícula."
+    },
+    "src": "Royal Children’s Hospital · Clavicle fractures: Emergency Department, manejo del tercio medio",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/clavicle_fractures_emergency_department/",
+    "stem": "Niño de 7 años con fractura cerrada del tercio medio de la clavícula, con leve desplazamiento. Piel íntegra sin tensión, examen neurovascular normal y sin lesiones asociadas. ¿Qué manejo inicial corresponde?",
+    "options": [
+      "Analgesia y cabestrillo simple",
+      "Yeso toracobraquial",
+      "Ningún cuidado ni analgesia",
+      "Férula de abducción"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:13",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El algoritmo nacional indica una tercera muestra virológica a las seis a ocho semanas y otra a las doce a dieciséis semanas. Una prueba negativa temprana no completa la exclusión de infección.",
+    "o": {
+      "B": "A los seis meses los anticuerpos maternos pueden persistir y la serología no reemplaza la próxima determinación virológica.",
+      "C": "Esperar una serología a los diez meses demora el diagnóstico y no cumple el esquema de prueba virológica temprana.",
+      "D": "Diferir la prueba hasta los 18 meses perdería los controles virológicos del primer trimestre."
+    },
+    "src": "Ministerio de Salud de la Nación · Algoritmos ETMI-Plus 2025, diagnóstico virológico en menores de 18 meses expuestos al VIH, pág. 19",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/06-25-algoritmos_vih_sifilis_hepatitis_b_y_chagas_2025.pdf#page=19",
+    "stem": "Lactante de un mes con exposición perinatal al VIH, sin lactancia materna. Las pruebas virológicas del nacimiento y de los 14–21 días fueron negativas. Según el algoritmo argentino ETMI-Plus 2025, ¿cuándo corresponde la próxima muestra programada?",
+    "options": [
+      "Prueba virológica a las 6–8 semanas de vida",
+      "Serología a los 6 meses",
+      "Serología a los 10 meses",
+      "Primera repetición de prueba virológica a los 18 meses"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:14",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La dosis diaria indicada es 12 × 90 = 1.080 mg. En tres tomas son 360 mg por toma. La concentración es 100 mg/mL, de modo que corresponden 3,6 mL cada ocho horas, medidos con jeringa oral.",
+    "o": {
+      "B": "Cinco mililitros por toma aportarían 500 mg cada ocho horas, o 1.500 mg diarios, por encima de la prescripción.",
+      "C": "Con 3,6 mL cada seis horas se darían cuatro tomas diarias en vez de tres, aumentando la dosis total.",
+      "D": "Cinco mililitros cada seis horas equivalen a 2.000 mg diarios, muy por encima de los 1.080 mg indicados."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso IRAB 2021, tratamiento ambulatorio de la neumonía bacteriana",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consensos_consenso-irab-2021-121.pdf#page=13",
+    "stem": "Para un niño de 12 kg con neumonía adquirida en la comunidad se prescribe amoxicilina oral 90 mg/kg/día, dividida en tres tomas iguales. La suspensión reconstituida contiene 500 mg en 5 mL. ¿Qué volumen se administra por toma?",
+    "options": [
+      "3,6 mL cada 8 horas",
+      "5 mL cada 8 horas",
+      "3,6 mL cada 6 horas",
+      "5 mL cada 6 horas"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:15",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La talla baja, el antecedente de linfedema neonatal, el cuello alado y la coartación justifican estudiar síndrome de Turner con cariotipo. A los diez años la ausencia de telarca por sí sola no demuestra retraso puberal.",
+    "o": {
+      "A": "El déficit de hormona de crecimiento puede producir talla baja, pero no suele explicar linfedema neonatal, cuello alado ni coartación aórtica.",
+      "B": "La celiaquía puede causar talla baja incluso sin diarrea. No explica el patrón congénito linfático y cardiovascular.",
+      "C": "El síndrome de Noonan también puede cursar con talla baja y cuello alado. La asociación con coartación aórtica y linfedema neonatal en una niña orienta especialmente a Turner."
+    },
+    "src": "Guía internacional de síndrome de Turner, reunión de Aarhus (publicada en 2024), diagnóstico y genética",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759048/",
+    "stem": "Niña de 10 años con talla baja, cuello alado y tórax ancho con pezones separados. Tuvo linfedema de manos y pies al nacer y fue operada de coartación de aorta. ¿Qué síndrome conviene investigar primero mediante cariotipo?",
+    "options": [
+      "Déficit de hormona de crecimiento.",
+      "Enfermedad celíaca.",
+      "Síndrome de noonan.",
+      "Síndrome de turner."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:16",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La dilatación del plexo pampiniforme produce una tumefacción blanda por encima del testículo, más frecuente a la izquierda. Aumenta de pie o con Valsalva y disminuye en decúbito.",
+    "o": {
+      "A": "El hidrocele es una colección líquida y suele transiluminar. No se palpa como un conjunto de venas tortuosas que aumenta con Valsalva.",
+      "B": "Un tumor testicular suele ser una masa intratesticular sólida que no se vacía al acostarse.",
+      "D": "Un quiste de la hidátide de Morgagni es focal. No genera el patrón venoso que cambia con la postura."
+    },
+    "src": "European Association of Urology · Paediatric Urology, varicocele en niños y adolescentes, evaluación clínica",
+    "src_url": "https://d5edc83c-03f2-494e-ba36-4feaf988a1fb.patients.uroweb.org/guidelines/paediatric-urology/chapter/varicocele-in-children-and-adolescents",
+    "stem": "Adolescente con tumefacción izquierda indolora por encima del testículo. De pie se palpan cordones blandos y tortuosos que aumentan con Valsalva y disminuyen al acostarse. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hidrocele",
+      "Tumor testicular",
+      "Varicocele",
+      "Quiste de morgagni"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:17",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Duchenne tiene herencia ligada al X. Cada hijo varón recibe uno de los dos cromosomas X maternos y, si la madre es heterocigota, tiene una probabilidad del 50 % de heredar la variante. El resultado de embarazos anteriores no cambia esa probabilidad.",
+    "o": {
+      "A": "El 25 % resulta de multiplicar la probabilidad de un embarazo de sexo masculino por la de transmitir la variante. Aquí ya se especifica que es un hijo varón.",
+      "C": "El 75 % no corresponde a la transmisión de una de las dos copias maternas del cromosoma X.",
+      "D": "La madre puede transmitir también el X sin la variante, por lo que el riesgo no es del 100 %."
+    },
+    "src": "GeneReviews · Dystrophinopathies, asesoramiento genético y riesgo en familiares",
+    "src_url": "https://ncbi.nlm.nih.gov/sites/books/NBK1119/?report=printable",
+    "stem": "Un niño tiene distrofia muscular de Duchenne confirmada. La madre es portadora heterocigota de la variante patogénica. ¿Cuál es el riesgo de que otro hijo varón herede esa variante?",
+    "options": [
+      "25 %",
+      "50 %",
+      "75 %",
+      "100 %"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:18",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En una hernia asintomática y reducible se puede observar hasta alrededor de los cinco años. Si el defecto persiste, corresponde valorar reparación electiva. Dolor intenso, irreductibilidad o sospecha de estrangulación requieren evaluación urgente a cualquier edad.",
+    "o": {
+      "A": "El riesgo de incarceración en una hernia umbilical pequeña y reducible es bajo. Una reparación inmediata de rutina operaría a muchos niños en quienes cerrará espontáneamente.",
+      "C": "La posibilidad de colocar una prótesis no determina la edad de intervención y no es el objetivo habitual de una reparación infantil simple.",
+      "D": "Vomitar durante un cuadro febril no indica por sí solo cirugía de una hernia reducible. Importa buscar irreductibilidad, dolor local y signos de obstrucción."
+    },
+    "src": "American College of Surgeons · Pediatric Umbilical Hernia, observación y reparación electiva",
+    "src_url": "https://www.facs.org/media/u53k0uhw/ped_umbilical.pdf#page=1",
+    "stem": "Lactante con hernia umbilical pequeña, reducible y asintomática, sin complicaciones. ¿Cuál es la conducta habitual respecto de la cirugía?",
+    "options": [
+      "Operar de inmediato por el riesgo habitual de estrangulación",
+      "Observar durante la primera infancia y evaluar reparación electiva si persiste hacia los 5 años",
+      "Esperar exclusivamente para poder utilizar una prótesis",
+      "Operar ante cualquier vómito durante un episodio febril"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:19",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La dermatitis irritativa del pañal compromete las superficies convexas en contacto con humedad y fricción, con respeto relativo del fondo de los pliegues. La candidiasis suele involucrarlos y puede dar lesiones satélite.",
+    "o": {
+      "A": "La psoriasis del pañal suele formar placas bien delimitadas y puede afectar los pliegues. La distribución en áreas de contacto orienta primero a irritación.",
+      "C": "La dermatitis seborreica suele afectar pliegues y puede acompañarse de escamas en cuero cabelludo. No es la distribución característica de este caso.",
+      "D": "El impétigo produce pústulas, ampollas o costras. No suele manifestarse solo como eritema simétrico de áreas convexas."
+    },
+    "src": "Royal Children’s Hospital · Nappy rash, distribución clínica de la dermatitis irritativa",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/nappy_rash/",
+    "stem": "Lactante de 6 meses con eritema en glúteos, genitales y superficies convexas de los muslos, con pliegues respetados y sin pústulas satélite. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Psoriasis del pañal",
+      "Dermatitis irritativa del pañal",
+      "Dermatitis seborreica",
+      "Impétigo"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-9:20",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La inducción comprobada de síntomas por el cuidador es una forma de maltrato que requiere proteger al niño y activar el abordaje interdisciplinario. La mera discrepancia entre los relatos y la observación, por sí sola, no habría sido suficiente para afirmarlo.",
+    "o": {
+      "A": "La negligencia alimentaria implica omitir cuidados nutricionales necesarios. El caso describe inducción documentada de enfermedad.",
+      "C": "El lactante no es quien produce ni simula los síntomas. La conducta documentada proviene de otra persona.",
+      "D": "Una reacción adversa espontánea no explica la inducción corroborada por el equipo tratante."
+    },
+    "src": "Royal College of Paediatrics and Child Health · Perplexing Presentations / Fabricated or Induced Illness in Children, reconocimiento y protección",
+    "src_url": "https://childprotection.rcpch.ac.uk/wp-content/uploads/sites/6/2022/06/FC59055-Perplexing-Presentations-FII-Guidance-updated.pdf#page=17",
+    "stem": "En internaciones sucesivas, los síntomas que refiere el cuidador discrepan de lo observado. El equipo constata que el cuidador induce episodios en el lactante. ¿Qué forma específica de maltrato describe el caso?",
+    "options": [
+      "Negligencia alimentaria",
+      "Enfermedad fabricada o inducida por el cuidador",
+      "Trastorno facticio autoimpuesto por el niño",
+      "Reacción adversa espontánea a fármacos"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
