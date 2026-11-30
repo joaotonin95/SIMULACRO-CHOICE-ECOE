@@ -44,9 +44,20 @@ for (const scriptPath of scriptPaths) {
   new vm.Script(source, {filename: scriptPath}).runInContext(context, {timeout: 15000});
 }
 
+// Imported PDF questions move into specialty exams after the snapshot.
+const finalKeys = vm.runInContext('KEY', context);
+const publishedBySource = new Map();
+for (const exam of vm.runInContext('EX', context)) {
+  const sources = vm.runInContext('specialtySources', context).get(exam.id);
+  for (const item of exam.qs) {
+    const source = sources?.get(item.n);
+    const id = source ? source.exam + ':' + source.number : exam.id + ':' + item.n;
+    assert.ok(!publishedBySource.has(id), 'Duplicate original question ' + id);
+    publishedBySource.set(id, {item, key: finalKeys[exam.id][item.n]});
+  }
+}
 for (const [examId, n, stem, options, key] of beforeOverrides) {
-  const actual = vm.runInContext('EX.find(e => e.id === ' + JSON.stringify(examId) + ').qs.find(q => q.n === ' + n + ')', context);
-  const finalKey = vm.runInContext('KEY[' + JSON.stringify(examId) + '][' + n + ']', context);
+  const {item: actual, key: finalKey} = publishedBySource.get(examId + ':' + n);
   assert.equal(actual.q, stem, key.originalId);
   assert.deepEqual(Array.from(actual.o), options, key.originalId);
   for (const field of ['originalId', 'verifiedOn', 'a', 'why', 'o', 'src', 'src_url']) {
@@ -200,15 +211,17 @@ const answerBlock = [
   ...Array.from('CACBBCABBBDDBBBCCCBC', (answer, i) => ['diciembre-2025', 55 + i, answer, '2026-11-30']),
   ...Array.from('BCDDCCCBDBCCCBBBADBA', (answer, i) => ['diciembre-2025', 75 + i, answer, '2026-11-30']),
   ...Array.from('DACBDA', (answer, i) => ['diciembre-2025', 95 + i, answer, '2026-11-30']),
-  ...Array.from('DAABAAAAADABBA', (answer, i) => ['area-1', 1 + i, answer, '2026-11-30'])
+  ...Array.from('DAABAAAAADABBA', (answer, i) => ['area-1', 1 + i, answer, '2026-11-30']),
+  ...Array.from('ABBDDAAABBAABBAAA', (answer, i) => ['area-1', 15 + i, answer, '2026-11-30']),
+  ...Array.from('AAC', (answer, i) => ['area-1', 32 + i, answer, '2026-11-30', 'pdf-novas-1:' + (1 + i)])
 ];
-assert.equal(answerBlock.length, 760);
-for (const [examId, n, answer, verifiedOn = '2026-11-27'] of answerBlock) {
+assert.equal(answerBlock.length, 780);
+for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
   const item = selected.qs[index];
   const correction = vm.runInContext('KEY["' + examId + '"][' + n + ']', context);
-  assert.equal(correction.originalId, examId + ':' + n);
+  assert.equal(correction.originalId, originalId);
   assert.equal(correction.verifiedOn, verifiedOn);
   assert.equal(correction.a, answer, correction.originalId);
   assert.match(correction.src_url, /^https:\/\//);

@@ -12689,6 +12689,385 @@
       "Rx anteroposterior de cráneo y Rx anteroposterior de pelvis",
       "Rx de tórax y Rx de abdomen"
     ]
+  },
+  {
+    "originalId": "area-1:15",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ASCRS · Guía 2022 de absceso anorrectal, drenaje y uso de antibióticos",
+    "src_url": "https://www.ascrsu.com/ascrs/repview?name=2_2851069_PDF&type=784-156",
+    "why": "El absceso isquioanal requiere incisión y drenaje oportunos. La profundidad y el dolor pueden justificar drenaje en quirófano con anestesia adecuada. La fiebre también orienta a valorar antibióticos como complemento del control del foco.",
+    "o": {
+      "B": "Los antibióticos solos no evacúan la colección y esperar puede permitir que se extienda.",
+      "C": "La endoscopía y la punción diagnóstica no son necesarias para resolver una colección palpable y bien localizada.",
+      "D": "La TC ayuda si el absceso es oculto, complejo o de extensión incierta; no debe retrasar el drenaje de este foco definido."
+    },
+    "stem": "Un hombre de 35 años tiene fiebre y dolor perianal intenso. El examen identifica una colección fluctuante bien delimitada en la fosa isquioanal izquierda, sin dudas sobre su localización. ¿Qué intervención controla el foco?",
+    "options": [
+      "Incisión y drenaje bajo anestesia adecuada",
+      "Antibióticos como única medida y observación",
+      "Endoscopía con punción aspirativa diagnóstica",
+      "Posponer el tratamiento hasta obtener una TC"
+    ]
+  },
+  {
+    "originalId": "area-1:16",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESVS · Clinical Practice Guidelines 2024 on Abdominal Aorto-Iliac Artery Aneurysms, manejo de la rotura",
+    "src_url": "https://pure.amsterdamumc.nl/ws/files/156657105/Editors-choice--european-society-for-vascular-surgery-esvs-2024-clinical-practice-guidelines-on-the-management-of-ab.pdf",
+    "why": "El shock con dolor abdominal y lumbar y aneurisma conocido obliga a presumir rotura. Si no tolera el traslado al tomógrafo, se activa cirugía vascular y se inicia reanimación hemostática en paralelo al traslado inmediato a quirófano para control aórtico. Se evita demorar el control intentando normalizar la presión con grandes volúmenes de cristaloides.",
+    "o": {
+      "A": "La analgesia es complementaria; por sí sola deja sin tratar la hemorragia.",
+      "C": "La angio-TC es útil para planificar la reparación cuando el estado permite realizarla. En este caso el traslado es inseguro y demoraría el control.",
+      "D": "Los antihipertensivos empeorarían la perfusión en un paciente en shock hemorrágico."
+    },
+    "stem": "Un hombre de 72 años con aneurisma de aorta abdominal conocido presenta dolor abdominal súbito irradiado a la espalda, síncope y masa pulsátil dolorosa. Continúa con hipotensión profunda y deterioro del sensorio pese a la reanimación inicial; no tolera el traslado al tomógrafo. Hay equipo vascular y quirófano disponibles. ¿Qué conducta corresponde?",
+    "options": [
+      "Analgesia como única medida",
+      "Reanimación hemostática y traslado inmediato a quirófano para control vascular",
+      "Demorar la intervención hasta obtener angio-TC",
+      "Antihipertensivos para normalizar la presión"
+    ]
+  },
+  {
+    "originalId": "area-1:17",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "WSES · Guidelines on blunt and penetrating bowel injury, trauma cerrado con inestabilidad y FAST positivo",
+    "src_url": "https://doi.org/10.1186/s13017-022-00418-y",
+    "why": "La inestabilidad persistente y el líquido intraperitoneal tras un trauma cerrado indican laparotomía urgente para controlar la hemorragia. La reanimación con hemoderivados continúa durante la preparación y la intervención.",
+    "o": {
+      "A": "La observación permite que continúe una hemorragia potencialmente mortal.",
+      "C": "La transfusión sostiene la perfusión, pero por sí sola no controla la fuente del sangrado.",
+      "D": "La TC es útil si el paciente se estabiliza; en el escenario planteado demoraría el control quirúrgico."
+    },
+    "stem": "Tras un choque de alta energía, un adulto sigue con PA 85/55 mmHg y FC 130/min pese a la reanimación inicial. El FAST muestra líquido libre en Morrison y Douglas, sin otra fuente evidente que explique el shock. ¿Qué conducta definitiva corresponde mientras continúa la reanimación?",
+    "options": [
+      "Observación y analgesia",
+      "Laparotomía inmediata para control de la hemorragia",
+      "Transfusión como única medida y reevaluación diferida",
+      "Traslado a tomografía antes de intervenir"
+    ]
+  },
+  {
+    "originalId": "area-1:18",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "HerniaSurge · Actualización 2023, capítulo sobre hernias inguinales agudas",
+    "src_url": "https://pure.rug.nl/ws/files/900330423/Update_of_the_international_HerniaSurge_guidelines_for_groin_hernia_management.pdf",
+    "why": "El dolor persistente con irreductibilidad, eritema y sepsis hace sospechar estrangulación. La cirugía de emergencia permite liberar el contenido y evaluar su viabilidad. La reanimación y los antibióticos acompañan al control quirúrgico.",
+    "o": {
+      "A": "Ante sospecha de isquemia no corresponde intentar reducción manual: se podría devolver a la cavidad un segmento intestinal comprometido.",
+      "B": "La TC puede ayudar cuando el diagnóstico es incierto, pero no debe demorar la intervención en este cuadro.",
+      "C": "Los antibióticos no corrigen la compresión vascular ni permiten evaluar la viabilidad del intestino."
+    }
+  },
+  {
+    "originalId": "area-1:19",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "American College of Radiology · Appropriateness Criteria: Suspected Small-Bowel Obstruction, presentación aguda",
+    "src_url": "https://acsearch.acr.org/docs/69476/Narrative/",
+    "why": "En la paciente estable, la TC abdominopélvica con contraste intravenoso ayuda a localizar la transición, investigar la causa y reconocer complicaciones como asa cerrada o isquemia. El antecedente quirúrgico favorece adherencias, pero no demuestra la causa.",
+    "o": {
+      "A": "Los laxantes no localizan una obstrucción mecánica y pueden empeorar la distensión.",
+      "B": "La ecografía puede mostrar asas dilatadas, pero caracteriza peor el sitio, la causa y las complicaciones en este contexto.",
+      "C": "Un enema evacuante no resuelve una obstrucción del intestino delgado ni evalúa su perfusión."
+    },
+    "stem": "Una mujer de 60 años con cirugía abdominal previa presenta vómitos, distensión y ausencia de gases y deposiciones. Está estable, sin peritonitis ni contraindicación al contraste. Ya se inició reanimación y evaluación quirúrgica. ¿Qué estudio por imágenes es preferible para caracterizar una posible obstrucción aguda de intestino delgado?",
+    "options": [
+      "Prueba terapéutica con laxantes",
+      "Ecografía como único estudio de elección",
+      "Enema evacuante",
+      "TC de abdomen y pelvis con contraste intravenoso"
+    ]
+  },
+  {
+    "originalId": "area-1:20",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "WSES · Acute mesenteric ischemia, actualización 2022, reconocimiento precoz",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/",
+    "why": "El inicio brusco de dolor intenso con pocos hallazgos palpatorios en un adulto con factores de riesgo vascular obliga a sospechar isquemia mesentérica aguda. Se indica angio-TC urgente; no es necesario que ya exista necrosis intestinal para sospecharla.",
+    "o": {
+      "B": "La pancreatitis suele causar dolor epigástrico persistente, a menudo irradiado a la espalda, y se apoya en lipasa o imágenes.",
+      "C": "La colitis isquémica suele acompañarse de dolor cólico, urgencia defecatoria y hematoquecia.",
+      "D": "La perforación suele evolucionar con irritación peritoneal. El dolor desproporcionado con abdomen inicialmente blando orienta más a isquemia."
+    },
+    "stem": "Un adulto de 72 años con enfermedad vascular presenta dolor abdominal súbito, muy intenso, con abdomen blando y escasos hallazgos al examen inicial. ¿Qué diagnóstico debe descartarse con urgencia?",
+    "options": [
+      "Isquemia mesentérica aguda",
+      "Pancreatitis hemorrágica",
+      "Colitis isquémica",
+      "Úlcera péptica perforada"
+    ]
+  },
+  {
+    "originalId": "area-1:21",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "WSES · Guía 2020 de colecistitis aguda litiásica, recomendación 4.1",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/",
+    "why": "La clínica y la ecografía son concordantes con colecistitis aguda litiásica. Si la paciente es operable y hay experiencia disponible, se prefiere colecistectomía laparoscópica temprana durante el mismo ingreso, tan pronto como sea factible. No hay un límite universal de doce horas.",
+    "o": {
+      "B": "Diferir sistemáticamente la cirugía después de los antibióticos expone a nuevos episodios y reingreso.",
+      "C": "Solo analgesia y observación dejan sin resolución el foco inflamatorio en una paciente apta para cirugía.",
+      "D": "El drenaje vesicular puede ser útil si no se puede operar, en particular para controlar sepsis; no es la primera opción aquí."
+    },
+    "stem": "Una mujer de 45 años, operable, consulta tras 24 horas de dolor en hipocondrio derecho, fiebre y Murphy positivo. La ecografía muestra litiasis, pared vesicular engrosada y líquido perivesicular. Hay equipo quirúrgico disponible. ¿Cuál es el tratamiento definitivo recomendado?",
+    "options": [
+      "Colecistectomía laparoscópica temprana en esta internación",
+      "Antibióticos y colecistectomía diferida de rutina",
+      "Solo observación y analgesia",
+      "Colecistostomía percutánea como primera elección"
+    ]
+  },
+  {
+    "originalId": "area-1:22",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "HerniaSurge · Update of the international guidelines for groin hernia management, tratamiento de urgencia",
+    "src_url": "https://doi.org/10.1093/bjsopen/zrad080",
+    "why": "La irreductibilidad con dolor intenso persistente y eritema despierta sospecha de isquemia del contenido. Se indica operación urgente para evaluar la viabilidad y reparar la hernia antes de que progrese el daño.",
+    "o": {
+      "B": "La reducción manual se reserva para casos sin sospecha de estrangulación y no justifica alta inmediata en este contexto.",
+      "C": "Un Doppler puede complementar una evaluación incierta, pero observar mientras se espera con alta sospecha retrasa el control.",
+      "D": "Los antibióticos son complementarios cuando están indicados. No liberan el contenido herniario."
+    },
+    "stem": "Paciente con hernia inguinal irreductible, dolor intenso persistente, eritema local y sospecha clínica de estrangulación. ¿Conducta?",
+    "options": [
+      "Cirugía urgente.",
+      "Maniobras de reducción e indicar control ambulatorio",
+      "Ecografía Doppler y observación",
+      "Iniciar antibioticoterapia"
+    ]
+  },
+  {
+    "originalId": "area-1:23",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "American College of Gastroenterology · Guía 2024 de pancreatitis aguda, reanimación inicial, falla orgánica y necrosis",
+    "src_url": "https://www.giboardreview.com/wp-content/uploads/2024/04/ACG-guideline-acute-pancreatitis-Mch-2024.pdf",
+    "why": "La falla orgánica exige vigilancia y soporte intensivos. Se corrige la hipovolemia con cristaloide isotónico, preferentemente Ringer lactato, ajustando el aporte a perfusión, diuresis y signos de sobrecarga. Se asocia analgesia. El porcentaje de necrosis por sí solo no define la necesidad de UTI.",
+    "o": {
+      "A": "Sin colangitis ni indicios de obstrucción biliar persistente no corresponde CPRE urgente de rutina.",
+      "C": "La necrosis sin datos de infección no justifica antibióticos profilácticos.",
+      "D": "El ayuno y la observación no tratan la falla orgánica. Se favorece nutrición enteral según la evolución y tolerancia."
+    },
+    "stem": "Un hombre con pancreatitis aguda necrosante desarrolla hipovolemia, oliguria e insuficiencia respiratoria con necesidad de soporte ventilatorio. No hay colangitis ni datos de necrosis infectada. ¿Qué estrategia inicial corresponde?",
+    "options": [
+      "CPRE urgente",
+      "UTI, soporte orgánico, analgesia y cristaloides guiados por respuesta",
+      "Antibióticos profilácticos por la necrosis",
+      "Ayuno prolongado y observación como únicas medidas"
+    ]
+  },
+  {
+    "originalId": "area-1:24",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "National Cancer Institute · Colon Cancer Treatment (PDQ), tratamiento por estadio",
+    "src_url": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
+    "why": "Para un adenocarcinoma de colon descendente resecable se indica colectomía oncológica con ganglios regionales. La anatomía patológica define el estadio y orienta la adyuvancia: suele indicarse quimioterapia en estadio III y se individualiza en estadio II.",
+    "o": {
+      "A": "Esperar una obstrucción puede transformar una cirugía planificada en una emergencia y no beneficia a quien ya tiene un tumor resecable.",
+      "C": "La neoadyuvancia puede discutirse en situaciones seleccionadas de enfermedad localmente avanzada; el caso no presenta esos hallazgos.",
+      "D": "Un stent puede descomprimir una obstrucción seleccionada, pero no es tratamiento definitivo de un tumor resecable sin oclusión aguda."
+    },
+    "stem": "Un adulto operable tiene adenocarcinoma de colon descendente resecable, sin metástasis, invasión de órganos vecinos ni oclusión aguda. ¿Cuál es la estrategia inicial con intención curativa?",
+    "options": [
+      "Operar solo si se ocluye",
+      "Colectomía oncológica con linfadenectomía regional y evaluación de adyuvancia según estadio patológico",
+      "Quimioterapia neoadyuvante de rutina",
+      "Stent como tratamiento definitivo"
+    ]
+  },
+  {
+    "originalId": "area-1:25",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NSW Health · Intravenous Unfractionated Heparin Infusion, guía GL2025_009, manejo periprocedimiento",
+    "src_url": "https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/GL2025_009.pdf",
+    "why": "La heparina no fraccionada intravenosa tiene una vida media corta. Si la cirugía puede esperar seis horas, se suspende la infusión, se comprueba que cedió su efecto y se coordina el reinicio según hemostasia y riesgo trombótico.",
+    "o": {
+      "B": "La protamina se reserva para reversión inmediata cuando hay sangrado importante o la intervención no puede esperar a que desaparezca el efecto.",
+      "C": "Mantener la dosis terapéutica hasta la incisión aumenta el riesgo hemorrágico.",
+      "D": "Cambiar a heparina de bajo peso molecular prolongaría la exposición anticoagulante y no facilitaría esta cirugía."
+    },
+    "stem": "Un paciente con infusión terapéutica de heparina no fraccionada requiere apendicectomía. Está estable, sin sangrado, con aPTT en rango terapéutico. El equipo considera seguro operar en seis horas. ¿Qué conducta preoperatoria corresponde?",
+    "options": [
+      "Suspender la infusión ahora y verificar la desaparición del efecto anticoagulante antes de operar",
+      "Administrar protamina sistemáticamente pese a poder esperar",
+      "Continuar la infusión hasta la incisión",
+      "Cambiar de inmediato a heparina de bajo peso molecular"
+    ]
+  },
+  {
+    "originalId": "area-1:26",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Tonolini y cols. · Pictorial review of postoperative imaging findings and infectious complications following laparoscopic appendectomy",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330234/",
+    "why": "Una colección pélvica líquida con pared gruesa que realza y burbujas de gas, asociada a fiebre y leucocitosis una semana después de la cirugía, orienta a absceso posoperatorio. La imagen permite valorar una vía de drenaje.",
+    "o": {
+      "B": "La sepsis es disfunción orgánica por infección; no es el nombre de la lesión focal en la TC.",
+      "C": "En la ileítis se espera engrosamiento inflamatorio de la pared intestinal, no una colección encapsulada extraluminal.",
+      "D": "La peritonitis describe inflamación peritoneal y puede coexistir, pero no identifica la colección localizada."
+    },
+    "stem": "Siete días después de una apendicectomía, un hombre de 32 años tiene fiebre, dolor hipogástrico y leucocitosis. La TC muestra una colección líquida pélvica extraluminal con realce periférico grueso y burbujas de gas. ¿Qué lesión es más probable?",
+    "options": [
+      "Absceso",
+      "Sepsis abdominal",
+      "Ileítis",
+      "Peritonitis"
+    ]
+  },
+  {
+    "originalId": "area-1:27",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "WSES · Guía para la detección y el manejo de lesiones de la vía biliar durante la colecistectomía, diagnóstico posoperatorio",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190978/",
+    "why": "La ictericia obstructiva con dilatación proximal e interrupción brusca del conducto a nivel de los clips sugiere lesión obstructiva iatrogénica de la vía biliar principal. Requiere evaluación hepatobiliar especializada. La ictericia aislada también podría deberse a un cálculo residual.",
+    "o": {
+      "A": "Un hematoma subcapsular causaría una colección hemática hepática y no explica la interrupción ductal en los clips.",
+      "C": "La pancreatitis puede dar dolor y colestasis, pero no explica la discontinuidad anatómica demostrada.",
+      "D": "Síndrome poscolecistectomía es una denominación inespecífica que no identifica la lesión documentada."
+    },
+    "stem": "Después de una colecistectomía laparoscópica, un paciente desarrolla ictericia progresiva y coluria. La colangio-RM muestra dilatación proximal con interrupción abrupta de la vía biliar principal a nivel de los clips, sin litiasis. ¿Cuál es la causa más probable?",
+    "options": [
+      "Hematoma subcapsular hepático",
+      "Lesión obstructiva de la vía biliar principal",
+      "Pancreatitis aguda",
+      "Síndrome poscolecistectomía sin causa estructural"
+    ]
+  },
+  {
+    "originalId": "area-1:28",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "National Cancer Institute · Tratamiento del cáncer de esófago (PDQ), estadificación clínica y ecografía endoscópica",
+    "src_url": "https://www.cancer.gov/espanol/tipos/esofago/pro/tratamiento-esofago-pdq",
+    "why": "La ecoendoscopía permite evaluar las capas de la pared esofágica y los ganglios regionales. Puede guiar punción de ganglios seleccionados si cambia la conducta. Complementa los estudios ya realizados para buscar metástasis.",
+    "o": {
+      "A": "La broncoscopía tiene utilidad si se sospecha invasión de la vía aérea. No caracteriza las capas esofágicas.",
+      "C": "Repetir la endoscopía convencional permite ver la mucosa, pero no determina adecuadamente la profundidad de invasión.",
+      "D": "La cirugía exploradora no es la primera opción para obtener esta información cuando puede hacerse estadificación endoscópica."
+    },
+    "stem": "Un hombre tiene carcinoma epidermoide de esófago confirmado por biopsia. TC y PET-TC no muestran metástasis a distancia. La lesión es franqueable y definir profundidad de invasión y ganglios regionales cambiará el plan terapéutico. ¿Cuál es el siguiente estudio?",
+    "options": [
+      "Broncoscopía",
+      "Ecoendoscopía esofágica",
+      "Endoscopía convencional de control",
+      "Cirugía exploradora"
+    ]
+  },
+  {
+    "originalId": "area-1:29",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "WSES · Jerusalem Guidelines, edición 2025 publicada en 2026, tratamiento de la apendicitis complicada",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/41604201/",
+    "why": "La perforación con peritonitis generalizada exige control urgente del foco. Corresponden reanimación, antibióticos y apendicectomía; en un paciente estable con experiencia disponible se prefiere la vía laparoscópica.",
+    "o": {
+      "B": "El manejo ambulatorio no controla una perforación con peritonitis generalizada.",
+      "C": "La observación diferida permite que progrese la contaminación peritoneal.",
+      "D": "El drenaje percutáneo se considera cuando hay una colección organizada accesible. Aquí no hay un absceso que drenar."
+    },
+    "stem": "Un adulto de 28 años tiene apendicitis perforada con líquido libre y gas extraluminal en la TC, sin absceso organizado. Presenta signos de peritonitis generalizada, está hemodinámicamente estable y hay equipo laparoscópico disponible. Junto con reanimación y antibióticos, ¿qué conducta corresponde?",
+    "options": [
+      "Apendicetomía laparoscópica urgente",
+      "Tratamiento antibiótico ambulatorio",
+      "Observación y reevaluación en 24 horas",
+      "Drenaje percutáneo del absceso"
+    ]
+  },
+  {
+    "originalId": "area-1:30",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "American Gastroenterological Association · Clinical Practice Update on Medical Management of Colonic Diverticulitis, consejos 1 y 7",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/",
+    "why": "El dolor focal en fosa ilíaca izquierda y la respuesta inflamatoria orientan a diverticulitis. Los vómitos, la intolerancia oral, el dolor no controlado y 18.000 leucocitos justifican internación, hidratación, analgesia y antibióticos. La TC permite confirmar el diagnóstico y buscar complicaciones.",
+    "o": {
+      "B": "La apendicitis suele localizarse en la fosa ilíaca derecha. El cuadro no justifica una apendicectomía sin aclarar el foco.",
+      "C": "La colitis isquémica suele acompañarse de hematoquecia y comienzo brusco. La observación aislada es insuficiente ante esta evolución.",
+      "D": "El cólico ureteral suele irradiar desde el flanco a la ingle. Los vómitos persistentes y la imposibilidad de hidratarse impiden un egreso seguro."
+    },
+    "stem": "Un paciente de 45 años tiene 48 horas de dolor en fosa ilíaca izquierda con fiebre, dolor persistente pese a analgesia, vómitos que impiden la hidratación oral y 18.000 leucocitos/mm³. No hay defensa generalizada. ¿Cuál es la sospecha y la conducta inicial más apropiada?",
+    "options": [
+      "Diverticulitis: internación, TC, hidratación y tratamiento antibiótico",
+      "Apendicitis: cirugía inmediata sin estudiar el foco",
+      "Colitis isquémica: observación sin estudios",
+      "Cólico renal: egreso"
+    ]
+  },
+  {
+    "originalId": "area-1:31",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Large Bowel Obstruction in the Emergency Department: Imaging Spectrum of Common and Uncommon Causes · Obstrucción por cáncer colorrectal",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404618/",
+    "why": "El sigmoides es un sitio frecuente y, en la revisión citada, el más común de obstrucción por cáncer colorrectal. Su luz relativamente estrecha y el contenido fecal más sólido explican por qué una lesión estenosante puede manifestarse con oclusión.",
+    "o": {
+      "B": "El colon ascendente tiene mayor calibre y contenido más líquido; sus tumores pueden crecer antes de producir oclusión.",
+      "C": "Los tumores del transverso pueden obstruir, pero el conjunto de lesiones obstructivas predomina distal al ángulo esplénico.",
+      "D": "Las lesiones cecales suelen manifestarse con anemia o sangrado oculto. No son el sitio más frecuente de estenosis tumoral obstructiva."
+    },
+    "stem": "En adultos con obstrucción mecánica del intestino grueso causada por cáncer colorrectal, ¿cuál de estos segmentos es el sitio más frecuente del tumor obstructivo?",
+    "options": [
+      "Colon sigmoide",
+      "Colon ascendente",
+      "Colon transverso",
+      "Ciego"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "WSES · Acute mesenteric ischemia: updated guidelines, indicación urgente de angio-TC",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/",
+    "why": "El dolor súbito e intenso desproporcionado a la palpación en una paciente con enfermedad vascular obliga a descartar isquemia mesentérica aguda mediante angio-TC sin demora. El lactato elevado y la acidosis aumentan la preocupación, pero no confirman por sí solos la causa.",
+    "o": {
+      "B": "La pancreatitis suele producir dolor epigástrico irradiado al dorso. Faltan elementos más específicos como elevación significativa de lipasa.",
+      "C": "En colecistitis se espera dolor focal en hipocondrio derecho y hallazgos vesiculares, ausentes en el caso.",
+      "D": "La apendicitis suele producir dolor localizado en fosa ilíaca derecha y no integra tan bien la discordancia entre dolor y examen."
+    }
+  },
+  {
+    "originalId": "pdf-novas-1:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ASGE · Rol de la endoscopia en la evaluación y manejo de la coledocolitiasis, criterios de alto riesgo y CPRE terapéutica",
+    "src_url": "https://www.asge.org/docs/default-source/guidelines/3-asge-guideline-on-the-role-of-endoscopy-in-the-evaluation-and-managt-of-choledocholithiasis-final-8-2024-completed.pdf",
+    "why": "La visualización de un cálculo en el colédoco con clínica obstructiva permite indicar CPRE terapéutica para extracción, habitualmente con esfinterotomía. La colecistectomía previa no excluye litiasis en la vía biliar.",
+    "o": {
+      "B": "La exploración abierta no es la primera opción en este paciente con acceso endoscópico factible. Puede considerarse si otros abordajes fracasan o no son posibles.",
+      "C": "La extracción a través de un tubo de Kehr requiere que exista ese acceso, que el paciente no tiene.",
+      "D": "Una derivación biliodigestiva es una intervención mayor que no se indica de rutina para un cálculo distal extraíble por endoscopía."
+    },
+    "stem": "Un paciente colecistectomizado hace diez años presenta ictericia obstructiva y un cálculo distal de colédoco claramente visible en la ecografía. Tiene anatomía digestiva habitual y acceso a endoscopía terapéutica. ¿Qué tratamiento se prefiere?",
+    "options": [
+      "CPRE con extracción del cálculo y esfinterotomía según corresponda",
+      "Laparotomía y coledocotomía como primera opción",
+      "Extracción por tubo de Kehr",
+      "Coledocotomía y anastomosis biliodigestiva de rutina"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:3",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "National Cancer Institute · Pancreatic Cancer Treatment (PDQ), opciones de resección según localización",
+    "src_url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+    "why": "En un adenocarcinoma resecable de cabeza pancreática, la operación oncológica habitual es la duodenopancreatectomía cefálica (procedimiento de Whipple o variante con preservación pilórica) con evaluación ganglionar regional.",
+    "o": {
+      "A": "La enucleación no ofrece resección oncológica ni evaluación ganglionar adecuadas para un adenocarcinoma ductal.",
+      "B": "Una pancreaticoyeyunostomía puede formar parte de la reconstrucción, pero por sí sola no extirpa el tumor.",
+      "D": "La pancreatectomía distal corresponde a tumores del cuerpo o la cola y dejaría la lesión cefálica sin resecar."
+    }
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
