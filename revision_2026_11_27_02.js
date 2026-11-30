@@ -16458,6 +16458,400 @@
       "C": "Una sola toma de 0,75 mg aporta la mitad de la dosis total necesaria.",
       "D": "Los análisis de rutina no son requisito para administrar levonorgestrel. Una prueba de embarazo tampoco detectaría un embarazo por la relación de hace 12 horas."
     }
+  },
+  {
+    "originalId": "area-7:27",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "A las nueve semanas, un útero que alcanza el ombligo, vómitos y quistes tecaluteínicos sugieren un exceso de hCG por una mola. La hipertensión tan precoz refuerza la sospecha. Se evalúa con ecografía y hCG y se confirma por anatomía patológica.",
+    "o": {
+      "A": "La hiperémesis puede explicar los vómitos y la taquicardia por deshidratación, pero no el marcado aumento uterino ni los quistes ováricos bilaterales.",
+      "C": "La amenaza de aborto suele manifestarse con sangrado. No explica el crecimiento uterino desproporcionado ni la estimulación ovárica bilateral.",
+      "D": "Un ectópico puede causar dolor, sangrado y una masa anexial. No explica este aumento del tamaño uterino con quistes bilaterales."
+    },
+    "src": "FIGO · Diagnosis and management of gestational trophoblastic disease, actualización 2025",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411817/",
+    "stem": "Gestante de 24 años, de nueve semanas por fecha confiable, con vómitos persistentes, cefalea y TA de 160/95 mmHg. El fondo uterino llega al ombligo y la ecografía muestra quistes ováricos tecaluteínicos bilaterales. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hiperémesis gravídica",
+      "Embarazo molar",
+      "Amenaza de aborto",
+      "Embarazo ectópico"
+    ]
+  },
+  {
+    "originalId": "area-7:28",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El sangrado puede quedar retenido detrás de la placenta. Por eso el shock puede ser grave aun sin pérdida vaginal visible. El útero hipertónico es una pista clínica.",
+    "o": {
+      "A": "La rotura suele acompañarse de alteración brusca de la frecuencia cardíaca fetal y, durante el parto, puede haber pérdida de la estación fetal. La hipertonía con hemorragia oculta orienta más al desprendimiento.",
+      "C": "La placenta previa suele provocar sangrado vaginal visible e indoloro con útero blando.",
+      "D": "Una gestación ectópica tubaria rota es un diagnóstico típico del primer trimestre. No explica este cuadro en una gestación intrauterina de 36 semanas."
+    },
+    "src": "Manual MSD profesional · Desprendimiento placentario, signos y síntomas",
+    "src_url": "https://www.msdmanuals.com/es/professional/ginecolog%C3%ADa-y-obstetricia/complicaciones-prenatales/desprendimiento-placentario"
+  },
+  {
+    "originalId": "area-7:29",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Se repite la glucemia plasmática en ayunas, idealmente dentro de la semana. Un segundo resultado entre 100 y 125 mg/dL confirma diabetes gestacional según este algoritmo.",
+    "o": {
+      "A": "En la estrategia ALAD, un único valor en ayunas de 105 mg/dL no basta para confirmar diabetes gestacional.",
+      "B": "Ante este primer valor alterado, el algoritmo permite confirmar con una segunda glucemia en ayunas sin realizar una carga inmediata.",
+      "C": "La PTOG de las 24 a 28 semanas corresponde al tamizaje habitual. Esperar sin aclarar el hallazgo precoz demoraría el diagnóstico."
+    },
+    "src": "FASGO · Consenso de diabetes gestacional 2024, estrategia ALAD",
+    "src_url": "https://fasgo.org.ar/images/Consenso_Diabetes_Gestacional_2024.pdf",
+    "stem": "Gestante de 10 semanas sin diabetes conocida con una primera glucemia plasmática en ayunas de 105 mg/dL. El servicio aplica la estrategia ALAD descrita en el consenso FASGO. ¿Cuál es la conducta inmediata?",
+    "options": [
+      "Diagnosticar diabetes gestacional y comenzar tratamiento",
+      "Solicitar PTOG inmediata",
+      "Solicitar PTOG entre 24-28 semanas",
+      "Repetir glucemia en ayunas"
+    ]
+  },
+  {
+    "originalId": "area-7:30",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La inestabilidad y el hemoperitoneo con embarazo confirmado obligan a controlar quirúrgicamente el sangrado mientras se reanima. La vía depende de la estabilidad, la magnitud de la hemorragia y los recursos. Puede requerirse laparotomía.",
+    "o": {
+      "B": "Observar difiere el control de una hemorragia interna potencialmente mortal.",
+      "C": "La aspiración uterina no controla el sangrado de una trompa rota.",
+      "D": "Los hemoderivados pueden ser indispensables durante la reanimación, pero por sí solos no controlan el foco hemorrágico."
+    },
+    "src": "RCOG · Ectopic pregnancy, tratamiento quirúrgico y rotura tubaria",
+    "src_url": "https://www.rcog.org.uk/media/xoxbxajk/pi-ectopic-pregnancy-mar20.pdf",
+    "stem": "Paciente con prueba de embarazo positiva, dolor súbito en fosa ilíaca derecha, sangrado vaginal escaso, TA 85/50 mmHg y FC 120/min. La ecografía muestra útero vacío, masa anexial y abundante líquido libre. Ante la sospecha de ectópico roto, ¿cuál es la conducta?",
+    "options": [
+      "Reanimación inmediata y cirugía urgente para controlar la hemorragia",
+      "Observación con nueva ecografía en 48 horas",
+      "Aspiración manual endouterina como único procedimiento",
+      "Transfusión y observación sin cirugía"
+    ]
+  },
+  {
+    "originalId": "area-7:31",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La hipertensión grave después de las 20 semanas, la cefalea, los fosfenos y el compromiso hepático y plaquetario indican preeclampsia con signos de gravedad. Corresponde investigar hemólisis para determinar si reúne la tríada HELLP.",
+    "o": {
+      "B": "La eclampsia requiere convulsiones de nueva aparición atribuibles al cuadro. Los fosfenos pueden precederlas, pero no equivalen a una crisis.",
+      "C": "El hígado graso agudo puede causar insuficiencia hepática, hipoglucemia y coagulopatía. La HTA grave con proteinuria y síntomas neurológicos orienta a preeclampsia.",
+      "D": "El cuadro típico de colestasis incluye prurito y elevación de ácidos biliares. No explica la combinación de HTA grave y compromiso neurológico."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo 2025, preeclampsia y HELLP",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Gestante de 36 semanas, TA 160/110 mmHg confirmada, cefalea intensa, fosfenos, epigastralgia, proteinuria, transaminasas elevadas y plaquetas de 88.000/mm³. No convulsionó. Aún no se estudió hemólisis. ¿Qué diagnóstico ya puede establecerse?",
+    "options": [
+      "Preeclampsia con signos de gravedad",
+      "Eclampsia",
+      "Hígado graso agudo del embarazo",
+      "Colestasis intrahepática"
+    ]
+  },
+  {
+    "originalId": "area-7:32",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Una excreción de al menos 300 mg en una recolección completa de 24 horas cumple el criterio de proteinuria. La disfunción orgánica puede establecer preeclampsia aun sin proteinuria.",
+    "o": {
+      "A": "La presión elevada confirma el componente hipertensivo, pero no cuantifica la excreción urinaria de proteínas.",
+      "C": "El edema es frecuente también en embarazos normales y no demuestra pérdida urinaria de proteínas.",
+      "D": "La trombocitopenia puede indicar compromiso hematológico en preeclampsia. No mide proteinuria."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo 2025, proteinuria",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Gestante de 31 semanas con hipertensión de reciente aparición. ¿Qué resultado documenta proteinuria significativa en la evaluación por preeclampsia?",
+    "options": [
+      "HTA >140/90 mmHg",
+      "Proteinuria ≥300 mg en orina de 24h",
+      "Edema generalizado",
+      "Trombocitopenia"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Un recuento inferior a 100.000/mm³ expresa compromiso hematológico grave. Hay que evaluar hemólisis y función hepática, además de controlar la evolución maternofetal.",
+    "o": {
+      "B": "El edema de miembros inferiores es frecuente en el embarazo y por sí solo no define gravedad.",
+      "C": "Una tira de orina con 1+ no establece gravedad. La interpretación de la proteinuria requiere contexto y, si corresponde, cuantificación.",
+      "D": "Una TA de 140/90 mmHg alcanza el umbral de hipertensión, pero no el de hipertensión grave (sistólica ≥160 o diastólica ≥110 mmHg)."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo 2025, compromiso hematológico",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "En una gestante con preeclampsia confirmada, ¿cuál de estos hallazgos constituye un signo de gravedad?",
+    "options": [
+      "Plaquetas por debajo de 100.000/mm³",
+      "Edema de miembros inferiores",
+      "Proteinuria de 1+ en tira reactiva",
+      "Presión arterial de 140/90 mmHg"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La disfunción ovulatoria y el hiperandrogenismo cumplen dos criterios diagnósticos en la adulta una vez excluidas otras causas. La ecografía no agrega un requisito.",
+    "o": {
+      "A": "Exigir morfología poliquística sumaría un tercer criterio cuando dos ya son suficientes en la adulta.",
+      "C": "La TC no reemplaza la evaluación clínica ni forma parte del algoritmo habitual del SOP.",
+      "D": "No se necesita monitoreo ecográfico semanal para documentar un diagnóstico ya sustentado por estos dos criterios."
+    },
+    "src": "Guía internacional de SOP 2023 · JCEM, punto de práctica 1.4.9",
+    "src_url": "https://academic.oup.com/jcem/article/108/10/2447/7242360",
+    "stem": "Mujer adulta con ciclos irregulares e hiperandrogenismo clínico. Ya se excluyeron embarazo y otras causas endocrinas. Según la guía internacional de SOP, ¿qué papel tiene la ecografía ovárica para establecer el diagnóstico?",
+    "options": [
+      "Es indispensable en todos los casos",
+      "No se requiere si ya cumple ambos criterios",
+      "Debe reemplazarse siempre por TC",
+      "Debe repetirse semanalmente"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La fiebre asociada con taquicardia fetal y secreción maloliente tras la rotura de membranas orienta a infección intraamniótica. Se inician antibióticos IV y se procede al nacimiento por la vía obstétrica apropiada.",
+    "o": {
+      "B": "Los antibióticos son necesarios, pero prolongar la gestación deja el foco intrauterino presente.",
+      "C": "La vigilancia aislada no trata la infección y expone a la madre y al feto a sepsis.",
+      "D": "La infección por sí sola no indica cesárea. Si no hay contraindicación se puede inducir o conducir el parto vaginal."
+    },
+    "src": "Manual MSD profesional · Intra-amniotic Infection, diagnóstico y tratamiento",
+    "src_url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/intra-amniotic-infection",
+    "stem": "Gestante de 34 semanas con membranas rotas hace 16 horas, fiebre de 38,5 °C, dolor uterino, líquido maloliente y frecuencia cardíaca fetal de 175/min. Presentación cefálica, sin otra indicación de cesárea. ¿Qué conducta corresponde?",
+    "options": [
+      "Iniciar antibióticos IV de amplio espectro y proceder al nacimiento",
+      "Indicar antibióticos y prolongar el embarazo hasta el término",
+      "Observar la temperatura sin iniciar tratamiento",
+      "Indicar cesárea urgente como única medida"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La miomectomía reseca los miomas sintomáticos conservando el útero. Se individualiza la vía según su número, tamaño y localización, y se explican riesgos y posibles recurrencias.",
+    "o": {
+      "B": "La histerectomía controla el sangrado pero impide una futura gestación uterina.",
+      "C": "La embolización puede aliviar síntomas, pero sus resultados reproductivos son más inciertos. En esta paciente operable que busca embarazo se prefiere miomectomía.",
+      "D": "Los agonistas de GnRH reducen temporalmente el volumen y pueden usarse antes de operar. No resecan la lesión que deforma la cavidad."
+    },
+    "src": "SOGC · Guía clínica 461, The Management of Uterine Fibroids (2025), miomectomía",
+    "src_url": "https://obgynreview.ca/wp-content/uploads/2026/05/Guideline-461-The-Management-of-Uterine-Fibroids.pdf",
+    "stem": "Paciente de 38 años con sangrado abundante y anemia pese a tratamiento médico. Tiene varios miomas, uno intramural de 5 cm que deforma la cavidad. Desea gestar, es candidata a cirugía y elige una intervención para resecar los miomas. ¿Cuál corresponde?",
+    "options": [
+      "miomectomía conservadora",
+      "histerectomía.",
+      "embolización de las arterias uterinas.",
+      "agonistas de la gnrh"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La metrorragia posmenopáusica durante el uso de tamoxifeno requiere estudiar el endometrio. La histeroscopía con toma de muestra permite evaluar lesiones focales y obtener histología. El espesor ecográfico aislado discrimina mal en este contexto.",
+    "o": {
+      "B": "Indicar cirugía definitiva antes de conocer la anatomía patológica puede sobretratar una lesión benigna.",
+      "C": "El sangrado es una señal de alarma y requiere estudio aunque el cáncer de mama esté en remisión.",
+      "D": "Un legrado endocervical toma tejido del canal cervical. No evalúa adecuadamente la cavidad endometrial."
+    },
+    "src": "HSE · Assessment and Management of Postmenopausal Bleeding, resumen de recomendaciones, tamoxifeno",
+    "src_url": "https://www.hse.ie/eng/about/who/acute-hospitals-division/woman-infants/clinical-guidelines/quick-summary-document-postmenopausal-bleeding-2023-.pdf",
+    "stem": "Paciente de 62 años, posmenopáusica, con metrorragia durante tratamiento con tamoxifeno por cáncer de mama. La ecografía informa endometrio quístico de 18 mm. ¿Cuál es la conducta diagnóstica?",
+    "options": [
+      "Histeroscopía con toma de muestra endometrial",
+      "Anexohisterectomía total inmediata",
+      "Control habitual sin toma de muestra",
+      "Legrado endocervical aislado"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:6",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El levetiracetam es una opción inicial para crisis focales y no reduce la eficacia del anticonceptivo oral combinado por inducción enzimática.",
+    "o": {
+      "A": "La carbamazepina induce enzimas hepáticas y puede disminuir la eficacia del anticonceptivo combinado.",
+      "B": "El fenobarbital también es inductor enzimático y puede reducir las concentraciones de hormonas anticonceptivas.",
+      "D": "El valproato presenta riesgos importantes de malformaciones y alteraciones del neurodesarrollo por exposición intrauterina. Existiendo una alternativa apropiada, no es la primera elección en esta paciente."
+    },
+    "src": "Epilepsy Action · Contraception and epilepsy, interacción con anticonceptivos hormonales",
+    "src_url": "https://www.epilepsy.org.uk/living/sex-and-contraception/contraception-an-epilepsy",
+    "stem": "Paciente de 23 años con epilepsia focal de reciente diagnóstico. Desea continuar su anticonceptivo oral combinado y podría buscar embarazo en el futuro. Entre estos fármacos, ¿cuál es la mejor opción inicial considerando eficacia, interacciones y riesgo reproductivo?",
+    "options": [
+      "Carbamazepina.",
+      "Fenobarbital.",
+      "Levetiracetam.",
+      "Ácido valproico."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:7",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Los esquistocitos y la LDH elevada indican hemólisis microangiopática. Junto con la elevación de transaminasas y las plaquetas menores de 100.000/mm³ completan la tríada HELLP.",
+    "o": {
+      "A": "La preeclampsia con signos de gravedad es el cuadro de base, pero no nombra la complicación específica documentada por el frotis, las transaminasas y las plaquetas.",
+      "C": "La hemólisis y el compromiso hepático y hematológico son incompatibles con un cuadro sin signos de gravedad.",
+      "D": "El síndrome urémico hemolítico también produce microangiopatía, pero suele predominar el daño renal. Aquí la creatinina es normal y destaca el compromiso hepático en una gestante con preeclampsia."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo 2025, diagnóstico diferencial de microangiopatías",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Gestante de 34 semanas internada por preeclampsia. Presenta esquistocitos, LDH 650 UI/L, TGO 115 UI/L, TGP 145 UI/L, plaquetas 85.000/mm³ y creatinina 0,8 mg/dL. ¿Qué complicación específica explica esta combinación?",
+    "options": [
+      "Preeclampsia grave sin microangiopatía",
+      "Síndrome HELLP",
+      "Preeclampsia sin signos de gravedad",
+      "Síndrome urémico hemolítico como causa primaria"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:8",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Una placenta que cubre el orificio cervical interno es previa. La ecografía transvaginal define su relación con el cuello y explica el sangrado indoloro.",
+    "o": {
+      "A": "La rotura uterina suele acompañarse de alteraciones de la frecuencia fetal y a veces dolor o pérdida de estación. No genera tejido placentario sobre el cuello.",
+      "B": "El desprendimiento es la separación prematura de la placenta. Suele generar dolor e hipertonía, y no se define por la localización sobre el orificio cervical.",
+      "C": "En vasa previa son vasos fetales desprotegidos los que cruzan la región del orificio cervical. Aquí se visualiza tejido placentario."
+    },
+    "src": "RCOG · Placenta praevia, placenta accreta and vasa praevia, diagnóstico ecográfico",
+    "src_url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia/",
+    "stem": "Gestante de 33 semanas con sangrado rojo e indoloro. La ecografía transvaginal muestra tejido placentario que cubre el orificio cervical interno. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Rotura uterina.",
+      "Desprendimiento de placenta.",
+      "Vasa previa.",
+      "Placenta previa."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Los algoritmos nacionales ETMI-Plus de 2025 abordan VIH, sífilis, hepatitis B y Chagas mediante diagnóstico y medidas específicas para cada infección.",
+    "o": {
+      "A": "La prevención de rubéola e influenza importa durante el embarazo, pero esta lista omite sífilis, hepatitis B y Chagas e incluye hepatitis A.",
+      "C": "La hepatitis C y las otras tres infecciones de esta opción no conforman el conjunto de los cuatro algoritmos nacionales ETMI-Plus.",
+      "D": "El VIH sí integra ETMI-Plus. Toxoplasmosis, influenza y sarampión no completan su lista de cuatro infecciones."
+    },
+    "src": "Ministerio de Salud de la Nación · Algoritmos ETMI-Plus, edición 2025",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/algoritmos-vih-sifilis-hepatitis-b-chagas-2025.pdf",
+    "stem": "Según la estrategia argentina ETMI-Plus, ¿qué cuatro infecciones aborda el programa de eliminación de la transmisión maternoinfantil?",
+    "options": [
+      "VIH, rubéola, influenza y hepatitis A",
+      "VIH, sífilis, hepatitis B y Chagas",
+      "Hepatitis C, rubéola, toxoplasmosis y varicela",
+      "VIH, toxoplasmosis, influenza y sarampión"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:10",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La primera maniobra palpa el fondo uterino con ambas manos para identificar si lo ocupa el polo cefálico o el pelviano.",
+    "o": {
+      "A": "La tercera maniobra palpa el polo inferior por encima de la sínfisis del pubis para identificar la presentación y su movilidad.",
+      "B": "La segunda maniobra explora los lados del útero para distinguir dorso y pequeñas partes fetales.",
+      "C": "La cuarta explora el polo inferior desde los pies de la paciente para valorar el descenso y la relación de la presentación con la pelvis."
+    },
+    "src": "StatPearls · Leopold Maneuvers, figura de las cuatro maniobras",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK560814/figure/article-24190.image.f1/",
+    "stem": "¿Cuál de las maniobras de Leopold consiste en palpar con ambas manos el fondo uterino para reconocer qué polo fetal lo ocupa?",
+    "options": [
+      "Leopold 3",
+      "Leopold 2",
+      "Leopold 4",
+      "Leopold 1"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La solución de continuidad de todo el espesor de la pared con comunicación peritoneal define una rotura completa. La cicatriz previa, la bradicardia y la pérdida de estación son datos de alarma.",
+    "o": {
+      "A": "La rotura de vasos fetales puede ocasionar sangrado y deterioro fetal tras romperse las membranas. No interrumpe la pared uterina.",
+      "C": "La rotura de un seno marginal puede producir sangrado placentario, pero no desgarra todas las capas uterinas.",
+      "D": "El desprendimiento separa la placenta de su lecho. No explica la discontinuidad de espesor completo observada en cirugía."
+    },
+    "src": "Manual MSD profesional · Uterine Rupture, signos y diagnóstico",
+    "src_url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/uterine-rupture?ruleredirectid=742",
+    "stem": "Durante un parto con cesárea previa aparecen bradicardia fetal sostenida, dolor súbito y pérdida de la estación de la presentación. En cirugía hay una solución de continuidad de todo el espesor uterino con comunicación peritoneal. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Rotura de vasa previa",
+      "Rotura uterina completa",
+      "Rotura de seno marginal",
+      "Desprendimiento placentario"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En el método cromatográfico estudiado, la sangre materna no produjo una falsa banda de fosfatidilglicerol. Es una propiedad histórica de la prueba. Actualmente una indicación médica clara de nacimiento no debe demorarse para evaluar madurez pulmonar.",
+    "o": {
+      "A": "El cociente lecitina/esfingomielina puede alterarse por contaminación con sangre y no es la determinación más fiable en esta muestra.",
+      "C": "La prueba de espuma de Clements evalúa actividad tensioactiva y puede alterarse por contaminantes. No identifica específicamente fosfatidilglicerol.",
+      "D": "El examen citológico de células fetales no identifica el fosfolípido del surfactante que se busca en esta prueba."
+    },
+    "src": "Effect of blood in amniotic fluid on the detection of phosphatidylglycerol · PMID 7435535 (estudio analítico histórico). Conducta actual: ACOG/SMFM, Committee Opinion 831",
+    "clinicalGuidelineUrl": "https://publications.smfm.org/publications/387-acog-committee-opinion-831-medically-indicated-late-preterm/",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/7435535/",
+    "stem": "En la interpretación histórica de pruebas de madurez pulmonar fetal, ¿qué marcador del surfactante podía detectarse por cromatografía en líquido amniótico aun con contaminación por sangre materna?",
+    "options": [
+      "Cociente de lecitina-esfingomielina",
+      "Fosfatidilglicerol",
+      "Test de Clements",
+      "Estudio citológico"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:13",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "En mujeres asintomáticas de riesgo promedio, la ecografía transvaginal para rastrear cáncer de ovario no reduce la mortalidad y puede llevar a cirugía por falsos positivos. Ante síntomas o una masa, la indicación es diagnóstica.",
+    "o": {
+      "A": "El tamizaje cervical con prueba de VPH o citología, según el programa y los antecedentes, sí corresponde a mujeres de esta edad con cuello uterino.",
+      "B": "El tamizaje colorrectal corresponde a esta edad en personas de riesgo promedio. La prueba inicial puede ser de sangre oculta inmunoquímica según el programa local.",
+      "C": "El perfil lipídico contribuye a la evaluación periódica del riesgo cardiovascular y a decisiones preventivas individuales."
+    },
+    "src": "USPSTF · Ovarian Cancer: Screening, población asintomática de riesgo promedio",
+    "src_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/ovarian-cancer-screening",
+    "stem": "Mujer de 50 años asintomática, de riesgo promedio, sin antecedentes que indiquen vigilancia especial. ¿Cuál de estas prácticas no debe ofrecerse de rutina en su control preventivo?",
+    "options": [
+      "Tamizaje de cáncer de cuello uterino según edad y antecedentes",
+      "Tamizaje de cáncer colorrectal según el programa local",
+      "Evaluación del riesgo cardiovascular, incluido el perfil lipídico cuando corresponda",
+      "Ecografía transvaginal anual para rastrear cáncer de ovario"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:14",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La dismenorrea progresiva, la dispareunia profunda y la dificultad para lograr embarazo justifican investigar endometriosis. El dolor también puede persistir entre menstruaciones.",
+    "o": {
+      "A": "El prurito con flujo grumoso orienta a vulvovaginitis candidiásica. No explica un patrón de dolor pélvico cíclico.",
+      "C": "La fiebre con dolor lumbar y disuria sugiere infección urinaria alta. La disuria puede aparecer en endometriosis, pero la fiebre aguda cambia la orientación.",
+      "D": "La metrorragia posmenopáusica aislada requiere evaluar el endometrio por otras causas, incluido cáncer. No es la presentación característica que se busca."
+    },
+    "src": "ESHRE · Guideline Endometriosis (2022), algoritmo de sospecha diagnóstica",
+    "src_url": "https://www.eshre.eu/-/media/sitecore-files/Guidelines/Endometriosis/ESHRE-GUIDELINE-ENDOMETRIOSIS-2022_2.pdf",
+    "stem": "En una consulta ginecológica, ¿qué combinación de motivos de consulta orienta especialmente a endometriosis?",
+    "options": [
+      "Prurito vulvar y flujo blanco grumoso",
+      "Dismenorrea progresiva, dispareunia profunda y dificultad para lograr embarazo",
+      "Fiebre, disuria y dolor lumbar de inicio agudo",
+      "Metrorragia posmenopáusica indolora aislada"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
