@@ -11194,6 +11194,385 @@
       "Artritis reumatoidea y metotrexato semanal con ácido fólico",
       "Espondiloartritis y anti-TNF de inicio"
     ]
+  },
+  {
+    "originalId": "diciembre-2025:35",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Sociedad Argentina de Cardiología · Emergencias cardiovasculares en guardia, 2026, insuficiencia cardíaca aguda",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/05/Consenso-emergencias-cardiovasculares-8.pdf",
+    "why": "La ortopnea, los edemas y la congestión pulmonar con cardiomegalia indican insuficiencia cardíaca descompensada con sobrecarga de volumen. Un diurético de asa intravenoso permite iniciar la descongestión. Se controlan diuresis, presión, electrolitos y función renal.",
+    "o": {
+      "A": "Una exacerbación de EPOC suele asociar sibilancias y cambios en la tos o el esputo. Los broncodilatadores no resuelven la sobrecarga de volumen.",
+      "C": "La neumonía suele causar un infiltrado infeccioso y no explica tan bien la ortopnea y los edemas bilaterales.",
+      "D": "La embolia pulmonar puede causar disnea, pero el cuadro de congestión bilateral y cardiomegalia orienta a insuficiencia cardíaca. No hay indicación de anticoagular solo por estos hallazgos."
+    },
+    "stem": "Un hombre de 60 años ingresa por ortopnea, edemas bilaterales y disnea progresiva. La radiografía muestra cardiomegalia y congestión pulmonar bilateral. Está normotenso, bien perfundido y con sobrecarga de volumen. ¿Cuál es el diagnóstico y el tratamiento inicial dirigido a la congestión?",
+    "options": [
+      "EPOC exacerbado y broncodilatadores",
+      "Insuficiencia cardíaca descompensada y diurético de asa intravenoso",
+      "Neumonía y antibióticos intravenosos",
+      "Embolia pulmonar y anticoagulación"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:36",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "RCOG · Green-top Guideline 69, 2024, manejo de hiperémesis gravídica",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/38311315/",
+    "why": "Los vómitos del primer trimestre con intolerancia a líquidos, deshidratación y pérdida de peso orientan a hiperémesis. Se indica solución salina intravenosa, corrección de electrolitos según controles y antieméticos. Con ingesta marcadamente reducida se aporta tiamina, en particular antes de administrar dextrosa. La cetonuria no mide la gravedad.",
+    "o": {
+      "A": "Una gastroenteritis suele acompañarse de diarrea o contexto infeccioso. La hidratación oral sola es insuficiente si no retiene líquidos.",
+      "C": "El reflujo causa principalmente pirosis y regurgitación. Un inhibidor de la bomba de protones solo no corrige la deshidratación.",
+      "D": "La preeclampsia se presenta habitualmente después de la semana 20 y requiere hipertensión de novo."
+    },
+    "stem": "Una embarazada de diez semanas presenta vómitos persistentes, pérdida del 5 % de su peso previo y signos clínicos de deshidratación. No retiene líquidos ni medicación oral. Está afebril, sin diarrea ni dolor abdominal. ¿Cuál es el diagnóstico más probable y la conducta inicial?",
+    "options": [
+      "Gastroenteritis aguda → hidratación oral",
+      "Hiperemesis gravídica → hidratación IV y antieméticos",
+      "Reflujo gastroesofágico → inhibidores de bomba de protones",
+      "Preeclampsia → control ambulatorio"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:37",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "American Diabetes Association · Standards of Care in Diabetes 2026, sección 12, retinopatía diabética",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/",
+    "why": "Los microaneurismas retinianos son una lesión temprana de la microangiopatía diabética. Los exudados y la caída de agudeza visual justifican valoración oftalmológica pronta para evaluar, entre otras causas, edema macular. Alcanzar metas individualizadas de glucemia y presión reduce el riesgo de progresión.",
+    "o": {
+      "A": "El glaucoma daña el nervio óptico y produce defectos del campo visual. No explica los microaneurismas.",
+      "C": "La degeneración macular puede reducir la visión central, pero son más característicos las drusas y los cambios pigmentarios maculares.",
+      "D": "La catarata puede coexistir y reducir la visión, pero la opacidad está en el cristalino y no explica las lesiones vasculares retinianas."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:38",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "British Thoracic Society · Guía de nódulos pulmonares, algoritmo de nódulos sólidos y riesgo posterior al PET-TC",
+    "src_url": "https://www.brit-thoracic.org.uk/document-library/guidelines/pulmonary-nodules/bts-guidelines-for-the-investigation-and-management-of-pulmonary-nodules/",
+    "why": "Un riesgo de malignidad del 40 % tras PET-TC es intermedio. Si el diagnóstico histológico modificará el tratamiento y la paciente prefiere obtener tejido, una biopsia percutánea guiada por TC es apropiada para esta lesión periférica accesible.",
+    "o": {
+      "A": "Esperar doce meses no responde al riesgo ya cuantificado ni a la decisión informada de obtener diagnóstico ahora.",
+      "B": "Sin hallazgos de infección, un antibiótico empírico no caracteriza el nódulo ni sustituye el estudio oncológico.",
+      "D": "Ni el tamaño ni el riesgo estimado permiten cerrar el seguimiento como si el nódulo fuera benigno."
+    },
+    "stem": "Una mujer de 68 años con antecedente de tabaquismo tiene un nódulo sólido periférico de 2 cm accesible por vía percutánea. Tras la TC y el PET-TC, el equipo estima un riesgo de malignidad del 40 %. El resultado cambiará el tratamiento y, discutidas las alternativas, la paciente prefiere una biopsia sin cirugía. ¿Cuál es el siguiente paso?",
+    "options": [
+      "Nueva TC en doce meses como única medida",
+      "Antibióticos empíricos sin datos de infección",
+      "Biopsia percutánea guiada por TC",
+      "Alta sin seguimiento"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:39",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ESC/EACTS · Guía 2025 de valvulopatías, intervención en insuficiencia mitral primaria grave",
+    "src_url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2025/2025%20official%20slides_VHD.pdf",
+    "why": "La regurgitación mitral primaria grave que produce síntomas es indicación de cirugía en una paciente operable. Si puede lograrse un resultado durable, se prefiere la reparación sobre el reemplazo.",
+    "o": {
+      "A": "Los fármacos pueden aliviar síntomas congestivos, pero no corrigen el defecto valvular degenerativo.",
+      "B": "La vigilancia aislada es insuficiente una vez que la lesión grave produce disnea atribuible a la valvulopatía.",
+      "D": "La anticoagulación puede estar indicada por otro motivo, como fibrilación auricular, pero no corrige la regurgitación."
+    },
+    "stem": "Una mujer de 50 años presenta disnea de esfuerzo atribuible a insuficiencia mitral primaria grave por prolapso degenerativo. El equipo valvular la considera operable, de bajo riesgo y con alta probabilidad de reparación durable. ¿Qué conducta corresponde?",
+    "options": [
+      "Solo vasodilatadores y betabloqueantes",
+      "Observación sin intervención",
+      "Cirugía valvular, con preferencia por reparación mitral",
+      "Anticoagulación como único tratamiento"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:40",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Guía de recomendaciones para la atención en situaciones de posaborto, aborto detenido y opciones de manejo",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2022-04/GuiaPosAborto_25042022.pdf",
+    "why": "Confirmada la pérdida gestacional intrauterina, una paciente estable sin signos de infección ni hemorragia puede elegir, con información y seguimiento, conducta expectante, tratamiento medicamentoso o aspiración uterina. Una ecografía precoz aislada sin actividad cardíaca puede ser insuficiente para establecer el diagnóstico.",
+    "o": {
+      "A": "La localización intrauterina embrionaria está documentada y no hay signos que sugieran un ectópico concomitante.",
+      "B": "En la amenaza de aborto la gestación puede seguir siendo viable. Aquí se confirmó la pérdida y el reposo no revierte el cuadro.",
+      "D": "No se describen hallazgos ecográficos o clínicos de enfermedad trofoblástica."
+    },
+    "stem": "Una mujer con embarazo intrauterino presenta manchado leve, cuello cerrado y permanece estable, sin fiebre. Dos ecografías transvaginales separadas por ocho días muestran un embrión con longitud céfalo-caudal de 9 mm sin actividad cardíaca. No expulsó tejido. ¿Cuál es el diagnóstico y qué opciones corresponde ofrecer?",
+    "options": [
+      "Embarazo ectópico y cirugía urgente",
+      "Amenaza de aborto y reposo",
+      "Aborto detenido: discutir manejo expectante, medicamentoso o aspiración uterina",
+      "Mola hidatidiforme y seguimiento como enfermedad trofoblástica"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:41",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Manual MSD profesional · Lumbar Disc Herniation, manifestaciones radiculares y diagnóstico",
+    "src_url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation",
+    "why": "El dolor lumbar irradiado por el muslo anterior, la debilidad del cuádriceps y la pérdida del reflejo rotuliano localizan una radiculopatía lumbar. La extrusión L3-L4 que comprime la raíz L4 derecha concuerda con la clínica.",
+    "o": {
+      "B": "La lumbalgia mecánica inespecífica no explica el déficit motor segmentario ni la arreflexia unilateral.",
+      "C": "La estenosis central suele producir claudicación neurógena. La imagen identifica aquí una compresión discal focal concordante.",
+      "D": "La polineuropatía diabética habitual causa alteraciones distales y simétricas, no este patrón unilateral con compresión radicular documentada."
+    },
+    "stem": "Un varón de 45 años presenta dolor lumbar que irradia a la cara anterior del muslo derecho, debilidad para extender la rodilla y reflejo rotuliano derecho ausente. La RM muestra una extrusión discal paracentral derecha L3-L4 en contacto con la raíz descendente, que está desplazada. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hernia de disco lumbar con radiculopatía",
+      "Lumbalgia mecánica inespecífica",
+      "Estenosis del canal lumbar",
+      "Neuropatía periférica diabética"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:42",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Sociedad Europea de Cardiología · Guía 2025 de miocarditis y pericarditis, tratamiento médico de la pericarditis aguda",
+    "src_url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2025/2025%20official%20slides_MyoPeri.pdf",
+    "why": "El dolor pleurítico y posicional, el roce y los cambios difusos del ECG orientan a pericarditis aguda. En un primer episodio sin contraindicaciones se indica un AINE o aspirina a dosis antiinflamatorias con gastroprotección y colchicina para reducir recurrencias.",
+    "o": {
+      "A": "En un infarto con elevación del ST se espera una distribución territorial. El roce y el descenso difuso del PR favorecen pericarditis.",
+      "B": "El dolor pleurítico también ocurre en embolia, pero esta no explica el conjunto de roce, alivio posicional y ECG típico.",
+      "D": "La función ventricular y la troponina normales, junto con el roce, favorecen afectación pericárdica predominante. Un betabloqueante no trata la inflamación."
+    },
+    "stem": "Un adulto de 22 años tiene dolor torácico pleurítico que mejora al inclinarse hacia adelante, roce pericárdico, elevación difusa del ST y descenso del PR. Está estable, con troponina y función ventricular normales, sin derrame importante ni contraindicaciones farmacológicas. ¿Cuál es el diagnóstico y tratamiento inicial?",
+    "options": [
+      "Síndrome coronario agudo → antiagregación y reperfusión",
+      "Embolia pulmonar → anticoagulación",
+      "Pericarditis aguda → AINEs + colchicina",
+      "Miocarditis → reposo y betabloqueantes"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:43",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "European Association of Urology · Urological Infections, pielonefritis e infección urinaria sistémica, manejo ambulatorio",
+    "src_url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+    "why": "La fiebre, la disuria y la puñopercusión lumbar positiva orientan a pielonefritis. En un paciente estable, sin obstrucción, que tolera la vía oral y puede volver a control, es posible tratar en forma ambulatoria. Se toma urocultivo antes del antibiótico y se ajusta al antibiograma, con reevaluación precoz.",
+    "o": {
+      "A": "Un esquema corto para cistitis no es adecuado para una infección febril con compromiso renal.",
+      "C": "La vía endovenosa y la internación se reservan, entre otras situaciones, para sepsis, obstrucción, intolerancia oral o imposibilidad de seguimiento.",
+      "D": "Una infección urinaria febril requiere tratamiento oportuno; la observación sola permite la progresión."
+    },
+    "stem": "Un varón de 28 años presenta fiebre, disuria, dolor en flanco y puñopercusión positiva. Tiene piuria, función renal normal, signos vitales estables, sin sepsis ni obstrucción en la ecografía. Tolera medicación oral y tiene seguimiento asegurado. ¿Qué manejo inicial corresponde?",
+    "options": [
+      "Tratar como cistitis durante tres días",
+      "Tomar urocultivo e iniciar antibiótico oral con penetración renal según resistencia local, con control en 48–72 horas",
+      "Internar a todo paciente varón para antibióticos endovenosos",
+      "Esperar sin antibiótico hasta que desaparezca la fiebre"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:44",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "American Thyroid Association · Guidelines for the Treatment of Hypothyroidism, apartado 4b, ajuste y monitoreo de levotiroxina",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/",
+    "why": "Con hipotiroidismo primario, TSH persistentemente elevada y T4 libre baja pese a la toma correcta, la dosis de reemplazo es insuficiente. Se aumenta gradualmente y se controla TSH unas cuatro a seis semanas después del ajuste.",
+    "o": {
+      "A": "Reducir la dosis agravaría el déficit hormonal.",
+      "B": "Suspender la levotiroxina mantendría y podría empeorar el hipotiroidismo.",
+      "D": "Los corticoides no sustituyen hormona tiroidea y no hay indicios de insuficiencia suprarrenal ni de una emergencia que los justifique."
+    },
+    "stem": "Una mujer de 55 años con hipotiroidismo primario mantiene la misma dosis de levotiroxina desde hace tres meses. Se verificaron adherencia y toma correcta, sin interferencias conocidas. Persiste sintomática, con TSH elevada y T4 libre baja. ¿Qué ajuste corresponde?",
+    "options": [
+      "Disminuir la dosis de levotiroxina",
+      "Suspender el tratamiento y reevaluar",
+      "Aumentar la dosis de levotiroxina",
+      "Iniciar tratamiento con corticoides"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:45",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "The Atlas of Emergency Medicine · Acute Inferior Myocardial Infarction, territorio electrocardiográfico y anatomía coronaria",
+    "src_url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=2969&sectionid=250462997",
+    "why": "La elevación del ST en II, III y aVF con descenso recíproco en aVL localiza un infarto inferior. La coronaria derecha es la arteria culpable más frecuente; también puede ser la circunfleja según la dominancia. La angiografía identifica el vaso.",
+    "o": {
+      "A": "Un infarto anterior suele producir elevación del ST en precordiales anteriores y relacionarse con la descendente anterior.",
+      "B": "El territorio lateral se expresa en I, aVL, V5 y V6. El descenso en aVL es recíproco en este cuadro.",
+      "D": "El infarto posterior aislado puede manifestarse con descenso del ST en V1–V3 y elevación en derivaciones posteriores. Las derivaciones aportadas localizan la cara inferior."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:46",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "BMJ Best Practice · Limited cutaneous systemic sclerosis, distribución cutánea y manifestaciones CREST",
+    "src_url": "https://bestpractice.bmj.com/topics/en-us/593",
+    "why": "El Raynaud de larga evolución, la esclerodactilia distal, la calcinosis, las telangiectasias y el compromiso esofágico caracterizan el fenotipo CREST de la esclerosis sistémica cutánea limitada. La distribución de la fibrosis distingue el subtipo.",
+    "o": {
+      "A": "El lupus puede asociar Raynaud, pero no explica tan bien la fibrosis digital con calcinosis y telangiectasias.",
+      "B": "La dermatomiositis puede dar pápulas de Gottron y debilidad proximal; la esclerodactilia con compromiso esofágico favorece esclerosis sistémica.",
+      "C": "En la forma cutánea difusa, el engrosamiento se extiende proximalmente a codos o rodillas y puede comprometer el tronco."
+    },
+    "stem": "Una mujer de 47 años tiene Raynaud desde hace años, esclerodactilia, telangiectasias faciales, calcinosis y dismotilidad esofágica documentada. El engrosamiento de piel se limita a los dedos, sin afectación proximal ni del tronco. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Lupus eritematoso sistémico",
+      "Dermatomiositis",
+      "Esclerodermia sistémica difusa",
+      "Esclerosis sistémica limitada (síndrome CREST)"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:47",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ECCO · Guidelines on Extraintestinal Manifestations in Inflammatory Bowel Disease, espondiloartritis axial",
+    "src_url": "https://academic.oup.com/ecco-jcc/article/18/1/1/7205776",
+    "why": "El dolor lumbar inflamatorio con rigidez matinal que mejora con actividad, junto con sacroilitis en la RM, orienta a espondiloartritis axial asociada a colitis ulcerosa. No hace falta asumir que ya existe daño estructural radiográfico.",
+    "o": {
+      "A": "La artritis periférica compromete articulaciones de los miembros y no localiza la inflamación en las sacroilíacas.",
+      "B": "La uveítis anterior se manifiesta con dolor ocular, fotofobia y ojo rojo.",
+      "D": "La colangitis esclerosante primaria afecta las vías biliares y suele expresarse con un patrón bioquímico colestásico."
+    },
+    "stem": "Una persona de 37 años con colitis ulcerosa presenta seis meses de dolor lumbar y rigidez matinal que mejoran con ejercicio. La RM de sacroilíacas muestra sacroilitis activa bilateral. ¿Qué manifestación extraintestinal explica mejor el cuadro?",
+    "options": [
+      "Artritis periférica",
+      "Uveítis anterior",
+      "Espondiloartritis axial asociada a enfermedad inflamatoria intestinal",
+      "Colangitis esclerosante primaria"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:48",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Endocrine Society · Primary Adrenal Insufficiency, reemplazo de glucocorticoides y mineralocorticoides",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+    "why": "El cortisol bajo con ACTH alta e hiperpigmentación localiza el déficit en la corteza suprarrenal. La aldosterona baja contribuye a la hiponatremia e hiperpotasemia. Para mantenimiento se reemplazan glucocorticoides y mineralocorticoides, habitualmente con hidrocortisona y fludrocortisona.",
+    "o": {
+      "A": "El síndrome de Cushing implica exceso de cortisol. Inhibir su síntesis agravaría el cuadro.",
+      "B": "El hipotiroidismo no explica el patrón de ACTH y cortisol ni la deficiencia de aldosterona.",
+      "D": "El hiperaldosteronismo suele causar hipertensión e hipopotasemia; bloquear el receptor mineralocorticoide empeoraría la pérdida salina."
+    },
+    "stem": "Una mujer de 22 años presenta fatiga, hiperpigmentación y pérdida de peso. Tiene cortisol bajo, ACTH elevada, hiponatremia, hiperpotasemia y déficit de aldosterona confirmado. Actualmente está estable y tolera la vía oral. ¿Qué diagnóstico y tratamiento de mantenimiento corresponden?",
+    "options": [
+      "Síndrome de Cushing → inhibidores de cortisol",
+      "Hipotiroidismo → levotiroxina",
+      "Insuficiencia suprarrenal primaria (Enfermedad de Addison) → glucocorticoides + mineralocorticoides",
+      "Hiperaldosteronismo → espironolactona"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:49",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "AASLD · Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma, evaluación de nódulos de al menos 1 cm",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/10663390/",
+    "why": "Un nódulo nuevo de 2 cm en un hígado cirrótico obliga a investigar hepatocarcinoma mediante TC multifásica o RM dinámica con contraste. La ecografía de vigilancia sola no confirma el diagnóstico. Una vez caracterizada la lesión, la extensión y la reserva hepática orientan el tratamiento.",
+    "o": {
+      "A": "No hay un primario extrahepático conocido ni caracterización de la lesión que justifique quimioterapia para metástasis.",
+      "B": "Presumir un hemangioma y limitarse al control ecográfico demora la evaluación indicada por tamaño y contexto.",
+      "D": "Sin fiebre ni otros datos infecciosos, no corresponde tratar empíricamente un absceso."
+    },
+    "stem": "Un hombre de 50 años con cirrosis por hepatitis C tiene un nódulo sólido nuevo de 2 cm en una ecografía de vigilancia. ¿Qué diagnóstico debe investigarse y cuál es el siguiente estudio?",
+    "options": [
+      "Metástasis y quimioterapia inmediata",
+      "Hemangioma y ecografía anual sin caracterización",
+      "Hepatocarcinoma y TC multifásica o RM hepática dinámica con contraste",
+      "Absceso y antibióticos sin estudios adicionales"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:50",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "EBJIS · Guideline for management of septic arthritis in native joints (SANJO), muestras, antibióticos y drenaje",
+    "src_url": "https://jbji.copernicus.org/articles/8/29/2023/index.html",
+    "why": "Una monoartritis aguda febril con líquido turbio rico en neutrófilos obliga a tratar la posibilidad de artritis séptica. En una paciente estable se obtienen líquido para Gram y cultivo y hemocultivos antes del antibiótico empírico intravenoso, sin esperar los resultados. Se coordina drenaje urgente de la rodilla.",
+    "o": {
+      "A": "La gota también puede causar líquido neutrofílico. Incluso encontrar cristales no excluye infección ni permite omitir cultivos.",
+      "B": "La presentación monoarticular febril es atípica como inicio de artritis reumatoidea; los corticoides solos pueden agravar una infección.",
+      "C": "La artrosis puede causar derrame mecánico, pero no explica adecuadamente la fiebre y el líquido intensamente inflamatorio."
+    },
+    "stem": "Una mujer de 79 años, hemodinámicamente estable, tiene fiebre de 38,5 °C y monoartritis aguda de rodilla nativa. Se obtiene líquido turbio con predominio neutrofílico. ¿Qué diagnóstico debe priorizarse y qué conducta corresponde?",
+    "options": [
+      "Gota y tratar solo con colchicina",
+      "Artritis reumatoidea e iniciar corticoides",
+      "Artrosis y analgesia aislada",
+      "Artritis séptica: cultivos sin demorar el antibiótico empírico intravenoso y drenaje articular urgente"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:51",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ESC/ERS · Guía de hipertensión pulmonar, diagnóstico hemodinámico e hipertensión arterial pulmonar asociada a conectivopatías",
+    "src_url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Essential%20Messages/2022%20Gls%20EM/2022%20PH%20Guidelines_Essential%20messages.pdf",
+    "why": "La esclerosis sistémica puede asociarse a hipertensión arterial pulmonar del grupo 1. En este caso la hemodinamia precapilar y la evaluación cardíaca, pulmonar y tromboembólica apoyan esa atribución. El ecocardiograma aislado solo estima la probabilidad.",
+    "o": {
+      "B": "Una centellografía de ventilación/perfusión normal hace poco probable enfermedad tromboembólica crónica en ausencia de enfermedad parenquimatosa importante.",
+      "C": "La hipertensión por cardiopatía izquierda suele tener presión de enclavamiento elevada. El estudio muestra un perfil precapilar.",
+      "D": "No hay obstrucción espirométrica ni enfermedad pulmonar importante que justifique atribuir el cuadro a EPOC."
+    },
+    "stem": "Una mujer de 42 años con esclerosis sistémica cutánea limitada consulta por disnea. El cateterismo derecho muestra presión pulmonar media de 36 mmHg, enclavamiento de 9 mmHg y resistencia vascular pulmonar de 5 unidades Wood. No hay enfermedad intersticial significativa, obstrucción espirométrica ni defectos de perfusión en la centellografía. ¿Qué diagnóstico integra los hallazgos?",
+    "options": [
+      "Hipertensión arterial pulmonar asociada a esclerosis sistémica",
+      "Hipertensión pulmonar tromboembólica crónica",
+      "Hipertensión pulmonar por cardiopatía izquierda",
+      "Hipertensión pulmonar por EPOC"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:52",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Manual MSD profesional · Fluoroquinolones, espectro de actividad y diferencias entre agentes",
+    "src_url": "https://www.msdmanuals.com/professional/infectious-diseases/bacteria-and-antibacterial-medications/fluoroquinolones",
+    "why": "La ciprofloxacina tiene actividad predominante frente a bacilos gramnegativos aerobios y puede cubrir Pseudomonas aeruginosa sensible. La resistencia varía, de modo que el espectro teórico no sustituye los datos locales ni el antibiograma.",
+    "o": {
+      "B": "La actividad frente al neumococo es menos confiable que la de las fluoroquinolonas respiratorias.",
+      "C": "La cobertura de anaerobios estrictos es insuficiente para considerarlos su blanco principal.",
+      "D": "Aunque tiene actividad frente a algunos patógenos intracelulares, también actúa sobre bacilos gramnegativos extracelulares."
+    },
+    "stem": "¿Cuál de estas descripciones representa mejor el espectro de la ciprofloxacina cuando se consideran microorganismos sensibles?",
+    "options": [
+      "Actividad predominante frente a bacilos gramnegativos aerobios, con actividad frente a Pseudomonas aeruginosa sensible",
+      "Actividad exclusiva frente a grampositivos, en particular neumococo",
+      "Cobertura predominante de anaerobios estrictos",
+      "Acción limitada a patógenos intracelulares, sin actividad frente a bacilos gramnegativos"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:53",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Society for Endocrinology · Emergency management of acute hypocalcaemia in adult patients, hipocalcemia grave",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/32022081/",
+    "why": "La tetania con hipocalcemia grave requiere gluconato de calcio intravenoso con monitorización electrocardiográfica y controles de calcio. La PTH inapropiadamente baja tras tiroidectomía orienta a hipoparatiroidismo posquirúrgico. Tras el rescate se ajustan calcio oral y vitamina D activa y se controla el magnesio.",
+    "o": {
+      "B": "La levotiroxina repone hormona tiroidea, pero no corrige la hipocalcemia sintomática.",
+      "C": "En el déficit aislado de vitamina D suele aumentar la PTH. El colecalciferol solo no actúa con la rapidez necesaria ante tetania.",
+      "D": "El hiperparatiroidismo primario suele cursar con calcio alto y PTH elevada o inapropiadamente normal. Una cirugía paratiroidea agravaría el déficit."
+    },
+    "stem": "Una mujer con tiroidectomía total previa presenta tetania, calcio corregido de 6,5 mg/dL, fósforo alto y PTH baja. ¿Qué diagnóstico y tratamiento inmediato corresponden?",
+    "options": [
+      "Hipoparatiroidismo posquirúrgico y gluconato de calcio intravenoso con monitorización electrocardiográfica",
+      "Hipotiroidismo y levotiroxina oral",
+      "Déficit de vitamina D y colecalciferol oral como única medida",
+      "Hiperparatiroidismo primario y paratiroidectomía"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:54",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Royal College of Pathologists of Australasia · Manual, Polycythaemia vera, presentación e investigaciones",
+    "src_url": "https://www.rcpa.edu.au/manuals/rcpa-manual/clinical-presentations-and-diagnoses/p/polycythaemia-vera",
+    "why": "La eritrocitosis con eritropoyetina suprimida, leucocitosis, trombocitosis y prurito acuagénico orienta a policitemia vera. Corresponde estudiar mutaciones de JAK2 y completar los criterios diagnósticos hematológicos.",
+    "o": {
+      "A": "En la eritrocitosis por hipoxia, la EPO suele estar elevada o ser inapropiadamente normal y no se espera proliferación de varias líneas.",
+      "C": "La hemocromatosis se caracteriza por sobrecarga de hierro. No explica la combinación de panmielosis, EPO baja y prurito tras el baño.",
+      "D": "En la leucemia mieloide crónica predominan la leucocitosis granulocítica y la alteración BCR::ABL1. Aquí domina la eritrocitosis con EPO suprimida."
+    }
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

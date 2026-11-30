@@ -195,9 +195,10 @@ const answerBlock = [
   ...Array.from('CCCCBCCCCCACCADABCBB', (answer, i) => ['febrero-2025', 138 + i, answer, '2026-11-29']),
   ...Array.from('BBACCA', (answer, i) => ['febrero-2025', 158 + i, answer, '2026-11-29']),
   ...Array.from('CBBDCBADBCCADB', (answer, i) => ['diciembre-2025', 1 + i, answer, '2026-11-29']),
-  ...Array.from('CABCDDBCBCDBBABACABC', (answer, i) => ['diciembre-2025', 15 + i, answer, '2026-11-30'])
+  ...Array.from('CABCDDBCBCDBBABACABC', (answer, i) => ['diciembre-2025', 15 + i, answer, '2026-11-30']),
+  ...Array.from('BBBCCCACBCCDCCCDAAAB', (answer, i) => ['diciembre-2025', 35 + i, answer, '2026-11-30'])
 ];
-assert.equal(answerBlock.length, 680);
+assert.equal(answerBlock.length, 700);
 for (const [examId, n, answer, verifiedOn = '2026-11-27'] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
