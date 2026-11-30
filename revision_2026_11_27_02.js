@@ -20665,6 +20665,371 @@
       "ventilación boca a boca compresiones toracicas intermitentes desfibrilacion solicitar ayuda cuidados post resucitacion",
       "Reconocimiento y activación de emergencias, RCP de calidad, desfibrilación, reanimación avanzada, cuidados posparo y recuperación."
     ]
+  },
+  {
+    "originalId": "pdf-novas-3:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El golpe en el hipocondrio izquierdo seguido de hipotensión, taquicardia y piel fría sugiere pérdida de volumen por hemorragia intraabdominal, con posible lesión esplénica.",
+    "o": {
+      "B": "La evolución tras el impacto y la localización del dolor orientan a sangrado; no hay un foco infeccioso que explique el shock.",
+      "C": "No se describen datos de falla de bomba ni traumatismo torácico que sugieran lesión cardíaca.",
+      "D": "El shock neurogénico suele acompañar una lesión medular alta, con pérdida del tono simpático y frecuencia cardíaca inapropiadamente baja."
+    },
+    "src": "WSES, guía de traumatismo esplénico, evaluación hemodinámica",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5562999/"
+  },
+  {
+    "originalId": "pdf-novas-3:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La quemadura de espesor parcial superficial deja una dermis húmeda, con ampollas y sensibilidad dolorosa intensa. Al comprimirla suele blanquear.",
+    "o": {
+      "A": "Una superficie dura o coriácea orienta a mayor profundidad.",
+      "C": "La pérdida de sensibilidad sugiere daño de terminaciones nerviosas y una lesión más profunda.",
+      "D": "Una superficie seca y sin ampollas no describe el lecho húmedo típico de esta profundidad."
+    },
+    "src": "American Burn Association, Burn Severity Determination",
+    "src_url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+    "stem": "¿Qué hallazgos caracterizan mejor una quemadura de espesor parcial superficial (segundo grado superficial)?",
+    "options": [
+      "Superficie dura, formación de ampollas y exudado",
+      "Dolor intenso, formación de ampollas y exudado",
+      "Dolor escaso o ausente, exudado y ampollas",
+      "Eritema, dolor a superficie costrosa y seca"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-3:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En el adulto se recomiendan entre 100 y 120 compresiones por minuto. Deben tener profundidad adecuada y permitir el retroceso completo del tórax.",
+    "o": {
+      "A": "Una frecuencia de 140 a 150 supera el intervalo recomendado y puede comprometer la calidad de las compresiones.",
+      "C": "De 70 a 80 por minuto queda por debajo del mínimo recomendado.",
+      "D": "De 50 a 60 por minuto se administran aproximadamente la mitad de las compresiones buscadas."
+    },
+    "src": "AHA 2025, Adult Basic Life Support, frecuencia de las compresiones",
+    "src_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/",
+    "stem": "¿Cuál es el intervalo recomendado de compresiones torácicas por minuto durante la RCP de alta calidad en un adulto?",
+    "options": [
+      "140 a 150 por minuto",
+      "100 a 120 por minuto",
+      "70 a 80 por minuto",
+      "50 a 60 por minuto"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-3:7",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Una vez descartada o controlada una hemorragia externa exanguinante, se evalúan vía aérea con protección cervical, respiración, circulación, estado neurológico y exposición con prevención de hipotermia. Cada amenaza se trata al identificarla.",
+    "o": {
+      "A": "Deja la respiración para después de la evaluación neurológica, con riesgo de pasar por alto hipoxia.",
+      "B": "Comienza por la ventilación sin haber comprobado la permeabilidad de la vía aérea.",
+      "D": "Anteponer la exposición al control de vía aérea y circulación demora intervenciones vitales."
+    },
+    "src": "UCSF, Trauma Guidelines 2026, evaluación primaria xABCDE de ATLS 11",
+    "src_url": "https://orthosurgery.ucsf.edu/sites/default/files/2026-03/WED-1045-Colwell-PDF-HREM%202026%20-%20Trauma%20Guidelines.pdf#page=31",
+    "stem": "En la evaluación primaria de un adulto politraumatizado, ya se descartó o controló una hemorragia externa exanguinante. ¿En qué orden continúa la evaluación?",
+    "options": [
+      "Protección de la vía aérea y columna cervical; circulación; daño neurológico, respiración y exposición y control ambiental.",
+      "Respiración; circulación; control de vía aérea y columna cervical; neurológico, exposición y control ambiental.",
+      "Protección de la vía aérea y columna cervical; respiración; circulación; daño neurológico; exposición y control ambiental.",
+      "Respiración; exposición y control ambiental; circulación; protección de la vía aérea y columna cervical; daño neurológico"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-13:1",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El panel especificado no incluye etanol ni sus metabolitos específicos. Un resultado negativo del panel no responde a la pregunta sobre consumo de alcohol.",
+    "o": {
+      "A": "El panel incluye un metabolito del cannabis; detectar exposición no establece intoxicación actual.",
+      "B": "El consumo de cocaína puede detectarse mediante su metabolito benzoilecgonina.",
+      "C": "La categoría de opioides incluye marcadores de exposición a heroína, como la 6-acetilmorfina. Su detección depende de la muestra y del momento."
+    },
+    "src": "SAMHSA, Mandatory Drug Testing Panel, cinco categorías y analitos",
+    "src_url": "https://www.samhsa.gov/sites/default/files/regulatory-program-updates-and-mandatory-guidelines.pdf#page=9",
+    "stem": "Se solicita un panel urinario que incluye cannabinoides, cocaína, opioides, anfetaminas y fenciclidina. ¿Para evaluar cuál de estas exposiciones hace falta pedir una determinación distinta?",
+    "options": [
+      "Marihuana",
+      "Cocaína",
+      "Heroína",
+      "Alcohol"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-13:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El edema puede progresar rápidamente. Retirar anillos, calzado y otros elementos constrictivos ayuda a preservar la circulación mientras se gestiona el traslado urgente y el antiveneno indicado.",
+    "o": {
+      "A": "Un lazo compresivo aumenta el riesgo de isquemia y daño tisular local.",
+      "C": "La coagulopatía del envenenamiento botrópico favorece hematomas con las inyecciones intramusculares.",
+      "D": "El antiveneno se administra por vía intravenosa bajo vigilancia. Infiltrarlo en la mordedura agrava el daño local."
+    },
+    "src": "Ministerio de Salud de la Nación, guía de envenenamientos ofídicos, acciones iniciales y prácticas que deben evitarse",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2018-10/0000000529cnt-ofidismo_interior_v8.pdf#page=40"
+  },
+  {
+    "originalId": "pdf-novas-13:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La FDA solicitó el retiro de ranitidina en 2020 por el problema de NDMA y aprobó comprimidos reformulados en 2025. La aprobación corresponde a esa formulación y jurisdicción.",
+    "o": {
+      "B": "El omeprazol es un inhibidor de la bomba de protones. No es el antagonista H2 del comunicado.",
+      "C": "El pantoprazol inhibe la bomba de protones y no corresponde a la reformulación mencionada.",
+      "D": "El esomeprazol es un inhibidor de la bomba de protones, no ranitidina."
+    },
+    "src": "FDA, aprobación de ranitidina reformulada tras revisión de seguridad (2025)",
+    "src_url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approves-reformulated-ranitidine-following-comprehensive-safety-review",
+    "stem": "¿Qué antagonista H2 fue objeto de retiro en EE. UU. en 2020 por NDMA y volvió a ser aprobado por la FDA en una formulación modificada en 2025?",
+    "options": [
+      "Ranitidina",
+      "Omeprazol",
+      "Pantoprazol",
+      "Esomeprazol"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-13:1",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La trombocitopenia inmunitaria inducida por heparina combina caída del recuento plaquetario con activación plaquetaria y riesgo de trombosis venosa o arterial.",
+    "o": {
+      "A": "La hipopotasemia no caracteriza la complicación inmunitaria. La heparina puede asociarse a hiperpotasemia por supresión de aldosterona.",
+      "B": "La alcalosis metabólica no es el efecto protrombótico inmunomediado asociado con heparina.",
+      "C": "La diarrea no explica la complicación hematológica grave vinculada con este fármaco."
+    },
+    "src": "American Society of Hematology, guía de trombocitopenia inducida por heparina",
+    "src_url": "https://www.hematology.org/Resources/Clinical-Practice-Guidelines/Venous-Thromboembolism-Guidelines/Heparin-Induced-Thrombocytopenia"
+  },
+  {
+    "originalId": "pdf-lote4-3:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Tras un impacto de alta energía, la hipotensión con taquicardia obliga a buscar hemorragia oculta, incluso sin heridas visibles. El tórax y el abdomen pueden contener pérdidas suficientes para producir shock.",
+    "o": {
+      "A": "Un hematoma epidural puede explicar la inconsciencia, pero en un adulto una lesión craneal aislada no suele explicar ese shock hipovolémico.",
+      "B": "El shock neurogénico suele presentar una respuesta taquicárdica atenuada y signos de lesión medular.",
+      "D": "El dolor puede causar taquicardia, pero atribuirle la hipotensión profunda demoraría la búsqueda del sangrado.",
+      "E": "No se observa una pérdida externa que justifique el deterioro hemodinámico."
+    },
+    "src": "OMS y CICR, Basic Emergency Care, módulo 2, trauma y shock",
+    "src_url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=54"
+  },
+  {
+    "originalId": "pdf-lote4-3:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El drenaje inicial de 1.800 mL y el shock persistente indican hemorragia intratorácica grave. Corresponde exploración quirúrgica urgente para identificar y controlar el sangrado, mientras continúa la reanimación.",
+    "o": {
+      "A": "La observación es una opción para pacientes seleccionados estables, no para este sangrado con shock.",
+      "B": "Esperar una radiografía retrasa el control de una fuente hemorrágica ya documentada.",
+      "D": "La pericardiocentesis aborda líquido pericárdico; no controla el sangrado hacia la pleura.",
+      "E": "Retirar un drenaje permeable impide evacuar y cuantificar la pérdida, sin detenerla."
+    },
+    "src": "WSES-AAST, Thoracic trauma guidelines (2025), hemotórax",
+    "src_url": "https://link.springer.com/article/10.1186/s13017-025-00651-1",
+    "stem": "Adulto con traumatismo torácico, drenaje pleural inicial de 1.800 mL de sangre y shock persistente pese a reanimación y drenaje permeable. ¿Qué intervención permite controlar la hemorragia intratorácica?",
+    "options": [
+      "Observación clínica",
+      "Esperar una radiografía antes de intervenir",
+      "Exploración quirúrgica torácica urgente",
+      "Pericardiocentesis diagnóstica",
+      "Retirar el drenaje"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-3:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Primero se comprueba la seguridad de la escena y se activa el sistema de emergencias. Con acceso seguro se inicia el triaje, que identifica amenazas vitales y permite asignar recursos.",
+    "o": {
+      "A": "El embarazo se considera durante la evaluación, pero no reemplaza la seguridad de la escena ni la clasificación por gravedad.",
+      "B": "La contención emocional es importante, pero priorizarla antes del triaje puede demorar intervenciones vitales.",
+      "D": "Con múltiples víctimas los recursos pueden ser insuficientes para tratamiento definitivo en el lugar. Se priorizan intervenciones salvadoras y traslado.",
+      "E": "Pedir ayuda es correcto. Si la escena es segura y el equipo está entrenado, esperar pasivamente demora el triaje."
+    },
+    "src": "NASEMSO, National Model EMS Clinical Guidelines, Mass Casualty Incident",
+    "src_url": "https://emlrc.org/wp-content/uploads/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=249",
+    "stem": "Un equipo prehospitalario entrenado llega a un incidente con múltiples víctimas. ¿Cuál es la secuencia inicial más adecuada?",
+    "options": [
+      "Rescatar mujeres embarazadas",
+      "Asistir pacientes con crisis de nervios",
+      "Verificar la seguridad de la escena, activar la respuesta de emergencias e iniciar el triaje cuando sea seguro.",
+      "Realizar el tratamiento definitivo en el lugar del hecho de todas las víctimas",
+      "Llamar a los servicios de emergencias y aguardar sin acercarse a las víctimas hasta el arribo de la primera unidad de terapia móvil"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-13:1",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "why": "Para la tiamina oral no se fijó un nivel máximo tolerable por falta de datos de efectos adversos suficientes para establecerlo. Este criterio no demuestra seguridad ilimitada.",
+    "o": {
+      "A": "El exceso crónico de vitamina A preformada puede producir hepatotoxicidad y daño fetal.",
+      "B": "El exceso sostenido de energía puede aumentar el peso y el riesgo cardiometabólico; además, la energía no es una vitamina.",
+      "C": "El exceso de vitamina D puede causar hipercalcemia y lesión renal.",
+      "D": "La exposición excesiva a fluoruro puede causar fluorosis dental o esquelética."
+    },
+    "src": "NIH Office of Dietary Supplements, Thiamin, Health Risks from Excessive Thiamin",
+    "src_url": "https://ods.od.nih.gov/factsheets/thiamin-HealthProfessional/",
+    "stem": "¿Para cuál de estas opciones el Food and Nutrition Board no estableció un nivel máximo tolerable de ingesta oral por falta de datos suficientes de toxicidad, según la ficha del NIH sobre esa vitamina?",
+    "options": [
+      "Vitamina a.",
+      "Energía (calorías aportadas por carbohidratos, grasas o proteínas).",
+      "Vitamina d.",
+      "Flúor.",
+      "Vitamina b1 (tiamina)."
+    ]
+  },
+  {
+    "originalId": "area-12:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La uretritis precede en dos semanas a una oligoartritis asimétrica de miembros inferiores. La entesitis, la conjuntivitis y el cultivo articular negativo refuerzan la sospecha de artritis reactiva.",
+    "o": {
+      "A": "La artritis reumatoidea suele ser persistente y afectar pequeñas articulaciones de manera simétrica.",
+      "C": "La artrosis no explica la aparición aguda de artritis inflamatoria con entesitis y conjuntivitis.",
+      "D": "El lupus puede producir artritis, pero la secuencia posinfecciosa con entesitis favorece artritis reactiva."
+    },
+    "src": "Manual MSD, Artritis reactiva, manifestaciones y diagnóstico",
+    "src_url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/reactive-arthritis",
+    "stem": "Dos semanas después de una uretritis por clamidia, un joven presenta oligoartritis asimétrica de rodilla y tobillo, entesitis y conjuntivitis. El cultivo del líquido articular es negativo. ¿Qué diagnóstico integra el cuadro?",
+    "options": [
+      "Artritis reumatoidea",
+      "Artritis reactiva",
+      "Artrosis primaria",
+      "Lupus eritematoso sistémico"
+    ]
+  },
+  {
+    "originalId": "area-12:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La destrucción eritrocitaria aumenta la bilirrubina indirecta y puede disminuir la haptoglobina. Si la médula responde, suben los reticulocitos. El VCM puede ser normal o subir por reticulocitosis; la prueba de antiglobulina directa orienta al mecanismo inmunitario.",
+    "o": {
+      "A": "La microcitosis con reticulocitos bajos orienta más a producción insuficiente, como en la ferropenia.",
+      "C": "La macrocitosis aislada con reticulocitos normales no documenta la respuesta regenerativa esperada.",
+      "D": "La pancitopenia y la VSG elevada pueden aparecer en LES, pero no constituyen un patrón específico de hemólisis."
+    },
+    "src": "Manual MSD, Overview of Hemolytic Anemia, estudios diagnósticos",
+    "src_url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-hemolysis/overview-of-hemolytic-anemia"
+  },
+  {
+    "originalId": "area-12:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La combinación de aftas orales recurrentes, úlceras genitales y lesiones pretibiales tipo eritema nudoso orienta a Behçet.",
+    "o": {
+      "B": "La sarcoidosis puede causar eritema nudoso, pero la aftosis orogenital recurrente favorece Behçet.",
+      "C": "La dermatomiositis suele dar debilidad proximal, pápulas de Gottron o eritema heliotropo.",
+      "D": "El lupus puede producir úlceras orales, pero la combinación con úlceras genitales recurrentes y eritema nudoso es más característica de Behçet."
+    },
+    "src": "Manual MSD, Enfermedad de Behçet, manifestaciones mucocutáneas",
+    "src_url": "https://www.msdmanuals.com/es/professional/trastornos-de-los-tejidos-musculoesquel%C3%A9tico-y-conectivo/vasculitis/enfermedad-de-beh%C3%A7et",
+    "stem": "Paciente de 36 años con aftas orales dolorosas recurrentes, úlceras genitales que dejan cicatrices y nódulos pretibiales compatibles con eritema nudoso. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Síndrome de Behçet",
+      "Sarcoidosis",
+      "Dermatomiositis",
+      "LES"
+    ]
+  },
+  {
+    "originalId": "area-12:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La oligoartritis asimétrica y la dactilitis tras uretritis por clamidia sugieren artritis reactiva. HLA-B27 puede asociarse, pero no es necesario ni suficiente para diagnosticarla.",
+    "o": {
+      "A": "La artritis reumatoidea suele comprometer pequeñas articulaciones de forma simétrica, sin esta relación temporal con uretritis.",
+      "C": "La espondilitis anquilosante comparte asociación con HLA-B27, pero predomina el cuadro axial inflamatorio crónico.",
+      "D": "El LES puede causar artritis, aunque la dactilitis y el inicio posinfeccioso orientan a espondiloartritis reactiva."
+    },
+    "src": "Manual MSD, Artritis reactiva, relación con infección genitourinaria",
+    "src_url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/reactive-arthritis",
+    "stem": "Varón de 37 años con dactilitis y oligoartritis asimétrica de tobillo y rodilla, tres semanas después de una uretritis por clamidia. HLA-B27 positivo. ¿Qué diagnóstico explica mejor la secuencia?",
+    "options": [
+      "Artritis reumatoide",
+      "Artritis reactiva",
+      "Espondilitis anquilosante",
+      "LES"
+    ]
+  },
+  {
+    "originalId": "area-12:5",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "En una paciente con LES, la proteinuria y los cilindros hemáticos indican lesión glomerular. El consumo de complemento y los anti-ADN de doble cadena apoyan actividad lúpica. Corresponde evaluar nefritis y considerar biopsia para clasificarla.",
+    "o": {
+      "A": "La hemólisis se investiga con reticulocitos, bilirrubina, LDH y haptoglobina. No explica los cilindros hemáticos.",
+      "B": "Una plaquetopenia puede provocar sangrado, pero no explica por sí sola este sedimento glomerular con proteinuria.",
+      "D": "La pericarditis se manifiesta con dolor torácico, roce o derrame. No explica los hallazgos urinarios."
+    },
+    "src": "KDIGO 2024, Lupus Nephritis, figura 1, evaluación del compromiso renal",
+    "src_url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf#page=15",
+    "stem": "Mujer de 28 años con LES, erupción malar, anti-ADN de doble cadena positivos y C3 y C4 bajos. Ahora presenta proteinuria de 1,2 g/día y cilindros hemáticos. ¿Qué complicación debés investigar primero?",
+    "options": [
+      "Anemia hemolítica",
+      "Trombocitopenia",
+      "Nefritis lúpica",
+      "Pericarditis"
+    ]
+  },
+  {
+    "originalId": "area-12:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El etanercept es un fármaco modificador de la enfermedad biológico que bloquea TNF. El metotrexato del caso pertenece a los sintéticos convencionales.",
+    "o": {
+      "A": "La sulfasalazina es un modificador sintético convencional empleado en artritis reumatoidea.",
+      "C": "La leflunomida pertenece al grupo de modificadores sintéticos convencionales.",
+      "D": "La hidroxicloroquina es un antipalúdico utilizado como modificador sintético convencional."
+    },
+    "src": "Sociedad Argentina de Reumatología, recomendaciones para el tratamiento de la artritis reumatoidea (2025)",
+    "src_url": "https://www.ojs.reumatologia.org.ar/index.php/revistaSAR/article/download/927/659"
+  },
+  {
+    "originalId": "area-12:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Para la poliartritis periférica se recomienda iniciar pronto un modificador sintético convencional. EULAR prefiere metotrexato cuando también hay compromiso cutáneo clínicamente relevante.",
+    "o": {
+      "B": "El adalimumab es un biológico anti-TNF eficaz, pero no es el sintético convencional solicitado para este escenario.",
+      "C": "La prednisona no es un modificador convencional de la enfermedad que controle a largo plazo la artritis y la psoriasis.",
+      "D": "La hidroxicloroquina no es el modificador convencional preferido por EULAR para poliartritis psoriásica con afectación cutánea."
+    },
+    "src": "EULAR, tratamiento farmacológico de la artritis psoriásica, actualización 2023, recomendación 3",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103320/",
+    "stem": "Un adulto con artritis psoriásica presenta poliartritis periférica activa y psoriasis cutánea clínicamente relevante. Nunca recibió un modificador de la enfermedad y no tiene contraindicaciones para metotrexato. Según EULAR, ¿qué fármaco sintético convencional se prefiere iniciar?",
+    "options": [
+      "Metotrexato",
+      "Adalimumab",
+      "Prednisona",
+      "Hidroxicloroquina"
+    ]
+  },
+  {
+    "originalId": "area-12:8",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El dominio específico incluye anti-Sm o anti-ADN de doble cadena, este último medido con un ensayo de especificidad demostrada de al menos 90 % frente a controles clínicos relevantes. No hace falta que ambos sean positivos.",
+    "o": {
+      "A": "Los antifosfolípidos pertenecen a otro dominio y también pueden aparecer en el síndrome antifosfolipídico primario.",
+      "B": "Un ANA positivo sirve como criterio de entrada por su sensibilidad, pero por sí solo no es específico de LES.",
+      "C": "Los anti-ARN de doble cadena no integran el dominio específico definido por estos criterios."
+    },
+    "src": "EULAR/ACR 2019, criterios de clasificación de LES, dominio de anticuerpos específicos",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827566/",
+    "stem": "Según los criterios EULAR/ACR de 2019, ¿qué alternativa identifica los anticuerpos del dominio específico de LES?",
+    "options": [
+      "Anticuerpos antifosfolípidos",
+      "ANA",
+      "Anticuerpos anti-RNA de doble hebra",
+      "Anti-Sm o anti-ADN de doble cadena medido con un ensayo de especificidad adecuada."
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
