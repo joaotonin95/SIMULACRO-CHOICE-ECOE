@@ -12345,6 +12345,350 @@
       "Tromboembolismo pulmonar masivo",
       "Disección aórtica aguda"
     ]
+  },
+  {
+    "originalId": "diciembre-2025:95",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Ministerio de Salud de la Nación · Manual de procedimientos analíticos toxicológicos, determinación de colinesterasas",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/manual-procedimientos-analiticos.pdf",
+    "why": "La acetilcolinesterasa eritrocitaria es la colinesterasa verdadera que se mide en glóbulos rojos y refleja mejor la inhibición de la enzima sináptica. Es un dato complementario: el compromiso respiratorio, neuromuscular y del sensorio guía la evaluación urgente y el tratamiento.",
+    "o": {
+      "A": "La amilasa puede variar si hay compromiso pancreático. No mide inhibición de colinesterasa.",
+      "B": "Una PaO₂ baja expresa alteración del intercambio gaseoso, pero no mide la actividad de la enzima inhibida.",
+      "C": "La butirilcolinesterasa plasmática es otra enzima. Puede apoyar el diagnóstico de exposición, pero también varía por factores como hepatopatía y no es equivalente a la acetilcolinesterasa eritrocitaria."
+    },
+    "stem": "En un paciente con síndrome colinérgico por organofosforados, ¿qué determinación mide la actividad de la colinesterasa verdadera en sangre y complementa la valoración clínica?",
+    "options": [
+      "Amilasa sérica",
+      "Presión arterial de oxígeno",
+      "Butirilcolinesterasa plasmática",
+      "Actividad de acetilcolinesterasa eritrocitaria"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:96",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Guía para la prevención, diagnóstico, tratamiento y vigilancia epidemiológica de las intoxicaciones por monóxido de carbono · Argentina, análisis toxicológicos",
+    "src_url": "https://www.fmed.uba.ar/sites/default/files/2019-08/Gui%CC%81a%20CO%202018_Final.pdf",
+    "why": "La cooximetría en sangre cuantifica carboxihemoglobina. Una saturación de pulso convencional de 98 % no descarta la intoxicación porque el dispositivo no distingue bien carboxihemoglobina de oxihemoglobina. Se inicia oxígeno de alta concentración sin esperar el resultado.",
+    "o": {
+      "B": "El lactato puede aumentar por hipoxia tisular, pero es inespecífico y no identifica el gas responsable.",
+      "C": "La PaO₂ mide el oxígeno disuelto y puede ser normal aunque gran parte de la hemoglobina esté unida al monóxido de carbono.",
+      "D": "El ECG permite evaluar isquemia o arritmias asociadas. No demuestra la exposición al gas."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:97",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Manual MSD profesional · Dilated Cardiomyopathy, síntomas y signos de disfunción ventricular izquierda",
+    "src_url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/dilated-cardiomyopathy",
+    "why": "El aumento de las presiones de llenado y la menor reserva de gasto cardíaco producen disnea progresiva de esfuerzo y fatiga. Es una presentación habitual de insuficiencia cardíaca por miocardiopatía dilatada.",
+    "o": {
+      "A": "El edema agudo de pulmón puede aparecer en una descompensación, pero no describe el síntoma progresivo de esfuerzo planteado.",
+      "B": "El dolor torácico requiere evaluar otras causas, incluida isquemia. No es la expresión típica de congestión pulmonar durante el esfuerzo.",
+      "D": "Las palpitaciones pueden indicar una arritmia asociada, pero no expresan por sí mismas aumento de las presiones de llenado."
+    },
+    "stem": "En una persona con miocardiopatía dilatada que desarrolla insuficiencia cardíaca izquierda en forma gradual, ¿qué síntoma es característico al realizar actividades cotidianas?",
+    "options": [
+      "Edema agudo de pulmón como presentación inicial",
+      "Dolor torácico atípico persistente",
+      "Disnea de esfuerzo progresiva",
+      "Palpitaciones aisladas en reposo"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:98",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "European LeukemiaNet · Recomendaciones 2025 para leucemia mieloide crónica, diagnóstico y detección de BCR::ABL1",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/12310532/",
+    "why": "La leucocitosis con precursores granulocíticos, basofilia y esplenomegalia configura un síndrome mieloproliferativo crónico. En ese contexto, la fusión BCR::ABL1 identifica leucemia mieloide crónica.",
+    "o": {
+      "A": "La rubéola puede producir exantema y adenopatías; no explica la fusión clonal ni el patrón mieloproliferativo.",
+      "C": "La mononucleosis puede causar esplenomegalia, pero se asocia a linfocitos reactivos y no a este reordenamiento.",
+      "D": "La leishmaniasis visceral también puede producir esplenomegalia marcada. Suele acompañarse de citopenias y no explica BCR::ABL1."
+    },
+    "stem": "Adulto con esplenomegalia marcada, leucocitosis con desviación a la izquierda, basofilia y reordenamiento BCR::ABL1 en un cuadro mieloproliferativo crónico. ¿Qué enfermedad explica los hallazgos?",
+    "options": [
+      "Rubéola",
+      "Leucemia mieloide crónica",
+      "Mononucleosis",
+      "Leishmaniasis visceral"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:99",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Sociedad Argentina de Cirugía Digestiva · Cáncer de colon, capítulo III-330, seguimiento posoperatorio alejado",
+    "src_url": "https://www.sacd.org.ar/wp-content/uploads/2020/05/ttrescientotreinta.pdf",
+    "why": "Después de una resección con intención curativa se puede seguir el CEA en serie. Un ascenso persistente orienta a buscar recurrencia con evaluación clínica e imágenes; el marcador aislado no la confirma.",
+    "o": {
+      "A": "La sensibilidad en enfermedad temprana es insuficiente para diagnosticar un tumor en una persona asintomática.",
+      "B": "El CEA no es la prueba de pesquisa poblacional: para esa finalidad se utilizan, entre otras estrategias, pruebas de sangre oculta en materia fecal.",
+      "C": "El tipo histológico se determina mediante anatomía patológica, no a partir de una concentración sérica."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:100",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "University Hospital Southampton · Adult major trauma guidelines, chest injuries and chest decompression",
+    "src_url": "https://www.uhs.nhs.uk/Media/SUHTExtranet/WessexTraumaNetwork/UHS-adult-major-trauma-guidelines.pdf",
+    "why": "Tras un traumatismo torácico, el deterioro respiratorio con silencio auscultatorio unilateral, hipersonoridad, desviación traqueal e ingurgitación yugular orienta a neumotórax a tensión. La presión intratorácica elevada dificulta el retorno venoso. Con compromiso grave requiere descompresión inmediata.",
+    "o": {
+      "B": "El hemotórax masivo también disminuye los ruidos respiratorios, pero la sangre pleural produce matidez en vez de hipersonoridad.",
+      "C": "La aspiración puede producir hipoxemia e infiltrados, pero no explica los signos de aire pleural a presión.",
+      "D": "La contusión bilateral suele presentar alteraciones parenquimatosas e hipoxemia. No explica el patrón unilateral con desviación mediastínica."
+    }
+  },
+  {
+    "originalId": "area-1:1",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "British Thoracic Society · Guideline for pleural disease, manejo quirúrgico de infección pleural y pulmón atrapado",
+    "src_url": "https://www.embeds.co.uk/wp-content/uploads/2021/04/bts-2023-.pdf",
+    "why": "La decorticación libera la superficie pulmonar de la corteza fibrosa para permitir la reexpansión. Se individualiza según estado funcional y organización del empiema. La videotoracoscopía puede ser una vía de acceso; la necesidad de toracotomía depende de los hallazgos.",
+    "o": {
+      "A": "Inspeccionar y lavar por videotoracoscopía sin liberar la corteza deja sin resolver el mecanismo de atrapamiento.",
+      "B": "La punción evacua líquido libre u obtiene muestras, pero no elimina la capa fibrosa visceral.",
+      "C": "Un tubo puede controlar una colección líquida; una vez evacuada, otro drenaje por sí solo no libera el pulmón atrapado."
+    },
+    "stem": "Un adulto apto para cirugía tiene un empiema organizado. Pese a antibióticos y drenaje adecuado del pus, persiste un pulmón sintomático atrapado por una corteza pleural fibrosa. Si el equipo decide liberarlo, ¿qué procedimiento trata directamente el atrapamiento?",
+    "options": [
+      "Inspección y lavado por videotoracoscopía sin retirar la corteza",
+      "Toracocentesis aislada",
+      "Colocación de otro tubo pleural como única intervención",
+      "Decorticación pulmonar por el abordaje que permita una liberación adecuada"
+    ]
+  },
+  {
+    "originalId": "area-1:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NICE NG147 · Diverticular disease: diagnosis and management, signos y síntomas de diverticulitis aguda",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558086/",
+    "why": "El dolor focal en fosa ilíaca izquierda de varios días, la fiebre y el cambio del ritmo evacuatorio en un adulto mayor sugieren inflamación diverticular del sigmoides. El tenesmo vesical puede deberse a irritación de estructuras vecinas.",
+    "o": {
+      "B": "La apendicitis típica localiza el dolor en fosa ilíaca derecha; una localización izquierda requeriría un contexto anatómico particular.",
+      "C": "La colitis isquémica suele generar dolor de comienzo más brusco y hematoquecia, ausente en el caso.",
+      "D": "Un cáncer complicado puede simular diverticulitis, pero un cuadro febril focal de evolución corta favorece inicialmente una causa inflamatoria. La evolución y los estudios permiten diferenciarlos."
+    }
+  },
+  {
+    "originalId": "area-1:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "StatPearls · Tabla 7, Nutrient Absorption Sites and Clinical Significance, sitios principales de absorción",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK546667/table/article-35325.table8/?report=objectonly",
+    "why": "El complejo vitamina B12–factor intrínseco se absorbe en íleon terminal. Al conservarse el estómago y ese segmento ileal, se preservan los componentes anatómicos principales de esa vía de absorción.",
+    "o": {
+      "B": "El duodeno y el yeyuno proximal son los sitios principales de absorción del hierro no hemo, por lo que su resección aumenta el riesgo de déficit.",
+      "C": "El folato se absorbe principalmente en el intestino delgado proximal. La pérdida de parte de ese segmento puede reducir su absorción.",
+      "D": "El transporte activo de calcio dependiente de vitamina D es especialmente importante en el duodeno y el intestino proximal, aunque también hay absorción más distal."
+    }
+  },
+  {
+    "originalId": "area-1:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "HerniaSurge Group · International guidelines for groin hernia management, recurrencia después de reparación anterior",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582/",
+    "why": "Después de una reparación anterior con malla se recomienda abordar la recidiva por un plano posterior que no haya sido disecado. Con experiencia disponible, TEP y TAPP permiten colocar una malla preperitoneal sin volver a disecar la cicatriz anterior.",
+    "o": {
+      "A": "Repetir una reparación anterior transita tejido cicatricial y aumenta la dificultad de proteger nervios y estructuras del cordón.",
+      "C": "Shouldice es una reparación anterior con suturas y no aprovecha el plano posterior conservado.",
+      "D": "La observación no corrige la recidiva sintomática en un paciente operable que desea tratamiento."
+    },
+    "stem": "Un adulto operable presenta una hernia inguinal recidivada sintomática luego de una reparación anterior abierta con malla. No tuvo cirugía preperitoneal y hay experiencia en ambas vías. ¿Qué abordaje de reparación se prefiere?",
+    "options": [
+      "Repetir de rutina la misma vía anterior abierta con malla",
+      "Reparación posterior laparoendoscópica, TAPP o TEP",
+      "Reparación anterior de Shouldice",
+      "Observación exclusiva"
+    ]
+  },
+  {
+    "originalId": "area-1:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Society of Radiographers/British Medical Ultrasound Society · Guidelines for Professional Ultrasound Practice, revisión 2025, ecografía ante sospecha de apendicitis",
+    "src_url": "https://www.sor.org/getmedia/73ed50ce-af74-4988-a73d-5f44a9127b79/2025-SoR-and-BMUS-guidelines-9th-Ed-FINAL-v2",
+    "why": "La migración del dolor a la fosa ilíaca derecha y la estructura tubular ciega que nace del ciego, dilatada, no compresible y rodeada de grasa inflamada identifican apendicitis aguda. La combinación de hallazgos es más informativa que el diámetro aislado.",
+    "o": {
+      "B": "La enfermedad inflamatoria pélvica se apoya en dolor uterino, anexial o a la movilización cervical y no explica una lesión apendicular definida.",
+      "C": "Una hernia crural complicada suele localizarse en la ingle. No origina una estructura inflamada en continuidad con el ciego.",
+      "D": "Un ectópico debe considerarse ante dolor pélvico en edad fértil; la prueba de embarazo negativa y el hallazgo apendicular favorecen apendicitis."
+    },
+    "stem": "Una mujer de 26 años consulta por dolor periumbilical que migró a fosa ilíaca derecha, náuseas y febrícula. La prueba de embarazo es negativa. La ecografía muestra una estructura tubular ciega dependiente del ciego, no compresible, de 9 mm, con grasa vecina hiperecogénica. ¿Cuál es la causa más probable del abdomen agudo?",
+    "options": [
+      "Apendicitis aguda",
+      "Enfermedad pélvica inflamatoria",
+      "Hernia crural atascada",
+      "Embarazo ectópico complicado"
+    ]
+  },
+  {
+    "originalId": "area-1:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NICE NG151 · Colorectal cancer, recomendación 1.6.1, seguimiento después de cirugía potencialmente curativa",
+    "src_url": "https://www.nice.org.uk/guidance/ng151/resources/colorectal-cancer-pdf-66141835244485",
+    "why": "La determinación seriada de CEA forma parte de la vigilancia posoperatoria junto con las imágenes. Una elevación progresiva amerita estudiar recurrencia local o metástasis y no permite determinar por sí sola dónde está la lesión.",
+    "o": {
+      "B": "El CEA puede ser normal incluso con cáncer de colon; el diagnóstico requiere estudiar la lesión y obtener histología.",
+      "C": "El marcador carece de rendimiento suficiente para pesquisa en población asintomática.",
+      "D": "El estadio TNM depende de extensión local, ganglios y metástasis, evaluados por anatomía patológica e imágenes."
+    }
+  },
+  {
+    "originalId": "area-1:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Cochrane · Laparoscopic versus open surgery for suspected appendicitis, resultados en adultos y adolescentes",
+    "src_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001546.pub4/pdf/full",
+    "why": "En los ensayos comparativos, la apendicectomía laparoscópica se asoció en promedio con una internación más corta. El tiempo de alta individual depende también de la gravedad, las complicaciones y la recuperación.",
+    "o": {
+      "B": "El laparoscopio ofrece una vista magnificada y permite explorar la cavidad, pero no garantiza un campo mayor en toda situación.",
+      "C": "Los costos varían con insumos, duración, internación y contexto. No puede asegurarse un costo total menor en todos los casos con cirugía abierta.",
+      "D": "La revisión encontró menos infecciones de la herida con laparoscopía en adultos, no una ventaja sistemática de la vía abierta."
+    },
+    "stem": "En adultos operados por sospecha de apendicitis aguda, ¿qué resultado se observó en promedio al comparar apendicectomía laparoscópica con apendicectomía abierta?",
+    "options": [
+      "Menor tiempo de internación con laparoscopía",
+      "Mayor campo visual con laparoscopía en toda circunstancia",
+      "Menor costo total con cirugía abierta en todos los centros",
+      "Menor riesgo de infección de la herida con cirugía abierta"
+    ]
+  },
+  {
+    "originalId": "area-1:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Tokyo Guidelines 2018 · Diagnostic criteria and severity grading of acute cholecystitis, hallazgos ecográficos",
+    "src_url": "https://doi.org/10.1002/jhbp.515",
+    "why": "El engrosamiento de la pared vesicular apoya inflamación cuando concuerda con dolor focal y otros signos, como Murphy ecográfico o líquido perivesicular. Por sí solo es inespecífico y también puede observarse en enfermedades sistémicas.",
+    "o": {
+      "B": "Tener varios cálculos demuestra litiasis, pero no establece inflamación aguda de la vesícula.",
+      "C": "El tamaño aislado de un cálculo no indica que exista colecistitis.",
+      "D": "Un colédoco de calibre no dilatado no demuestra inflamación de la pared vesicular."
+    }
+  },
+  {
+    "originalId": "area-1:9",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "WSES · Actualización 2020 de diverticulitis aguda, conducta frente a abscesos grandes",
+    "src_url": "https://doi.org/10.1186/s13017-020-00313-4",
+    "why": "Un absceso diverticular de 6 cm constituye un foco que puede requerir control intervencionista. Si es accesible y la paciente está estable, se indican antibióticos y drenaje percutáneo, con vigilancia estrecha. El deterioro o el fracaso del control del foco obliga a reconsiderar cirugía.",
+    "o": {
+      "B": "Una resección tipo Hartmann tiene mayor morbilidad y se reserva para situaciones seleccionadas, como sepsis no controlada o peritonitis. No es la primera intervención en este escenario.",
+      "C": "La resección con anastomosis puede considerarse si se requiere cirugía; hay una vía menos invasiva factible para controlar inicialmente este absceso.",
+      "D": "Una colostomía derivativa aislada no evacúa la colección ni trata directamente el foco infeccioso."
+    },
+    "stem": "Mujer de 73 años estable, con diverticulitis y absceso localizado de 6 cm accesible por vía percutánea, sin peritonitis difusa. ¿Conducta inicial?",
+    "options": [
+      "Antibióticos y drenaje percutáneo guiado por imágenes.",
+      "Extirpación del segmento colónico afectado sin restablecer continuidad",
+      "Resección del segmento colónico afectado con anastomosis primaria",
+      "Colostomía transversa"
+    ]
+  },
+  {
+    "originalId": "area-1:10",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "National Cancer Institute · Pancreatic Cancer Treatment (PDQ), apartado Tumor markers",
+    "src_url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+    "why": "El CA 19-9 es el marcador sérico más usado para acompañar la evolución del adenocarcinoma pancreático cuando estaba elevado al diagnóstico. Se interpreta junto con clínica e imágenes: puede elevarse por colestasis benigna y un valor normal no excluye enfermedad.",
+    "o": {
+      "A": "La alfa-fetoproteína es más útil en otros tumores, como el hepatocarcinoma y ciertos tumores germinales.",
+      "B": "El CA 125 se utiliza sobre todo en el seguimiento de determinados tumores epiteliales de ovario.",
+      "C": "El CA 15-3 se asocia principalmente al seguimiento de algunos casos de cáncer de mama avanzado."
+    },
+    "stem": "En un paciente con adenocarcinoma ductal de páncreas confirmado, ¿qué marcador sérico se utiliza habitualmente para complementar el seguimiento si estaba elevado al diagnóstico?",
+    "options": [
+      "Alfa feto proteína",
+      "CA 125",
+      "CA 15.3",
+      "CA 19.9"
+    ]
+  },
+  {
+    "originalId": "area-1:11",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NICE NG122 · Lung cancer: diagnosis and management, selección de estudios para lesiones periféricas y centrales",
+    "src_url": "https://www.nice.org.uk/guidance/ng122/chapter/diagnosis-and-staging",
+    "why": "En una lesión pulmonar periférica accesible, una biopsia percutánea guiada por imágenes puede aportar tejido para diagnóstico y planificación terapéutica. La técnica se elige según localización, cantidad de tejido necesaria y riesgo de complicaciones.",
+    "o": {
+      "B": "Una lesión visible en la luz de un bronquio central suele ser accesible por broncoscopía.",
+      "C": "Un derrame pleural se estudia inicialmente mediante muestreo del líquido cuando está indicado; no constituye por sí mismo una masa pulmonar para punción.",
+      "D": "Los micronódulos menores de 5 mm tienen bajo rendimiento para biopsia y suelen evaluarse según el riesgo clínico y radiológico."
+    },
+    "stem": "En un adulto con sospecha de cáncer pulmonar, ¿en qué situación es más apropiada la biopsia pulmonar percutánea guiada por TC si la muestra cambiará el tratamiento y no hay ganglios ni metástasis más convenientes para biopsiar?",
+    "options": [
+      "Masa pulmonar sólida periférica de 3 cm en contacto con la pared torácica",
+      "Lesión central claramente endobronquial",
+      "Derrame pleural sin lesión pulmonar visible",
+      "Micronódulo incidental aislado menor de 5 mm"
+    ]
+  },
+  {
+    "originalId": "area-1:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Grupo Español de Investigación en Sarcomas · Guía GEIS 2023 de tumores del estroma gastrointestinal, anatomía patológica e inmunohistoquímica",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10467260/",
+    "why": "Una masa gástrica fusocelular con expresión de KIT (CD117) orienta a GIST. Puede sangrar por ulceración de la mucosa. El bajo recuento mitótico contribuye a estimar riesgo junto con tamaño, sitio y rotura tumoral.",
+    "o": {
+      "A": "Un neurofibroma muestra diferenciación de vaina nerviosa y no tiene como inmunofenotipo típico la expresión tumoral de KIT.",
+      "C": "El leiomioma muestra diferenciación muscular lisa, por ejemplo desmina y actina, y suele carecer de expresión de KIT en las células tumorales.",
+      "D": "El sarcoma granulocítico está formado por células mieloides inmaduras. El patrón fusocelular gástrico favorece GIST."
+    }
+  },
+  {
+    "originalId": "area-1:13",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "INE–SADI · Consenso argentino de prevención de infección del sitio quirúrgico, momento de administración de profilaxis",
+    "src_url": "https://vihda.gov.ar/documentos/documentos-de-consenso/CONSENSO%20INE-SADI%202015%20ISQ.pdf",
+    "why": "La cefazolina debe alcanzar concentraciones efectivas en el tejido al hacer la incisión. Para la primera dosis intravenosa se utiliza la ventana de los 60 minutos previos; administrarla unos 30 minutos antes cumple ese objetivo.",
+    "o": {
+      "A": "Comenzar 48 horas antes no sustituye una dosis correctamente temporizada y prolonga la exposición innecesaria.",
+      "C": "Después del cierre ya transcurrió la exposición microbiana que se intenta prevenir.",
+      "D": "La indicación profiláctica se define antes de la cirugía y no requiere esperar a observar contaminación."
+    },
+    "stem": "Un adulto va a someterse a cirugía abdominal electiva con indicación de profilaxis con cefazolina intravenosa. ¿Cuándo debe recibir la primera dosis?",
+    "options": [
+      "Desde 48 horas antes de la operación",
+      "Dentro de los 60 minutos previos a la incisión",
+      "Dentro de los 30 minutos posteriores al cierre",
+      "Solo si luego se observa contaminación"
+    ]
+  },
+  {
+    "originalId": "area-1:14",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "American College of Radiology · ACR Appropriateness Criteria: Acute Spinal Trauma, variante 2, imagen inicial del adulto",
+    "src_url": "https://acsearch.acr.org/docs/69359/Narrative/",
+    "why": "En un adulto con traumatismo cerrado que requiere imagen cervical, la TC sin contraste permite evaluar con rapidez fracturas y alineación. Si hay sospecha de lesión medular o ligamentaria, la RM puede complementar el estudio según los hallazgos.",
+    "o": {
+      "B": "Una proyección lateral cervical aislada tiene menor sensibilidad y las imágenes lumbares no completan la valoración cervical.",
+      "C": "Las radiografías de cráneo y pelvis no permiten descartar fracturas de las vértebras cervicales.",
+      "D": "Las radiografías de tórax y abdomen no estudian adecuadamente los segmentos cervicales."
+    },
+    "stem": "En un politraumatizado inconsciente, estabilizado, con indicación de imagen cervical, ¿cuál es el estudio de elección para evaluar lesión ósea cervical?",
+    "options": [
+      "TC cervical sin contraste.",
+      "Rx lateral de columna cervical y Rx lateral de columna lumbar",
+      "Rx anteroposterior de cráneo y Rx anteroposterior de pelvis",
+      "Rx de tórax y Rx de abdomen"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
