@@ -13812,6 +13812,399 @@
       "Urea sérica de 8 mmol/L",
       "Frecuencia respiratoria de 30 por minuto"
     ]
+  },
+  {
+    "originalId": "area-3:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ERS/ATS · Interpretación de pruebas de función pulmonar, clasificación de alteraciones ventilatorias",
+    "src_url": "https://doi.org/10.1183/13993003.01499-2021",
+    "why": "La CVF baja con cociente conservado o alto sugiere restricción. Para confirmarla hay que medir volúmenes pulmonares y demostrar una capacidad pulmonar total por debajo del límite inferior de normalidad.",
+    "o": {
+      "B": "El cociente bajo con CVF conservada orienta a obstrucción.",
+      "C": "Una CVF alta con cociente bajo no es el patrón esperado de restricción.",
+      "D": "Una espirometría con todos los índices normales no aporta el indicio de restricción buscado."
+    },
+    "stem": "En una espirometría técnicamente aceptable, ¿qué combinación sugiere una alteración restrictiva y justifica medir la capacidad pulmonar total?",
+    "options": [
+      "CVF disminuida, VEF1 disminuido, VEF1/CVF normal o aumentada",
+      "CVF normal, VEF1 disminuido, VEF1/CVF disminuida",
+      "CVF aumentada, VEF1 normal, VEF1/CVF disminuida",
+      "Todos los valores normales"
+    ]
+  },
+  {
+    "originalId": "area-3:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "GOLD 2027, versión del 20/11/2026, graduación espirométrica",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+    "why": "El cociente posbroncodilatador de 0,50 muestra obstrucción persistente. En una persona con EPOC, un VEF1 del 62 % del predicho corresponde al grado espirométrico GOLD 2. El pequeño cambio observado no predice falta de beneficio clínico con broncodilatadores.",
+    "o": {
+      "B": "La CVF está conservada y el cociente es bajo. La restricción se confirma por una capacidad pulmonar total baja.",
+      "C": "GOLD 1 requiere VEF1 de al menos el 80 % del predicho. El cambio informado tampoco indica respuesta significativa.",
+      "D": "El cociente y el VEF1 son anormales aun después del broncodilatador."
+    },
+    "stem": "Mujer de 52 años con tos crónica y exposición de 40 paquetes-año. En una espirometría válida, después del broncodilatador tiene CVF del 96 % del predicho, VEF1 del 62 % y VEF1/CVF de 0,50. Tanto el VEF1 como la CVF cambian apenas un 1 % del predicho. ¿Cómo se interpreta en el contexto de EPOC?",
+    "options": [
+      "Obstrucción persistente, grado GOLD 2, sin respuesta broncodilatadora significativa en esta prueba",
+      "Patrón restrictivo leve",
+      "Obstrucción GOLD 1 con respuesta significativa",
+      "Espirometría normal"
+    ]
+  },
+  {
+    "originalId": "area-3:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Manejo ambulatorio de NAC, reagudización de EPOC y bronquitis aguda",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-neumonia-adquirida-comunidad-reagudizacion-de-epoc-bronquitis.pdf",
+    "why": "La evolución breve sin hipoxemia ni infiltrado es compatible con bronquitis aguda. El esputo coloreado por sí solo no indica infección bacteriana. Corresponden alivio sintomático y reevaluación si aparece fiebre persistente, disnea o deterioro.",
+    "o": {
+      "B": "El macrólido no acorta de forma clínicamente relevante una bronquitis no complicada. No hay sospecha de coqueluche.",
+      "C": "La estabilidad clínica y la ausencia de neumonía no justifican internación ni amoxicilina/clavulánico.",
+      "D": "Ya se obtuvo una radiografía sin infiltrados. Repetirla de inmediato no cambiaría la conducta si sigue estable."
+    },
+    "stem": "Varón de 69 años sin enfermedad cardiopulmonar ni inmunosupresión. Presenta tres días de tos con esputo mucopurulento, temperatura de 37,8 °C, FR de 18/min y saturación de 97 % al aire ambiente. No hay foco auscultatorio y la radiografía no muestra infiltrados. ¿Qué conducta corresponde?",
+    "options": [
+      "Tratamiento sintomático y pautas de alarma",
+      "Macrólido empírico",
+      "Internación y amoxicilina/clavulánico",
+      "Repetir la radiografía de inmediato antes de decidir"
+    ]
+  },
+  {
+    "originalId": "area-3:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ESICM 2023 · Acute respiratory distress syndrome, recomendaciones 7.1 y 7.2 sobre decúbito prono",
+    "src_url": "https://link.springer.com/content/pdf/10.1007/s00134-023-07050-7.pdf",
+    "why": "Con SDRA bajo ventilación invasiva y PaO₂/FiO₂ persistentemente menor de 150 tras optimizar la ventilación, el prono precoz en sesiones de al menos 16 horas reduce la mortalidad. Se mantiene la ventilación protectora.",
+    "o": {
+      "B": "Un dímero D elevado aislado no diagnostica tromboembolia ni justifica pasar de profilaxis a anticoagulación terapéutica.",
+      "C": "Ajustar la FiO₂ permite titular la oxigenación, pero aumentarla de forma aislada no reemplaza el prono indicado.",
+      "D": "La PEEP ya fue ajustada. Elevarla sin reevaluar mecánica y hemodinamia puede producir sobredistensión."
+    },
+    "stem": "Paciente con SDRA por COVID-19 bajo ventilación mecánica invasiva, con profilaxis antitrombótica y sin sospecha clínica de tromboembolia. Pese a volumen corriente protector, PEEP ajustada y FiO₂ de 0,70, la PaO₂/FiO₂ persiste en 112. No hay contraindicación para el prono. ¿Qué intervención corresponde agregar?",
+    "options": [
+      "Decúbito prono prolongado",
+      "Anticoagulación terapéutica por dímero D elevado aislado",
+      "Aumento aislado de la FiO₂ hasta 1,0 como estrategia definitiva",
+      "Aumento de la PEEP sin reevaluar la mecánica pulmonar"
+    ]
+  },
+  {
+    "originalId": "area-3:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESC/ERS 2022 · Hipertensión pulmonar, detección en esclerosis sistémica",
+    "src_url": "https://publications.ersnet.org/content/erj/early/2022/08/25/1399300300879-2022",
+    "why": "La esclerosis sistémica limitada con anticentrómero, disnea, difusión baja y sobrecarga derecha hace sospechar hipertensión arterial pulmonar. El cateterismo derecho define la hemodinamia y la evaluación debe excluir otras causas.",
+    "o": {
+      "A": "La enfermedad intersticial puede complicar la esclerosis sistémica. La TC sin compromiso significativo y la caída desproporcionada de la difusión orientan a compromiso vascular.",
+      "C": "El NT-proBNP también puede elevarse por sobrecarga del ventrículo derecho. Aquí no hay datos ecográficos de cardiopatía izquierda significativa.",
+      "D": "La instalación progresiva es menos compatible con una embolia aguda. La enfermedad tromboembólica crónica debe excluirse al estudiar la hipertensión pulmonar."
+    },
+    "stem": "Paciente con esclerosis sistémica limitada, anticentrómero positivo y disnea progresiva de meses. Tiene DLCO muy reducida con CVF conservada, TC sin enfermedad intersticial significativa y NT-proBNP elevado. El ecocardiograma sugiere hipertensión pulmonar sin cardiopatía izquierda significativa. ¿Qué complicación asociada debe investigarse especialmente?",
+    "options": [
+      "Enfermedad pulmonar intersticial incipiente",
+      "Hipertensión arterial pulmonar",
+      "Insuficiencia cardíaca",
+      "Tromboembolismo pulmonar"
+    ]
+  },
+  {
+    "originalId": "area-3:10",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "National Cancer Institute · Asbestos Exposure and Cancer Risk",
+    "src_url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/asbestos/asbestos-fact-sheet",
+    "why": "La exposición laboral al amianto o asbesto, incluso décadas antes, aumenta el riesgo de placas pleurales y mesotelioma. El engrosamiento unilateral doloroso requiere estudio y no confirma por sí solo malignidad.",
+    "o": {
+      "B": "La sílice cristalina se asocia sobre todo a silicosis, con compromiso predominantemente parenquimatoso.",
+      "C": "El polvo de carbón se asocia a neumoconiosis del minero y fibrosis masiva progresiva.",
+      "D": "El polvo de algodón se asocia a bisinosis y obstrucción de la vía aérea."
+    }
+  },
+  {
+    "originalId": "area-3:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "GOLD 2027, versión del 20/11/2026, diagnóstico y diferenciales de exacerbación",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+    "why": "El aumento agudo de disnea y esputo con sibilancias indica exacerbación. La hipercapnia con acidemia señala insuficiencia ventilatoria aguda, posiblemente sobre retención crónica de CO₂.",
+    "o": {
+      "A": "La neumonía puede desencadenar una exacerbación, pero la radiografía sin infiltrado nuevo y el predominio de obstrucción favorecen la reagudización de EPOC.",
+      "C": "Faltan datos de congestión como ortopnea, edema o edema pulmonar en la radiografía.",
+      "D": "El TEP puede simular una exacerbación. El cambio de esputo y las sibilancias difusas orientan primero a descompensación obstructiva."
+    },
+    "stem": "Varón de 68 años con EPOC y aumento de disnea, tos y purulencia del esputo en tres días. Presenta sibilancias difusas, sin signos de congestión ni infiltrado nuevo en la radiografía. Gasometría arterial: pH 7,32, PaCO₂ 65 mmHg, PaO₂ 55 mmHg, bicarbonato 32 mmol/L. ¿Qué diagnóstico integra mejor el cuadro?",
+    "options": [
+      "Neumonía",
+      "Exacerbación de EPOC",
+      "Insuficiencia cardíaca congestiva",
+      "Tromboembolismo pulmonar"
+    ]
+  },
+  {
+    "originalId": "area-3:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "GOLD 2027, versión del 20/11/2026, seguimiento farmacológico de las exacerbaciones",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+    "why": "En una persona que sigue exacerbando con LABA/LAMA, los eosinófilos de 350/µL predicen mayor probabilidad de prevenir exacerbaciones con un corticoide inhalado agregado a ambos broncodilatadores.",
+    "o": {
+      "A": "Aumentar por cuenta propia las dosis de la combinación no es el paso indicado ante exacerbaciones pese a uso correcto.",
+      "C": "La teofilina tiene margen terapéutico estrecho y no es el escalamiento preferido en este perfil.",
+      "D": "El oxígeno domiciliario se indica según hipoxemia crónica documentada. El recuento de eosinófilos no indica oxígeno."
+    },
+    "stem": "Paciente con EPOC que presenta exacerbaciones moderadas pese a buena adherencia y técnica correcta con LABA/LAMA. Eosinófilos en sangre de 350/µL en estabilidad, sin antecedentes de neumonía recurrente. ¿Cuál es el escalamiento inhalatorio preferido?",
+    "options": [
+      "Aumentar la dosis de LABA/LAMA",
+      "Agregar corticoide inhalado (triple terapia).",
+      "Agregar teofilina",
+      "Considerar oxigenoterapia domiciliaria"
+    ]
+  },
+  {
+    "originalId": "area-3:13",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "GINA 2026 · Summary Guide, manejo de exacerbaciones, figura 9",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
+    "why": "Una saturación del 91 % al aire ambiente es un criterio de gravedad. Se inicia salbutamol repetido, ipratropio, oxígeno titulado y corticoide sistémico precoz, con reevaluación estrecha en guardia.",
+    "o": {
+      "A": "La budesonida/formoterol puede utilizarse como rescate en determinados esquemas, pero como única intervención deja sin tratar la hipoxemia y la gravedad de este episodio.",
+      "C": "El corticoide tarda horas en actuar. Como única intervención inicial deja sin tratar el broncoespasmo inmediato y la hipoxemia.",
+      "D": "La adrenalina IM se reserva para anafilaxia asociada. La vía subcutánea no es tratamiento habitual de una exacerbación asmática."
+    },
+    "stem": "Mujer de 32 años con asma persistente moderada. Disnea, tos seca, dificultad para el habla, FR 28, SatO2 91%. ¿Conducta inicial más adecuada?",
+    "options": [
+      "Administrar budesonide-formoterol por inhalador con aerocámara",
+      "Salbutamol inhalado repetido, oxígeno titulado, ipratropio y corticoide sistémico precoz.",
+      "Iniciar corticoides sistémicos",
+      "Administrar adrenalina subcutánea"
+    ]
+  },
+  {
+    "originalId": "area-3:14",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "GINA 2026 · Summary Guide, manejo de exacerbaciones, figura 9",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
+    "why": "En una exacerbación moderada atendida en guardia, el salbutamol por inhalador presurizado con aerocámara permite repetir y titular el broncodilatador según respuesta. Se reevalúan clínica, saturación y flujo espiratorio.",
+    "o": {
+      "B": "La budesonida sola es antiinflamatoria y no produce broncodilatación rápida.",
+      "C": "El ipratropio puede agregarse al salbutamol, especialmente ante respuesta insuficiente. No se prefiere como monoterapia de rescate.",
+      "D": "La prednisona está indicada en esta exacerbación, pero no sustituye la broncodilatación inmediata."
+    },
+    "stem": "Adulto con asma, exacerbación moderada, habla en frases, saturación de 94 % al aire ambiente y pico flujo del 60 % de su mejor valor. En guardia ya se indicó corticoide oral. Se dispone de salbutamol presurizado y aerocámara. ¿Qué pauta aporta broncodilatación inmediata?",
+    "options": [
+      "Salbutamol, 4–6 disparos con aerocámara, hasta tres tandas si las necesita, separadas por 20–30 minutos",
+      "Budesonida sola a demanda",
+      "Ipratropio solo como sustituto del agonista beta₂",
+      "Prednisona oral como único rescate"
+    ]
+  },
+  {
+    "originalId": "area-3:15",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "GINA 2026 · Summary Guide, manejo de exacerbaciones, corticoides orales en adultos",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
+    "why": "Si puede deglutir y absorber el fármaco, se prefiere la vía oral. En adultos se usa prednisona o prednisolona 40–50 mg por día durante 5–7 días, además de las medidas de rescate.",
+    "o": {
+      "B": "Una dosis aislada de 100 mg no corresponde al esquema recomendado de prednisona.",
+      "C": "Una única dosis IM de 4 mg de dexametasona no equivale al curso oral recomendado para este adulto.",
+      "D": "La vía EV se reserva para quienes no pueden usar la vía oral u otras situaciones que lo requieran. Un bolo aislado de 250 mg no es la pauta preferida aquí."
+    },
+    "stem": "Paciente de 50 años en guardia con exacerbación asmática grave. Ya recibe broncodilatadores y oxígeno, está lúcido, puede deglutir y no vomita. ¿Cuál es la pauta preferida de corticoide sistémico?",
+    "options": [
+      "Prednisona 40-50 mg VO una vez al día por 5-7 días",
+      "Prednisona 100 mg VO en dosis única",
+      "Dexametasona 4 mg IM",
+      "Hidrocortisona 250 mg IV"
+    ]
+  },
+  {
+    "originalId": "area-3:16",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "GOLD 2027, versión del 20/11/2026, figura 3.8 y grupo A",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+    "why": "Con síntomas leves y ninguna exacerbación moderada o grave el año previo, corresponde al grupo A. GOLD 2027 prefiere iniciar un antagonista muscarínico de acción prolongada, por ejemplo tiotropio.",
+    "o": {
+      "B": "Un corticoide inhalado solo no es el tratamiento inicial de la EPOC sin asma concomitante.",
+      "C": "Una saturación normal en reposo no cumple criterios de oxigenoterapia prolongada.",
+      "D": "No hay exacerbación infecciosa ni indicación de antibiótico de mantenimiento en este perfil."
+    },
+    "stem": "Exfumador de 56 años con EPOC confirmada, VEF1 del 72 % del predicho, mMRC 1, CAAT 6 y ninguna exacerbación moderada o grave en el último año. Sin asma, saturación de 96 % en reposo y acceso a todos los inhaladores. ¿Qué mantenimiento inicial prefiere GOLD 2027?",
+    "options": [
+      "Un LAMA inhalado, como tiotropio",
+      "Corticoide inhalado solo",
+      "Oxigenoterapia domiciliaria",
+      "Antibiótico diario"
+    ]
+  },
+  {
+    "originalId": "area-3:17",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Abordaje de la neumonía adquirida en la comunidad · Medicina (Buenos Aires), tabla 5",
+    "src_url": "https://fcm.aulavirtual.unc.edu.ar/pluginfile.php/608532/mod_resource/content/1/Neumon%C3%ADa%20aguda%20SADI%202025.pdf",
+    "why": "La intolerancia oral y la necesidad de oxígeno justifican internación. En sala general, ampicilina/sulbactam EV es una opción inicial recomendada para este adulto mayor con comorbilidades. La cobertura de atípicos se individualiza.",
+    "o": {
+      "A": "No hay shock, falla ventilatoria ni factores de riesgo para Pseudomonas que justifiquen UTI y cobertura antipseudomónica de rutina.",
+      "C": "La intolerancia oral impide un tratamiento ambulatorio seguro. La amoxicilina sola tampoco es la elección local en este perfil.",
+      "D": "La levofloxacina por vía oral no resuelve la falta de tolerancia ni la necesidad de oxígeno y vigilancia."
+    },
+    "stem": "Paciente de 70 años con EPOC y diabetes, neumonía lobar, CURB-65 de 2, vómitos persistentes e hipoxemia que corrige con oxígeno de bajo flujo. Está hemodinámicamente estable, sin criterios de NAC grave, alergia a betalactámicos ni factores de riesgo para SAMR o Pseudomonas. ¿Qué conducta inicial se ajusta a las recomendaciones argentinas?",
+    "options": [
+      "UTI y piperacilina/tazobactam de rutina",
+      "Internación en sala general, oxígeno y ampicilina/sulbactam EV",
+      "Alta con amoxicilina oral",
+      "Alta con levofloxacina oral"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Manejo ambulatorio de NAC, reagudización de EPOC y bronquitis aguda, tabla de tratamiento empírico ambulatorio",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-neumonia-adquirida-comunidad-reagudizacion-de-epoc-bronquitis.pdf",
+    "why": "La edad y la diabetes orientan a usar amoxicilina/clavulánico como betalactámico de base para la NAC ambulatoria. Se puede asociar un macrólido según la presentación y el contexto epidemiológico.",
+    "o": {
+      "A": "La monoterapia con claritromicina no es la opción preferida en la recomendación argentina para personas mayores o con comorbilidades.",
+      "B": "Una fluoroquinolona respiratoria puede considerarse en situaciones seleccionadas, como alergia relevante a betalactámicos. No es la primera elección en esta paciente.",
+      "D": "La paciente tolera medicación oral y está estable. No hay motivo para preferir una cefalosporina parenteral de rutina."
+    },
+    "stem": "Mujer de 68 años con diabetes y neumonía lobar adquirida en la comunidad. Está estable, con saturación del 95 % al aire ambiente, tolerancia oral y seguimiento asegurado. Sin alergias ni factores de riesgo de patógenos resistentes. Según el algoritmo argentino, ¿qué antibiótico se prefiere como base del tratamiento ambulatorio?",
+    "options": [
+      "Claritromicina sola",
+      "Levofloxacina",
+      "Amoxicilina/ácido clavulánico",
+      "Ceftriaxona intramuscular"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, 5.ª edición, diagnóstico bacteriológico",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf",
+    "why": "La tos prolongada, la pérdida de peso, la sudoración nocturna y el hacinamiento justifican estudiar tuberculosis pulmonar con precauciones respiratorias. Si puede expectorar, corresponde estudiar esputo con prueba molecular rápida disponible, baciloscopía y cultivo, junto con radiografía de tórax.",
+    "o": {
+      "B": "La broncoscopía es invasiva y se reserva para situaciones seleccionadas cuando no se obtiene una muestra adecuada o persiste la sospecha.",
+      "C": "Una TC con contraste no reemplaza la evaluación microbiológica inicial. Limitar el estudio a baciloscopía desaprovecha la prueba molecular disponible.",
+      "D": "La tuberculina evalúa sensibilización y no distingue infección de enfermedad activa. No justifica omitir el estudio microbiológico de esputo."
+    },
+    "stem": "Paciente de 23 años con dos meses de tos, fiebre, adelgazamiento y sudoración nocturna. Vive en condiciones de hacinamiento, está estable y puede expectorar. Hay acceso a diagnóstico molecular rápido. Ante sospecha de tuberculosis pulmonar, además de las precauciones respiratorias, ¿qué evaluación inicial corresponde?",
+    "options": [
+      "Radiografía de tórax y esputo para prueba molecular rápida, baciloscopía y cultivo",
+      "Broncoscopía de entrada para obtener la primera muestra",
+      "TC de tórax con contraste y solo baciloscopía",
+      "Broncoscopía y prueba tuberculínica sin estudio microbiológico"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:4",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ACR Appropriateness Criteria · Thoracic Venous Occlusions—Suspected Superior Vena Cava Syndrome, variante 1",
+    "src_url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=356",
+    "why": "La TC de tórax con contraste permite localizar la obstrucción, evaluar su extensión e identificar compresión tumoral o un componente trombótico. Es apropiada como imagen inicial en este paciente estable.",
+    "o": {
+      "A": "La radiografía de cráneo no estudia las venas torácicas ni la masa mediastinal.",
+      "B": "El ecocardiograma transesofágico no muestra de forma integral el trayecto venoso, la masa y las colaterales torácicas.",
+      "D": "La gammagrafía ósea busca compromiso esquelético y no define la permeabilidad de la vena cava superior."
+    },
+    "stem": "Paciente con carcinoma pulmonar, edema facial y circulación colateral torácica, sin estridor ni compromiso neurológico. Ante sospecha de síndrome de vena cava superior, ¿qué estudio inicial define la causa y extensión de la obstrucción?",
+    "options": [
+      "Radiografía de cráneo",
+      "Ecocardiograma transesofágico como único estudio",
+      "TC de tórax con contraste intravenoso",
+      "Gammagrafía ósea"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Australian Commission on Safety and Quality in Health Care · COPD Clinical Care Standard, declaración 8, oxígeno controlado",
+    "src_url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/chronic-obstructive-pulmonary-disease-clinical-care-standard-2024.pdf",
+    "why": "En la exacerbación con riesgo de retención de CO₂ se titula el oxígeno a una saturación inicial de 88–92 % y se controla la gasometría. Imponer una FiO₂ fija de 0,50 sin controles puede agravar la hipercapnia.",
+    "o": {
+      "B": "Un curso corto de corticoide sistémico está indicado en exacerbaciones moderadas o graves.",
+      "C": "El aumento de disnea y volumen del esputo acompañado de purulencia apoya indicar antibiótico, ajustado al contexto clínico.",
+      "D": "El ipratropio es un broncodilatador de acción corta que puede asociarse al salbutamol durante la reagudización."
+    },
+    "stem": "Paciente con exacerbación de EPOC, más disnea, aumento del volumen del esputo y nueva purulencia. Saturación de 85 % al aire ambiente y antecedente de hipercapnia. ¿Qué indicación inicial es inapropiada?",
+    "options": [
+      "Mantener oxígeno al 50 % sin titularlo ni controlar la gasometría",
+      "Indicar un curso corto de corticoide sistémico",
+      "Indicar antibiótico por los síntomas y la purulencia",
+      "Asociar ipratropio inhalado al broncodilatador beta₂ de acción corta"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "AHA/ACC y sociedades colaboradoras 2026 · Acute Pulmonary Embolism in Adults, evaluación diagnóstica",
+    "src_url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005",
+    "why": "La espirometría evalúa flujos y volúmenes. No detecta ni descarta una obstrucción vascular pulmonar aguda.",
+    "o": {
+      "B": "El dímero D puede ayudar a excluir embolia pulmonar en pacientes seleccionados con probabilidad clínica no alta.",
+      "C": "El centellograma de ventilación/perfusión permite investigar defectos de perfusión, especialmente cuando la angio-TC está contraindicada.",
+      "D": "La ecocardiografía evalúa el ventrículo derecho y ayuda a valorar gravedad, especialmente en inestabilidad. Por sí sola no excluye TEP en un paciente estable."
+    },
+    "stem": "En la evaluación inicial o la estratificación de gravedad del tromboembolismo pulmonar agudo, ¿cuál de estos estudios carece de una función específica?",
+    "options": [
+      "Espirometría",
+      "Dímero D",
+      "Centellograma de ventilación/perfusión",
+      "Ecocardiograma"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:7",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "AHA/ACC y sociedades colaboradoras 2026 · Acute Pulmonary Embolism in Adults, evaluación diagnóstica",
+    "src_url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005",
+    "why": "La angio-TC pulmonar permite visualizar defectos de relleno en las arterias pulmonares. Es la imagen de elección ante alta probabilidad clínica en una paciente estable sin contraindicación para contraste.",
+    "o": {
+      "A": "Con alta probabilidad clínica corresponde obtener imágenes. Un dímero D aislado no es la estrategia para descartar el evento.",
+      "B": "La radiografía puede orientar a otras causas de disnea, pero no visualiza el trombo ni excluye TEP.",
+      "D": "El ECG puede mostrar taquicardia o sobrecarga derecha. Sus hallazgos son inespecíficos y no confirman TEP."
+    },
+    "stem": "Mujer de 63 años con cáncer, disnea brusca y dolor pleurítico. Tiene probabilidad clínica alta de embolia pulmonar, está hemodinámicamente estable, con función renal normal y sin alergia al contraste. ¿Qué estudio pedir para confirmar el diagnóstico?",
+    "options": [
+      "Dímero D aislado",
+      "Radiografía de tórax",
+      "Angio-TC de arterias pulmonares",
+      "ECG de 12 derivaciones"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-11:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NIH · Pneumocystis Pneumonia en adultos y adolescentes con VIH, manifestaciones clínicas",
+    "src_url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf?v=1795188449",
+    "why": "El VIH avanzado sin profilaxis, con disnea progresiva, tos seca, hipoxemia e infiltrados difusos bilaterales, orienta a neumonía por P. jirovecii. La presentación obliga a evaluar otras infecciones y obtener confirmación microbiológica cuando sea posible.",
+    "o": {
+      "B": "El aspergiloma suele ser una masa dentro de una cavidad previa y puede producir hemoptisis.",
+      "C": "La tuberculosis puede coexistir y debe investigarse según el contexto. El patrón clínico y tomográfico descrito en esta persona sin profilaxis favorece neumocistosis.",
+      "D": "La linfangitis carcinomatosa puede causar disnea e infiltrados intersticiales, pero es una manifestación tumoral y no una infección oportunista."
+    },
+    "stem": "Persona con VIH, CD4 de 45 células/µL y sin profilaxis. Presenta tres semanas de disnea progresiva, tos seca, hipoxemia y opacidades bilaterales difusas en vidrio esmerilado, sin cavidades. ¿Qué infección oportunista es más probable?",
+    "options": [
+      "Neumonía por Pneumocystis jirovecii",
+      "Aspergiloma",
+      "Tuberculosis",
+      "Linfangitis carcinomatosa"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
