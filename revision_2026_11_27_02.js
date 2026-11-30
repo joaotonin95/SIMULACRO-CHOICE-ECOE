@@ -16093,6 +16093,371 @@
       "Edema de miembros inferiores con presión arterial normal",
       "Proteinuria aislada de 300 mg/24 h con presión arterial normal"
     ]
+  },
+  {
+    "originalId": "area-7:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "SMFM · Consult Series 53, colestasis intrahepática del embarazo, recomendación 2",
+    "src_url": "https://publications.smfm.org/publications/374-society-for-maternal-fetal-medicine-consult-series-53/",
+    "why": "El ursodesoxicólico es la primera línea para aliviar el prurito materno por colestasis. La evaluación del riesgo fetal y el momento del nacimiento se deciden por separado.",
+    "o": {
+      "B": "La colestiramina puede considerarse en situaciones seleccionadas, pero no es el tratamiento inicial preferido.",
+      "C": "Un antihistamínico puede ayudar a dormir si el prurito es intenso. Su efecto sintomático es limitado.",
+      "D": "Los corticoides tópicos se usan en dermatosis inflamatorias. No tratan el prurito originado por colestasis."
+    },
+    "stem": "Embarazada con colestasis intrahepática confirmada, prurito palmoplantar y ácidos biliares elevados. ¿Cuál es el fármaco de primera línea para aliviar los síntomas maternos?",
+    "options": [
+      "Ácido ursodesoxicólico",
+      "Colestiramina",
+      "Antihistamínicos",
+      "Corticoides tópicos"
+    ]
+  },
+  {
+    "originalId": "area-7:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "American Academy of Pediatrics · El desarrollo físico en las niñas, cambios en el flujo vaginal antes de la menarca",
+    "src_url": "https://www.healthychildren.org/Spanish/ages-stages/gradeschool/puberty/Paginas/physical-development-girls-what-to-expect.aspx",
+    "why": "El estímulo estrogénico puberal puede producir flujo claro o blanquecino en los meses previos a la menarca. La ausencia de olor intenso, prurito y dolor apoya un cambio fisiológico.",
+    "o": {
+      "B": "La candidiasis sintomática suele provocar prurito, eritema vulvar y a veces flujo grumoso.",
+      "C": "La vaginosis puede producir flujo homogéneo con olor a pescado. El contexto puberal y el flujo inodoro favorecen leucorrea fisiológica.",
+      "D": "La cervicitis por clamidia puede ser asintomática o causar secreción mucopurulenta. La historia y el aspecto del flujo favorecen un cambio puberal."
+    }
+  },
+  {
+    "originalId": "area-7:9",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "OMS · Atención prenatal, actualización sobre ecografía antes de las 24 semanas (2022)",
+    "src_url": "https://www.who.int/publications/i/item/9789240046009",
+    "why": "La OMS recomienda una ecografía antes de las 24 semanas para estimar la edad gestacional y mejorar la detección de embarazo múltiple y anomalías. Pueden indicarse otras por hallazgos clínicos o protocolos locales.",
+    "o": {
+      "B": "Fijar dos estudios para todo embarazo no expresa el mínimo ni especifica la ventana de la recomendación.",
+      "C": "La OMS no exige de rutina un segundo estudio al final del embarazo en esta recomendación.",
+      "D": "Cuatro estudios no constituyen el mínimo recomendado por la OMS."
+    },
+    "stem": "Según OMS, ¿cuál es la recomendación mínima de ecografía prenatal de rutina para datación y evaluación fetal?",
+    "options": [
+      "Al menos una ecografía antes de las 24 semanas.",
+      "Dos en todo el embarazo",
+      "Una al inicio y otra al final",
+      "Cuatro durante el embarazo"
+    ]
+  },
+  {
+    "originalId": "area-7:10",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "FASGO · Consenso sobre trastornos hipertensivos del embarazo (2025), tratamiento de la eclampsia",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "why": "La convulsión con cefalea y epigastralgia al término obliga a tratar una probable eclampsia. Junto con la estabilización materna, el sulfato de magnesio es el anticonvulsivante de primera línea. La hipertensión grave requiere además tratamiento específico.",
+    "o": {
+      "B": "El diazepam no reemplaza al magnesio como primera elección en eclampsia.",
+      "C": "La fenitoína no es la opción inicial para prevenir la recurrencia de convulsiones eclámpticas.",
+      "D": "El lorazepam se usa en otros cuadros convulsivos. Ante eclampsia sin contraindicación se elige magnesio."
+    }
+  },
+  {
+    "originalId": "area-7:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "RCOG · Umbilical Cord Prolapse, Green-top Guideline 50, definición y diagnóstico",
+    "src_url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/umbilical-cord-prolapse-green-top-guideline-no-50",
+    "why": "El asa que descendió más allá de la presentación tras la rotura confirma una procidencia manifiesta. La compresión explica la bradicardia y exige descompresión inmediata mientras se prepara el nacimiento urgente.",
+    "o": {
+      "A": "Una bradicardia persistente tras la rotura de membranas no es un hallazgo normal del expulsivo.",
+      "C": "En el procúbito el cordón se interpone entre la presentación y el cuello. Aquí ya descendió por delante de la presentación hacia la vagina.",
+      "D": "La inserción velamentosa puede asociarse a vasa previa y sangrado fetal al romperse las membranas. No explica el asa palpable en vagina."
+    },
+    "stem": "Multípara de 38 semanas con polihidramnios. Al romper bolsa, la frecuencia cardíaca fetal cae a 80 lpm. Al tacto se palpa un asa de cordón pulsátil en vagina por debajo de la presentación. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Periodo expulsivo normal",
+      "Procidencia del cordón",
+      "Procúbito del cordón",
+      "Inserción velamentosa del cordón"
+    ]
+  },
+  {
+    "originalId": "area-7:12",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "FASGO · Consenso sobre trastornos hipertensivos del embarazo (2025), clasificación y diagnóstico",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "why": "La hipertensión sostenida documentada antes de las 20 semanas se clasifica como crónica aun cuando se detecte por primera vez durante el embarazo.",
+    "o": {
+      "A": "La hipertensión gestacional debuta a partir de las 20 semanas en una paciente previamente normotensa.",
+      "B": "Una presión sostenida de 140/90 mmHg alcanza el umbral diagnóstico de hipertensión.",
+      "C": "La preeclampsia típica aparece después de las 20 semanas. Faltan datos de proteinuria o disfunción orgánica."
+    },
+    "stem": "Embarazada de 16 semanas con TA de 140/90 mmHg en dos consultas, también elevada en mediciones domiciliarias validadas. No tiene proteinuria ni signos de disfunción orgánica. ¿Cómo se clasifica su hipertensión?",
+    "options": [
+      "Hipertensión gestacional",
+      "Normotensa para la edad gestacional",
+      "Preeclampsia",
+      "Hipertensión crónica"
+    ]
+  },
+  {
+    "originalId": "area-7:13",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Academy of Breastfeeding Medicine · Protocolo 36, ingurgitación posparto (2022)",
+    "src_url": "https://abm.memberclicks.net/assets/DOCUMENTS/PROTOCOLS/36-mitchell-et-al-2022-academy-of-breastfeeding-medicine-clinical-protocol-36-the-mastitis-spectrum-revised-2022.pdf",
+    "why": "Entre el tercer y el quinto día, el aumento de la producción de leche y el edema pueden causar ingurgitación bilateral. La distribución y el buen estado general orientan el diagnóstico.",
+    "o": {
+      "A": "La endometritis suele acompañarse de fiebre, dolor uterino y a veces loquios de mal olor. El examen localiza los síntomas en ambas mamas.",
+      "B": "La mastitis suele producir dolor y eritema regional, a menudo unilateral, con posible repercusión sistémica. Aquí predomina la tensión bilateral difusa.",
+      "D": "La infección de la episiorrafia causaría dolor perineal, eritema o secreción en la herida. No explica la tumefacción mamaria simétrica."
+    },
+    "stem": "Al cuarto día posparto, una puérpera presenta mamas tensas, dolorosas y aumentadas de volumen en forma bilateral, sin eritema focal. Temperatura de 37,7 °C, buen estado general, útero indoloro, loquios normales y periné sin signos inflamatorios. ¿Cuál es la causa más probable?",
+    "options": [
+      "Endometritis",
+      "Mastitis",
+      "Ingurgitación láctea",
+      "Infección de la episiorrafia"
+    ]
+  },
+  {
+    "originalId": "area-7:14",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "OMS · Guía de referencia CIE-11, clasificación de las muertes obstétricas directas e indirectas",
+    "src_url": "https://icdcdn.who.int/icd11referenceguide/en-2025-01/refguide.pdf",
+    "why": "Una enfermedad previa agravada por los cambios fisiológicos del embarazo puede causar una muerte materna indirecta. La relación causal documentada es decisiva.",
+    "o": {
+      "B": "La posibilidad de evitar la muerte se evalúa con otros criterios. El diagnóstico de linfoma no establece que fuera inevitable.",
+      "C": "Una muerte obstétrica directa se debe a una complicación obstétrica o a su atención. El proceso causal descrito es el linfoma agravado.",
+      "D": "El momento de la muerte no clasifica su causa. La pregunta pide la categoría etiológica."
+    },
+    "stem": "Una gestante fallece por un linfoma preexistente. El comité documenta que los cambios fisiológicos del embarazo agravaron la enfermedad y contribuyeron a la muerte. Según la OMS, ¿cómo se clasifica por su causa?",
+    "options": [
+      "Muerte materna indirecta",
+      "Muerte materna no reducible",
+      "Muerte materna directa",
+      "Muerte materna precoz"
+    ]
+  },
+  {
+    "originalId": "area-7:15",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "RCOG/BSGE · Management of Endometrial Hyperplasia, Green-top 67, sección 8.1",
+    "src_url": "https://www.rcog.org.uk/media/knmjbj5c/gtg_67_endometrial_hyperplasia.pdf",
+    "why": "La histerectomía total permite tratar la lesión y examinar el útero para detectar carcinoma coexistente. En la posmenopausia se ofrece además salpingooforectomía bilateral.",
+    "o": {
+      "A": "Extraer solo los anexos deja en el útero la lesión endometrial premaligna.",
+      "C": "Los progestágenos con vigilancia histológica son una alternativa cuando se debe conservar el útero o no se puede operar. No son la conducta definitiva preferida en este caso.",
+      "D": "Vigilar sin tratamiento deja expuesta a la paciente a progresión o a un carcinoma ya presente."
+    },
+    "stem": "Paciente posmenopáusica de 52 años, con sangrado uterino y biopsia histeroscópica que confirma hiperplasia endometrial atípica. Es candidata a cirugía y acepta tratamiento definitivo. ¿Qué intervención corresponde?",
+    "options": [
+      "Anexectomía bilateral aislada",
+      "Histerectomía total con salpingooforectomía bilateral",
+      "Medroxiprogesterona oral como único tratamiento",
+      "Observación con histeroscopia en 3 a 6 meses"
+    ]
+  },
+  {
+    "originalId": "area-7:16",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Anticoncepción hormonal de emergencia con levonorgestrel",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2020/07/ahe_a4_2col_1262025_0.pdf",
+    "why": "La dosis oral total recomendada de levonorgestrel es de 1,5 mg. Debe tomarse lo antes posible después de la relación sin protección.",
+    "o": {
+      "A": "La ergometrina es un uterotónico y carece de indicación para anticoncepción de emergencia.",
+      "C": "La cifra de etinilestradiol aislada no define un esquema combinado válido de emergencia. El régimen de Yuzpe requiere dosis específicas de estrógeno y progestágeno en dos tomas.",
+      "D": "La medroxiprogesterona de depósito se usa como anticoncepción regular. La inyección no cubre de manera retrospectiva la relación ya ocurrida."
+    }
+  },
+  {
+    "originalId": "area-7:17",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "ASCCP · Actualización hasta 2023 de las guías de manejo según riesgo, leyenda corregida de la figura 2",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10755815/",
+    "why": "Un primer ASC-US con VPH positivo e historia desconocida tiene un riesgo inmediato estimado de CIN 3 o mayor del 4,45 %, por encima del umbral del 4 % para colposcopía.",
+    "o": {
+      "A": "La biopsia se dirige a lesiones identificadas durante la evaluación colposcópica. Una biopsia a ciegas no es el paso inicial indicado.",
+      "B": "El muestreo endocervical depende de los hallazgos y de la visualización de la zona de transformación. No reemplaza la colposcopía.",
+      "C": "Sin una prueba de VPH negativa reciente que reduzca el riesgo, diferir seis meses no es la conducta indicada por este algoritmo."
+    },
+    "stem": "Mujer de 30 años de riesgo promedio con ASC-US, VPH de alto riesgo positivo sin genotipificación y antecedentes de tamizaje desconocidos. Según el algoritmo de riesgo de ASCCP, ¿cuál es el siguiente paso?",
+    "options": [
+      "Biopsia exocervical",
+      "Legrado endocervical",
+      "Repetir en 6 meses",
+      "Colposcopia."
+    ]
+  },
+  {
+    "originalId": "area-7:18",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Métodos anticonceptivos, guía práctica para profesionales (2023), anticonceptivos combinados orales",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-08/Guia_MAC_2023_8_8_1082023.pdf",
+    "why": "Monofásico significa que todos los comprimidos activos tienen igual dosis de estrógeno y progestágeno. En la presentación clásica de 21 activos se hace una pausa de siete días y se inicia el siguiente envase al octavo.",
+    "o": {
+      "A": "Cambiar la dosis entre semanas corresponde a preparados multifásicos.",
+      "B": "Agregar siete días de pausa tras siete placebos prolongaría a catorce días el intervalo sin hormonas y comprometería la eficacia.",
+      "D": "Hay preparados monofásicos de 24 activos, pero en un esquema 24/4 siguen cuatro días sin hormonas, no siete."
+    },
+    "stem": "¿Qué opción explica correctamente qué significa que un anticonceptivo oral combinado sea monofásico y describe un esquema válido?",
+    "options": [
+      "La dosis cambia cada semana durante el ciclo",
+      "Se toman 21 activos y 7 placebos, y después se agregan otros 7 días de pausa",
+      "Todos los activos tienen igual dosis hormonal. Un esquema válido es 21 activos y 7 días de pausa",
+      "Todo envase de 24 activos requiere 7 días de pausa"
+    ]
+  },
+  {
+    "originalId": "area-7:19",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Hospital Materno Infantil Ramón Sardá · Infección urinaria en el embarazo (2024), bacteriuria asintomática",
+    "src_url": "https://sarda.org.ar/images/Recomendaciones_ITU_HMIRS_2024.pdf",
+    "why": "La bacteriuria asintomática confirmada por E. coli en este recuento requiere un antibiótico apto para el embarazo según sensibilidad, para reducir el riesgo de pielonefritis.",
+    "o": {
+      "A": "El antecedente de parto prematuro no es requisito para tratar bacteriuria significativa en el embarazo.",
+      "B": "Esperar hasta la semana 24 mantiene el riesgo de infección ascendente. Se trata cuando se confirma.",
+      "C": "La indicación también alcanza a embarazadas inmunocompetentes con bacteriuria significativa."
+    },
+    "stem": "Embarazada inmunocompetente sin síntomas urinarios, con bacteriuria por E. coli confirmada (≥100.000 UFC/mL en muestras adecuadas). ¿Cuál es la indicación?",
+    "options": [
+      "Tratar solo si hay antecedente de parto prematuro",
+      "Tratar solo después de las 24 semanas",
+      "Tratar solo en presencia de inmunosupresión",
+      "Indicar tratamiento según el antibiograma"
+    ]
+  },
+  {
+    "originalId": "area-7:20",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "ASRM · Treatment of uterine fibroids, indicaciones de tratamiento",
+    "src_url": "https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/treatment-of-uterine-fibroids/",
+    "why": "Con menstruaciones tolerables, hemoglobina normal y ausencia de síntomas compresivos, es razonable acordar seguimiento y reevaluar si aumentan el sangrado o el dolor.",
+    "o": {
+      "A": "La histerectomía es definitiva, pero su morbilidad no se justifica con síntomas leves y preferencia por observación.",
+      "B": "La miomectomía se considera cuando hay una indicación clínica para resecar el mioma conservando el útero. El diámetro aislado no la establece.",
+      "C": "Los análogos de GnRH pueden reducir temporalmente el volumen y el sangrado en situaciones seleccionadas. Su efecto hipoestrogénico es una desventaja en este escenario."
+    },
+    "stem": "Mujer de 41 años con mioma intramural de 3,5 cm. Ciclos regulares, menstruaciones algo más abundantes que no afectan sus actividades, hemoglobina normal y sin dolor ni síntomas compresivos. Tras la evaluación prefiere evitar medicación y cirugía. ¿Qué conducta corresponde?",
+    "options": [
+      "Histerectomía conservando ovarios",
+      "Miomectomía",
+      "Análogos de GnRH por 6 meses",
+      "Conducta expectante y control periódico"
+    ]
+  },
+  {
+    "originalId": "area-7:21",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Pituitary · Sheehan syndrome: a current approach to a dormant disease, presentación clínica aguda",
+    "src_url": "https://link.springer.com/content/pdf/10.1007/s11102-024-01481-1.pdf",
+    "why": "El shock hemorrágico puede producir isquemia de la adenohipófisis. La agalactia orienta a déficit de prolactina y la hipotensión con hipoglucemia obliga a tratar con urgencia una posible insuficiencia suprarrenal central.",
+    "o": {
+      "A": "La malformación de Chiari afecta la unión craneocervical. No explica la falla hipofisaria después del shock hemorrágico.",
+      "B": "El síndrome de Argonz-del Castillo se asocia con galactorrea y amenorrea. Aquí falta la producción de leche.",
+      "D": "Las sinequias uterinas del síndrome de Asherman pueden causar hipomenorrea o amenorrea. No explican la agalactia ni la hipoglucemia."
+    },
+    "stem": "Cinco días después de un parto complicado por atonía, hemorragia masiva y shock que requirió transfusión, la paciente no produce leche y presenta astenia, hipotensión e hipoglucemia. Se controló el sangrado y no hay datos de infección. ¿Qué complicación endocrina sospechás?",
+    "options": [
+      "Malformación de Chiari",
+      "Síndrome de Argonz-del Castillo",
+      "Síndrome de Sheehan",
+      "Síndrome de Asherman"
+    ]
+  },
+  {
+    "originalId": "area-7:22",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Ministerio de Salud de la Nación · Abordaje inicial de la endometriosis, pregunta PICO 2",
+    "src_url": "https://famg.org.ar/archivos/Abordaje-Inicial-de-la-Endometriosis%20%E2%80%93Guia.pdf",
+    "why": "Un anticonceptivo oral combinado ofrece anticoncepción y puede reducir la dismenorrea, la dispareunia y el dolor pélvico no menstrual asociados con endometriosis.",
+    "o": {
+      "A": "Los agonistas de GnRH pueden aliviar el dolor, pero producen hipoestrogenismo y se reservan habitualmente para respuesta insuficiente o intolerancia al tratamiento inicial.",
+      "B": "El paracetamol aporta analgesia, pero no suprime la actividad ovárica ni brinda anticoncepción.",
+      "D": "Los AINE pueden aliviar la dismenorrea como parte del manejo. No proporcionan anticoncepción ni supresión hormonal."
+    },
+    "stem": "Mujer de 34 años con endometriosis, dismenorrea y dispareunia. Desea anticoncepción oral, no busca embarazo y puede usar estrógenos. Entre estas opciones, ¿qué tratamiento inicial responde mejor a ambos objetivos?",
+    "options": [
+      "Análogos agonistas de GnRH",
+      "Acetaminofén",
+      "Anticonceptivos orales combinados",
+      "AINEs"
+    ]
+  },
+  {
+    "originalId": "area-7:23",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "OMS · Consolidated guidelines for postpartum haemorrhage (2025), diagnóstico y evaluación del tono uterino",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab27/",
+    "why": "La atonía es la causa más frecuente de hemorragia posparto primaria. Un útero blando que no se retrae orienta a falla de la compresión de los vasos del lecho placentario.",
+    "o": {
+      "B": "Los desgarros deben buscarse, en particular si el útero está firme y persiste el sangrado. Son menos frecuentes que la atonía.",
+      "C": "El tejido placentario retenido puede producir hemorragia e impedir la retracción uterina. Corresponde revisar la integridad placentaria, aunque no es la causa predominante.",
+      "D": "Una coagulopatía puede producir o agravar la hemorragia. Es menos frecuente como causa inicial que la atonía."
+    }
+  },
+  {
+    "originalId": "area-7:24",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Hospital Materno Infantil Ramón Sardá · Infección urinaria en el embarazo (2024), bacteriuria asintomática y anexo 1",
+    "src_url": "https://sarda.org.ar/images/Recomendaciones_ITU_HMIRS_2024.pdf",
+    "why": "El protocolo de la Maternidad Sardá admite cefalexina 500 mg por vía oral cada 8 horas durante 4 a 7 días. Siete días está dentro de ese intervalo. Para un primer episodio de bacteriuria asintomática no aconseja urocultivo posratamiento de rutina.",
+    "o": {
+      "A": "El esquema con norfloxacina no es de primera elección en el embarazo cuando el germen es sensible a un betalactámico adecuado.",
+      "C": "La bacteriuria ya está confirmada. Esperar otra muestra retrasa el tratamiento dirigido aunque la nitrofurantoína pueda ser una alternativa en casos seleccionados.",
+      "D": "Durante el embarazo se trata la bacteriuria significativa aun en ausencia de disuria o fiebre por el riesgo de pielonefritis."
+    },
+    "stem": "Embarazada de 16 semanas con primer episodio de bacteriuria asintomática confirmada por E. coli (≥100.000 UFC/mL), sensible a cefalexina, sin alergias. Según el protocolo 2024 de la Maternidad Sardá, ¿qué conducta corresponde?",
+    "options": [
+      "Norfloxacina cada 12 horas durante 3 días",
+      "Cefalexina 500 mg por vía oral cada 8 horas durante 7 días",
+      "Postergar el antibiótico hasta un nuevo urocultivo y recién entonces considerar nitrofurantoína",
+      "No tratar mientras permanezca asintomática"
+    ]
+  },
+  {
+    "originalId": "area-7:25",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "RCOG · Breech baby at the end of pregnancy, selección de la vía del parto",
+    "src_url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/",
+    "why": "Con presentación podálica de pies, membranas rotas y nacimiento vaginal no inminente, corresponde realizar cesárea. Los pies por delante de las nalgas aumentan el riesgo de procidencia de cordón.",
+    "o": {
+      "A": "Esperar 24 horas para inducir no corrige la presentación de pies ni evita la procidencia de cordón tras la rotura.",
+      "B": "La espera de 48 horas prolonga la exposición a complicaciones sin resolver la contraindicación al parto vaginal planificado.",
+      "D": "Esperar 72 horas para inducir tampoco constituye una estrategia adecuada con esta presentación y membranas rotas."
+    },
+    "stem": "Gestante de 37 semanas con rotura de membranas confirmada, feto único vivo en presentación pelviana de pies y cuello de 2 cm. El nacimiento vaginal no es inminente y hay quirófano disponible. ¿Cuál es la conducta?",
+    "options": [
+      "Conducta expectante 24h e inducción",
+      "Conducta expectante 48h e inducción",
+      "Cesárea abdominal",
+      "Conducta expectante 72h e inducción"
+    ]
+  },
+  {
+    "originalId": "area-7:26",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Anticoncepción hormonal de emergencia con levonorgestrel",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2020/07/ahe_a4_2col_1262025_0.pdf",
+    "why": "A las 12 horas, ofrecer levonorgestrel 1,5 mg en una toma permite actuar cuanto antes. El tabaquismo y la migraña no contraindican esta anticoncepción de emergencia sin estrógenos.",
+    "o": {
+      "B": "El perfil de riesgo de los anticonceptivos combinados de uso habitual no justifica negar levonorgestrel de emergencia.",
+      "C": "Una sola toma de 0,75 mg aporta la mitad de la dosis total necesaria.",
+      "D": "Los análisis de rutina no son requisito para administrar levonorgestrel. Una prueba de embarazo tampoco detectaría un embarazo por la relación de hace 12 horas."
+    }
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
