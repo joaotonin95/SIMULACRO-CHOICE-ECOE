@@ -11966,6 +11966,385 @@
       "6 años, 11 meses y 29 días",
       "10 años"
     ]
+  },
+  {
+    "originalId": "diciembre-2025:75",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Circular de vigilancia 2025: SUH, diarreas por STEC e infección asintomática, presentación clínica",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/05/circular_vigilancia_suh_17092025_2.pdf",
+    "why": "Tras una diarrea con sangre aparecen anemia marcada, trombocitopenia y lesión renal aguda con oliguria. Esa secuencia orienta a SUH posdiarreico. Corresponde evaluación hospitalaria urgente y documentar la hemólisis con frotis y marcadores, además del estudio etiológico.",
+    "o": {
+      "A": "La gastroenteritis puede preceder al SUH, pero por sí sola no explica simultáneamente la caída de plaquetas, la anemia intensa y el compromiso renal.",
+      "C": "La vasculitis por IgA puede causar dolor abdominal y nefritis, pero suele haber púrpura palpable con recuento plaquetario conservado.",
+      "D": "Una enfermedad renal crónica congénita no integra la aparición aguda de trombocitopenia y anemia tras diarrea sanguinolenta."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:76",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "KDIGO · Guía 2025 de síndrome nefrótico en niños, correlato histológico en las formas corticosensibles",
+    "src_url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Guideline-for-Nephrotic-Syndrome-in-Children.pdf",
+    "why": "La enfermedad de cambios mínimos es la lesión más frecuente en niños con síndrome nefrótico idiopático típico y corticosensible. La respuesta clínica esperada permite diferir la biopsia en la presentación habitual.",
+    "o": {
+      "A": "La glomeruloesclerosis focal y segmentaria cobra mayor importancia en las formas resistentes a corticoides.",
+      "B": "La nefropatía por IgA suele presentarse con hematuria, a veces macroscópica durante una infección, más que con este cuadro típico.",
+      "D": "El lupus puede causar proteinuria nefrótica, pero requiere considerar hallazgos sistémicos o inmunológicos y no es la causa habitual del cuadro descripto."
+    },
+    "stem": "Un niño de cuatro años tiene un primer síndrome nefrótico idiopático típico que entra en remisión con corticoides. ¿Qué lesión histológica es la más probable?",
+    "options": [
+      "Glomeruloesclerosis focal y segmentaria",
+      "Nefropatía por IgA",
+      "Enfermedad de cambios mínimos",
+      "Nefritis lúpica"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:77",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Academia Española de Dermatología y Venereología · Guía para pacientes con dermatitis atópica, fase del lactante",
+    "src_url": "https://aedv.fundacionpielsana.es/wp-content/uploads/2020/06/Gui%CC%81a-dermatitis-ato%CC%81pica-VF.pdf",
+    "why": "Durante la lactancia son características las placas eccematosas pruriginosas en mejillas, frente, cuero cabelludo y caras extensoras. La distribución cambia con la edad y también puede afectarse el tronco.",
+    "o": {
+      "A": "El predominio en pliegues antecubitales y poplíteos es más característico de niños mayores.",
+      "B": "Una erupción confinada al área del pañal orienta más a dermatitis irritativa o candidiasis.",
+      "C": "El compromiso exclusivo de palmas y plantas no es la distribución habitual del eccema atópico del lactante."
+    },
+    "stem": "En un lactante de seis meses con dermatitis atópica, ¿qué distribución de las lesiones es más característica de esta edad?",
+    "options": [
+      "Predominio en pliegues antecubitales y poplíteos",
+      "Lesiones limitadas al área del pañal",
+      "Compromiso exclusivo de palmas y plantas",
+      "Mejillas, cuero cabelludo y caras extensoras de las extremidades"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:78",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "European Association of Urology · Paediatric Urology 2026, escroto agudo y torsión de apéndice testicular",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Paediatric-Urology-2026.pdf",
+    "why": "El punto azul y el dolor focal en el polo superior localizan la lesión en el apéndice testicular. En este caso, el Doppler identifica directamente el apéndice torsionado. Si hay dudas sobre torsión del cordón, corresponde evaluación quirúrgica urgente.",
+    "o": {
+      "A": "La torsión testicular compromete el cordón espermático. El flujo intratesticular conservado por sí solo no la excluye; aquí se identifica otra estructura como origen del dolor.",
+      "B": "La epididimitis suele localizar el dolor en el epidídimo y puede mostrar hiperemia, sin un apéndice torsionado.",
+      "C": "El hidrocele representa líquido alrededor del testículo y habitualmente causa aumento de volumen indoloro."
+    },
+    "stem": "Niño con dolor focal en el polo testicular superior y signo del punto azul. El Doppler identifica un apéndice torsionado adyacente al testículo. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Torsión testicular",
+      "Epididimitis",
+      "Hidrocele",
+      "Torsión de apéndice testicular (hidátide de Morgagni)"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:79",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Royal Children’s Hospital Melbourne · Clinical Practice Guidelines: Intussusception, presentación y estudio inicial",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception_guideline/",
+    "why": "A esta edad, los episodios bruscos de llanto con flexión de piernas y palidez, intercalados con un abdomen blando, sugieren invaginación. Los vómitos y el sangrado rectal refuerzan la sospecha. Requiere evaluación urgente y ecografía.",
+    "o": {
+      "A": "La gastroenteritis puede dar vómitos o diarrea, pero los paroxismos dolorosos con palidez y sangre son señales para buscar invaginación.",
+      "B": "La apendicitis suele producir dolor progresivo y más persistente, a menudo con sensibilidad localizada.",
+      "D": "Una fisura asociada a constipación puede sangrar, pero no explica este patrón de dolor paroxístico intenso, vómito y palidez."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:80",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ATS/IDSA · Neumonía adquirida en la comunidad en adultos, pregunta 9 y tabla 4, tratamiento empírico en sala general",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/",
+    "why": "Para una NAC no grave que requiere internación, la combinación de un betalactámico como ceftriaxona con un macrólido como azitromicina cubre bacterias habituales y agentes atípicos. Otra alternativa de la guía es una fluoroquinolona respiratoria, tras valorar sus riesgos.",
+    "o": {
+      "A": "Ceftriaxona sola no aporta la cobertura de atípicos del esquema empírico propuesto por esta guía para pacientes internados.",
+      "B": "La amoxicilina oral ambulatoria no corresponde a la situación clínica ya valorada, con internación e intolerancia oral.",
+      "D": "La azitromicina sola no asegura cobertura neumocócica suficiente para el tratamiento empírico en sala."
+    },
+    "stem": "Un hombre de 67 años con EPOC y diabetes tiene NAC confirmada, sin criterios de NAC grave. Se decide internación en sala por intolerancia oral. No tiene alergias, QT prolongado ni factores de riesgo de SARM o Pseudomonas. Según ATS/IDSA, ¿cuál de estos esquemas empíricos iniciales corresponde?",
+    "options": [
+      "Ceftriaxona sola",
+      "Alta con amoxicilina oral",
+      "Ceftriaxona más azitromicina",
+      "Azitromicina sola"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:81",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Sociedad Argentina de Cardiología · Consenso de insuficiencia cardíaca, tratamiento de la IC con fracción de eyección reducida y evidencia de PARADIGM-HF",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/COMPLETO-H_22082023.pdf",
+    "why": "En pacientes seleccionados con insuficiencia cardíaca sintomática y FE reducida, sacubitrilo/valsartán redujo la mortalidad cardiovascular frente a enalapril. Integra el tratamiento que modifica el pronóstico, junto con otras clases según tolerancia.",
+    "o": {
+      "A": "La furosemida alivia la congestión; no es el tratamiento que demostró esa ventaja frente a enalapril.",
+      "B": "La digoxina puede reducir internaciones en pacientes seleccionados, sin beneficio demostrado sobre mortalidad global.",
+      "D": "Los nitratos solos pueden aliviar síntomas; su uso aislado no equivale al esquema combinado de hidralazina y nitrato utilizado en ciertos pacientes."
+    },
+    "stem": "En adultos con insuficiencia cardíaca crónica sintomática y fracción de eyección reducida, ¿cuál de estos tratamientos demostró reducir la mortalidad cardiovascular frente a enalapril?",
+    "options": [
+      "Furosemida",
+      "Digoxina",
+      "Sacubitrilo/valsartán",
+      "Nitratos en monoterapia"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:82",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "AHA/ACC y sociedades colaboradoras · Guía 2026 para evaluación y manejo de la embolia pulmonar aguda, diagnóstico por imágenes",
+    "src_url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005",
+    "why": "Con alta probabilidad clínica de TEP, corresponde pasar directamente a imágenes. En una paciente estable y sin contraindicación al contraste, la angio-TC pulmonar permite identificar defectos de relleno en las arterias pulmonares.",
+    "o": {
+      "A": "Un dímero D negativo no es la estrategia de exclusión indicada cuando la probabilidad preprueba es alta.",
+      "C": "La radiografía puede mostrar diagnósticos alternativos, pero no confirma ni excluye TEP.",
+      "D": "El ecocardiograma ayuda a valorar el ventrículo derecho y tiene un papel especial en la inestabilidad. En esta paciente no reemplaza la angio-TC."
+    },
+    "stem": "Una mujer de 36 años no embarazada, hemodinámicamente estable, tiene disnea aguda y alta probabilidad clínica de TEP. La función renal es normal, no tiene alergia al contraste y hay tomografía disponible. ¿Cuál es el estudio indicado para confirmar o descartar el diagnóstico?",
+    "options": [
+      "Dímero D",
+      "Angiotomografía de tórax (angio-TAC pulmonar)",
+      "Radiografía de tórax",
+      "Ecocardiograma transtorácico"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:83",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "KDIGO · Guía de presión arterial en enfermedad renal crónica, recomendación 3.1.1",
+    "src_url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2021-Blood-Pressure-in-CKD-Guideline.pdf",
+    "why": "KDIGO sugiere una presión sistólica menor de 120 mmHg, si se tolera, en adultos con hipertensión y ERC no dialítica, usando medición estandarizada en consultorio. Es una meta sistólica; la recomendación no fija una meta diastólica de 70 mmHg.",
+    "o": {
+      "A": "Menos de 140 mmHg no es el objetivo sistólico específico que propone esta recomendación para el paciente descripto.",
+      "B": "Menos de 130 mmHg aparece en otros marcos de tratamiento, pero no reproduce la meta KDIGO para este método de medición.",
+      "C": "La medición casual no es intercambiable con la estandarizada y extrapolarle automáticamente la meta puede causar sobretratamiento."
+    },
+    "stem": "En un adulto con hipertensión y ERC G3 con albuminuria, sin diálisis ni trasplante renal, ¿qué objetivo sugiere KDIGO si el tratamiento se tolera?",
+    "options": [
+      "Presión sistólica menor de 140 mmHg en consultorio estandarizado",
+      "Presión sistólica menor de 130 mmHg en consultorio estandarizado",
+      "Presión sistólica menor de 120 mmHg basada en una toma casual sin reposo",
+      "Presión sistólica menor de 120 mmHg en consultorio con técnica estandarizada"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:84",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "British Society of Gastroenterology/BASL · Guidelines on the management of ascites in cirrhosis, recomendación 6.1",
+    "src_url": "https://gut.bmj.com/content/70/1/9",
+    "why": "Tras extraer más de 5 litros se recomienda albúmina intravenosa para reducir la disfunción circulatoria posparacentesis. La guía indica 8 g por litro total extraído; para 7 litros corresponden 56 g. Con volúmenes menores puede considerarse en personas seleccionadas de alto riesgo.",
+    "o": {
+      "A": "Calcularla solo sobre los litros que exceden cinco subestima la dosis. Se usa el volumen total extraído.",
+      "C": "La indicación tras una paracentesis de gran volumen no depende de que exista peritonitis bacteriana espontánea.",
+      "D": "Omitir la expansión con albúmina tras extraer siete litros aumenta el riesgo de disfunción circulatoria."
+    },
+    "stem": "A un adulto con cirrosis y ascitis se le extraen 7 litros mediante paracentesis evacuadora. Según la guía BSG/BASL, ¿cómo se indica la albúmina para prevenir disfunción circulatoria posparacentesis?",
+    "options": [
+      "8 g por litro que exceda los primeros cinco (16 g)",
+      "8 g por litro total extraído (56 g por vía intravenosa)",
+      "Solo si el cultivo del líquido es positivo",
+      "Omitirla porque el paciente está estable"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:85",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Society for Endocrinology · Emergency management of acute hypercalcaemia in adults, rehidratación",
+    "src_url": "https://www.gloshospitals.nhs.uk/media/documents/Emergency_Guidance_Acute_Hypercalcaemia.pdf",
+    "why": "La hipercalcemia sintomática con poliuria e hipovolemia requiere reponer volumen con solución fisiológica intravenosa. Se ajusta la velocidad a perfusión, diuresis y riesgo de sobrecarga, mientras se investiga la causa y se decide el tratamiento específico.",
+    "o": {
+      "A": "La furosemida de entrada puede agravar la hipovolemia. Se reserva para situaciones como sobrecarga tras la reposición.",
+      "B": "Los bisfosfonatos pueden ser necesarios según la causa, pero su efecto tarda y no sustituyen la reposición inmediata de volumen.",
+      "D": "Restringir agua en un paciente hipovolémico agrava la deshidratación y dificulta la eliminación renal de calcio."
+    },
+    "stem": "Un adulto con calcio corregido de 13,8 mg/dL, poliuria, sed, mucosas secas e hipotensión ortostática no presenta insuficiencia cardíaca ni signos de sobrecarga. ¿Qué intervención inicial corrige la depleción de volumen?",
+    "options": [
+      "Furosemida intravenosa inmediata",
+      "Bisfosfonato como única medida inicial",
+      "Solución salina isotónica intravenosa con reevaluación clínica",
+      "Restricción hídrica"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:86",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "British Society of Gastroenterology · Guidelines for the management of iron deficiency anaemia in adults, marcadores séricos",
+    "src_url": "https://socgastro.org.br/novo/wp-content/uploads/2022/03/Iron-Deficiency-Aneamia-in-Adults-gutjnl-2021-325210.pdf",
+    "why": "La ferritina refleja los depósitos de hierro. Una concentración claramente baja es el hallazgo más específico entre estas opciones para ferropenia absoluta. Como reactante de fase aguda, puede ser normal o alta pese al déficit cuando hay inflamación.",
+    "o": {
+      "A": "La hemoglobina baja demuestra anemia, pero no identifica la causa.",
+      "B": "Un VCM bajo también ocurre en talasemias y puede ser normal en etapas tempranas de ferropenia.",
+      "D": "La transferrina suele aumentar en la deficiencia de hierro y puede bajar con inflamación o enfermedad hepática."
+    },
+    "stem": "En un adulto con anemia y sin datos de inflamación, ¿cuál de estos hallazgos indica de manera más específica que los depósitos de hierro están agotados?",
+    "options": [
+      "Hemoglobina baja",
+      "VCM bajo",
+      "Ferritina sérica baja",
+      "Transferrina baja"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:87",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "GOLD · Pocket Guide 2027, versión del 20 de noviembre de 2026, manejo de las exacerbaciones",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf",
+    "why": "En una exacerbación moderada o grave, un curso corto de corticoide sistémico, habitualmente hasta cinco días, mejora la función pulmonar y acorta la recuperación. La purulencia del esputo orienta la decisión sobre antibióticos y no es un requisito para indicar el corticoide.",
+    "o": {
+      "A": "Una exacerbación leve puede responder a broncodilatadores de acción corta sin corticoides sistémicos.",
+      "B": "Usarlos en todas las exacerbaciones expone a efectos adversos sin beneficio justificado en todos los cuadros leves.",
+      "D": "La indicación no exige una neumonía concomitante. Si se sospecha neumonía se evalúa y trata específicamente."
+    },
+    "stem": "Según GOLD, ¿en qué situación se recomienda un curso corto de corticoides sistémicos por una exacerbación de EPOC?",
+    "options": [
+      "Solo en exacerbaciones leves sin disnea",
+      "En todas las exacerbaciones, incluso leves",
+      "En exacerbaciones moderadas o graves, valorando riesgos individuales",
+      "Únicamente cuando hay neumonía concomitante"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:88",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "JAMA Network Open · Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement, nomograma y tratamiento",
+    "src_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062",
+    "why": "Con una ingesta aguda única de horario conocido, una concentración de 180 µg/mL a las seis horas supera la línea de tratamiento del nomograma. Corresponde iniciar acetilcisteína de inmediato y controlar función hepática, coagulación y evolución con toxicología.",
+    "o": {
+      "A": "Diferir el tratamiento prolonga el tiempo sin antídoto pese a una concentración claramente tratable.",
+      "C": "La hemodiálisis se considera en intoxicaciones excepcionales con toxicidad extrema y compromiso sistémico; estos datos no justifican usarla como primera medida.",
+      "D": "El carbón puede considerarse en circunstancias seleccionadas, pero no sustituye al antídoto cuando la concentración supera la línea de tratamiento."
+    },
+    "stem": "Un adulto consulta tras una única ingesta aguda de paracetamol de liberación inmediata, con horario confiable. A las seis horas tiene una concentración de 180 µg/mL y está hemodinámicamente estable. ¿Qué conducta indica el nomograma de Rumack–Matthew?",
+    "options": [
+      "Observación y control de laboratorio en 24 h",
+      "Iniciar N-acetilcisteína (NAC) inmediatamente",
+      "Hemodiálisis urgente",
+      "Carbón activado solamente"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:89",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NHS Specialist Pharmacy Service · Choosing an antidepressant for people with coronary heart disease, opciones preferidas y tricíclicos",
+    "src_url": "https://www.sps.nhs.uk/articles/choosing-an-antidepressant-for-people-with-coronary-heart-disease/",
+    "why": "Si se decide iniciar un antidepresivo en una persona con enfermedad coronaria, la sertralina es una opción de primera línea por su perfil cardiovascular. Antes de prescribir se revisan interacciones y riesgo de sangrado, especialmente si recibe antiagregantes.",
+    "o": {
+      "A": "La amitriptilina es tricíclica y puede causar hipotensión ortostática y alteraciones de la conducción.",
+      "C": "La clomipramina es un tricíclico con riesgo de efectos cardiovasculares y no es preferida en este contexto.",
+      "D": "La imipramina también puede alterar la conducción y la presión arterial, por lo que se evita como primera elección si hay alternativas."
+    },
+    "stem": "Un adulto con episodio depresivo mayor y enfermedad coronaria estable decide junto con su médica iniciar farmacoterapia. ¿Cuál de estos antidepresivos se prefiere como primera opción por su perfil cardiovascular?",
+    "options": [
+      "Amitriptilina",
+      "Sertralina",
+      "Clomipramina",
+      "Imipramina"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:90",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "CDC · Pelvic Inflammatory Disease, esquema intramuscular y oral recomendado",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+    "why": "Para esta paciente corresponde una dosis de ceftriaxona intramuscular más doxiciclina y metronidazol por 14 días. El esquema cubre gonococo, clamidia y anaerobios. Si no hay mejoría en 72 horas se reevalúan diagnóstico, complicaciones y necesidad de tratamiento intravenoso.",
+    "o": {
+      "A": "El metronidazol aporta cobertura anaerobia, pero no trata adecuadamente gonococo ni clamidia.",
+      "C": "La ceftriaxona sola deja sin cobertura apropiada a clamidia y anaerobios.",
+      "D": "El fluconazol es antifúngico y no trata la infección genital alta bacteriana."
+    },
+    "stem": "Mujer no embarazada de 65 kg con EPI leve, sin absceso ni criterios de internación, sin alergias y con seguimiento disponible. Según CDC, ¿qué esquema ambulatorio corresponde?",
+    "options": [
+      "Metronidazol solo",
+      "Ceftriaxona 500 mg IM una vez más doxiciclina 100 mg y metronidazol 500 mg por vía oral, ambos cada 12 horas por 14 días",
+      "Ceftriaxona sola",
+      "Fluconazol oral"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:91",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "World Society of Emergency Surgery · Acute mesenteric ischemia: updated guidelines, reconocimiento precoz",
+    "src_url": "https://wjes.biomedcentral.com/counter/pdf/10.1186/s13017-022-00443-x",
+    "why": "En la isquemia mesentérica aguda, especialmente arterial, puede haber dolor súbito intenso con escasos hallazgos palpatorios iniciales. La discordancia obliga a sospecharla y valorar angio-TC urgente, sin esperar a que aparezca peritonismo.",
+    "o": {
+      "B": "La defensa marcada sugiere irritación peritoneal y puede aparecer al progresar la lesión intestinal.",
+      "C": "La fiebre no es el signo inicial más orientador y su ausencia no descarta isquemia.",
+      "D": "La rigidez generalizada suele indicar compromiso avanzado de la pared intestinal con peritonitis."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:92",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Organización Mundial de la Salud · WHO guidelines on meningitis diagnosis, treatment and care, antibióticos empíricos fuera de epidemias",
+    "src_url": "https://docs.bvsalud.org/biblioref/2025/04/1592382/9789240108042-eng.pdf",
+    "why": "El LCR neutrofílico con hipoglucorraquia e hiperproteinorraquia orienta a meningitis bacteriana. En este contexto epidemiológico se inicia de inmediato una cefalosporina de tercera generación intravenosa y se agrega vancomicina por riesgo neumocócico resistente. Se ajusta según cultivos y sensibilidad.",
+    "o": {
+      "A": "Ampicilina más gentamicina se usa en determinados esquemas neonatales y no es el esquema empírico apropiado para este niño.",
+      "B": "Agregar ampicilina cubre Listeria en grupos de riesgo, pero no resuelve la resistencia neumocócica planteada.",
+      "C": "El metronidazol cubre anaerobios y no aporta cobertura útil frente a neumococo resistente."
+    },
+    "stem": "En una guardia argentina se atiende a un niño inmunocompetente de tres años con fiebre, rigidez de nuca y LCR con 2.500 leucocitos/µL, 90 % neutrófilos, glucosa baja y proteínas altas. La vigilancia local informa alta prevalencia de neumococo resistente a cefalosporinas de tercera generación. ¿Qué esquema intravenoso empírico corresponde mientras se esperan los cultivos?",
+    "options": [
+      "Ampicilina + gentamicina",
+      "Ceftriaxona + ampicilina",
+      "Cefotaxima + metronidazol",
+      "Ceftriaxona + vancomicina"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:93",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Diagnosis and practical management of digoxin toxicity · Consenso clínico, indicaciones de fragmentos Fab específicos",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/37650725/",
+    "why": "Las náuseas, la visión amarilla y la taquicardia ventricular sostenida con hipotensión sugieren toxicidad digitálica potencialmente mortal. Junto con la estabilización, la suspensión de digoxina y la monitorización continua, corresponde administrar fragmentos Fab antidigoxina sin esperar la digoxinemia.",
+    "o": {
+      "A": "El gluconato de calcio no neutraliza la digoxina. En este cuadro, el tratamiento específico de la intoxicación y de la hiperpotasemia asociada son los fragmentos Fab.",
+      "C": "La lidocaína puede considerarse para determinadas arritmias ventriculares si el antídoto no está disponible de inmediato, pero no neutraliza el tóxico.",
+      "D": "La amiodarona no es el antídoto y puede interactuar con la digoxina. No debe desplazar el uso urgente de Fab."
+    },
+    "stem": "Un paciente de 78 años tratado con digoxina presenta náuseas, visión amarilla, potasio de 5,8 mEq/L y taquicardia ventricular sostenida con hipotensión. Además de la estabilización inmediata, ¿qué tratamiento específico debe recibir?",
+    "options": [
+      "Gluconato de calcio como antídoto",
+      "Fragmentos Fab específicos antidigoxina",
+      "Lidocaína como único tratamiento",
+      "Amiodarona como tratamiento específico"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:94",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "American Heart Association · Guidelines for CPR and ECC, Part 10, Cocaine: cardiotoxicidad y síndromes coronarios",
+    "src_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+    "why": "El dolor opresivo con elevación territorial persistente del ST y ascenso de troponina indica infarto agudo de miocardio. La cocaína puede producir vasoespasmo coronario y aumentar la demanda de oxígeno. La relación temporal no permite atribuir el cuadro solo a vasoespasmo transitorio.",
+    "o": {
+      "B": "Las arritmias ventriculares son complicaciones posibles, pero el registro documenta ritmo sinusal y signos de lesión miocárdica territorial.",
+      "C": "Una embolia pulmonar masiva suele producir compromiso hemodinámico y sobrecarga derecha. El patrón aportado es más compatible con isquemia coronaria.",
+      "D": "Una disección aórtica debe considerarse según la clínica, pero el estudio vascular del caso la descarta."
+    },
+    "stem": "Después de consumir cocaína, un adulto presenta dolor retroesternal opresivo, elevación persistente del ST en derivaciones contiguas con cambios recíprocos y ascenso seriado de troponina. Está en ritmo sinusal y la evaluación por imágenes descartó disección aórtica. ¿Qué complicación cardiovascular explica mejor el cuadro?",
+    "options": [
+      "Infarto agudo de miocardio",
+      "Arritmias ventriculares",
+      "Tromboembolismo pulmonar masivo",
+      "Disección aórtica aguda"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
