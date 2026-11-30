@@ -10064,6 +10064,385 @@
       "Cuidados sintomáticos, hidratación y medidas para aliviar el prurito",
       "Corticoide sistémico"
     ]
+  },
+  {
+    "originalId": "febrero-2025:138",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El dolor súbito en el hipocondrio izquierdo irradiado al hombro y el presíncope sugieren sangrado por rotura de un bazo aumentado de tamaño. Requiere evaluación de urgencia.",
+    "o": {
+      "A": "Una neumonía puede causar fiebre y síntomas respiratorios, pero no explica bien este episodio tras el golpe.",
+      "B": "La hepatitis puede acompañar a la mononucleosis y alterar las transaminasas. No explica el dolor izquierdo súbito con presíncope.",
+      "D": "La meningitis se sospecha ante cefalea, fiebre y signos meníngeos."
+    },
+    "src": "AAFP · Infectious Mononucleosis: Rapid Evidence Review, complicaciones esplénicas",
+    "src_url": "https://www.aafp.org/afp/2023/0100/infectious-mononucleosis",
+    "stem": "Un adolescente con mononucleosis presenta dolor súbito en el hipocondrio izquierdo irradiado al hombro y presíncope tras un golpe leve. ¿Qué complicación debe descartarse de urgencia?",
+    "options": [
+      "Neumonía",
+      "Hepatitis",
+      "Esplenomegalia y rotura esplénica",
+      "Meningitis"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:139",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El consumo habitual de bebidas azucaradas suma energía a la alimentación y favorece el aumento excesivo de peso. Para la hidratación cotidiana se recomienda agua.",
+    "o": {
+      "A": "La actividad física regular favorece un balance energético saludable.",
+      "B": "Las frutas y verduras forman parte de la alimentación recomendada para esta edad.",
+      "D": "Dormir lo suficiente es un hábito saludable. El riesgo se asocia con el sueño insuficiente."
+    },
+    "src": "Ministerio de Salud de la Nación · Alimentación de 6 a 10 años, bebidas y hábitos saludables",
+    "src_url": "https://www.argentina.gob.ar/salud/crecerconsalud/seisadiez/alimentacion"
+  },
+  {
+    "originalId": "febrero-2025:140",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La preocupación excesiva sobre varios temas, difícil de controlar durante al menos seis meses y con repercusión funcional, caracteriza el trastorno. Puede acompañarse de inquietud o irritabilidad.",
+    "o": {
+      "A": "El ánimo deprimido y la pérdida de interés orientan a un trastorno depresivo.",
+      "B": "La inatención persistente sin preocupación excesiva requiere evaluar otras causas, entre ellas el TDAH.",
+      "D": "El temor limitado a la evaluación por pares sugiere ansiedad social."
+    },
+    "src": "Manual MSD profesional · Trastorno de ansiedad generalizada en niños y adolescentes, síntomas y diagnóstico",
+    "src_url": "https://www.msdmanuals.com/professional/pediatrics/psychiatric-disorders-in-children-and-adolescents/generalized-anxiety-disorder-in-children-and-adolescents",
+    "stem": "¿Qué patrón orienta específicamente a un trastorno de ansiedad generalizada en un adolescente?",
+    "options": [
+      "Tristeza y pérdida de interés como síntomas centrales",
+      "Inatención crónica sin preocupaciones excesivas",
+      "Preocupación difícil de controlar por varias áreas durante seis meses, con inquietud e interferencia escolar",
+      "Evitación limitada a situaciones de exposición social"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:141",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Un intento previo aumenta el riesgo de conducta suicida futura. Ante este antecedente corresponde explorar la situación actual y los apoyos disponibles.",
+    "o": {
+      "A": "El apoyo familiar y social puede ser protector al facilitar la búsqueda de ayuda.",
+      "B": "Las habilidades de afrontamiento ayudan a manejar situaciones estresantes.",
+      "D": "Una valoración personal positiva no constituye el antecedente de riesgo señalado."
+    },
+    "src": "CDC · Risk and Protective Factors for Suicide, factores individuales y relacionales",
+    "src_url": "https://www.cdc.gov/suicide/risk-factors/index.html",
+    "stem": "¿Cuál de estos antecedentes aumenta el riesgo de suicidio en adolescentes?",
+    "options": [
+      "Apoyo familiar y social",
+      "Habilidades de afrontamiento efectivas",
+      "Intento de suicidio previo",
+      "Autoestima alta"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:142",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Corresponde escuchar con calma, registrar las palabras espontáneas y comunicar la situación a la autoridad local de protección para coordinar seguridad y atención integral. La asistencia clínica continúa en paralelo.",
+    "o": {
+      "A": "El interrogatorio detallado o sugestivo puede revictimizar. Se pregunta solo lo necesario para la atención y la seguridad.",
+      "C": "Esperar lesiones retrasa la protección. El examen se ofrece con personal capacitado y un examen normal no descarta abuso.",
+      "D": "La confrontación puede exponer al niño a represalias y comprometer su seguridad."
+    },
+    "src": "Ministerio de Salud de la Nación · Atención integral de la salud ante situaciones de violencias por motivos de género, abordaje de niñas, niños y adolescentes",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/08/atencion_integral_de_la_salud_ante_situaciones_de_violencias_por_motivos_de_genero_2982024.pdf",
+    "stem": "En una guardia argentina, un niño clínicamente estable relata espontáneamente una situación de abuso sexual. Cubiertas sus necesidades médicas urgentes, ¿qué conducta corresponde ante el relato?",
+    "options": [
+      "Interrogarlo repetidamente para reconstruir los detalles",
+      "Escucharlo sin inducir respuestas, registrar el relato y activar el sistema local de protección",
+      "Esperar a encontrar lesiones físicas antes de comunicar la situación",
+      "Confrontar al presunto agresor en presencia del niño"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:143",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Las crisis recurrentes de horas de duración con dolor pulsátil, náuseas y fotofobia, seguidas de recuperación completa, orientan a migraña.",
+    "o": {
+      "A": "Un tumor preocupa ante progresión sostenida, vómitos matinales o signos neurológicos focales.",
+      "B": "La meningitis suele ser aguda y puede asociar fiebre, rigidez de nuca y deterioro general.",
+      "D": "El glaucoma agudo suele acompañarse de ojo rojo doloroso y alteraciones visuales."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Migraine, presentación clínica pediátrica",
+    "src_url": "https://www.rch.org.au/kidsinfo/fact_sheets/Migraine/",
+    "stem": "Un adolescente tiene crisis de cefalea pulsátil de varias horas, con náuseas y fotofobia. Está asintomático entre episodios y el examen neurológico es normal. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Tumor cerebral",
+      "Meningitis",
+      "Migraña",
+      "Glaucoma"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:144",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En la costra láctea leve se pueden ablandar las escamas con un emoliente apto para bebés y retirarlas suavemente durante el lavado, sin arrancarlas.",
+    "o": {
+      "A": "El corticoide tópico puede considerarse ante inflamación importante bajo indicación médica.",
+      "B": "Un antifúngico tópico puede considerarse en formas persistentes y no es necesario de entrada en este caso.",
+      "D": "Las escamas sin signos de infección bacteriana no justifican antibióticos."
+    },
+    "src": "NHS · Rashes in babies and children, cradle cap",
+    "src_url": "https://www.nhs.uk/symptoms/rashes-babies-and-children/",
+    "stem": "Un lactante sano presenta escamas grasosas limitadas al cuero cabelludo, sin inflamación importante ni sobreinfección. ¿Qué cuidado inicial se recomienda?",
+    "options": [
+      "Corticoide tópico de rutina",
+      "Antifúngico tópico de rutina",
+      "Emoliente apto para bebés, lavado y cepillado suave",
+      "Antibiótico oral"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:145",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El estridor en reposo con aumento del trabajo respiratorio indica posible obstrucción de la vía aérea superior y requiere evaluación urgente.",
+    "o": {
+      "A": "Una tos seca aislada no indica por sí sola obstrucción de la vía aérea.",
+      "B": "La tos nocturna orienta el diagnóstico, pero por sí sola no establece dificultad respiratoria aguda.",
+      "D": "La mejoría con el reposo no equivale a un signo de obstrucción en reposo."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Clinical Practice Guidelines: Cough, red flags",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/cough/",
+    "stem": "En un niño con tos persistente, ¿qué hallazgo obliga a evaluar de urgencia la permeabilidad de la vía aérea?",
+    "options": [
+      "Tos seca aislada",
+      "Tos de predominio nocturno sin dificultad respiratoria",
+      "Estridor en reposo con tiraje",
+      "Tos que mejora con el reposo"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:146",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En el pulmón inmaduro, la ventilación invasiva prolongada y la exposición al oxígeno pueden contribuir a lesión e inflamación pulmonar y aumentar el riesgo de displasia broncopulmonar.",
+    "o": {
+      "A": "La leche humana es una medida de soporte nutricional del prematuro.",
+      "B": "El surfactante se utiliza para tratar el síndrome de dificultad respiratoria por déficit de surfactante.",
+      "D": "Los corticoides antenatales se indican para favorecer la maduración pulmonar cuando se prevé un nacimiento prematuro."
+    },
+    "src": "Manual MSD profesional · Bronchopulmonary Dysplasia, etiología y factores de riesgo",
+    "src_url": "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/bronchopulmonary-dysplasia-bpd"
+  },
+  {
+    "originalId": "febrero-2025:147",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En un recién nacido de término, la ausencia de expulsión de meconio a las 48 horas obliga a evaluar obstrucción distal, incluida la enfermedad de Hirschsprung. El dato es orientador y requiere estudio.",
+    "o": {
+      "A": "La diarrea puede presentarse con enterocolitis asociada, pero no describe el retraso de la primera deposición.",
+      "B": "El vómito bilioso también es una urgencia y puede acompañar una obstrucción. No informa cuándo se eliminó meconio.",
+      "D": "La distensión puede acompañar la obstrucción, pero no establece el momento de la primera deposición."
+    },
+    "src": "OMS Europa · Manual de atención neonatal 2025, retraso en la eliminación del meconio",
+    "src_url": "https://iris.who.int/bitstream/handle/10665/382855/WHO-EURO-2025-12067-51839-79447-eng.pdf?sequence=1",
+    "stem": "¿Qué alteración del momento de la primera deposición orienta a enfermedad de Hirschsprung en un recién nacido de término?",
+    "options": [
+      "Diarrea explosiva",
+      "Vómitos biliosos",
+      "Falta de eliminación de meconio en las primeras 48 horas",
+      "Distensión abdominal leve"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:148",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La hipoglucemia grave con convulsiones requiere glucosa intravenosa inmediata junto con la estabilización. Se continúa con una infusión y controles precoces de glucemia para ajustar el aporte.",
+    "o": {
+      "B": "La alimentación sola es insuficiente ante convulsiones e hipoglucemia grave.",
+      "C": "Demorar el tratamiento prolonga la exposición cerebral a la hipoglucemia.",
+      "D": "Suspender la glucosa agrava el déficit energético. "
+    },
+    "src": "Canadian Paediatric Society · The screening and management of newborns at risk for low blood glucose, recién nacidos sintomáticos",
+    "src_url": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose",
+    "stem": "Recién nacido con convulsiones e hipoglucemia grave confirmada, con acceso venoso disponible. ¿Qué tratamiento debe iniciarse de inmediato junto con la estabilización?",
+    "options": [
+      "Glucosa intravenosa",
+      "Solo leche",
+      "Esperar el siguiente control",
+      "Suspender el aporte de glucosa"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:149",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La incompatibilidad maternofetal con anticuerpos eritrocitarios, prueba de antiglobulina directa positiva y datos de hemólisis orienta a destrucción inmune de glóbulos rojos, con mayor producción de bilirrubina.",
+    "o": {
+      "A": "Una ingesta insuficiente puede aumentar la bilirrubina por un mecanismo no inmunológico.",
+      "B": "El sexo femenino no demuestra hemólisis mediada por anticuerpos.",
+      "D": "La menor edad gestacional aumenta el riesgo de hiperbilirrubinemia, pero no identifica su origen inmune."
+    },
+    "src": "AAP · Clinical Practice Guideline Revision: Management of Hyperbilirubinemia, 2022, enfermedad hemolítica isoinmune",
+    "src_url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188443",
+    "stem": "¿Qué hallazgo orienta específicamente a hiperbilirrubinemia neonatal por hemólisis isoinmune?",
+    "options": [
+      "Lactancia con ingesta insuficiente",
+      "Sexo femenino",
+      "Incompatibilidad sanguínea con antiglobulina directa positiva y evidencia de hemólisis",
+      "Prematuridad"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:150",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La ictericia visible en las primeras 24 horas requiere medir la bilirrubina sérica dentro de las dos horas y evaluar causas patológicas, incluida la hemólisis.",
+    "o": {
+      "A": "La aparición después del primer día también requiere cuantificación según la edad y el contexto, pero no cumple el criterio temporal preguntado.",
+      "B": "La extensión facial no permite estimar con precisión la concentración de bilirrubina.",
+      "D": "La resolución durante la primera semana no expresa ese signo de aparición precoz."
+    },
+    "src": "NICE CG98 · Jaundice in newborn babies under 28 days, recomendación 1.2.10",
+    "src_url": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-in-newborn-babies-under-28-days-pdf-975756073669",
+    "stem": "¿Qué dato temporal obliga a medir la bilirrubina sérica dentro de las dos horas por ictericia neonatal de inicio precoz?",
+    "options": [
+      "Comienzo después de las primeras 24 horas",
+      "Color amarillo limitado a la cara a las 72 horas",
+      "Ictericia visible a las 12 horas de vida",
+      "Desaparición en la primera semana"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:151",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "Se inicia fototerapia intensiva cuando la bilirrubina sérica total alcanza el umbral correspondiente a edad en horas, edad gestacional y factores de neurotoxicidad. Se controla la evolución con mediciones seriadas.",
+    "o": {
+      "B": "La exanguinotransfusión se reserva para su umbral específico o signos de encefalopatía bilirrubínica aguda intermedia o avanzada.",
+      "C": "La inmunoglobulina puede considerarse en situaciones seleccionadas de hemólisis isoinmune al alcanzar el umbral de escalamiento.",
+      "D": "El fenobarbital no reduce con la rapidez necesaria la bilirrubina en este escenario."
+    },
+    "src": "AAP · Clinical Practice Guideline Revision: Management of Hyperbilirubinemia, 2022, indicación de fototerapia intensiva",
+    "src_url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188443",
+    "stem": "Un recién nacido de 38 semanas sin signos de encefalopatía tiene bilirrubina total por encima del umbral de fototerapia para sus horas de vida y por debajo del umbral de escalamiento. ¿Qué tratamiento corresponde?",
+    "options": [
+      "Fototerapia intensiva",
+      "Exanguinotransfusión",
+      "Inmunoglobulina intravenosa",
+      "Fenobarbital"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:152",
+    "verifiedOn": "2026-11-29",
+    "a": "D",
+    "why": "La exposición al humo de tabaco aumenta el riesgo de muerte súbita del lactante. Se aconseja mantener el embarazo, el hogar y el entorno del bebé libres de humo.",
+    "o": {
+      "A": "Acostarlo boca arriba para cada sueño es una medida protectora.",
+      "B": "La lactancia materna se asocia con menor riesgo.",
+      "C": "Compartir la habitación con el bebé en su propia cuna es una medida de sueño seguro."
+    },
+    "src": "Ministerio de Salud de la Nación · Sueño seguro, recomendaciones para el primer año",
+    "src_url": "https://www.argentina.gob.ar/salud/crecerconsalud/suenioseguro/recomendaciones",
+    "stem": "¿Qué exposición aumenta el riesgo de síndrome de muerte súbita del lactante?",
+    "options": [
+      "Dormir boca arriba",
+      "Lactancia materna",
+      "Dormir en su propia cuna en la habitación de los cuidadores",
+      "Exposición al humo de tabaco"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:153",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "En este paciente que requiere internación, la radiografía de tórax es la imagen inicial para evaluar compromiso pulmonar y buscar complicaciones como derrame. No determina por sí sola el agente causal.",
+    "o": {
+      "B": "En un lactante es difícil obtener esputo representativo y el cultivo no es un estudio por imágenes.",
+      "C": "La gasometría puede valorar el intercambio gaseoso en cuadros graves, pero no localiza una consolidación.",
+      "D": "La tomografía no es el estudio inicial habitual y se reserva para problemas específicos."
+    },
+    "src": "Sociedad Argentina de Pediatría · Recomendaciones para el manejo de las infecciones respiratorias agudas bajas en menores de 2 años, 2021, neumonía",
+    "src_url": "https://www.sap.org.ar/docs/pdf/consensos_consenso-irab-2021-121.pdf",
+    "stem": "Un niño de 16 meses con sospecha de neumonía, hipoxemia y dificultad respiratoria requiere internación. Tras la estabilización, ¿cuál es el estudio por imágenes inicial?",
+    "options": [
+      "Radiografía de tórax",
+      "Cultivo de esputo",
+      "Gasometría arterial",
+      "Tomografía computarizada de tórax"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:154",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El edema de la vía aérea superior produce estridor predominantemente inspiratorio, acompañado a menudo de tos perruna y disfonía.",
+    "o": {
+      "A": "La tos típica del crup es perruna. La expectoración no es su rasgo característico.",
+      "C": "Las sibilancias orientan más a obstrucción de la vía aérea inferior.",
+      "D": "El dolor faríngeo intenso, sobre todo con babeo o dificultad para tragar, obliga a considerar otros diagnósticos."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Croup, signos clínicos",
+    "src_url": "https://www.rch.org.au/kidsinfo/fact_sheets/croup/"
+  },
+  {
+    "originalId": "febrero-2025:155",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "A los cinco meses y sin comorbilidades, una saturación persistentemente menor al 90 % indica oxígeno suplementario. También se evalúan hidratación, alimentación y trabajo respiratorio.",
+    "o": {
+      "A": "Los antibióticos no tratan la bronquiolitis viral y se reservan para infección bacteriana concomitante.",
+      "B": "Los broncodilatadores no se recomiendan de rutina en la bronquiolitis.",
+      "D": "Los corticoides inhalados o sistémicos no se recomiendan para este cuadro."
+    },
+    "src": "NICE NG9 · Bronchiolitis in children, recomendaciones 1.4.3 y 1.4.4",
+    "src_url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+    "stem": "Un lactante previamente sano de cinco meses con bronquiolitis presenta saturación persistente de 87 % en aire ambiente, confirmada con buena señal. ¿Qué intervención está indicada para corregir la hipoxemia?",
+    "options": [
+      "Antibióticos",
+      "Broncodilatadores",
+      "Oxígeno suplementario",
+      "Corticoides"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:156",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La tomografía multifásica con contraste permite evaluar el realce de la masa y su extensión local y vascular. La confirmación histológica, cuando corresponde, requiere tejido.",
+    "o": {
+      "A": "La ecografía puede detectar la masa, pero la ecografía convencional sola tiene limitaciones para caracterizarla y estadificarla.",
+      "C": "La resonancia es una alternativa útil si la tomografía es indeterminada, existe contraindicación al contraste yodado o se necesita precisar compromiso venoso.",
+      "D": "La urografía intravenosa no caracteriza adecuadamente el realce ni la extensión de la masa."
+    },
+    "src": "European Association of Urology · Renal Cell Carcinoma, Diagnostic Evaluation, evaluación radiológica",
+    "src_url": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/diagnostic-evaluation",
+    "stem": "En un adulto con una masa renal sólida hallada en la ecografía, función renal conservada y sin contraindicación al contraste yodado, ¿qué estudio se recomienda de entrada para caracterizarla y evaluar su extensión abdominal?",
+    "options": [
+      "Ecografía abdominal convencional sin contraste",
+      "Tomografía abdominal multifásica con contraste intravenoso",
+      "Resonancia magnética como única estrategia inicial obligatoria",
+      "Urografía intravenosa"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:157",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Una excreción de al menos 300 mg de proteínas en 24 horas define proteinuria significativa. Puede evaluarse también con una relación proteína/creatinina en muestra aislada. La atención de la hipertensión grave no debe esperar la recolección.",
+    "o": {
+      "A": "La presión arterial establece hipertensión, pero no cuantifica la pérdida urinaria de proteínas.",
+      "C": "El edema puede aparecer en embarazos normales y no mide proteinuria.",
+      "D": "La trombocitopenia puede indicar compromiso hematológico en la preeclampsia, pero no demuestra proteinuria."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos del embarazo, diciembre de 2025, criterios diagnósticos",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "En una embarazada con hipertensión de comienzo después de la semana 20, ¿qué resultado documenta proteinuria significativa al evaluar preeclampsia?",
+    "options": [
+      "Hipertensión arterial mayor a 140/90 mmHg",
+      "Proteinuria mayor o igual a 300 mg en orina de 24 horas",
+      "Edema generalizado",
+      "Trombocitopenia"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

@@ -187,7 +187,6 @@ applyDatedReviews([
 
 applyDatedReviews([
   {"ids":["iar-2026-completo:64"],"stem":"Tras una laparotomía sale líquido serohemático por la herida. En la evaluación quirúrgica se comprueba separación de la fascia con piel intacta y vísceras contenidas. ¿Qué complicación presenta?","a":"B","options":["Íleo","Dehiscencia fascial contenida","Evisceración","Seroma con fascia íntegra"],"why":"La discontinuidad fascial define la dehiscencia. La salida de vísceras a través de la piel indicaría evisceración.","src":"Fascial Dehiscence","src_url":"https://www.ncbi.nlm.nih.gov/books/NBK551644/"},
-  {"ids":["febrero-2025:148"],"stem":"Recién nacido con convulsiones e hipoglucemia grave confirmada, con acceso venoso disponible. ¿Qué tratamiento debe iniciarse de inmediato junto con la estabilización?","a":"A","options":["Glucosa intravenosa","Solo leche","Esperar el siguiente control","Suspender el aporte de glucosa"],"why":"La hipoglucemia neonatal sintomática grave requiere dextrosa IV y monitorización. Una toma de leche aislada es insuficiente.","src":"The screening and management of newborns at risk for low blood glucose | Canadian Paediatric Society","src_url":"https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose"}
 ]);
 
 applyDatedReviews([
