@@ -16852,6 +16852,392 @@
       "Fiebre, disuria y dolor lumbar de inicio agudo",
       "Metrorragia posmenopáusica indolora aislada"
     ]
+  },
+  {
+    "originalId": "pdf-novas-4:15",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En una persona menor de 35 años, el tabaquismo aislado es categoría 2 para la píldora combinada: en general los beneficios superan los riesgos. Corresponde ofrecer apoyo para dejar de fumar.",
+    "o": {
+      "A": "Una TA confirmada de 170/110 mmHg supera el umbral de hipertensión grave. Los combinados con estrógeno son categoría 4.",
+      "C": "La migraña con aura es categoría 4 para la píldora combinada por el riesgo de ACV isquémico.",
+      "D": "A partir de los 35 años, fumar 15 o más cigarrillos por día es categoría 4 para la píldora combinada."
+    },
+    "src": "OMS · Medical eligibility criteria for contraceptive use, 6.ª edición (2025), anticonceptivos hormonales combinados",
+    "src_url": "https://www.who.int/publications/b/81082",
+    "stem": "Según los criterios de elegibilidad de la OMS, ¿cuál de estas situaciones aisladas es categoría 2 para iniciar una píldora anticonceptiva combinada de baja dosis?",
+    "options": [
+      "Hipertensión confirmada de 170/110 mmHg",
+      "Tabaquismo a los 28 años",
+      "Migraña con aura",
+      "Tabaquismo de 20 cigarrillos por día a los 40 años"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:16",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La proyección papilar convierte el quiste en una masa compleja. En la posmenopausia corresponde integrar ecografía y CA-125, estimar el riesgo y gestionar evaluación quirúrgica con el equipo adecuado. Un CA-125 normal no excluye malignidad.",
+    "o": {
+      "A": "La TC puede ser necesaria para evaluar extensión si se sospecha malignidad, pero no sustituye la estratificación ecográfica y clínica ni la derivación.",
+      "B": "El CEA y el Doppler aislados no resuelven la conducta frente a una lesión con componente papilar. El marcador sérico inicial recomendado por RCOG es el CA-125.",
+      "D": "Los controles ecográficos aislados pueden corresponder a quistes simples seleccionados. Esta masa de 6 cm tiene una proyección sólida."
+    },
+    "src": "RCOG · Green-top 34, Ovarian Cysts in Postmenopausal Women, evaluación inicial y manejo de masas complejas (actualización 2025)",
+    "src_url": "https://www.rcog.org.uk/gtg34/",
+    "stem": "Paciente posmenopáusica de 65 años con masa ovárica quística de 6 cm y una proyección papilar de 5 mm en la ecografía transvaginal. Según RCOG, ¿qué conducta corresponde?",
+    "options": [
+      "Solicitar únicamente TC y diferir la evaluación ginecológica",
+      "Solicitar CEA y Doppler y dar el alta si ambos son normales",
+      "Solicitar CA-125, estratificar el riesgo y derivar para evaluación quirúrgica, con ginecología oncológica si corresponde",
+      "Control ecográfico aislado en tres meses como si fuera un quiste simple"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:17",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La activación sistémica de la coagulación consume plaquetas y factores, incluido el fibrinógeno. Tras una muerte fetal retenida, este patrón obliga a reconocer y tratar una coagulación intravascular diseminada.",
+    "o": {
+      "A": "La hemorragia puede ser una manifestación de la coagulopatía, pero nombrarla no explica por qué bajan las plaquetas y el fibrinógeno y se prolongan los tiempos.",
+      "C": "La infección puede desencadenar una coagulopatía, pero por sí sola no identifica el trastorno hematológico que muestran los análisis.",
+      "D": "La eclampsia se manifiesta por convulsiones atribuibles a enfermedad hipertensiva del embarazo. No es el diagnóstico de este patrón de laboratorio."
+    },
+    "src": "RCOG · Green-top 55, Care of late intrauterine fetal death and stillbirth, evaluación de la coagulación materna",
+    "src_url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-late-intrauterine-fetal-death-and-stillbirth-green-top-guideline-no-55/",
+    "stem": "Tras una muerte fetal intrauterina de varias semanas de evolución, la gestante presenta sangrado en los sitios de punción, plaquetas en descenso, fibrinógeno bajo y tiempos de coagulación prolongados. ¿Qué complicación materna explican estos hallazgos?",
+    "options": [
+      "Hemorragia genital aislada",
+      "Coagulación intravascular diseminada",
+      "Infección localizada",
+      "Eclampsia"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:18",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La infección persistente por VPH oncogénico puede producir lesiones precursoras. Los genotipos 16 y 18 juntos explican la mayoría de los cánceres cervicouterinos en el mundo.",
+    "o": {
+      "A": "Los tipos 6 y 11 causan principalmente verrugas anogenitales y no explican la mayoría de los carcinomas cervicales.",
+      "C": "Los tipos 40 y 42 no son los genotipos de alto riesgo que predominan en el carcinoma cervical.",
+      "D": "Los tipos 54 y 61 tampoco explican la mayor proporción de carcinomas cervicouterinos."
+    },
+    "src": "OMS · Cáncer cervicouterino, sección sobre tipos de VPH cubiertos por la vacunación",
+    "src_url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+  },
+  {
+    "originalId": "pdf-novas-4:19",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La secreción espontánea, unilateral, uniporo y sanguinolenta requiere evaluación mamaria aun con citología negativa. A los 40 años corresponden mamografía diagnóstica o tomosíntesis y ecografía dirigida, con estudio histológico de los hallazgos sospechosos.",
+    "o": {
+      "A": "La citología del derrame tiene sensibilidad limitada. Un resultado negativo no autoriza a cerrar el estudio de una secreción patológica.",
+      "C": "La atipia citológica no establece por sí sola el diagnóstico histológico ni la extensión tumoral para indicar una resección amplia.",
+      "D": "La radioterapia se decide tras confirmar y caracterizar la lesión. La citología aislada no permite indicarla."
+    },
+    "src": "Insights into Imaging · An update on multimodal imaging strategies for nipple discharge: from detection to decision (2025)",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11933581/"
+  },
+  {
+    "originalId": "pdf-novas-4:20",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El enalapril es un inhibidor de la ECA y debe suspenderse al confirmar el embarazo. La metildopa es una opción compatible para continuar el control de la HTA crónica, con seguimiento de la TA y ajuste según respuesta.",
+    "o": {
+      "B": "Esperar la consulta programada prolonga innecesariamente la exposición al inhibidor de la ECA.",
+      "C": "Agregar un diurético no elimina el riesgo fetal de continuar enalapril.",
+      "D": "La decisión de tratar HTA crónica no depende de esperar una sistólica mayor de 155 mmHg. Deben valorarse ambas cifras y mantener el control con medicación compatible."
+    },
+    "src": "FASGO · Consenso de trastornos hipertensivos en el embarazo (2025), tratamiento de la hipertensión crónica",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf",
+    "stem": "Paciente de 28 años con HTA crónica tratada con enalapril. Se confirma embarazo y persisten cifras de 148/94 mmHg, sin signos de urgencia. Entre estas opciones, ¿qué cambio corresponde?",
+    "options": [
+      "Suspender el enalapril y administrar metildopa",
+      "Esperar con la misma medicación hasta que consulte con su obstetra",
+      "Continuar con enalapril y agregar un diurético",
+      "Suspender el enalapril y sólo administrar un fármaco antihipertensivo si la presión arterial sistólica supera los 155 mm Hg"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:21",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La medición de la presión permite detectar hipertensión que cambiaría la elegibilidad para estrógenos. Se acompaña de anamnesis, evaluación de posibilidad de embarazo y consejería.",
+    "o": {
+      "A": "El tamizaje cervical y el hepatograma se indican según edad, antecedentes o hallazgos. No son requisitos sistemáticos para iniciar la píldora.",
+      "C": "Una ecografía transvaginal y análisis generales de rutina no aportan información necesaria en una paciente sana sin síntomas.",
+      "D": "El Papanicolaou no evalúa la seguridad cardiovascular del estrógeno ni debe condicionar el acceso al método."
+    },
+    "src": "Ministerio de Salud de la Nación · Métodos anticonceptivos, guía práctica para profesionales (2023), evaluación previa a la elección del método",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-08/Guia_MAC_2023_8_8_1082023.pdf",
+    "stem": "Mujer de 25 años, sana y asintomática, desea iniciar la píldora anticonceptiva combinada. Además de la anamnesis y la consejería, ¿qué control clínico corresponde realizar en la consulta si está disponible?",
+    "options": [
+      "Toma de papanicolaou y solicitar laboratorio con enzimas hepáticas.",
+      "Toma de Presión Arterial.",
+      "Toma de Presión Arterial y solicitar laboratorio y ecografía transvaginal.",
+      "Toma de Papanicolaou."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:22",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Según CDC, con peso menor de 150 kg se indica ceftriaxona 500 mg IM en dosis única. Al no haberse descartado clamidia, se agrega doxiciclina 100 mg por vía oral cada 12 horas durante siete días.",
+    "o": {
+      "A": "El metronidazol se usa para vaginosis bacteriana y tricomoniasis, entre otras indicaciones. No erradica la infección gonocócica cervical.",
+      "B": "La gonorrea ya está confirmada. Diferir su tratamiento mientras se espera el resultado para clamidia aumenta el riesgo de transmisión y complicaciones.",
+      "C": "La doxiciclina cubre clamidia, pero no es el tratamiento recomendado de la gonorrea."
+    },
+    "src": "CDC · STI Treatment Guidelines, infección gonocócica no complicada del cuello uterino",
+    "src_url": "https://www.cdc.gov/mmwr/volumes/70/rr/rr7004a1.htm",
+    "stem": "Paciente de 62 kg, no embarazada, con cervicitis gonocócica confirmada por prueba molecular. No se descartó clamidia. Sin alergias ni signos de EPI. Según CDC, ¿qué tratamiento corresponde?",
+    "options": [
+      "Metronidazol solo",
+      "Esperar la prueba de clamidia antes de tratar la gonorrea",
+      "Doxiciclina sola",
+      "Ceftriaxona IM más doxiciclina oral"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:23",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "En esta paciente de 40 años corresponde tamizaje para diabetes, que puede favorecer episodios de candidiasis si está mal controlada. La glucemia plasmática en ayunas es una prueba válida. Los síntomas vulvovaginales que reaparecen al mes requieren además reevaluación clínica y microbiológica.",
+    "o": {
+      "A": "El sedimento urinario puede ser útil si se sospecha una infección urinaria. No es la prueba indicada para detectar diabetes.",
+      "B": "El dosaje de hormonas tiroideas no evalúa hiperglucemia ni es un estudio sistemático por candidiasis.",
+      "D": "El hemograma no mide la glucemia ni detecta de modo confiable diabetes no diagnosticada."
+    },
+    "src": "ADA · Standards of Care in Diabetes 2026, sección 2, pruebas y criterios de tamizaje en adultos",
+    "src_url": "https://diabetesjournals.org/care/article-pdf/49/Supplement_1/S27/848854/dc26s002.pdf",
+    "stem": "Paciente de 40 años con obesidad, sin tamizaje previo de diabetes, vuelve por síntomas vulvovaginales un mes después de tratar una candidiasis. Además de reevaluar la causa local, ¿qué estudio permitiría detectar un factor metabólico predisponente?",
+    "options": [
+      "Orina completa",
+      "Hormonas tiroideas",
+      "Glucemia plasmática en ayunas",
+      "Hemograma"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:24",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La agenesia mülleriana o síndrome de Mayer-Rokitansky-Küster-Hauser afecta el útero y la vagina superior, con función ovárica conservada. La agenesia renal unilateral refuerza la sospecha de una malformación asociada.",
+    "o": {
+      "B": "La insensibilidad completa a los andrógenos también puede cursar con útero ausente, pero hay testículos, no ovarios, y la testosterona suele estar en rango masculino tras la pubertad.",
+      "C": "En la forma virilizante de hiperplasia suprarrenal congénita en una persona 46,XX hay exceso androgénico y se conserva el útero.",
+      "D": "El SOP puede producir anovulación e hiperandrogenismo. No causa agenesia uterovaginal."
+    },
+    "src": "ACOG · Committee Opinion 728, Müllerian Agenesis: Diagnosis, Management, and Treatment",
+    "src_url": "https://doi.org/10.1097/aog.0000000000002458",
+    "stem": "Adolescente de 16 años con amenorrea primaria, desarrollo mamario y vello pubiano normales. Se confirma ausencia de útero y de vagina superior, ovarios presentes y agenesia renal izquierda. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Síndrome de Mayer-Rokitansky-Küster-Hauser",
+      "Insensibilidad completa a los andrógenos (síndrome de Morris)",
+      "Hiperplasia suprarrenal congénita",
+      "Síndrome de ovario poliquístico"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:25",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Además de la supresión ovulatoria del anticonceptivo combinado, el progestágeno espesa el moco cervical y reduce la proliferación endometrial.",
+    "o": {
+      "A": "El progestágeno aumenta la viscosidad del moco. Un moco más fluido facilitaría el paso de espermatozoides.",
+      "C": "El estímulo de la producción endógena de estrógenos no explica la acción anticonceptiva. La retroalimentación hormonal suprime la actividad ovárica.",
+      "D": "El espesamiento del moco es correcto, pero el aumento de la producción ovárica de estrógenos no lo es."
+    },
+    "src": "StatPearls · Progestins, mecanismos de acción sobre el moco cervical y el endometrio",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK563211/",
+    "stem": "Además de la inhibición de la ovulación, ¿qué efectos son característicos del componente progestacional de un anticonceptivo oral combinado?",
+    "options": [
+      "Menor proliferación endometrial y disminución de la viscosidad del moco cervical",
+      "Menor proliferación endometrial y aumento de la viscosidad del moco cervical",
+      "Estimulación de la producción ovárica de estrógenos",
+      "Aumento de la viscosidad del moco cervical y de la producción ovárica de estrógenos"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:26",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El dolor uterino y anexial con flujo y fiebre justifica tratar EPI de inmediato. En esta paciente ambulatoria se indica ceftriaxona 500 mg IM una vez, doxiciclina 100 mg y metronidazol 500 mg, ambos por vía oral cada 12 horas por 14 días. Puede conservar el DIU y debe reevaluarse en 48–72 horas. Si no mejora, se reconsideran el diagnóstico, la internación y el retiro del DIU.",
+    "o": {
+      "A": "Extraer el DIU no trata la infección del tracto genital superior. Los óvulos no alcanzan la cobertura sistémica necesaria.",
+      "C": "Se toman muestras para ITS, pero esperar los resultados demora el tratamiento de una infección que puede dejar secuelas tubarias.",
+      "D": "Retirar el DIU y dar analgésicos sin antibióticos permite la progresión de la infección."
+    },
+    "src": "CDC · Pelvic Inflammatory Disease, esquemas ambulatorios y manejo del DIU",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+    "stem": "Paciente de 23 años, 65 kg, con DIU que desea conservar. Presenta dolor pelviano, flujo, temperatura de 38 °C y dolor uterino y anexial. Se descartaron embarazo, absceso y urgencia quirúrgica. Está estable, tolera vía oral y puede volver a control. Según CDC, ¿cómo tratar la EPI?",
+    "options": [
+      "Extraer el DIU e indicar óvulos vaginales",
+      "Iniciar ceftriaxona IM en dosis única más doxiciclina y metronidazol por 14 días, conservar inicialmente el DIU y controlar en 48–72 horas",
+      "Esperar los cultivos antes de iniciar antibióticos",
+      "Extraer el DIU y administrar solo analgésicos"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:27",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La laparoscopía permite inspeccionar la pelvis, biopsiar lesiones y eventualmente tratarlas. Se puede ofrecer tras imágenes negativas y persistencia de síntomas pese al tratamiento empírico, de acuerdo con la preferencia de la paciente.",
+    "o": {
+      "A": "La histeroscopía explora la cavidad uterina. No permite examinar el peritoneo ni los ovarios en busca de endometriosis.",
+      "B": "El legrado toma tejido de la cavidad endometrial y no identifica los implantes extrauterinos.",
+      "D": "La extirpación empírica de ambos anexos implica perder función ovárica y no es un procedimiento diagnóstico inicial."
+    },
+    "src": "ESHRE · Guideline Endometriosis (2022), recomendaciones diagnósticas 5 a 7",
+    "src_url": "https://www.eshre.eu/-/media/sitecore-files/Guidelines/Endometriosis/ESHRE-GUIDELINE-ENDOMETRIOSIS-2022_1.pdf",
+    "stem": "Paciente con dolor pélvico cíclico y alta sospecha de endometriosis, imágenes negativas y persistencia de síntomas pese a tratamiento empírico adecuado. Desea confirmación quirúrgica tras discutir alternativas. ¿Qué procedimiento permite identificar y eventualmente tratar las lesiones?",
+    "options": [
+      "Histeroscopia",
+      "Legrado uterino",
+      "Laparoscopia",
+      "Anexectomía bilateral empírica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:28",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Corresponde revisar las causas reversibles, mantener vigilancia continua y, si el trazado sigue indicándolo, repetir la muestra dentro de 30 minutos. Un deterioro clínico o del monitoreo obliga a acelerar el nacimiento sin esperar otra muestra.",
+    "o": {
+      "A": "Un pH de 7,22 es limítrofe según el protocolo citado. Por sí solo no establece acidosis grave ni obliga a cesárea inmediata.",
+      "C": "Esperar una o dos horas ante un trazado persistentemente preocupante excede el intervalo del protocolo para un resultado limítrofe.",
+      "D": "Si la muestra fue técnicamente válida, su valor no demuestra un error. La repetición se decide por la evolución y el trazado."
+    },
+    "src": "NHS England North West · Intrapartum Fetal Monitoring Guideline v1.3, interpretación de la muestra de sangre fetal",
+    "src_url": "https://www.england.nhs.uk/north-west/wp-content/uploads/sites/48/2026/05/NW_Intrapartum_Fetal_Monitoring_Guideline_v1.3FINAL.pdf",
+    "stem": "Parto a término en un centro que utiliza el protocolo NHS North West de microtoma de cuero cabelludo fetal. Con 6 cm de dilatación, el trazado sigue preocupante y no hay aceleración con la estimulación. La muestra válida tiene pH 7,22. No hay bradicardia aguda ni indicación actual de nacimiento inmediato. ¿Cómo se interpreta y qué conducta corresponde?",
+    "options": [
+      "Acidosis grave: realizar cesárea por el pH aislado",
+      "Valor limítrofe: reevaluar de inmediato y repetir la muestra dentro de 30 minutos si persiste la indicación",
+      "Valor tranquilizador: esperar una o dos horas para reevaluar",
+      "Muestra inválida por definición: repetirla inmediatamente"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:29",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Los signos neonatales y el tratamiento materno no penicilínico justifican evaluar y tratar de inmediato. Se compara la prueba no treponémica en suero neonatal y materno, se evalúan LCR, hemograma y huesos largos, y se indica penicilina G cristalina EV 50.000 UI/kg por dosis cada 12 horas los primeros siete días de vida y cada ocho horas después, hasta completar diez días.",
+    "o": {
+      "A": "La VDRL neonatal puede ser negativa aun en un recién nacido infectado. En presencia de signos compatibles no se posterga el tratamiento.",
+      "B": "Los anticuerpos maternos pueden atravesar la placenta. Una VDRL neonatal positiva aislada no confirma infección y la dosis adulta de penicilina benzatínica no trata este cuadro.",
+      "D": "La serología treponémica del bebé puede reflejar anticuerpos maternos. La alergia de la madre no contraindica penicilina en el recién nacido y la eritromicina no sustituye este esquema."
+    },
+    "src": "Ministerio de Salud de la Provincia de Buenos Aires · Guía de sífilis (2024), tratamiento neonatal",
+    "src_url": "https://www.ms.gba.gov.ar/sitios/hiv/wp-content/uploads/sites/184/2024/02/GUIA-SIFILIS-2024.pdf",
+    "stem": "Recién nacido de dos horas con ictericia, hepatoesplenomegalia y lesiones periorificiales. La madre, con VDRL 1:128, recibió solo un antibiótico oral por antecedente de alergia a penicilina. ¿Cuál es la conducta ante la sospecha de sífilis congénita?",
+    "options": [
+      "Descartar sífilis si la VDRL neonatal es negativa",
+      "Confirmar sífilis por cualquier VDRL positiva y dar penicilina benzatínica en dosis adulta",
+      "Realizar evaluación completa e iniciar penicilina G cristalina EV durante 10 días",
+      "Tratar al recién nacido con eritromicina por la alergia materna"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:30",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En una paciente estable, la ecografía transvaginal permite determinar la ubicación de la gestación y valorar viabilidad. Si no se localiza, requiere seguimiento como embarazo de localización desconocida con controles clínicos, hCG seriada y ecografía según la evolución.",
+    "o": {
+      "B": "La aspiración uterina sin establecer localización ni viabilidad podría interrumpir una gestación intrauterina viable.",
+      "C": "La progesterona no aclara dónde está el embarazo. Su indicación en determinados casos de sangrado con gestación intrauterina confirmada no reemplaza la ecografía inicial.",
+      "D": "Administrar prostaglandinas sin diagnóstico puede interrumpir un embarazo viable y dejar sin tratar un ectópico."
+    },
+    "src": "NICE · NG126, diagnóstico de embarazo intrauterino viable y de embarazo ectópico tubario",
+    "src_url": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+    "stem": "Paciente de 26 años, hemodinámicamente estable, sin signos peritoneales, con amenorrea de siete semanas, dolor abdominal y escaso sangrado vaginal. La prueba de embarazo es positiva y aún no se documentó su localización. ¿Cuál es el siguiente estudio?",
+    "options": [
+      "Realizar un examen ecográfico vaginal",
+      "Evaluar el útero mediante legrado por aspiración",
+      "Pautar progesterona natural micronizada por vía vaginal hasta la semana 14 de gestación",
+      "Evaluar el útero mediante la adm intravaginal de prostaglandinas"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:31",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La irrigación arterial vaginal deriva del sistema ilíaco interno. La arteria vaginal suele originarse en su división anterior o recibir aporte a través de ramas uterinas.",
+    "o": {
+      "A": "La ilíaca externa se dirige hacia el miembro inferior y continúa como femoral. No es el origen habitual de la arteria vaginal.",
+      "C": "La femoral profunda irriga principalmente el muslo, no las vísceras de la pelvis.",
+      "D": "La mesentérica superior irriga derivados del intestino medio. No es una arteria de origen para la irrigación vaginal."
+    },
+    "src": "Ultrasound assessment of the pelvic sidewall: methodological consensus opinion, anatomía de los vasos ilíacos",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11693842/",
+    "stem": "¿De qué sistema arterial pélvico procede habitualmente la arteria vaginal, ya sea de forma directa o a través de la uterina?",
+    "options": [
+      "Ilíaca externa",
+      "Ilíaca interna",
+      "Femoral profunda",
+      "Mesentérica superior"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-4:32",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "En candidiasis recurrente por C. albicans sensible se induce remisión con un azol tópico durante 7–14 días o fluconazol en los días 1, 4 y 7. Luego se utiliza fluconazol oral semanal durante seis meses. También corresponde optimizar el control glucémico.",
+    "o": {
+      "A": "Una inducción corta sin mantenimiento se asocia con recaídas en la candidiasis recurrente por C. albicans.",
+      "B": "El tratamiento de mantenimiento requiere una inducción adecuada. Tres meses tampoco completan el esquema de referencia de seis meses.",
+      "C": "Un azol tópico durante 14 días es una inducción válida, pero tres meses de mantenimiento no corresponden al esquema solicitado."
+    },
+    "src": "CDC · Vulvovaginal Candidiasis, recurrencias por Candida albicans, inducción y mantenimiento",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+    "stem": "Paciente posmenopáusica con diabetes y cuatro episodios sintomáticos en un año. El cultivo confirma Candida albicans sensible a azoles. Sin contraindicación ni interacciones para fluconazol. ¿Qué esquema de inducción y mantenimiento propone CDC?",
+    "options": [
+      "Tratar solo el episodio actual con tres días de azol tópico",
+      "Iniciar fluconazol semanal sin inducción y suspender a los tres meses",
+      "Azol tópico por 14 días y luego fluconazol semanal durante tres meses",
+      "Azol tópico durante 7–14 días y luego fluconazol 150 mg oral semanal durante seis meses"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-4:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El útero mayor que la edad gestacional, la hCG elevada y el tejido intrauterino multiquístico sin embrión orientan a mola completa. Tras la evacuación, la anatomía patológica permite confirmar el tipo de mola.",
+    "o": {
+      "B": "En la mola parcial puede identificarse tejido fetal o un saco gestacional con placenta anormal. El patrón difuso sin partes fetales favorece mola completa sin confirmarla por sí solo.",
+      "C": "Una gestación múltiple puede elevar la hCG y aumentar el tamaño uterino, pero se esperarían sacos o embriones, no tejido trofoblástico quístico difuso.",
+      "D": "Un ectópico puede dar dolor y sangrado. No explica esta imagen intrauterina difusa con aumento marcado del tamaño uterino."
+    },
+    "src": "FIGO · Diagnosis and management of gestational trophoblastic disease: 2025 update, presentación y diagnóstico de mola",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411817/",
+    "stem": "Gestante de 22 años con nueve semanas de amenorrea, vómitos y sangrado vaginal. El útero tiene un tamaño compatible con 14 semanas. La ecografía transvaginal muestra tejido intrauterino multiquístico difuso sin embrión y la hCG es de 180.000 UI/L. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "mola hidatiforme completa",
+      "mola parcial.",
+      "embarazo múltiple.",
+      "embarazo ectópico."
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-4:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Según las estimaciones de CDC, alrededor de 17 de cada 100 usuarias del diafragma con espermicida quedan embarazadas durante el primer año de uso habitual. Es la mayor tasa entre las opciones.",
+    "o": {
+      "A": "La falla de los DIU de cobre u hormonales es inferior al 1 % durante el primer año de uso habitual.",
+      "B": "La píldora tiene una tasa de falla aproximada del 7 % en uso habitual, menor que la del diafragma.",
+      "C": "El preservativo externo tiene una tasa de falla aproximada del 13 % y además reduce el riesgo de varias ITS cuando se usa correctamente."
+    },
+    "src": "CDC · Contraception and Birth Control Methods, tasas de falla con uso habitual",
+    "src_url": "https://www.cdc.gov/contraception/about/index.html",
+    "stem": "Según las estimaciones de CDC para el primer año de uso habitual, ¿cuál de estos métodos tiene la mayor tasa de falla para prevenir un embarazo?",
+    "options": [
+      "DIU",
+      "Píldora anticonceptiva",
+      "Preservativo externo",
+      "Diafragma con espermicida"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
