@@ -9704,6 +9704,366 @@
       "Padre o hermano con diabetes tipo 1",
       "Dieta rica en grasas"
     ]
+  },
+  {
+    "originalId": "febrero-2025:118",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La pérdida involuntaria de peso y la sangre en la materia fecal acompañando el dolor recurrente justifican investigar enfermedad orgánica, incluida enfermedad inflamatoria intestinal. La trayectoria del crecimiento ayuda a establecer la gravedad.",
+    "o": {
+      "A": "El carácter cólico por sí solo es inespecífico y no discrimina entre causas funcionales y orgánicas.",
+      "B": "El alivio al defecar puede aparecer en trastornos de la interacción intestino-cerebro y, aislado, no es un signo de alarma.",
+      "D": "La relación con determinadas comidas orienta la anamnesis, pero sin otros hallazgos no tiene el mismo peso que el sangrado con descenso ponderal."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Abdominal pain – chronic, evaluación de signos de alarma",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/abdominal_pain_-_chronic/",
+    "stem": "Un escolar consulta por dolor abdominal recurrente desde hace tres meses. ¿Qué dato acompañante justifica investigar con prioridad una causa orgánica?",
+    "options": [
+      "Dolor de tipo cólico aislado",
+      "Mejoría después de defecar",
+      "Pérdida de peso involuntaria y sangre visible en materia fecal",
+      "Molestias ocasionales después de comidas abundantes"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:119",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Los emolientes ayudan a restaurar la barrera cutánea. Durante el brote se agrega un corticoide tópico sobre las lesiones activas, con potencia y duración acordes a la edad, la localización y la intensidad.",
+    "o": {
+      "A": "Sin signos de sobreinfección, un antibiótico tópico no trata la inflamación atópica.",
+      "B": "El uso rutinario de corticoides sistémicos en un brote localizado expone a efectos adversos y rebote.",
+      "D": "Un antihistamínico oral no reemplaza la hidratación ni el tratamiento antiinflamatorio de las lesiones."
+    },
+    "src": "Sociedad Argentina de Dermatología · Guía argentina de práctica clínica de dermatitis atópica 2024, tratamiento tópico",
+    "src_url": "https://sad.org.ar/wp-content/uploads/2024/04/Guia-Argentina-de-practica-clinica-orientada-a-la-terapeutica-de-ninosas-adolescentes-y-adultos-con-Dermatitis-Atopica-2024.pdf",
+    "stem": "Un niño con dermatitis atópica presenta un brote leve a moderado en los pliegues, sin costras melicéricas, fiebre ni otros signos de infección. ¿Cuál es el tratamiento inicial?"
+  },
+  {
+    "originalId": "febrero-2025:120",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Las papilas prominentes sobre una lengua eritematosa dan el aspecto aframbuesado. Junto con faringitis y exantema áspero al tacto orienta a escarlatina por estreptococo del grupo A.",
+    "o": {
+      "A": "Las vesículas no son propias del exantema escarlatiniforme, que tiene textura de lija.",
+      "C": "El exantema suele comenzar en el tronco y respetar palmas y plantas al inicio, aunque luego puede haber descamación.",
+      "D": "Las adenopatías retroauriculares orientan más a rubéola que a escarlatina."
+    },
+    "src": "CDC · Clinical Guidance for Scarlet Fever, signos clínicos, febrero de 2026",
+    "src_url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html"
+  },
+  {
+    "originalId": "febrero-2025:121",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "En la pediculosis activa, la permetrina tópica al 1 % es una opción inicial cuando se espera sensibilidad local. Se aplica según el prospecto y se controla la persistencia de piojos vivos para decidir si corresponde repetir o cambiar el tratamiento.",
+    "o": {
+      "A": "Los antibióticos no eliminan los piojos y no se justifican sin infección bacteriana secundaria.",
+      "C": "La ivermectina oral no es la primera opción para este primer episodio susceptible de manejo tópico.",
+      "D": "Los corticoides tópicos pueden disminuir inflamación, pero no eliminan la infestación."
+    },
+    "src": "Médecins Sans Frontières · Medicamentos esenciales, ficha de permetrina al 1 % en loción",
+    "src_url": "https://www.msf.org.ar/wp-content/uploads/sites/3/2023/09/medicamentos_esenciales.pdf",
+    "stem": "Una nena de 8 años tiene piojos vivos en el cuero cabelludo. Es su primer episodio, sin sobreinfección, fallas previas ni resistencia local conocida a piretroides. Además del peine fino, ¿qué pediculicida tópico es apropiado?"
+  },
+  {
+    "originalId": "febrero-2025:122",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Un Glasgow menor de 15 a las dos horas del golpe es indicación de TC de cráneo dentro de la hora posterior a reconocer el hallazgo. Hay que reevaluar también pupilas, focalidad y evolución clínica.",
+    "o": {
+      "A": "Una cefalea leve en mejoría, aislada y con examen neurológico normal, no cumple ese criterio de TC urgente.",
+      "B": "Un solo vómito sin otros factores de riesgo no equivale a deterioro persistente de conciencia. Se interpreta junto con la evolución.",
+      "D": "Un hematoma pequeño y aislado en la frente de un escolar alerta no tiene el mismo valor de alarma que el Glasgow alterado."
+    },
+    "src": "NICE NG232 · Head injury, recomendación 1.5.10 para menores de 16 años",
+    "src_url": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085",
+    "stem": "Un escolar es evaluado después de un traumatismo de cráneo. Según NICE, ¿cuál de los siguientes hallazgos, por sí solo, indica TC de cráneo dentro de la hora de su identificación?",
+    "options": [
+      "Cefalea leve que mejora",
+      "Un único vómito con examen neurológico normal",
+      "Glasgow de 14 a las dos horas del traumatismo",
+      "Pequeño hematoma frontal con Glasgow de 15"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:123",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "La crisis ya cedió y el niño volvió a su estado habitual. Corresponde evaluar la causa de la fiebre, observar la recuperación y orientar a la familia. El antitérmico se usa para el malestar y no previene recurrencias.",
+    "o": {
+      "B": "La profilaxis anticonvulsivante continua no se indica de rutina después de una crisis febril simple.",
+      "C": "Una benzodiacepina de rescate se usa si la convulsión persiste, habitualmente a partir de cinco minutos. Aquí terminó espontáneamente.",
+      "D": "La fenitoína intravenosa no aporta beneficio para una crisis breve que ya cesó."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Febrile seizure, manejo de una convulsión febril simple",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+    "stem": "Un niño de 20 meses, previamente sano y con vacunas completas, tuvo una convulsión generalizada de dos minutos con fiebre. Fue la única en 24 horas, recuperó su estado habitual y no tiene signos meníngeos. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Evaluar el foco febril y la recuperación, y ofrecer antitérmico si hay malestar",
+      "Iniciar anticonvulsivante diario para prevenir recurrencias",
+      "Administrar diazepam rectal ahora aunque esté despierto y sin crisis",
+      "Cargar fenitoína intravenosa"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:124",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Las dosis faltantes contra Hib y neumococo dejan al niño sin la protección esperada frente a causas prevenibles de meningitis bacteriana. Ese antecedente modifica la sospecha clínica ante un cuadro compatible.",
+    "o": {
+      "A": "Un esquema al día reduce el riesgo de enfermedad por los agentes y serotipos cubiertos.",
+      "B": "La lactancia materna exclusiva no es un factor de riesgo reconocido de meningitis bacteriana.",
+      "D": "El lavado habitual de manos es una medida de prevención de infecciones, no un antecedente de mayor susceptibilidad."
+    },
+    "src": "NICE NG240 · Meningitis bacteriana y enfermedad meningocócica, recomendación 1.1.8",
+    "src_url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+    "stem": "Ante un niño con fiebre y signos meníngeos, ¿qué antecedente aumenta la sospecha de meningitis bacteriana por microorganismos prevenibles mediante vacunación?",
+    "options": [
+      "Vacunación completa para la edad",
+      "Lactancia materna exclusiva en los primeros meses",
+      "Esquema incompleto contra Hib y neumococo",
+      "Lavado de manos habitual"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:125",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La definición clásica exige artritis objetiva en al menos una articulación, inicio antes de los 16 años, duración mínima de seis semanas y exclusión de otras causas. El número y la distribución de articulaciones ayudan luego a clasificar el subtipo.",
+    "o": {
+      "A": "La artralgia migratoria sin sinovitis demostrada no satisface la definición de artritis persistente.",
+      "B": "La AIJ puede afectar articulaciones grandes o pequeñas. El compromiso de una articulación grande no es obligatorio.",
+      "D": "La fiebre en picos es propia del subtipo sistémico y no es un requisito general para todas las formas."
+    },
+    "src": "ACR/Arthritis Foundation · Guía sobre artritis idiopática juvenil, definición clínica de AIJ",
+    "src_url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.40884",
+    "stem": "En un menor de 16 años, luego de excluir infecciones y otras causas de sinovitis, ¿qué dato integra la definición clásica de artritis idiopática juvenil?",
+    "options": [
+      "Artralgia migratoria sin inflamación objetiva",
+      "Compromiso obligatorio de una articulación grande",
+      "Artritis de una o más articulaciones durante al menos seis semanas",
+      "Fiebre alta intermitente obligatoria"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:126",
+    "verifiedOn": "2026-11-29",
+    "a": "A",
+    "why": "Una curva idiopática de 15° en una adolescente que todavía crece se controla clínicamente y con radiografías seriadas, habitualmente cada cuatro a seis meses durante el crecimiento. La progresión puede cambiar la conducta.",
+    "o": {
+      "B": "La fisioterapia puede ser un complemento según el caso. Indicada como único seguimiento no permite detectar progresión angular.",
+      "C": "El corsé se reserva habitualmente para curvas de mayor magnitud o con progresión en pacientes con crecimiento remanente.",
+      "D": "La cirugía no está indicada para una curva leve y estable de 15°."
+    },
+    "src": "Scoliosis Research Society · Observation, indicaciones y seguimiento de curvas leves",
+    "src_url": "https://www.srs.org/Patients/Diagnosis-And-Treatment/Observation",
+    "stem": "Una adolescente en crecimiento presenta escoliosis idiopática, ángulo de Cobb de 15°, sin dolor, déficit neurológico ni progresión documentada. ¿Qué conducta corresponde inicialmente?",
+    "options": [
+      "Observación con controles clínicos y radiográficos programados",
+      "Fisioterapia sin más controles del ángulo",
+      "Corsé inmediato",
+      "Corrección quirúrgica"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:127",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El antecedente de depresión en familiares cercanos aumenta el riesgo y debe explorarse al evaluar el ánimo de un adolescente. No determina que el adolescente tenga o vaya a desarrollar un trastorno depresivo.",
+    "o": {
+      "A": "La actividad física regular no constituye el antecedente de vulnerabilidad planteado y puede contribuir al bienestar.",
+      "B": "El apoyo familiar y social suele ser un recurso protector ante situaciones de estrés.",
+      "D": "Una autoestima conservada no es el factor de riesgo descrito entre estas alternativas."
+    },
+    "src": "NICE NG134 · Depresión en niños y adolescentes, identificación de antecedentes y factores de riesgo",
+    "src_url": "https://www.nice.org.uk/guidance/ng134/resources/depression-in-children-and-young-people-identification-and-management-pdf-66141719350981"
+  },
+  {
+    "originalId": "febrero-2025:128",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La desnutrición puede acompañarse de bradicardia marcada. Los trastornos electrolíticos, especialmente la hipopotasemia, aumentan el riesgo de arritmias potencialmente graves y justifican valorar ECG y estabilidad clínica.",
+    "o": {
+      "A": "La obesidad no es una complicación de la restricción sostenida. Puede existir malnutrición grave con distintos pesos de presentación.",
+      "B": "En la inestabilidad por restricción son más características la hipotensión y la intolerancia ortostática que la hipertensión arterial.",
+      "D": "La diabetes tipo 2 no es una complicación característica de la desnutrición por anorexia nerviosa."
+    },
+    "src": "Society for Adolescent Health and Medicine · Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults, criterios de inestabilidad médica",
+    "src_url": "https://adolescenthealth.org/wp-content/uploads/2023/05/Medical-Management-of-Restrictive-ED-in-AYA.pdf"
+  },
+  {
+    "originalId": "febrero-2025:129",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "El contacto habitual con pares que consumen sustancias aumenta la exposición y la probabilidad de inicio o consumo problemático. Es un factor de riesgo contextual y no permite diagnosticar un trastorno por consumo.",
+    "o": {
+      "A": "La participación en actividades supervisadas con adultos de referencia puede brindar apoyo y pertenencia.",
+      "B": "La comunicación familiar abierta facilita detectar dificultades y pedir ayuda.",
+      "D": "La conexión positiva con la escuela suele ser protectora frente al consumo problemático."
+    },
+    "src": "CDC · Substance Use and Sexual Risk Behaviors, factores de riesgo familiares, escolares y del grupo de pares",
+    "src_url": "https://www.cdc.gov/youth-behavior/risk-behaviors/substance-use-sexual-risk-behaviors.html",
+    "stem": "En una entrevista preventiva con adolescentes, ¿cuál de estas circunstancias se asocia con mayor riesgo de consumo problemático de sustancias?",
+    "options": [
+      "Participación en actividades recreativas supervisadas",
+      "Comunicación abierta con adultos de confianza",
+      "Grupo de pares con consumo habitual de sustancias",
+      "Buena vinculación con la escuela"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:130",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "Entre las opciones ofrecidas, el DIU de cobre tiene mayor eficacia anticonceptiva con el uso habitual porque, una vez colocado, no depende de una acción diaria ni en cada relación. La elección debe respetar las preferencias de la adolescente.",
+    "o": {
+      "A": "El preservativo externo requiere uso correcto en cada relación. También reduce el riesgo de ITS y puede combinarse con el DIU.",
+      "B": "Las pastillas son eficaces, pero los olvidos reducen su eficacia en el uso habitual.",
+      "D": "El diafragma depende de la colocación correcta en cada relación y tiene mayor tasa de falla que el DIU."
+    },
+    "src": "Ministerio de Salud de la Nación · Métodos anticonceptivos, guía práctica, sección 10.1.2 sobre eficacia del DIU",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-08/Guia_MAC_2023_8_8_1082023.pdf",
+    "stem": "Una adolescente compara métodos para prevenir embarazos. Entre estas opciones, ¿cuál tiene la menor tasa de falla durante el primer año de uso habitual?",
+    "options": [
+      "Preservativo externo",
+      "Pastillas anticonceptivas",
+      "DIU de cobre",
+      "Diafragma"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:131",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La dificultad persistente para sostener la atención en tareas o juegos es un síntoma de inatención. Un síntoma aislado no establece el diagnóstico: se evalúan duración, repercusión funcional, desarrollo y presencia en más de un contexto.",
+    "o": {
+      "A": "La timidez describe una forma de relacionarse y no integra los criterios nucleares de TDAH.",
+      "C": "El letargo obliga a valorar sueño, enfermedad u otras causas y no es un síntoma definitorio de inatención.",
+      "D": "El aislamiento social puede tener múltiples explicaciones y no define el TDAH."
+    },
+    "src": "SAMHSA · Criterios DSM-5 de TDAH, tabla 1, síntomas de inatención",
+    "src_url": "https://library.samhsa.gov/sites/default/files/sma15-4925.pdf"
+  },
+  {
+    "originalId": "febrero-2025:132",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "La evidencia identifica una contribución genética importante, con múltiples variantes y posibles interacciones con otros factores del desarrollo. No existe una única causa que explique todos los casos.",
+    "o": {
+      "A": "Los estudios poblacionales no muestran que las vacunas causen autismo.",
+      "B": "Los estilos de crianza no explican el origen del autismo. Atribuírselo a la familia carece de fundamento.",
+      "D": "El nivel socioeconómico puede afectar el acceso a evaluación y apoyos, pero no constituye por sí mismo una causa demostrada."
+    },
+    "src": "Organización Mundial de la Salud · Autismo, factores asociados y evidencia sobre vacunación",
+    "src_url": "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders",
+    "stem": "¿Cuál de los siguientes factores tiene una contribución respaldada por la evidencia al origen multifactorial del autismo?",
+    "options": [
+      "Recibir las vacunas del calendario",
+      "El estilo de crianza",
+      "Variantes genéticas que influyen en el neurodesarrollo",
+      "El nivel socioeconómico bajo por sí solo"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:133",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "Un mecanismo relatado que cambia de manera importante o que el niño no podría realizar según su desarrollo es una señal de alarma. Corresponde documentar los hallazgos, valorar su seguridad y activar la evaluación de protección según el contexto.",
+    "o": {
+      "A": "Un moretón aislado en la espinilla de un niño que camina, con mecanismo concordante, es frecuente en el juego. La localización y el desarrollo importan.",
+      "C": "El retraso del desarrollo requiere estudio y apoyo. Por sí solo, sin otros datos, no atribuye una lesión a maltrato.",
+      "D": "El temor transitorio a personas desconocidas puede ser esperable según la edad y no explica el origen de una lesión."
+    },
+    "src": "NICE CG89 · Child maltreatment, definición de explicación inadecuada y evaluación de lesiones",
+    "src_url": "https://www.nice.org.uk/guidance/cg89/resources/child-maltreatment-when-to-suspect-maltreatment-in-under-18s-pdf-975697287109",
+    "stem": "Al evaluar una lesión en pediatría, ¿qué dato aumenta específicamente la preocupación por un posible maltrato físico?",
+    "options": [
+      "Equimosis en la espinilla tras un golpe presenciado en un niño que camina",
+      "Relatos incompatibles entre sí y mecanismo imposible para el desarrollo del niño",
+      "Retraso del lenguaje aislado",
+      "Temor transitorio a personas desconocidas"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:134",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "El equipo acuerda con el niño y su familia objetivos significativos de función, participación y calidad de vida. Pueden incluir comunicarse, desplazarse con apoyos, aliviar dolor o realizar actividades elegidas.",
+    "o": {
+      "A": "La rehabilitación y los apoyos no eliminan la lesión cerebral que originó el cuadro.",
+      "C": "Prevenir contracturas y otras complicaciones es importante, pero constituye una parte del plan integral.",
+      "D": "La independencia total no es una meta universal. Las metas se individualizan según necesidades, capacidades y preferencias."
+    },
+    "src": "NICE NG62 · Cerebral palsy in under 25s, programa funcional individualizado y atención multidisciplinaria",
+    "src_url": "https://www.nice.org.uk/guidance/ng62/evidence/full-guideline-pdf-4357166226",
+    "stem": "¿Qué objetivo general debe orientar el plan interdisciplinario de atención de un niño con parálisis cerebral?",
+    "options": [
+      "Eliminar por completo la lesión cerebral",
+      "Mejorar función, participación y calidad de vida según metas acordadas",
+      "Limitar el plan a evitar contracturas",
+      "Exigir independencia total como criterio de éxito"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:135",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La fibrosis quística es autosómica recesiva. Si ambos progenitores son portadores de variantes causantes en CFTR, cada embarazo tiene una probabilidad de uno en cuatro de que el hijo herede ambas y tenga la enfermedad.",
+    "o": {
+      "A": "El humo del tabaco puede empeorar la salud respiratoria, pero no transmite las variantes de CFTR.",
+      "C": "La prematuridad puede asociarse a otros problemas pulmonares y no explica la herencia de la fibrosis quística.",
+      "D": "El bajo peso al nacer no establece la condición genética ni determina el riesgo de recurrencia familiar."
+    },
+    "src": "GeneReviews · Cystic Fibrosis, asesoramiento genético y riesgo para los hermanos",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK1250/",
+    "stem": "¿Qué antecedente identifica de manera más específica un mayor riesgo de fibrosis quística en un recién nacido?",
+    "options": [
+      "Exposición ambiental al humo de tabaco",
+      "Hermano con fibrosis quística y ambos progenitores portadores confirmados",
+      "Nacimiento prematuro",
+      "Bajo peso al nacer"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:136",
+    "verifiedOn": "2026-11-29",
+    "a": "B",
+    "why": "La inyección conjuntival bilateral, habitualmente indolora y sin exudado, es uno de los hallazgos principales de Kawasaki. Se interpreta junto con la fiebre y los cambios mucocutáneos y de las extremidades.",
+    "o": {
+      "A": "La secreción purulenta abundante sugiere una causa infecciosa de conjuntivitis y no es típica de Kawasaki.",
+      "C": "Las vesículas agrupadas en el párpado orientan a una lesión herpética y no son el signo ocular clásico.",
+      "D": "Una hemorragia subconjuntival aislada no corresponde a la inyección conjuntival bilateral típica."
+    },
+    "src": "Royal Children’s Hospital Melbourne · Kawasaki disease, manifestaciones clínicas principales",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/",
+    "stem": "Un niño tiene cinco días de fiebre, labios fisurados, exantema polimorfo y edema de manos. ¿Qué hallazgo ocular apoyaría la sospecha de enfermedad de Kawasaki?",
+    "options": [
+      "Secreción conjuntival purulenta abundante",
+      "Inyección conjuntival bilateral sin exudado",
+      "Vesículas agrupadas en un párpado",
+      "Hemorragia subconjuntival aislada"
+    ]
+  },
+  {
+    "originalId": "febrero-2025:137",
+    "verifiedOn": "2026-11-29",
+    "a": "C",
+    "why": "En un niño sano con varicela típica y leve se ofrecen líquidos, medidas para aliviar el prurito y prevenir lesiones por rascado, y paracetamol si hay malestar. Se reevalúa si aparecen signos de sobreinfección, dificultad respiratoria o deterioro general.",
+    "o": {
+      "A": "Los antibióticos no actúan contra el virus varicela-zóster. Se reservan para una sobreinfección bacteriana cuando corresponde.",
+      "B": "El aciclovir intravenoso se reserva para enfermedad grave o pacientes de alto riesgo. No se indica de rutina en este caso.",
+      "D": "Los corticoides sistémicos no son tratamiento de la varicela no complicada y pueden aumentar el riesgo de enfermedad grave."
+    },
+    "src": "CDC · How to Treat Chickenpox, cuidados domiciliarios e indicaciones de antivirales",
+    "src_url": "https://www.cdc.gov/chickenpox/treatment/",
+    "stem": "Un niño inmunocompetente de 5 años presenta varicela típica, prurito y febrícula, sin complicaciones ni factores de riesgo de enfermedad grave. ¿Cuál es el manejo inicial?",
+    "options": [
+      "Antibiótico oral de rutina",
+      "Aciclovir intravenoso",
+      "Cuidados sintomáticos, hidratación y medidas para aliviar el prurito",
+      "Corticoide sistémico"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
