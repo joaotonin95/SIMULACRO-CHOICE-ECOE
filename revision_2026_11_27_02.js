@@ -13440,6 +13440,378 @@
       "C": "El tromboembolismo pulmonar suele dar disnea o dolor pleurítico sin déficit arterial focal.",
       "D": "La miocardiopatía dilatada suele manifestarse por insuficiencia cardíaca y no explica estos signos vasculares agudos."
     }
+  },
+  {
+    "originalId": "area-2:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Diagnosis and practical management of digoxin toxicity (2023), manifestaciones y diagnóstico clínico",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10599802/",
+    "why": "La digoxina puede causar síntomas digestivos, bradicardia y extrasístoles ventriculares en bigeminia. Corresponde revisar el ECG, la función renal, los electrolitos y la digoxinemia interpretada según el tiempo desde la última dosis.",
+    "o": {
+      "A": "Una descompensación cardíaca suele manifestarse con disnea o congestión. No explica tan bien la asociación de náuseas y ectopia ventricular.",
+      "C": "El hipotiroidismo puede enlentecer el pulso, pero explica peor la aparición conjunta de náuseas y bigeminia en quien recibe digoxina.",
+      "D": "La bradicardia sinusal describe la frecuencia y el origen del ritmo. No explica las extrasístoles ventriculares ni el cuadro digestivo."
+    }
+  },
+  {
+    "originalId": "area-2:13",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "ESC/EAS · Guía de dislipidemias, objetivos de LDL en prevención secundaria de muy alto riesgo, ratificados en 2025",
+    "src_url": "https://doi.org/10.1093/eurheartJ/ehz455",
+    "why": "El antecedente de IAM determina muy alto riesgo aterosclerótico. La meta combina LDL menor de 55 mg/dL con una reducción de al menos el 50 % respecto del valor basal sin tratamiento.",
+    "o": {
+      "A": "Un LDL de 125 mg/dL cumpliría este umbral y seguiría muy por encima de la meta posinfarto.",
+      "B": "Una meta inferior a 100 mg/dL resulta insuficiente tras un IAM y omite el descenso porcentual.",
+      "C": "Un LDL de 85 mg/dL todavía supera el objetivo de muy alto riesgo."
+    },
+    "stem": "Según ESC/EAS, tras un IAM, ¿cuál es el objetivo habitual de LDL en prevención secundaria para una persona de riesgo cardiovascular muy alto?",
+    "options": [
+      "Menor de 130 mg/dL",
+      "Menor de 100 mg/dL",
+      "Menor de 90 mg/dL",
+      "Menor de 55 mg/dL y reducción de al menos 50 % del valor basal"
+    ]
+  },
+  {
+    "originalId": "area-2:14",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "SAC · Consenso de Insuficiencia Cardíaca, tratamiento farmacológico de la IC con FEVI reducida",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/COMPLETO-H_22082023.pdf",
+    "why": "Sacubitrilo/valsartán, un betabloqueante con beneficio demostrado, un antagonista mineralocorticoide y un inhibidor de SGLT2 constituyen los cuatro pilares para la IC sintomática con FEVI reducida. Se inician y ajustan según tolerancia.",
+    "o": {
+      "A": "La digoxina puede reducir internaciones en pacientes seleccionados que siguen sintomáticos, pero no reemplaza los fármacos que prolongan la sobrevida.",
+      "C": "La amiodarona trata determinadas arritmias. No se indicó ninguna en este caso y no modifica por sí sola el curso de la IC.",
+      "D": "La nitroglicerina puede aliviar angina o congestión en contextos seleccionados. No constituye el tratamiento crónico de base."
+    },
+    "stem": "Varón de 62 años con IAM previo y FEVI del 25 %. Después de tratar la congestión, está estable y euvolémico, con presión arterial, función renal y potasio adecuados. ¿Qué esquema de base mejora el pronóstico a largo plazo?",
+    "options": [
+      "Digoxina sola",
+      "Sacubitrilo/valsartán, carvedilol, espironolactona y dapagliflozina",
+      "Amiodarona sola",
+      "Nitroglicerina sublingual a demanda"
+    ]
+  },
+  {
+    "originalId": "area-2:15",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESC 2025 · Miocarditis y pericarditis, recomendaciones de tratamiento médico de la pericarditis",
+    "src_url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2025/2025%20official%20slides_MyoPeri.pdf",
+    "why": "La aspirina o un AINE a dosis antiinflamatoria trata el dolor y la inflamación. La colchicina se agrega para reducir las recurrencias. Se asocia protección gástrica durante el tratamiento antiinflamatorio.",
+    "o": {
+      "A": "Los antibióticos requieren sospecha de etiología bacteriana. No se indican de rutina en una pericarditis idiopática.",
+      "C": "Los corticoides se reservan para indicaciones específicas, contraindicaciones o fracaso del tratamiento inicial. La prednisona sola no es de elección en este caso.",
+      "D": "La fibrinólisis se usa en determinadas oclusiones trombóticas y aumenta el riesgo hemorrágico sin tratar la inflamación pericárdica."
+    },
+    "stem": "Primera pericarditis aguda idiopática en adulta no embarazada, sin complicaciones ni contraindicaciones para AINE o colchicina. ¿Cuál es la primera línea farmacológica?",
+    "options": [
+      "Antibiótico de rutina",
+      "Aspirina o AINE más colchicina",
+      "Prednisona sola en todos los casos",
+      "Fibrinólisis"
+    ]
+  },
+  {
+    "originalId": "area-2:16",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "SAC 2026 · Consenso de emergencias cardiovasculares, algoritmo de manejo del SCACEST",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/05/Consenso-emergencias-cardiovasculares-8.pdf",
+    "why": "Con cuatro horas de evolución y acceso inmediato a hemodinamia, la angioplastia primaria es la estrategia de reperfusión preferida. Se activa el equipo sin esperar troponinas.",
+    "o": {
+      "A": "La nitroglicerina puede aliviar el dolor si la presión lo permite, pero no reabre la arteria ocluida.",
+      "C": "La fibrinólisis es una alternativa cuando no puede lograrse angioplastia a tiempo y se cumplen los criterios. Aquí la sala está disponible.",
+      "D": "La observación prolongaría la isquemia y la pérdida de miocardio."
+    },
+    "stem": "Paciente de 65 años con dolor opresivo persistente de cuatro horas, supradesnivel nuevo del ST en DI, aVL y V2–V6 y diagnóstico de IAM con elevación del ST. La sala de hemodinamia está disponible de inmediato. ¿Qué estrategia de reperfusión corresponde?",
+    "options": [
+      "Nitroglicerina sublingual",
+      "Angioplastia percutánea primaria",
+      "Trombólisis",
+      "Observación y analgesia"
+    ]
+  },
+  {
+    "originalId": "area-2:17",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Atlas of Emergency Medicine, 5.ª ed. · Acute Inferior Myocardial Infarction",
+    "src_url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=2969&sectionid=250462997",
+    "why": "DII, DIII y aVF exploran la pared inferior. La elevación persistente en estas derivaciones con dolor isquémico y descenso recíproco en aVL orienta a un IAM inferior.",
+    "o": {
+      "B": "La angina inestable no explica una elevación persistente y territorial del ST con este patrón recíproco.",
+      "C": "La pericarditis suele producir cambios más difusos y dolor pleurítico o posicional.",
+      "D": "La embolia pulmonar suele manifestarse con disnea y puede generar signos de sobrecarga derecha. Este ECG localiza la isquemia en la pared inferior."
+    },
+    "stem": "Paciente con dolor retroesternal opresivo persistente. El ECG muestra supradesnivel nuevo del ST en DII, DIII y aVF y descenso recíproco en aVL. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Infarto de cara inferior de miocardio",
+      "Angina inestable",
+      "Pericarditis aguda",
+      "Embolia pulmonar"
+    ]
+  },
+  {
+    "originalId": "area-2:18",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "SAC/FAC 2025 · Uso de antagonistas de los receptores de mineralocorticoides en la insuficiencia cardíaca, IC con FEVI reducida",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2025/06/COMPLETO-B-71-1.pdf",
+    "why": "La espironolactona reduce la mortalidad en la IC con FEVI reducida sintomática. El potasio y la función renal permiten iniciarla y deben controlarse luego.",
+    "o": {
+      "A": "Los diuréticos de asa alivian la congestión. Aumentar la dosis sin sobrecarga no aporta el beneficio pronóstico buscado.",
+      "B": "La digoxina puede reducir internaciones en pacientes seleccionados, sin un beneficio demostrado sobre la mortalidad.",
+      "D": "La evaluación para trasplante corresponde a IC avanzada refractaria. Todavía falta optimizar el tratamiento farmacológico."
+    },
+    "stem": "Paciente con IC y FEVI del 30 %, clase funcional III, estable tras la descongestión. Recibe sacubitrilo/valsartán, carvedilol y dapagliflozina. Tiene filtrado de 60 mL/min/1,73 m² y potasio de 4,2 mmol/L. ¿Qué medida completa el tratamiento de base y reduce la mortalidad?",
+    "options": [
+      "Aumentar la dosis de diuréticos de asa",
+      "Agregar digoxina",
+      "Espironolactona",
+      "Considerar trasplante cardíaco"
+    ]
+  },
+  {
+    "originalId": "area-2:19",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Manual MSD Profesional · Mitral Stenosis, fisiopatología y hallazgos clínicos",
+    "src_url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-stenosis",
+    "why": "La obstrucción mitral eleva la presión auricular izquierda y la transmite hacia las venas pulmonares. Si persiste, puede causar hipertensión pulmonar y sobrecarga del ventrículo derecho.",
+    "o": {
+      "A": "La estenosis mitral ya está presente y explica el soplo y el área valvular reducida.",
+      "B": "La insuficiencia mitral produce reflujo sistólico. No es la consecuencia hemodinámica directa de la obstrucción al llenado.",
+      "D": "La endocarditis requiere infección de la válvula y no es una consecuencia de la transmisión retrógrada de presión."
+    },
+    "stem": "Paciente de 22 años con estenosis mitral reumática, disnea progresiva y área valvular de 0,9 cm². ¿Qué complicación hemodinámica puede causar la elevación sostenida de la presión auricular izquierda?",
+    "options": [
+      "Estenosis mitral",
+      "Insuficiencia mitral aguda",
+      "Hipertensión pulmonar",
+      "Endocarditis infecciosa"
+    ]
+  },
+  {
+    "originalId": "area-2:20",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "SAC/FAC 2025 · Uso de antagonistas de los receptores de mineralocorticoides en la insuficiencia cardíaca, IC con FEVI reducida",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2025/06/COMPLETO-B-71-1.pdf",
+    "why": "En la IC sintomática con FEVI reducida, los antagonistas mineralocorticoides forman parte del tratamiento que reduce la mortalidad. Con función renal conservada y potasio normal puede indicarse espironolactona con controles.",
+    "o": {
+      "A": "Los diuréticos de asa alivian edema y ortopnea. Ese efecto sintomático es distinto del beneficio pronóstico que se pregunta.",
+      "C": "La digoxina puede disminuir internaciones en casos seleccionados, sin reducción demostrada de mortalidad.",
+      "D": "El control de la presión es importante, pero no identifica una intervención específica con beneficio pronóstico en este paciente normotenso."
+    },
+    "stem": "Paciente normotenso de 65 años con IC sintomática y FEVI del 38 %, filtrado de 65 mL/min/1,73 m² y potasio de 4,1 mmol/L. ¿Cuál de estas opciones aporta una intervención farmacológica con beneficio pronóstico en la IC con FEVI reducida?",
+    "options": [
+      "Diuréticos de asa",
+      "Espironolactona",
+      "Digoxina",
+      "Control de la presión arterial"
+    ]
+  },
+  {
+    "originalId": "area-2:21",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESC 2023 · Síndromes coronarios agudos, estrategia invasiva en el SCASEST",
+    "src_url": "https://www.psmuopisa.it/wp-content/uploads/2024/01/ESC2023_SCA.pdf",
+    "why": "El IAM sin elevación del ST confirmado requiere tratamiento antitrombótico según el riesgo y una estrategia invasiva durante la internación. Por el alto riesgo corresponde considerar coronariografía dentro de las primeras 24 horas.",
+    "o": {
+      "A": "La intervención inmediata se reserva para inestabilidad, dolor refractario u otros criterios de muy alto riesgo u oclusión en curso, ausentes en este caso.",
+      "C": "La fibrinólisis no está indicada en un IAM sin elevación del ST sin datos de oclusión aguda persistente.",
+      "D": "La elección entre angioplastia y cirugía depende de la anatomía coronaria y la situación clínica. No corresponde indicar cirugía de antemano."
+    },
+    "stem": "Paciente de 52 años con IAM sin elevación del ST confirmado por ascenso de troponina de alta sensibilidad y cambios isquémicos en V5–V6. El dolor cedió. Está estable, sin insuficiencia cardíaca, arritmias ni signos de oclusión persistente. ¿Qué conducta corresponde?",
+    "options": [
+      "Angioplastia inmediata sin evaluar anatomía ni riesgo",
+      "Tratamiento médico e internación con estrategia invasiva, considerando coronariografía dentro de las 24 horas",
+      "Fibrinólisis con alteplasa",
+      "Cirugía de revascularización inmediata en todos los casos"
+    ]
+  },
+  {
+    "originalId": "area-2:22",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "SAC · Consenso de fibrilación auricular, recomendaciones para prevenir ACV y embolias sistémicas",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/03/Consenso-FA-15.pdf#page=43",
+    "why": "La FA y un ACV previo confieren alto riesgo embólico. En ausencia de prótesis mecánica o estenosis mitral moderada o grave se prefiere un anticoagulante oral directo si la función renal y las interacciones lo permiten.",
+    "o": {
+      "A": "Los betabloqueantes controlan la frecuencia ventricular, pero no previenen los trombos auriculares.",
+      "C": "La cardioversión puede restaurar el ritmo sinusal. No sustituye la anticoagulación a largo plazo en un paciente con este riesgo.",
+      "D": "La doble antiagregación es menos eficaz para prevenir el ACV cardioembólico y también causa sangrado."
+    },
+    "stem": "Paciente de 74 años con FA y ACV isquémico hace tres años, sin prótesis mecánica, estenosis mitral moderada o grave ni contraindicación para anticoagular. La función renal permite usar un anticoagulante oral directo. ¿Qué medida previene mejor un nuevo ACV?",
+    "options": [
+      "Iniciar betabloqueantes para control de frecuencia",
+      "Iniciar anticoagulación oral con anticoagulantes directos",
+      "Realizar cardioversión eléctrica inmediata",
+      "Aspirina más clopidogrel"
+    ]
+  },
+  {
+    "originalId": "area-2:23",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ESC 2023 · Endocarditis infecciosa, ecocardiografía y endocarditis derecha",
+    "src_url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107",
+    "why": "En una prótesis, las sombras acústicas limitan la ecografía transtorácica. La vía transesofágica brinda mayor sensibilidad para detectar vegetaciones y evaluar complicaciones locales.",
+    "o": {
+      "B": "El ecocardiograma transtorácico suele ser el estudio inicial, pero una prótesis reduce su sensibilidad. Un resultado negativo no excluye endocarditis.",
+      "C": "Los hemocultivos identifican el microorganismo. No permiten ver una vegetación ni definir su localización.",
+      "D": "La TC cardíaca es especialmente útil para complicaciones periprotésicas, como abscesos. La ecografía transesofágica tiene ventaja para vegetaciones pequeñas."
+    }
+  },
+  {
+    "originalId": "area-2:24",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "SAC 2026 · Consenso de emergencias cardiovasculares, algoritmo de manejo del SCACEST",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/05/Consenso-emergencias-cardiovasculares-8.pdf",
+    "why": "Si el cruce de la lesión con la guía puede lograrse dentro de 120 minutos desde el diagnóstico, se prefiere el traslado directo para angioplastia primaria. Aquí el tiempo previsto es de 80 minutos.",
+    "o": {
+      "B": "La fibrinólisis se considera si no se puede realizar la angioplastia dentro del plazo recomendado y no hay contraindicaciones.",
+      "C": "Los betabloqueantes y nitratos pueden tener indicaciones complementarias. No reperfunden la arteria.",
+      "D": "La cirugía se reserva para situaciones anatómicas o complicaciones específicas. No es la estrategia inicial habitual."
+    },
+    "stem": "Varón de 65 años con IAM con supradesnivel del ST de cuatro horas de evolución, en un centro sin hemodinamia. Se estima que, incluido el traslado, se podrá cruzar la lesión coronaria con la guía a los 80 minutos del diagnóstico. ¿Cuál es la estrategia de reperfusión preferida?",
+    "options": [
+      "Angioplastia coronaria percutánea primaria",
+      "Trombólisis",
+      "Administración de betabloqueantes y nitratos",
+      "Cirugía de revascularización miocárdica"
+    ]
+  },
+  {
+    "originalId": "area-2:25",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "DailyMed · Propranolol hydrochloride tablets, indicaciones y contraindicaciones",
+    "src_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bdb15bc-5a25-4f20-af98-79bcd26022b8",
+    "why": "El propranolol enlentece la conducción AV y puede agravar un bloqueo de segundo o tercer grado sin marcapasos.",
+    "o": {
+      "B": "En pacientes seleccionados con FA puede disminuir la frecuencia ventricular al enlentecer la conducción nodal.",
+      "C": "El propranolol puede reducir la presión arterial. La elección del antihipertensivo depende de las comorbilidades.",
+      "D": "Al reducir la frecuencia y la demanda miocárdica de oxígeno puede disminuir los episodios de angina estable."
+    },
+    "stem": "¿En cuál de estas situaciones está contraindicado iniciar propranolol?",
+    "options": [
+      "Bloqueo auriculoventricular de segundo grado sin marcapasos",
+      "Control de frecuencia en FA sin preexcitación",
+      "Hipertensión arterial con indicación de betabloqueo",
+      "Angina de esfuerzo estable con frecuencia cardíaca elevada"
+    ]
+  },
+  {
+    "originalId": "area-2:26",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESC 2023 · Endocarditis infecciosa, ecocardiografía y endocarditis derecha",
+    "src_url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107",
+    "why": "La bacteriemia por S. aureus en una persona que usa drogas por vía intravenosa, el soplo tricuspídeo y los émbolos sépticos pulmonares orientan a endocarditis derecha, habitualmente tricuspídea.",
+    "o": {
+      "A": "La endocarditis izquierda puede causar embolias sistémicas, pero no explica tan bien el soplo tricuspídeo y los émbolos pulmonares.",
+      "C": "La miocarditis puede alterar la función ventricular, pero no suele generar un foco valvular con embolias sépticas pulmonares.",
+      "D": "La pericarditis suele causar dolor posicional y roce, sin explicar el conjunto de bacteriemia, soplo y embolias pulmonares."
+    },
+    "stem": "Varón de 43 años que usa drogas por vía intravenosa, con fiebre, hemocultivos repetidos positivos para S. aureus y soplo holosistólico en foco tricuspídeo que aumenta con la inspiración. La TC muestra émbolos sépticos pulmonares. ¿Qué diagnóstico integra mejor el cuadro?",
+    "options": [
+      "Endocarditis infecciosa izquierda",
+      "Endocarditis infecciosa derecha",
+      "Miocarditis",
+      "Pericarditis"
+    ]
+  },
+  {
+    "originalId": "area-2:27",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ACC/AHA 2022 · Enfermedad aórtica, criterios de sospecha de disección aguda",
+    "src_url": "https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/2/2022/2022-Aortic-Disease-Guideline-Slide-Set.pdf?sc_lang=en",
+    "why": "El dolor de comienzo brusco que irradia al dorso sugiere un síndrome aórtico agudo. La ectopia del cristalino orienta a una posible aortopatía hereditaria, como la asociada a Marfan. Corresponde obtener imágenes urgentes de la aorta.",
+    "o": {
+      "B": "El IAM puede causar dolor torácico, pero la irradiación dorsal súbita y la posible alteración del tejido conectivo elevan la sospecha de disección.",
+      "C": "En la embolia pulmonar predominan disnea y dolor pleurítico. La ectopia del cristalino no es un factor de riesgo tromboembólico venoso específico.",
+      "D": "La pericarditis suele causar dolor pleurítico que cambia con la posición. No integra el antecedente ocular y el patrón de inicio."
+    }
+  },
+  {
+    "originalId": "area-3:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Manejo ambulatorio de NAC, reagudización de EPOC y bronquitis aguda, apartado Bronquitis aguda",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-neumonia-adquirida-comunidad-reagudizacion-de-epoc-bronquitis.pdf",
+    "why": "En la bronquitis aguda no complicada predominan las causas virales. Corresponde aliviar síntomas y explicar que consulte de nuevo ante disnea, fiebre persistente o deterioro.",
+    "o": {
+      "B": "La claritromicina podría indicarse ante sospecha de coqueluche. El cuadro no aporta ese antecedente ni síntomas compatibles.",
+      "C": "La levofloxacina no aporta beneficio habitual en bronquitis no complicada y expone a efectos adversos.",
+      "D": "La amoxicilina tiene indicaciones en infecciones bacterianas como ciertas neumonías. No hay datos clínicos que sugieran neumonía."
+    },
+    "stem": "Adulto sano con cinco días de tos tras un catarro, afebril, sin taquipnea, hipoxemia ni signos focales en el examen pulmonar. No hay sospecha de coqueluche. ¿Cómo se trata esta bronquitis aguda no complicada?",
+    "options": [
+      "Solo tratamiento sintomático",
+      "Tratamiento sintomático + claritromicina 500mg/12h por 7 días",
+      "Tratamiento sintomático + levofloxacina 500mg/12h por 7 días",
+      "Tratamiento sintomático + amoxicilina 500mg/8h por 7 días"
+    ]
+  },
+  {
+    "originalId": "area-3:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "RSNA · Expert Consensus Document on Reporting Chest CT Findings Related to COVID-19, patrón típico",
+    "src_url": "https://pubs.rsna.org/doi/full/10.1148/ryct.2020200152",
+    "why": "El patrón típico descripto incluye opacidades bilaterales periféricas en vidrio esmerilado, a veces con consolidación. Otras neumonías pueden compartirlo y la TC sola no confirma la etiología.",
+    "o": {
+      "B": "Una cavidad apical solitaria obliga a considerar otras causas, entre ellas tuberculosis o infección necrosante.",
+      "C": "Las adenopatías hiliares aisladas no constituyen el patrón de afectación parenquimatosa típico.",
+      "D": "Un derrame masivo aislado orienta a otra causa de enfermedad pleural. No corresponde al patrón tomográfico típico."
+    },
+    "stem": "¿Qué patrón tomográfico se describió como típico de neumonía por COVID-19 en adultos?",
+    "options": [
+      "Opacidades bilaterales periféricas en vidrio esmerilado",
+      "Cavidad apical solitaria",
+      "Adenopatías hiliares aisladas",
+      "Derrame pleural masivo aislado"
+    ]
+  },
+  {
+    "originalId": "area-3:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ERS 2025 · Clinical practice guideline for the management of adult bronchiectasis",
+    "src_url": "https://publications.ersnet.org/lookup/pmid/41016738",
+    "why": "La bronquiectasia es la dilatación bronquial anormal y permanente que se identifica en la TC. Para el diagnóstico clínico se integra con síntomas como tos productiva e infecciones recurrentes.",
+    "o": {
+      "B": "La inflamación aguda de la mucosa corresponde a bronquitis aguda y no implica dilatación permanente.",
+      "C": "La obstrucción variable o reversible corresponde a una alteración funcional, típica del asma. No define la estructura bronquial.",
+      "D": "La fibrosis compromete el intersticio. Puede causar bronquiectasias por tracción, pero no es la definición de bronquiectasia."
+    }
+  },
+  {
+    "originalId": "area-3:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NICE NG250 · Pneumonia: diagnosis and management, cuadro 2 (CURB65)",
+    "src_url": "https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205",
+    "why": "El punto por edad se asigna desde los 65 años inclusive. Tener 64 años no suma por este componente.",
+    "o": {
+      "B": "La confusión de aparición reciente suma un punto.",
+      "C": "Una urea sérica superior a 7 mmol/L suma un punto en el CURB-65 hospitalario.",
+      "D": "Una frecuencia respiratoria de al menos 30 por minuto suma un punto. El quinto componente es la presión arterial baja."
+    },
+    "stem": "En la evaluación hospitalaria de una neumonía adquirida en la comunidad, ¿cuál de los siguientes hallazgos NO suma un punto en el CURB-65?",
+    "options": [
+      "Edad de 64 años",
+      "Confusión de aparición reciente",
+      "Urea sérica de 8 mmol/L",
+      "Frecuencia respiratoria de 30 por minuto"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
