@@ -10808,6 +10808,392 @@
     },
     "src": "American Academy of Orthopaedic Surgeons · Lesiones por sobrecarga en niños, enfermedad de Osgood-Schlatter",
     "src_url": "https://www.orthoinfo.org/es/diseases--conditions/sports-injuries/overuse-injuries-in-children/"
+  },
+  {
+    "originalId": "diciembre-2025:15",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "StatPearls · Adult T-Cell Leukemia/Lymphoma, presentación clínica y evaluación",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558968/",
+    "why": "Las células con núcleo multilobulado en flor, el fenotipo T CD4 y la infección por HTLV-1 orientan a leucemia/linfoma T del adulto. La hipercalcemia, las lesiones cutáneas y las adenopatías refuerzan esa interpretación.",
+    "o": {
+      "A": "En Hodgkin clásico se esperan células de Reed-Sternberg en un fondo inflamatorio, no esta población leucémica de linfocitos T.",
+      "B": "La leucemia linfocítica crónica habitual corresponde a un clon B maduro. La biopsia documenta linaje T.",
+      "D": "La micosis fungoide también puede ser CD4 positiva, pero la combinación de células en flor, hipercalcemia e infección por HTLV-1 favorece leucemia/linfoma T del adulto."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:16",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "American Family Physician · Cervical Radiculopathy, tabla 1, patrones por raíz",
+    "src_url": "https://www.aafp.org/afp/2010/0101/p33.pdf",
+    "why": "La debilidad para flexionar el codo y extender la muñeca, junto con hipoestesia en antebrazo radial y pulgar y menor reflejo braquiorradial, localiza mejor la lesión en C6.",
+    "o": {
+      "B": "C5 suele comprometer la abducción del hombro y la sensibilidad del brazo lateral. No explica tan bien la alteración del pulgar y de la extensión de muñeca.",
+      "C": "C7 afecta sobre todo el tríceps, el reflejo tricipital y el dedo medio.",
+      "D": "C8 compromete la flexión de los dedos y la sensibilidad hacia el borde cubital de la mano."
+    },
+    "stem": "Una mujer de 37 años consulta por cervicalgia irradiada al pulgar derecho. Tiene hipoestesia en el antebrazo lateral y el pulgar, debilidad de la flexión del codo y de la extensión de la muñeca, y reflejo braquiorradial disminuido. ¿Qué raíz está más probablemente afectada?",
+    "options": [
+      "C6",
+      "C5",
+      "C7",
+      "C8"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:17",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Guía de práctica clínica sobre diagnóstico y tratamiento de dengue, hallazgos que aumentan la sospecha",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/09/gpc_dengue_vb_1012025.pdf",
+    "why": "Durante circulación local, la fiebre aguda con dolor retroocular, mialgias, leucopenia y descenso de plaquetas orienta a dengue. Los vómitos y la diarrea pueden acompañarlo. Es una sospecha clínica que requiere evaluar signos de alarma y seguimiento.",
+    "o": {
+      "A": "El norovirus suele producir un cuadro predominantemente digestivo y explica peor la combinación de dolor retroocular y citopenias.",
+      "C": "La fiebre tifoidea puede causar fiebre y síntomas digestivos, pero el contexto del brote y los hallazgos asociados favorecen dengue.",
+      "D": "La leptospirosis puede simular dengue. Cobran valor la exposición a agua contaminada, la sufusión conjuntival o el compromiso renal."
+    },
+    "stem": "Durante un brote local de dengue en el conurbano bonaerense, un adulto consulta por tres días de fiebre, dolor retroocular, mialgias intensas, vómitos y diarrea, sin síntomas respiratorios. Presenta leucopenia y descenso de plaquetas en controles sucesivos. ¿Qué diagnóstico se debe sospechar en primer término?",
+    "options": [
+      "Gastroenteritis por norovirus",
+      "Dengue",
+      "Fiebre tifoidea",
+      "Leptospirosis"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:18",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "American Academy of Ophthalmology · Recommendations on Screening for Hydroxychloroquine Retinopathy, revisión 2025 publicada en 2026",
+    "src_url": "https://www.aao.org/Assets/ca005314-383a-4c1b-bcfc-b8e4bb00a02c/639098636376870000/recommendations-on-screening-for-hyd",
+    "why": "La toxicidad retiniana puede ser irreversible y comenzar antes de que haya síntomas. Tras la evaluación basal, la pesquisa incluye tomografía de coherencia óptica y autofluorescencia de fondo de ojo. A los siete años corresponde control anual.",
+    "o": {
+      "A": "El hemograma aporta información hematológica y no evalúa la retina.",
+      "B": "El perfil hepático no permite detectar daño en los fotorreceptores.",
+      "D": "La función renal influye en el riesgo de toxicidad, pero su medición no detecta retinopatía."
+    },
+    "stem": "Una mujer con artritis reumatoidea toma hidroxicloroquina desde hace siete años, sin síntomas visuales. ¿Qué control anual corresponde para detectar precozmente la toxicidad retiniana del fármaco?",
+    "options": [
+      "Hemograma",
+      "Perfil hepático",
+      "Evaluación oftalmológica con OCT y autofluorescencia de fondo de ojo",
+      "Creatinina como único estudio"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:19",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "FDA · FLAGYL, ficha de metronidazol, interacciones con warfarina y otros anticoagulantes orales",
+    "src_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/012623s072lbl.pdf",
+    "why": "El metronidazol puede potenciar el efecto de la warfarina, elevar el INR y aumentar el riesgo de sangrado. Corresponde controlar el INR y ajustar la anticoagulación según el resultado y el contexto clínico.",
+    "o": {
+      "A": "Las lágrimas artificiales lubrican la superficie ocular y no explican esta interacción sistémica.",
+      "B": "La lactulosa es un laxante y no es el antimicrobiano que potencia la warfarina en este caso.",
+      "C": "La solución salina no tiene esa interacción farmacológica."
+    },
+    "stem": "Paciente con dosis estable de warfarina presenta aumento del INR tras agregar un antimicrobiano. ¿Qué fármaco tiene una interacción reconocida que potencia la anticoagulación?",
+    "options": [
+      "Lágrimas artificiales",
+      "Lactulosa",
+      "Solución salina",
+      "Metronidazol"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:20",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Endocrine Society · Pharmacological Management of Osteoporosis in Postmenopausal Women, recomendaciones 4.1 y 4.2",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/osteoporosis-in-postmenopausal-women",
+    "why": "Las fracturas vertebrales múltiples por fragilidad indican riesgo muy alto. La teriparatida estimula la formación ósea. Tras el ciclo se recomienda un antirresortivo para conservar la ganancia de densidad ósea.",
+    "o": {
+      "A": "Calcio y vitamina D cubren necesidades nutricionales, pero por sí solos son insuficientes ante fracturas vertebrales múltiples.",
+      "B": "El denosumab es un antirresortivo que inhibe RANKL. No es la opción anabólica solicitada.",
+      "C": "El alendronato reduce la resorción osteoclástica. Puede formar parte de una estrategia secuencial, pero no es un osteoformador."
+    },
+    "stem": "Una mujer posmenopáusica de 70 años tuvo varias fracturas vertebrales recientes por fragilidad. Se elige una estrategia inicial osteoformadora por su riesgo muy alto, sin contraindicaciones. ¿Qué opción cumple ese objetivo?",
+    "options": [
+      "Calcio + vitamina D como monoterapia",
+      "Denosumab",
+      "Bifosfonatos (alendronato semanal)",
+      "Teriparatida (análogo de PTH)"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:21",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Bone Health and Osteoporosis Foundation · The clinician’s guide to prevention and treatment of osteoporosis, prevención primaria con FRAX de EE. UU.",
+    "src_url": "https://doi.org/10.1007/s00198-021-05900-y",
+    "why": "Con baja masa ósea en cuello femoral o cadera total, la BHOF propone considerar tratamiento si el FRAX estadounidense alcanza 3 % para cadera o 20 % para fractura osteoporótica mayor a diez años. Esta paciente supera ambos umbrales. Se especifica el modelo porque los umbrales dependen del país.",
+    "o": {
+      "A": "Un T-score de −1,9 en cuello femoral corresponde a baja masa ósea y no alcanza por sí solo el umbral densitométrico de osteoporosis.",
+      "C": "Los dos criterios son alternativos: una probabilidad alta de fractura mayor también puede justificar tratamiento aunque el riesgo de cadera sea menor al 3 %.",
+      "D": "La prevención primaria permite tratar a pacientes de alto riesgo antes de que sufran la primera fractura."
+    },
+    "stem": "Una mujer posmenopáusica de 67 años evaluada en Estados Unidos no tiene fracturas previas. Tiene T-score de −1,9 en cuello femoral y un FRAX estadounidense a diez años de 22 % para fractura osteoporótica mayor y 4,5 % para cadera. Según la BHOF, ¿qué interpretación corresponde?",
+    "options": [
+      "Tiene osteoporosis densitométrica por el T-score de −1,9",
+      "Corresponde considerar tratamiento por baja masa ósea y FRAX elevado",
+      "El único umbral aceptado es el de cadera, independientemente del riesgo de fractura mayor",
+      "Debe esperarse una fractura antes de ofrecer tratamiento"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:22",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Chest imaging using signs, symbols, and naturalistic images · apartado Golden S-sign",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893008/",
+    "why": "La atelectasia eleva la cisura menor y una masa hiliar deforma su porción medial, generando la S de Golden. En un exfumador con pérdida de peso y hemoptisis hay que investigar un tumor bronquial obstructivo. El signo no determina la histología.",
+    "o": {
+      "A": "La tuberculosis puede causar hemoptisis y lesiones en lóbulos superiores, pero la deformación de la cisura sugiere una masa central con colapso distal.",
+      "B": "Una consolidación neumónica simple no suele asociar esta pérdida de volumen y convexidad hiliar.",
+      "D": "El derrame produce una opacidad pleural, habitualmente basal, y no el contorno de la cisura descrito."
+    }
+  },
+  {
+    "originalId": "diciembre-2025:23",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "American Society of Hematology · Porphyria cutanea tarda: a unique iron-related disorder, diagnóstico bioquímico",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11665602/",
+    "why": "La fragilidad y las ampollas en dorso de manos fotoexpuestas, con hipertricosis y predominio urinario de uroporfirina, son típicas de porfiria cutánea tarda. El alcohol y la sobrecarga de hierro son factores asociados. El porfobilinógeno urinario suele ser normal.",
+    "o": {
+      "A": "En la protoporfiria eritropoyética predomina el dolor rápido tras la luz y aumenta la protoporfirina eritrocitaria, no la uroporfirina urinaria.",
+      "C": "La porfiria aguda intermitente produce crisis neuroviscerales con porfobilinógeno elevado durante la crisis y no suele causar ampollas fotosensibles.",
+      "D": "El lupus puede asociar fotosensibilidad, pero no explica el perfil de porfirinas y la fragilidad cutánea característica."
+    },
+    "stem": "Un hombre de 43 años con consumo crónico de alcohol presenta fragilidad cutánea y ampollas en dorso de manos fotoexpuestas, hiperpigmentación e hipertricosis facial. Tiene ferritina elevada, uroporfirina urinaria marcadamente aumentada y porfobilinógeno urinario normal. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Protoporfiria eritropoyética",
+      "Porfiria cutánea tarda",
+      "Porfiria aguda intermitente",
+      "Lupus eritematoso sistémico"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:24",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Sociedad Argentina de Cardiología · Consenso de emergencias cardiovasculares 2026, algoritmo de síndrome coronario con elevación del ST",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/05/Consenso-emergencias-cardiovasculares-8.pdf",
+    "why": "Ante un infarto con elevación persistente del ST se activa de inmediato la reperfusión. Si el centro puede realizar angioplastia primaria sin demora, es la estrategia preferida. La evaluación y el tratamiento antitrombótico se realizan en paralelo.",
+    "o": {
+      "A": "Los nitratos pueden aliviar el dolor si están indicados, pero observar la evolución posterga la reperfusión.",
+      "B": "El ecocardiograma y los betabloqueantes no deben retrasar la apertura de la arteria en este escenario.",
+      "D": "La antiagregación es parte del manejo, pero como única intervención ambulatoria deja al paciente sin reperfusión ni monitorización."
+    },
+    "stem": "Un hombre de 70 años tiene 30 minutos de dolor opresivo con sudoración y elevación persistente del ST en derivaciones anteriores contiguas. Está en un centro con hemodinamia que puede intervenir de inmediato. ¿Qué estrategia corresponde?",
+    "options": [
+      "Nitratos y observación",
+      "Betabloqueante y esperar el ecocardiograma",
+      "Activar el código infarto y realizar angioplastia primaria urgente",
+      "Antiagregación sola y control ambulatorio"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:25",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Ministerio de Salud de la Nación · Algoritmo de manejo ambulatorio de neumonía adquirida en la comunidad, tratamiento en adultos sin comorbilidades",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-neumonia-adquirida-comunidad-reagudizacion-de-epoc-bronquitis.pdf",
+    "why": "La clínica y el infiltrado nuevo son compatibles con neumonía adquirida en la comunidad. La estabilidad clínica, adecuada oxigenación, tolerancia oral y posibilidad de seguimiento permiten tratar con amoxicilina oral y pautas de alarma.",
+    "o": {
+      "A": "La radiografía no identifica por sí sola el germen. Esperar un cultivo en este paciente demora el tratamiento empírico indicado.",
+      "B": "La ausencia de hipoxemia permite manejo ambulatorio, pero no justifica omitir el antibiótico en esta presentación.",
+      "C": "Sin gravedad, comorbilidades ni factores de resistencia, la internación y el tratamiento endovenoso de amplio espectro son innecesarios."
+    },
+    "stem": "Un adulto de 45 años sin comorbilidades ni alergias tiene fiebre, tos con expectoración e infiltrado lobar nuevo. Está lúcido, normotenso, con FR 18/min, SpO₂ 97 % en aire ambiente y tolerancia oral. Puede regresar a control. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Esperar cultivo de esputo antes de iniciar antibiótico",
+      "Observación sin antibiótico porque la saturación es normal",
+      "Internación y antibióticos endovenosos de amplio espectro",
+      "Amoxicilina oral ambulatoria con seguimiento y pautas de alarma"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:26",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Algoritmo de manejo ambulatorio de infección del tracto urinario en mujeres, cistitis aguda",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-itu-mujeres.pdf",
+    "why": "La disuria y la polaquiuria sin flujo vaginal, fiebre ni dolor lumbar, con nitritos y leucocitos en orina, orientan a cistitis. En una adulta no gestante con función renal conservada, la nitrofurantoína oral por cinco días es una opción empírica recomendada.",
+    "o": {
+      "A": "La pielonefritis suele asociar fiebre, dolor lumbar o compromiso general. La nitrofurantoína no alcanza niveles adecuados en parénquima renal.",
+      "C": "La uretritis puede causar disuria, pero los síntomas vesicales y los nitritos favorecen cistitis. Si hay exposición sexual de riesgo se evalúan ITS.",
+      "D": "En vaginitis suelen predominar prurito, flujo o irritación vulvovaginal. Un antifúngico no trata una infección vesical bacteriana."
+    },
+    "stem": "Una mujer de 26 años no gestante, con función renal conservada, presenta disuria, polaquiuria y urgencia, sin fiebre, dolor lumbar ni síntomas vaginales. Hay leucocituria y nitritos positivos. ¿Cuál es el diagnóstico y tratamiento empírico más adecuado?",
+    "options": [
+      "Pielonefritis y antibiótico endovenoso",
+      "Cistitis aguda y nitrofurantoína oral",
+      "Uretritis gonocócica y ceftriaxona",
+      "Vaginitis candidiásica y antifúngico"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:27",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "World Society of Emergency Surgery · Guía de colecistitis aguda litiásica, diagnóstico y colecistectomía laparoscópica temprana",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/",
+    "why": "El dolor persistente, la fiebre y la inflamación vesicular alrededor de un cálculo impactado orientan a colecistitis aguda. En un paciente apto para cirugía se indica internación, analgesia, antibiótico perioperatorio y colecistectomía laparoscópica temprana durante el mismo ingreso.",
+    "o": {
+      "A": "El cólico biliar simple no explica la fiebre ni la inflamación perivesicular. El alta dejaría sin tratar la complicación.",
+      "C": "La colangitis afecta la vía biliar principal. Sin datos de obstrucción ductal o colangitis no corresponde CPRE de rutina.",
+      "D": "Diferir sistemáticamente la cirugía expone a recurrencias y reingresos. Se prefiere resolverla en este ingreso si hay condiciones."
+    },
+    "stem": "Un hombre de 55 años, apto para cirugía, tiene 18 horas de dolor en hipocondrio derecho, fiebre y leucocitosis. La ecografía muestra cálculo impactado en cuello vesicular, pared de 5 mm, Murphy ecográfico y líquido perivesicular. Colédoco de calibre normal y bilirrubina normal. ¿Cuál es el diagnóstico y la conducta?",
+    "options": [
+      "Cólico biliar → analgesia y alta ambulatoria",
+      "Colecistitis aguda → hospitalización, antibióticos y colecistectomía temprana (urgente/ precoz)",
+      "Colangitis → antibióticos y CPRE inmediata",
+      "Colecistitis aguda → hospitalizar, antibiótico y colecistectomía electiva"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:28",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NOGG · Sección 8, manejo de las fracturas vertebrales osteoporóticas sintomáticas",
+    "src_url": "https://www.nogg.org.uk/full-guideline/section-8-management-symptomatic-osteoporotic-vertebral-fractures",
+    "why": "En una fractura estable sin compromiso neurológico se controla el dolor para permitir movilización progresiva y se inicia o ajusta la prevención secundaria de fracturas. La ortesis no es obligatoria y su uso se individualiza.",
+    "o": {
+      "B": "Sin déficit neurológico ni inestabilidad no hay indicación sistemática de fijación urgente.",
+      "C": "El reposo prolongado favorece pérdida muscular y complicaciones de inmovilidad. El dolor debe tratarse.",
+      "D": "Asegurar calcio y vitamina D es parte del cuidado, pero no sustituye la analgesia ni el tratamiento farmacológico antifractura indicado."
+    },
+    "stem": "Una mujer de 72 años con osteoporosis presenta una fractura por compresión de L2 tras caer de su altura. La fractura es estable, sin compromiso del canal ni déficit neurológico. ¿Qué manejo inicial corresponde?",
+    "options": [
+      "Analgesia, movilización según tolerancia y tratamiento para prevenir nuevas fracturas",
+      "Cirugía urgente con fijación vertebral",
+      "Reposo absoluto prolongado sin analgesia",
+      "Solo calcio y vitamina D"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:29",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "American College of Gastroenterology · Acute Pancreatitis, guía 2024, hidratación y nutrición",
+    "src_url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+    "why": "El dolor típico y la lipasa superior a tres veces el límite normal cumplen dos criterios diagnósticos de pancreatitis aguda. Se indica analgesia, hidratación con cristaloides ajustada a la volemia y reevaluación frecuente. En enfermedad leve se reinicia alimentación oral precoz según tolerancia.",
+    "o": {
+      "A": "Una gastritis no explica adecuadamente el dolor transfixiante con esa elevación de lipasa; el tratamiento ambulatorio aislado sería insuficiente.",
+      "C": "La colecistitis suele dar dolor en hipocondrio derecho. Debe buscarse litiasis como causa de pancreatitis, pero el caso no demuestra infección vesicular.",
+      "D": "La perforación suele producir irritación peritoneal. El cuadro descripto reúne criterios de pancreatitis y no justifica cirugía urgente por sí mismo."
+    },
+    "stem": "Un adulto de 48 años consulta por dolor epigástrico intenso irradiado a la espalda, vómitos y lipasa cinco veces el límite superior normal. Está estable, sin signos peritoneales ni falla orgánica. ¿Cuál es el diagnóstico y el manejo inicial?",
+    "options": [
+      "Gastritis y alta con inhibidor de la bomba de protones",
+      "Pancreatitis aguda: analgesia, cristaloides con reevaluación y alimentación oral precoz según tolerancia",
+      "Colecistitis y antibióticos como único tratamiento",
+      "Úlcera perforada y cirugía inmediata"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:30",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Practical Neurology · Diagnosing ALS: the Gold Coast criteria and the role of EMG",
+    "src_url": "https://pn.bmj.com/content/practneurol/early/2022/01/05/practneurol-2021-003256.full.pdf",
+    "why": "La progresión motora combina signos de motoneurona superior (hiperreflexia y Babinski) e inferior (atrofia, fasciculaciones y denervación en la EMG). La distribución multirregional y la exclusión de otras causas apoyan ELA.",
+    "o": {
+      "B": "La miastenia causa debilidad fluctuante y fatigable sin signos piramidales ni denervación multirregional típica.",
+      "C": "Una neuropatía desmielinizante periférica suele disminuir los reflejos. No explica el Babinski y se caracteriza por alteraciones desmielinizantes en la conducción.",
+      "D": "La compresión cervical puede combinar signos segmentarios y de vía larga. Requiere correlato anatómico y se excluyó una causa estructural en este caso."
+    },
+    "stem": "Paciente con debilidad motora progresiva, atrofia, fasciculaciones, hiperreflexia y Babinski. La EMG confirma denervación activa y crónica en múltiples regiones y se excluyeron otras causas. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Esclerosis lateral amiotrófica (ELA)",
+      "Miastenia gravis",
+      "Neuropatía periférica desmielinizante",
+      "Mielopatía cervical compresiva"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:31",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "European Association of Urology · Non-muscle-invasive Bladder Cancer, diagnóstico e investigación de la hematuria",
+    "src_url": "https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/diagnosis",
+    "why": "La hematuria visible indolora en un fumador exige descartar neoplasia urotelial. La cistoscopia permite inspeccionar la vejiga y orientar la resección o biopsia de una lesión. La evaluación también incluye la vía urinaria superior mediante imágenes.",
+    "o": {
+      "A": "La hiperplasia prostática puede sangrar, pero el tacto rectal y el PSA no evalúan el urotelio vesical.",
+      "B": "La litiasis puede causar hematuria, pero una ecografía aislada no descarta tumor vesical en este contexto.",
+      "D": "Sin datos de infección, atribuir el sangrado a cistitis y limitar la evaluación al urocultivo puede demorar el diagnóstico."
+    },
+    "stem": "Un fumador de 64 años presenta hematuria macroscópica indolora sin infección. Además de estudiar la vía urinaria superior, ¿qué diagnóstico prioritario y qué estudio para evaluar directamente la vejiga corresponden?",
+    "options": [
+      "Hiperplasia prostática y PSA",
+      "Litiasis y ecografía aislada",
+      "Tumor urotelial vesical y cistoscopia",
+      "Infección urinaria y urocultivo como único estudio"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:32",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "National Cancer Institute · Hodgkin Lymphoma Treatment (PDQ), tratamiento del Hodgkin clásico en estadio temprano favorable",
+    "src_url": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq",
+    "why": "El Hodgkin clásico localizado de riesgo favorable puede tratarse con quimioterapia ABVD y radioterapia del sitio comprometido. La elección de modalidad y duración depende del estadio, la respuesta y el balance entre control y toxicidad tardía.",
+    "o": {
+      "B": "R-CHOP es un esquema habitual de ciertos linfomas B no Hodgkin, no el tratamiento estándar del Hodgkin clásico localizado.",
+      "C": "La observación aislada deja sin tratamiento un linfoma clásico potencialmente curable.",
+      "D": "Los corticoides solos pueden reducir síntomas, pero no constituyen tratamiento curativo."
+    },
+    "stem": "Una mujer de 28 años tiene biopsia compatible con linfoma de Hodgkin clásico, con células de Reed-Sternberg. El PET-TC y la evaluación clínica indican estadio IIA favorable, sin masa voluminosa. ¿Cuál es una estrategia inicial de intención curativa respaldada para este estadio?",
+    "options": [
+      "Quimioterapia ABVD y radioterapia del sitio comprometido",
+      "R-CHOP por tratarse de un linfoma no Hodgkin",
+      "Observación exclusiva",
+      "Corticoides como monoterapia"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:33",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Manual MSD profesional · Hemorragia subaracnoidea, etiología del sangrado espontáneo",
+    "src_url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage",
+    "why": "La rotura de un aneurisma intracraneal sacular es la causa más frecuente de hemorragia subaracnoidea espontánea. La cefalea de inicio súbito y el meningismo son compatibles. Se requiere estudio vascular urgente para localizar el origen.",
+    "o": {
+      "A": "La hipertensión es un factor de riesgo vascular y una causa frecuente de hemorragia intraparenquimatosa profunda, pero no es la lesión causal más probable aquí.",
+      "C": "Una malformación arteriovenosa puede sangrar al espacio subaracnoideo, aunque es menos frecuente que la rotura aneurismática.",
+      "D": "La trombosis venosa puede producir hemorragia cortical o infarto venoso, pero explica con menor frecuencia este patrón basal."
+    },
+    "stem": "Un adulto de 50 años sin traumatismo presenta cefalea en trueno, vómitos y rigidez de nuca. La TC muestra sangre en las cisternas basales. ¿Qué causa debe sospecharse en primer término?",
+    "options": [
+      "Hipertensión arterial",
+      "Rotura de aneurisma sacular (berry)",
+      "Malformación arteriovenosa",
+      "Trombosis venosa cerebral"
+    ]
+  },
+  {
+    "originalId": "diciembre-2025:34",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Sociedad Argentina de Reumatología · Recomendaciones para el tratamiento de la artritis reumatoidea, algoritmo 2025",
+    "src_url": "https://ojs.reumatologia.org.ar/index.php/revistaSAR/article/download/933/662",
+    "why": "La sinovitis simétrica persistente de pequeñas articulaciones, con rigidez prolongada y serología compatible, sugiere artritis reumatoidea. El metotrexato semanal con ácido fólico es una opción inicial preferida de tratamiento modificador en enfermedad activa, con evaluación basal y controles.",
+    "o": {
+      "A": "El lupus puede causar poliartritis, pero faltan manifestaciones que lo apoyen y los anti-CCP favorecen artritis reumatoidea.",
+      "B": "La artrosis no explica bien la sinovitis inflamatoria persistente ni la rigidez prolongada. Un AINE solo no previene daño estructural en la artritis reumatoidea.",
+      "D": "Una espondiloartritis suele presentar otro patrón clínico. No corresponde iniciar directamente un anti-TNF en esta paciente sin tratamiento modificador previo."
+    },
+    "stem": "Una mujer de 35 años tiene diez semanas de sinovitis simétrica en muñecas, metacarpofalángicas e interfalángicas proximales, rigidez matinal de 90 minutos, factor reumatoideo y anti-CCP positivos, con actividad moderada. No está embarazada ni busca embarazo, y no hay contraindicación para metotrexato. ¿Qué diagnóstico y tratamiento modificador inicial corresponden?",
+    "options": [
+      "Lupus e hidroxicloroquina",
+      "Artrosis y AINE como único tratamiento",
+      "Artritis reumatoidea y metotrexato semanal con ácido fólico",
+      "Espondiloartritis y anti-TNF de inicio"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
