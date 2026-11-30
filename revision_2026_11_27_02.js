@@ -13068,6 +13068,378 @@
       "B": "Una pancreaticoyeyunostomía puede formar parte de la reconstrucción, pero por sí sola no extirpa el tumor.",
       "D": "La pancreatectomía distal corresponde a tumores del cuerpo o la cola y dejaría la lesión cefálica sin resecar."
     }
+  },
+  {
+    "originalId": "pdf-novas-1:4",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Diagnosis of Anastomotic Leak · TC después de una anastomosis colorrectal",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610633/",
+    "why": "La salida del contraste desde la luz intestinal demuestra una fuga en la línea de anastomosis. La fiebre y la taquicardia son compatibles con infección de la colección.",
+    "o": {
+      "A": "La contaminación previa puede causar fiebre, pero no explica el paso actual del contraste a la colección.",
+      "B": "La endocarditis puede dar fiebre persistente. La TC localiza el foco en la anastomosis.",
+      "C": "No se describe esplenectomía y una infección sistémica no explica la comunicación intestinal."
+    },
+    "stem": "Seis días después de una resección colónica con anastomosis, el paciente presenta fiebre, taquicardia y dolor abdominal. En la TC el contraste intraluminal se extravasa por la anastomosis hacia una colección. ¿Qué complicación explica el hallazgo?",
+    "options": [
+      "Peritonitis por contaminación previa sin fuga actual",
+      "Endocarditis",
+      "Infección fulminante postesplenectomía",
+      "Dehiscencia anastomótica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:5",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "PROSPECT 2024 · Laparoscopic cholecystectomy, infiltración de los puertos",
+    "src_url": "https://esraeurope.org/wp-content/uploads/2024/08/Summary-recommendations_Laparoscopic-cholecystectomy_EN.pdf",
+    "why": "El bloqueo de las fibras sensitivas de la pared reduce el dolor de las incisiones al despertar y forma parte de la analgesia multimodal.",
+    "o": {
+      "A": "La hemostasia se logra controlando los vasos. No es la finalidad de esta infiltración.",
+      "B": "El anestésico no separa los planos quirúrgicos.",
+      "D": "Una menor respuesta simpática al estímulo puede acompañar la analgesia, pero el objetivo no es controlar la presión arterial."
+    },
+    "stem": "Durante una colecistectomía laparoscópica bajo anestesia general se infiltran los sitios de los trocares con anestésico local. ¿Cuál es el objetivo principal?",
+    "options": [
+      "Reducir el sangrado",
+      "Facilitar la disección",
+      "Disminuir el dolor posoperatorio",
+      "Evitar la hipertensión como único objetivo"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:6",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "OMS · Surgical Care at the District Hospital, 8.1 Groin hernias",
+    "src_url": "https://iris.who.int/bitstream/handle/10665/42564/9241545755.pdf?sequence=1.",
+    "why": "Una masa con cuello inferior al ligamento y lateral al tubérculo púbico sigue el trayecto del canal femoral. El dolor y los vómitos sugieren una complicación obstructiva.",
+    "o": {
+      "A": "La hernia directa atraviesa la pared posterior del conducto inguinal por encima del ligamento.",
+      "B": "El cuello de la hernia indirecta está en el anillo inguinal profundo, por encima del ligamento.",
+      "D": "La hernia obturatriz es profunda y puede dar dolor medial de muslo sin una masa palpable en esa localización."
+    },
+    "stem": "Una mujer de 76 años consulta por seis horas de dolor inguinal y vómitos. Se palpa una masa dolorosa e irreductible cuyo cuello está por debajo del ligamento inguinal y lateral al tubérculo púbico. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Hernia inguinal directa",
+      "Hernia inguinal indirecta",
+      "Hernia femoral o crural",
+      "Hernia obturatriz"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:7",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "StatPearls · Subphrenic Abscess, presentación y diagnóstico por imágenes",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK563173/",
+    "why": "La colección subdiafragmática con realce periférico y fiebre posoperatoria indica un absceso subfrénico. La irritación del diafragma explica el dolor referido al hombro.",
+    "o": {
+      "A": "La sinusitis daría síntomas nasales o faciales y no explica la colección abdominal.",
+      "B": "La peritonitis difusa puede causar dolor generalizado. La TC identifica una colección organizada en un espacio preciso.",
+      "C": "La pielonefritis compromete el riñón y suele causar dolor lumbar. La colección está por encima del hígado."
+    },
+    "stem": "Paciente febril después de una apendicectomía, con dolor referido al hombro derecho. La TC muestra una colección con realce periférico entre el hígado y el hemidiafragma derecho. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Sinusitis aguda",
+      "Peritonitis posoperatoria",
+      "Pielonefritis",
+      "Absceso subfrénico"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:8",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "NICE CG188 · Gallstone disease, recomendación 1.2.1",
+    "src_url": "https://www.nice.org.uk/guidance/cg188/resources/gallstone-disease-diagnosis-and-management-pdf-35109819418309",
+    "why": "La litiasis vesicular incidental sin síntomas ni alteraciones de la vía biliar admite observación. Conviene explicar cuándo consultar por dolor biliar, fiebre o ictericia.",
+    "o": {
+      "A": "La cirugía urgente requiere una complicación aguda, ausente en esta paciente.",
+      "C": "El hallazgo aislado no indica una cirugía abierta para prevenir cáncer.",
+      "D": "El sexo femenino aumenta la frecuencia de litiasis, pero por sí solo no justifica una colecistectomía."
+    },
+    "stem": "Una ecografía por infecciones urinarias a repetición muestra litiasis vesicular en una mujer de 67 años. La pared vesicular y la vía biliar son normales. Nunca tuvo síntomas biliares ni presenta condiciones especiales de riesgo. ¿Qué corresponde recomendar?",
+    "options": [
+      "Colecistectomía urgente",
+      "Observación y orientación sobre síntomas de alarma",
+      "Colecistectomía abierta para prevenir cáncer",
+      "Colecistectomía profiláctica por ser mujer"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-1:9",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "American Society of Anesthesiologists · ASA Physical Status Classification System, clase V",
+    "src_url": "https://dam.assets.ohio.gov/image/upload/med.ohio.gov/portals/0/resources/asa%20physical%20status%20classification%20system.pdf",
+    "why": "ASA V describe a un paciente moribundo cuya supervivencia sin la operación no se espera. La clasificación expresa el estado físico preoperatorio.",
+    "o": {
+      "A": "Una enfermedad sistémica leve corresponde a ASA II.",
+      "B": "La enfermedad sistémica grave sin amenaza vital constante corresponde a ASA III.",
+      "D": "La amenaza constante para la vida caracteriza a ASA IV. ASA V agrega la expectativa de muerte sin cirugía."
+    },
+    "stem": "En la evaluación preanestésica, ¿qué descripción corresponde a ASA V?",
+    "options": [
+      "Enfermedad sistémica leve",
+      "Enfermedad sistémica grave sin amenaza vital constante",
+      "Paciente moribundo que se espera que muera sin la operación",
+      "Enfermedad sistémica grave con amenaza vital constante, en un paciente que no está moribundo"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-1:1",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "American Family Physician 2023 · Acute Abdominal Pain in Adults, Older Patients",
+    "src_url": "https://www.aafp.org/afp/2023/0600/acute-abdominal-pain-adults",
+    "why": "En adultos mayores pueden atenuarse la defensa y el rebote. La discordancia entre los síntomas y el examen exige reevaluar el diagnóstico y considerar imágenes según la sospecha.",
+    "o": {
+      "A": "La isquemia mesentérica es más frecuente a edades avanzadas y puede tener un examen inicial poco llamativo.",
+      "B": "La defensa puede faltar incluso en una peritonitis.",
+      "C": "La intensidad del dolor a la palpación no permite descartar por sí sola una urgencia abdominal."
+    },
+    "stem": "Una persona de 82 años tiene dolor abdominal agudo persistente y escasa defensa a la palpación. ¿Qué aspecto de la evaluación es correcto?",
+    "options": [
+      "La edad reduce la probabilidad de isquemia mesentérica",
+      "La ausencia de defensa excluye peritonitis",
+      "El dolor leve a la palpación permite el alta por sí solo",
+      "Los signos peritoneales pueden ser discretos aun ante una enfermedad grave"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-1:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "ASGE · Guideline on the management of cholangitis, modalidad y oportunidad del drenaje",
+    "src_url": "https://www.asge.org/docs/default-source/default-document-library/piis0016510720351117.pdf",
+    "why": "Fiebre, ictericia, dolor y dilatación biliar indican colangitis obstructiva. Iniciar soporte y antibióticos EV y coordinar drenaje urgente por CPRE en cuanto la estabilización inicial lo permita.",
+    "o": {
+      "A": "Los antibióticos deben iniciarse pronto, pero la obstrucción infectada con deterioro clínico requiere control del foco.",
+      "B": "La colecistectomía aislada no descomprime en forma confiable el colédoco obstruido. La colocación de un tubo de Kehr no es la primera elección.",
+      "D": "La cirugía abierta implica mayor agresión y se reserva para casos en los que no se puede resolver la obstrucción por métodos menos invasivos."
+    }
+  },
+  {
+    "originalId": "pdf-lote2-1:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Cochrane CD006231 · Laparoscopic versus open cholecystectomy for symptomatic cholecystolithiasis",
+    "src_url": "https://www.cochrane.org/evidence/CD006231_laparoscopic-and-open-cholecystectomy-seem-equivalent-considering-complications-and-operative-time",
+    "why": "En promedio, la internación y la convalecencia son más breves tras la colecistectomía laparoscópica que tras la cirugía abierta convencional.",
+    "o": {
+      "A": "En ambos abordajes se extirpa la vesícula.",
+      "C": "La mortalidad perioperatoria es posible con ambas técnicas.",
+      "D": "La lesión de la vía biliar es una complicación reconocida de la laparoscopía."
+    }
+  },
+  {
+    "originalId": "area-2:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "MSF · Guía clínica y terapéutica, insuficiencia cardíaca crónica, clasificación NYHA",
+    "src_url": "https://www.msf.org.ar/wp-content/uploads/sites/3/2023/09/guia_clinica_y_terapeutica.pdf",
+    "why": "En NYHA II el paciente está cómodo en reposo, pero la actividad habitual provoca disnea, fatiga o palpitaciones y limita ligeramente su desempeño.",
+    "o": {
+      "B": "La actividad habitual sin limitación corresponde a NYHA I.",
+      "C": "La limitación marcada, con síntomas ante esfuerzos menores que los habituales, corresponde a NYHA III.",
+      "D": "Los síntomas de insuficiencia cardíaca en reposo corresponden a NYHA IV."
+    }
+  },
+  {
+    "originalId": "area-2:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Manual MSD Profesional · Dilated Cardiomyopathy, síntomas y signos",
+    "src_url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/dilated-cardiomyopathy",
+    "why": "El aumento de las presiones de llenado izquierdas favorece la congestión pulmonar y explica la falta de aire con el esfuerzo.",
+    "o": {
+      "A": "El edema periférico refleja sobre todo congestión venosa sistémica.",
+      "C": "El dolor precordial orienta a evaluar isquemia u otras causas y no es la manifestación típica de congestión pulmonar.",
+      "D": "La tos puede acompañar la congestión pulmonar, pero es menos característica que la disnea progresiva durante el esfuerzo."
+    },
+    "stem": "Una persona con miocardiopatía dilatada presenta aumento de la presión de llenado ventricular izquierda durante la actividad física. ¿Qué síntoma es más característico de este mecanismo?",
+    "options": [
+      "Edema periférico",
+      "Disnea de esfuerzo",
+      "Dolor precordial",
+      "Tos"
+    ]
+  },
+  {
+    "originalId": "area-2:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ESC 2025 · Myocarditis and pericarditis, intervenciones sobre el pericardio",
+    "src_url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2025/2025%20official%20slides_MyoPeri.pdf",
+    "why": "La evacuación urgente del derrame mediante pericardiocentesis guiada por ecografía reduce la presión pericárdica y permite recuperar el llenado ventricular.",
+    "o": {
+      "B": "La pericardiectomía se emplea principalmente en la constricción crónica y no es el drenaje inicial de este derrame.",
+      "C": "La ventana permite drenaje quirúrgico en casos seleccionados, por ejemplo si el acceso percutáneo es inviable o hay pus.",
+      "D": "La ecografía ya confirmó el diagnóstico. Repetirla sin drenar no revierte el shock."
+    },
+    "stem": "Un paciente en shock tiene taponamiento por un derrame circunferencial confirmado por ecografía. Hay acceso percutáneo seguro y personal entrenado, sin trauma ni sospecha de disección o infección purulenta. ¿Qué intervención debe realizarse de inmediato?",
+    "options": [
+      "Pericardiocentesis guiada por ecografía",
+      "Pericardiectomía completa",
+      "Ventana quirúrgica como primera elección",
+      "Repetir la ecografía y observar"
+    ]
+  },
+  {
+    "originalId": "area-2:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "SAC · Revista Argentina de Cardiología 93, suplemento 17, fibrilación auricular con descompensación hemodinámica",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/04/COMPLETO-C-70.pdf",
+    "why": "La arritmia causa shock. La cardioversión eléctrica sincronizada con el QRS permite intentar restablecer el ritmo de inmediato.",
+    "o": {
+      "B": "Esperar el efecto de la amiodarona retrasa la cardioversión en un paciente inestable.",
+      "C": "La digoxina tiene un comienzo de acción demasiado lento para revertir esta urgencia.",
+      "D": "El bloqueo beta puede agravar la hipotensión en este contexto."
+    },
+    "stem": "Paciente con fibrilación auricular de alta respuesta ventricular que causa hipotensión grave y shock. ¿Tratamiento inmediato?",
+    "options": [
+      "Cardioversión eléctrica sincronizada.",
+      "Amiodarona IV",
+      "Digoxina",
+      "Betabloqueantes"
+    ]
+  },
+  {
+    "originalId": "area-2:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESC 2019 · Supraventricular tachycardia, sección 9.2: taquicardia de QRS ancho",
+    "src_url": "https://doi.org/10.1093/EURHEARTJ/EHZ467",
+    "why": "Una taquicardia regular de complejo ancho sin mecanismo demostrado debe manejarse inicialmente como ventricular. Conservar el pulso o la presión arterial no excluye ese origen.",
+    "o": {
+      "A": "Una taquicardia supraventricular con aberrancia integra el diagnóstico diferencial, pero requiere evidencia antes de asumir ese origen.",
+      "C": "El aleteo con conducción aberrante puede parecerse, pero faltan ondas auriculares que lo demuestren.",
+      "D": "La fibrilación auricular conducida suele generar intervalos RR irregulares."
+    },
+    "stem": "Un adulto con pulso presenta taquicardia regular de QRS ancho. El ECG no permite establecer su origen. ¿Qué diagnóstico debe presumirse para orientar el manejo inicial?",
+    "options": [
+      "Taquicardia supraventricular con aberrancia",
+      "Taquicardia ventricular",
+      "Aleteo auricular",
+      "Fibrilación auricular"
+    ]
+  },
+  {
+    "originalId": "area-2:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "SAC · Consenso de Insuficiencia Cardíaca 2022, tratamiento de la IC con fracción de eyección reducida",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/COMPLETO-H_22082023.pdf",
+    "why": "Los cuatro pilares combinan inhibición del sistema renina-angiotensina, betabloqueo con evidencia, antagonismo mineralocorticoide e inhibición de SGLT2. Se ajustan según tolerancia, presión, función renal y potasio.",
+    "o": {
+      "B": "Los diuréticos alivian la congestión, pero solos dejan sin tratar mecanismos que determinan el pronóstico.",
+      "C": "La digoxina tiene indicaciones seleccionadas. El verapamilo deprime la contractilidad y debe evitarse en la disfunción sistólica.",
+      "D": "Un ARA II puede sustituir a otras opciones del mismo eje en casos seleccionados. Asociarlo solo con nitratos deja sin cubrir los otros pilares."
+    },
+    "stem": "Adulto estable y euvolémico con insuficiencia cardíaca sintomática y FEVI del 30 %. La presión arterial, el potasio y la función renal permiten iniciar tratamiento. ¿Qué esquema reúne los cuatro pilares que modifican el pronóstico?",
+    "options": [
+      "Sacubitrilo/valsartán, carvedilol, espironolactona y dapagliflozina",
+      "Furosemida como única medicación",
+      "Digoxina y verapamilo",
+      "Losartán y nitratos"
+    ]
+  },
+  {
+    "originalId": "area-2:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "AHA/ACCF/HRS · Interpretación del electrocardiograma, anomalías auriculares y ventriculares",
+    "src_url": "https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.108.191097",
+    "why": "Una P picuda de más de 2,5 mm en DII con calibración estándar sugiere anomalía auricular derecha. El ECG por sí solo no confirma el tamaño de la aurícula.",
+    "o": {
+      "B": "La anomalía auricular izquierda suele ensanchar la P o aumentar su componente terminal negativo en V1.",
+      "C": "El bloqueo AV de primer grado prolonga el intervalo PR.",
+      "D": "Los criterios de hipertrofia ventricular izquierda consideran principalmente el voltaje y la morfología del QRS."
+    },
+    "stem": "Con calibración estándar, el ECG muestra una onda P picuda de 3 mm en DII y duración normal. ¿Qué alteración sugiere?",
+    "options": [
+      "Anomalía auricular derecha",
+      "Anomalía auricular izquierda",
+      "Bloqueo AV de primer grado",
+      "Hipertrofia ventricular izquierda"
+    ]
+  },
+  {
+    "originalId": "area-2:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ESC 2025 · Myocarditis and pericarditis, manifestaciones clínicas y electrocardiográficas",
+    "src_url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483?searchresult=1",
+    "why": "El dolor pleurítico que mejora al inclinarse hacia adelante, el supradesnivel difuso y el descenso del PR orientan a pericarditis aguda.",
+    "o": {
+      "B": "El infarto por oclusión coronaria suele generar cambios en un territorio arterial, con posibles alteraciones recíprocas.",
+      "C": "El vasoespasmo suele provocar elevación transitoria del ST en un territorio durante el dolor.",
+      "D": "El patrón tipo 1 de Brugada predomina en las precordiales derechas y no explica el dolor posicional."
+    },
+    "stem": "Paciente con dolor torácico pleurítico que mejora al inclinarse hacia adelante. El ECG muestra supradesnivel difuso del ST y descenso del PR en múltiples derivaciones, con cambios opuestos en aVR. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Pericarditis",
+      "Infarto agudo de miocardio",
+      "Angina de Prinzmetal",
+      "Síndrome de Brugada"
+    ]
+  },
+  {
+    "originalId": "area-2:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESC 2023 · Síndromes coronarios agudos, evaluación de la oclusión posterior en V7–V9",
+    "src_url": "https://academic.oup.com/ehjacc/article/13/1/55/7280662",
+    "why": "El descenso en V1–V3 puede ser la imagen recíproca de una oclusión posterior. Registrar V7–V9 ayuda a reconocerla. Si la sospecha de oclusión en curso es alta, se activa la estrategia de reperfusión sin esperar biomarcadores.",
+    "o": {
+      "A": "La troponina elevada demuestra lesión miocárdica. Por sí sola no indica fibrinólisis.",
+      "C": "Los nitratos pueden aliviar el dolor, pero esperar la troponina demora la atención de una oclusión en curso.",
+      "D": "El dolor persistente y los cambios isquémicos requieren atención urgente. Diferir la evaluación expone a pérdida de miocardio."
+    },
+    "stem": "Varón de 72 años con dolor isquémico persistente e infradesnivel horizontal del ST en V1–V3 con T terminal positiva. ¿Cómo evaluar y tratar una posible oclusión posterior?",
+    "options": [
+      "Indicar fibrinólisis solo si aumenta la troponina",
+      "Registrar V7–V9 y activar reperfusión urgente si se confirma o persiste alta sospecha de oclusión",
+      "Administrar nitratos y esperar los biomarcadores antes de decidir",
+      "Diferir el estudio para una prueba de esfuerzo ambulatoria"
+    ]
+  },
+  {
+    "originalId": "area-2:10",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "The Atlas of Emergency Medicine, 5.ª ed. · Hypokalemia, alteraciones electrocardiográficas",
+    "src_url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=2969&sectionid=250463445",
+    "why": "La hipopotasemia aplana la T y hace prominente la U. Al fusionarse ambas, puede parecer que se prolongó el QT cuando se está midiendo el QU.",
+    "o": {
+      "A": "El bloqueo completo de rama derecha ensancha el QRS y cambia su morfología en V1 y las derivaciones laterales.",
+      "B": "La hipercalcemia suele acortar el QT, sobre todo a expensas del ST.",
+      "D": "La hipocalcemia prolonga el QT por alargamiento del ST. La onda U prominente orienta al déficit de potasio."
+    },
+    "stem": "Un paciente con palpitaciones presenta ondas T aplanadas y ondas U prominentes que se fusionan con la T y simulan un QT largo. ¿Qué alteración explica mejor el ECG?",
+    "options": [
+      "Bloqueo completo de rama derecha",
+      "Hipercalcemia",
+      "Hipokalemia",
+      "Hipocalcemia"
+    ]
+  },
+  {
+    "originalId": "area-2:11",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "SAC · Documento de posición sobre emergencias hipertensivas, síndrome aórtico agudo",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/COMPLETO-I-3.pdf",
+    "why": "El dolor intenso irradiado al dorso y abdomen y la pérdida de un pulso sugieren disección con compromiso de ramas aórticas. El mediastino ensanchado apoya la sospecha y se requiere imagen urgente para confirmarla.",
+    "o": {
+      "B": "El infarto puede causar dolor intenso, pero por sí solo no explica la asimetría de pulsos ni el ensanchamiento mediastínico.",
+      "C": "El tromboembolismo pulmonar suele dar disnea o dolor pleurítico sin déficit arterial focal.",
+      "D": "La miocardiopatía dilatada suele manifestarse por insuficiencia cardíaca y no explica estos signos vasculares agudos."
+    }
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
