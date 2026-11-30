@@ -19891,6 +19891,390 @@
       "Neuritis vestibular",
       "Vértigo central"
     ]
+  },
+  {
+    "originalId": "area-10:5",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El Glasgow de 8 y la pérdida de reflejos protectores indican asegurar la vía aérea mediante intubación orotraqueal, con protección cervical, oxigenación y ventilación controlada.",
+    "o": {
+      "A": "La radiografía no resuelve la amenaza respiratoria y no sustituye a la TC indicada tras la estabilización.",
+      "B": "Los líquidos pueden ser necesarios ante hipoperfusión, pero no evitan la aspiración ni aseguran la ventilación.",
+      "D": "La anisocoria exige evaluar herniación y considerar tratamiento hiperosmolar urgente en paralelo. El manitol solo no protege la vía aérea."
+    },
+    "src": "NICE NG232, traumatismo de cráneo, vía aérea y traslado",
+    "src_url": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085",
+    "stem": "Un motociclista de 28 años tiene traumatismo de cráneo, Glasgow 8, reflejos protectores de la vía aérea ausentes, anisocoria y signos de fractura de base de cráneo. ¿Qué intervención priorizás para proteger la vía aérea?",
+    "options": [
+      "Radiografía de cráneo",
+      "Administrar líquidos IV",
+      "Intubación orotraqueal y ventilación mecánica",
+      "Administrar manitol"
+    ]
+  },
+  {
+    "originalId": "area-10:6",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "En la afasia de Wernicke se conserva la fluidez, aunque las parafasias afectan el contenido. También se alteran la comprensión y la repetición.",
+    "o": {
+      "A": "La falta de fluidez y la repetición conservada se apartan del patrón de Wernicke.",
+      "B": "La comprensión relativamente conservada con repetición deficiente orienta a afasia de conducción.",
+      "D": "La expresión no fluida con comprensión y repetición preservadas orienta a afasia transcortical motora."
+    },
+    "src": "Manual MSD, tabla Tipos de afasia",
+    "src_url": "https://www.msdmanuals.com/professional/multimedia/table/types-of-aphasia",
+    "stem": "¿Qué combinación describe mejor la afasia de Wernicke?",
+    "options": [
+      "Habla no fluida, comprensión alterada, repetición preservada",
+      "Habla fluida, comprensión preservada, repetición alterada",
+      "Habla fluida con parafasias, comprensión y repetición alteradas",
+      "Habla no fluida, comprensión preservada, repetición preservada"
+    ]
+  },
+  {
+    "originalId": "area-10:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La pérdida brusca de fuerza unilateral que revierte por completo, sin evidencia de infarto, es compatible con un AIT. Requiere evaluación urgente aunque el examen se haya normalizado.",
+    "o": {
+      "B": "El aura suele evolucionar de manera gradual. Aquí hubo un déficit motor negativo y máximo desde el inicio.",
+      "C": "Si se demuestra infarto agudo, corresponde clasificar el episodio como ACV aunque revierta. En este caso no se identifica lesión aguda.",
+      "D": "La neuroimagen excluye sangrado y la clínica fue transitoria."
+    },
+    "src": "American Heart Association, Diagnosis and Workup of TIA in the Emergency Department (2023), definición tisular",
+    "src_url": "https://professional.heart.org/en/science-news/-/media/2173D77680704852969052153569CC5C.ashx#page=4",
+    "stem": "Varón de 60 años con HTA y dislipidemia. Presentó debilidad brusca y máxima desde el inicio en brazo y pierna derechos, con recuperación completa en una hora. La TC excluye hemorragia y la RM con difusión no muestra infarto agudo. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Ataque isquémico transitorio (AIT)",
+      "Migraña con aura",
+      "ACV isquémico",
+      "ACV hemorrágico"
+    ]
+  },
+  {
+    "originalId": "area-10:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La hipertensión sostenida daña las arteriolas perforantes profundas. Los ganglios basales son una localización característica de su ruptura.",
+    "o": {
+      "B": "Una malformación puede sangrar, en especial en adultos jóvenes, pero la localización profunda y la HTA sostenida favorecen arteriopatía hipertensiva.",
+      "C": "La ruptura aneurismática suele producir sangre subaracnoidea, aunque puede extenderse al parénquima.",
+      "D": "La anticoagulación aumenta el riesgo hemorrágico, pero el caso no aporta esa exposición."
+    },
+    "src": "Neurocritical Care Society, ENLS Intracerebral Hemorrhage Protocol 6.0, localización",
+    "src_url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0_Intracerebral%20Hemorrhage.pdf?ver=5-6Qdg4rb6mOK3NumLbuzA%3D%3D#page=12"
+  },
+  {
+    "originalId": "area-10:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El sumatriptán puede producir vasoespasmo coronario. El antecedente de infarto constituye una contraindicación aun fuera de la fase aguda.",
+    "o": {
+      "A": "El timolol es un betabloqueante preventivo. No ejerce el efecto vasoconstrictor de los triptanes.",
+      "C": "El topiramato se usa en prevención y no comparte el mecanismo de vasoespasmo coronario.",
+      "D": "El propranolol es un betabloqueante empleado en prevención. Sus precauciones incluyen bradicardia y broncoespasmo."
+    },
+    "src": "DailyMed, sumatriptán oral, contraindicaciones y advertencia 5.1",
+    "src_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0b9a0ab5-d8bd-4cae-b86c-45740ee1015a",
+    "stem": "Una mujer de 55 años con migraña y antecedente de infarto de miocardio consulta sobre su medicación. ¿Cuál de estos fármacos está contraindicado por su efecto vasoconstrictor coronario?",
+    "options": [
+      "Timolol",
+      "Sumatriptán",
+      "Topiramato",
+      "Propranolol"
+    ]
+  },
+  {
+    "originalId": "area-10:10",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La cefalea occipital precipitada por tos, el descenso de amígdalas cerebelosas y una cavidad medular cervical orientan a Chiari I con siringomielia.",
+    "o": {
+      "A": "Una masa de fosa posterior sería visible como lesión expansiva en la RM. No se describe ninguna.",
+      "C": "La esclerosis múltiple puede causar parestesias, pero sus placas no explican el descenso tonsilar y la cavidad medular.",
+      "D": "El aura puede dar síntomas sensitivos transitorios. No produce estas alteraciones estructurales."
+    },
+    "src": "Mayo Clinic, Chiari malformation, tipo I y siringomielia",
+    "src_url": "https://www.mayoclinic.org/diseases-conditions/chiari-malformation/symptoms-causes/syc-20354010"
+  },
+  {
+    "originalId": "area-10:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La hemiparesia incapacitante comenzó hace dos horas. Con hemorragia excluida, presión compatible y elegibilidad confirmada, corresponde trombólisis IV sin demora.",
+    "o": {
+      "A": "La heparina inmediata por fibrilación auricular no reperfunde de manera adecuada y aumenta el riesgo hemorrágico.",
+      "C": "La aspirina como único tratamiento desaprovecha la oportunidad de reperfusión en este paciente elegible.",
+      "D": "Esperar una RM adicional demora un tratamiento cuyo beneficio depende del tiempo."
+    },
+    "src": "AHA/ASA, guía de ACV isquémico agudo 2026, trombólisis intravenosa",
+    "src_url": "https://www.uwmedicine.org/sites/stevie/files/2026-10/2026%20Guideline%20for%20the%20Early%20Management%20of%20Patients%20With%20Acute%20Ischemic%20Stroke_%20A%20Guideline%20From%20the%20American%20Heart%20Association_American%20Stroke%20Association.pdf#page=71",
+    "stem": "Adulto con FA sin anticoagulación, hemiparesia incapacitante de dos horas, glucemia normal y TA 160/90. La TC excluye hemorragia y la angio-TC no muestra oclusión de gran vaso. Es elegible para reperfusión. ¿Qué tratamiento corresponde ahora?",
+    "options": [
+      "Heparina intravenosa inmediata",
+      "Trombólisis intravenosa",
+      "Aspirina como único tratamiento inicial",
+      "Esperar una RM cerebral antes de tratar"
+    ]
+  },
+  {
+    "originalId": "area-10:12",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La pérdida visual monocular subaguda con dolor al mover el ojo, desaturación de los colores y defecto pupilar aferente relativo orienta a neuritis óptica.",
+    "o": {
+      "A": "El cierre angular agudo suele dar ojo rojo, halos y presión intraocular elevada.",
+      "B": "El desprendimiento de retina suele producir fotopsias o una sombra en cortina, habitualmente sin dolor.",
+      "C": "La catarata suele dar disminución visual gradual e indolora."
+    },
+    "src": "American Academy of Ophthalmology, Optic Neuritis, hallazgos clínicos",
+    "src_url": "https://www.aao.org/assets/cafc83c3-a1c1-418e-a148-55b0a97cfb65/634965436497500000/optic-neuritis-07-11-12-final-pdf#page=1",
+    "stem": "Una mujer de 35 años presenta disminución visual monocular de dos días de evolución, dolor al mover el ojo, desaturación del rojo y defecto pupilar aferente relativo. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Glaucoma agudo",
+      "Desprendimiento de retina",
+      "Catarata",
+      "Neuritis óptica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La debilidad flácida con atrofia marcada, fasciculaciones e hiporreflexia localiza el compromiso en la unidad motora periférica. El diagnóstico sindromático es de motoneurona inferior.",
+    "o": {
+      "A": "Una lesión piramidal establecida suele producir hiperreflexia y espasticidad.",
+      "B": "La polirradiculoneuropatía desmielinizante crónica es una etiología posible de debilidad e hiporreflexia, pero esos signos solos no la diagnostican. Se necesitan criterios clínicos y electrofisiológicos.",
+      "D": "La esclerosis múltiple afecta al sistema nervioso central. No es la localización que explica mejor estas fasciculaciones con atrofia."
+    },
+    "src": "Manual MSD, Distinguishing Upper From Lower Motor Neuron Lesions",
+    "src_url": "https://www.msdmanuals.com/professional/multimedia/table/distinguishing-upper-from-lower-motor-neuron-lesions",
+    "stem": "Un adulto presenta debilidad progresiva, atrofia marcada, fasciculaciones, hipotonía e hiporreflexia. Sin asignar todavía una etiología, ¿qué diagnóstico sindromático localiza mejor estos signos?",
+    "options": [
+      "Síndrome motoneurona superior",
+      "Síndrome de polineuropatía desmielinizante inflamatoria crónica (CIDP)",
+      "Síndrome de motoneurona inferior",
+      "Esclerosis múltiple"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La reducción de la necesidad de sueño, la verborrea, la grandiosidad y la conducta de riesgo integran un episodio de ánimo elevado. El deterioro funcional marcado y la duración apoyan manía.",
+    "o": {
+      "A": "En la ansiedad generalizada predominan preocupaciones persistentes, sin esta expansión del ánimo ni grandiosidad.",
+      "B": "Un trastorno de personalidad implica un patrón duradero. El cambio respecto del funcionamiento previo es episódico.",
+      "C": "La aceleración del pensamiento acompaña al cambio afectivo y de energía. No se describen síntomas psicóticos independientes del ánimo."
+    },
+    "src": "Ministerio de Salud de Malasia, Management of Bipolar Disorder, 2.ª edición, apéndice 3",
+    "src_url": "https://www2.moh.gov.my/moh/resources/Penerbitan/CPG/Psychiatry%20%26%20Mental%20health/e-CPG_Management_of_Bipolar_Disorder_%28Second_Edition%29_300824_%281%29_%281%29.pdf#page=58",
+    "stem": "Una mujer de 54 años presenta desde hace un mes un cambio marcado: ánimo expansivo e irritable, verborrea, fuga de ideas, cuatro horas de sueño sin cansancio y proyectos grandiosos. Gastó los ahorros familiares y dejó de asistir al trabajo. Se descartaron sustancias y causas médicas. ¿Qué episodio explica mejor el cuadro?",
+    "options": [
+      "Trastorno de ansiedad generalizada.",
+      "Trastorno histriónico de la personalidad.",
+      "Esquizofrenia.",
+      "Episodio maníaco."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una cefalea en trueno obliga a buscar hemorragia subaracnoidea con TC de cráneo urgente sin contraste, incluso con examen neurológico normal. La presión elevada no establece por sí sola la causa.",
+    "o": {
+      "B": "La punción lumbar no es el estudio inicial. Su indicación posterior depende del momento, resultado e interpretación de la TC.",
+      "C": "El fondo de ojo puede aportar datos de lesión hipertensiva, pero no descarta una hemorragia subaracnoidea.",
+      "D": "Observar sin neuroimagen demora el diagnóstico de una causa potencialmente grave."
+    },
+    "src": "NICE NG228, sospecha de hemorragia subaracnoidea, recomendaciones 1.1.7–1.1.11",
+    "src_url": "https://www.nice.org.uk/guidance/ng228/resources/subarachnoid-haemorrhage-caused-by-a-ruptured-aneurysm-diagnosis-and-management-pdf-66143842385605#page=8",
+    "stem": "Varón de 60 años con cefalea súbita, máxima en menos de un minuto, que comenzó hace dos horas. Está lúcido, sin focalidad, con TA de 220/110 mmHg. Ante la sospecha de hemorragia subaracnoidea, ¿qué estudio pedís primero?",
+    "options": [
+      "TAC de encéfalo sin contraste",
+      "Punción lumbar",
+      "Fondo de ojo",
+      "Reposo y observación en guardia"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El núcleo salivatorio superior pontino aporta fibras secretomotoras al VII. Por la cuerda del tímpano llegan al ganglio submandibular, desde donde se inervan las glándulas submandibular y sublingual.",
+    "o": {
+      "A": "El núcleo salivatorio inferior origina fibras del IX para la vía secretomotora parotídea.",
+      "C": "El núcleo de Edinger-Westphal se vincula con el III par y el ganglio ciliar.",
+      "D": "El núcleo motor dorsal del vago aporta fibras parasimpáticas del X par."
+    },
+    "src": "StatPearls, Facial Nerve Anatomy and Clinical Applications, vía parasimpática",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK554569/?report=printable",
+    "stem": "¿En qué núcleo se originan las fibras parasimpáticas preganglionares del facial que viajan por la cuerda del tímpano hacia el ganglio submandibular?",
+    "options": [
+      "Núcleo salivatorio inferior",
+      "Núcleo salivatorio superior",
+      "Núcleo de Edinger-Westphal",
+      "Núcleo motor dorsal del vago"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:6",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La gabapentina es una de las opciones iniciales para dolor neuropático distinto de la neuralgia del trigémino. La elección considera tolerancia, comorbilidades y función renal.",
+    "o": {
+      "A": "El paracetamol no figura entre las cuatro opciones iniciales específicas de NICE para este dolor.",
+      "B": "La carbamazepina es una opción inicial para neuralgia del trigémino, entidad excluida por la consigna.",
+      "C": "La codeína no es una opción inicial recomendada para esta polineuropatía dolorosa."
+    },
+    "src": "NICE CG173, dolor neuropático en adultos, recomendación 1.1.8",
+    "src_url": "https://www.nice.org.uk/guidance/cg173/resources/neuropathic-pain-in-adults-pharmacological-management-in-nonspecialist-settings-pdf-35109750554053#page=12",
+    "stem": "Adulto con polineuropatía dolorosa, abstinencia de alcohol sostenida y función renal normal. ¿Cuál de estos fármacos figura en NICE como opción inicial para el dolor neuropático distinto de la neuralgia del trigémino?",
+    "options": [
+      "Paracetamol",
+      "Carbamazepina",
+      "Codeína",
+      "Gabapentina"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:7",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Al combinar gabapentina con un opioide aumenta el riesgo de sedación y depresión respiratoria. Hay que vigilar la somnolencia y la ventilación.",
+    "o": {
+      "A": "El infarto no es la toxicidad aditiva característica de esta combinación.",
+      "B": "La eliminación renal obliga a ajustar la gabapentina si disminuye el filtrado. Eso no implica que la combinación produzca típicamente lesión renal.",
+      "C": "La hepatotoxicidad no explica el riesgo inmediato por depresión aditiva del sistema nervioso central."
+    },
+    "src": "FDA, ficha de Neurontin (2026), advertencia 5.8 Respiratory Depression",
+    "src_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf#page=9",
+    "stem": "Un adulto en tratamiento con gabapentina por neuropatía dolorosa comienza a recibir un opioide. ¿Qué complicación de la combinación requiere vigilancia?",
+    "options": [
+      "IAM",
+      "Toxicidad renal",
+      "Toxicidad hepática",
+      "Sedación y depresión del sistema nervioso central, incluida depresión respiratoria."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:8",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Las crisis recurrentes unilaterales y pulsátiles de 12 horas con náuseas cumplen el patrón de migraña. La fotofobia durante el dolor es un síntoma acompañante y no un aura.",
+    "o": {
+      "A": "La cefalea tensional suele ser opresiva y no suele acompañarse de náuseas.",
+      "C": "Las crisis en racimos suelen durar entre 15 y 180 minutos y acompañarse de síntomas autonómicos ipsilaterales o inquietud.",
+      "D": "Para clasificar las crisis como migraña con aura se necesitan síntomas neurológicos focales reversibles. La paciente no los refiere."
+    },
+    "src": "International Headache Society, ICHD-3, 1.1 Migraña sin aura",
+    "src_url": "https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf?rel=outbound#page=19",
+    "stem": "Una mujer de 25 años tuvo seis crisis de cefalea unilateral pulsátil de unas 12 horas sin tratamiento, intensidad 8/10, náuseas y fotofobia. Nunca presentó síntomas visuales, sensitivos ni del lenguaje antes o durante las crisis. El examen neurológico es normal. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Tensional.",
+      "Migraña SIN aura.",
+      "Tipo clúster o en racimos.",
+      "Migraña CON aura."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:9",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La isquemia del tronco encefálico o del cerebelo compromete las vías vestibulares centrales. La diplopía o la disartria asociadas al vértigo refuerzan esa localización.",
+    "o": {
+      "A": "El VPPB postraumático del canal posterior se origina en el oído interno.",
+      "B": "La neuritis vestibular compromete el nervio vestibular periférico.",
+      "C": "La laberintitis afecta el laberinto del oído interno."
+    },
+    "src": "StatPearls, Vertebrobasilar Insufficiency, presentación clínica y diagnóstico diferencial",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482259/",
+    "stem": "¿Cuál de las siguientes causas de vértigo tiene una localización vestibular central?",
+    "options": [
+      "VPPB postraumático del canal posterior",
+      "Neuritis vestibular",
+      "Laberintitis",
+      "Infarto de tronco encefálico por isquemia vertebrobasilar"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-7:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La sangre aguda se ve hiperdensa en la TC sin contraste. Su ubicación dentro del parénquima de los ganglios basales identifica una hemorragia intracerebral.",
+    "o": {
+      "A": "Una masa tumoral sin sangrado no explica la colección de sangre aguda descripta.",
+      "C": "Un infarto sin transformación hemorrágica no produce esta colección hemática intraparenquimatosa.",
+      "D": "El hematoma subdural es extraaxial y habitualmente semilunar, no profundo en los ganglios basales."
+    },
+    "src": "Neurocritical Care Society, ENLS Intracerebral Hemorrhage Protocol 6.0, TC y localizaciones",
+    "src_url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0_Intracerebral%20Hemorrhage.pdf?ver=5-6Qdg4rb6mOK3NumLbuzA%3D%3D#page=12",
+    "stem": "Varón de 52 años con déficit focal súbito y estupor. La TC sin contraste muestra una colección hiperdensa aguda intraparenquimatosa en ganglios basales. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Tumor sin sangrado",
+      "Hemorragia intracerebral",
+      "Infarto isquémico sin transformación hemorrágica",
+      "Hematoma subdural"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-7:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La marcha de base amplia, el temblor de intención y la dismetría izquierda en dos pruebas de coordinación localizan el síndrome en el cerebelo. La hipotonía ipsilateral es concordante.",
+    "o": {
+      "A": "El síndrome piramidal se caracteriza por debilidad, espasticidad e hiperreflexia, no por esta dismetría.",
+      "B": "El síndrome meníngeo suele dar cefalea y rigidez de nuca. No explica el temblor de intención.",
+      "D": "Un trastorno vestibular periférico puede alterar la marcha, pero no explica la dismetría de miembros del mismo lado.",
+      "E": "El parkinsonismo produce bradicinesia y rigidez, con posible temblor de reposo. El temblor del caso aparece al dirigir el movimiento."
+    },
+    "src": "Manual MSD, tabla Signos de trastornos cerebelosos",
+    "src_url": "https://www.msdmanuals.com/professional/multimedia/table/signs-of-cerebellar-disorders?ruleredirectid=749"
+  },
+  {
+    "originalId": "pdf-lote3b-7:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Sin apertura ocular corresponde E1. Sin emisión de sonidos, V1. La retirada normal ante la presión corresponde a M4. El total es 6/15.",
+    "o": {
+      "A": "Tres puntos implicarían ausencia de respuesta motora, pero el paciente retira el miembro.",
+      "B": "Cuatro puntos con E1 y V1 corresponderían a extensión motora, M2.",
+      "C": "Cinco puntos corresponderían a flexión anormal, M3, distinta de la retirada descripta.",
+      "E": "Siete puntos corresponderían a localizar el estímulo, M5. Aquí solo hay retirada."
+    },
+    "src": "Glasgow Coma Scale, Assessment Aid, mejor respuesta ocular, verbal y motora",
+    "src_url": "https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf#page=1",
+    "stem": "Tras un traumatismo, un adulto sin sedación no abre los ojos, no emite sonidos y retira el miembro ante la presión sin localizar el estímulo. ¿Cuál es su puntuación de Glasgow?",
+    "options": [
+      "3/15",
+      "4/15",
+      "5/15",
+      "6/15",
+      "7/15"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-7:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "En un paciente con cáncer y déficit neurológico nuevo, la sospecha de compresión medular es una urgencia oncológica. Corresponden dexametasona 16 mg cuanto antes, RM de toda la columna lo antes posible y dentro de 24 horas, y evaluación urgente para tratamiento definitivo.",
+    "o": {
+      "A": "Una radiografía no descarta compresión epidural y no debe condicionar la RM.",
+      "B": "La TC es alternativa si la RM está contraindicada. En el caso la RM está disponible y es factible.",
+      "C": "Esperar a que progrese la debilidad antes de iniciar corticoides retrasa una intervención indicada por el déficit actual.",
+      "E": "La dexametasona sola no descomprime de forma definitiva. Observar 24 a 48 horas demora la imagen y la evaluación especializada."
+    },
+    "src": "NICE NG234, compresión medular metastásica, evaluación inicial, corticoides y RM",
+    "src_url": "https://www.nice.org.uk/guidance/ng234/resources/metastatic-spinal-cord-compression-initial-assessment-and-management-pdf-13134700768#page=1",
+    "stem": "Un paciente con cáncer de próstata presenta dolor dorsal, debilidad progresiva de ambas piernas y retención urinaria. Se sospecha compresión medular metastásica, sin contraindicación para RM o corticoides. ¿Qué conducta inicial corresponde?",
+    "options": [
+      "Hacer radiografía y pedir RM solo si se ve una fractura.",
+      "Hacer TC en lugar de RM aunque pueda realizarse esta última.",
+      "Solicitar RM urgente y esperar a que progrese el déficit para dar corticoides.",
+      "Iniciar dexametasona, solicitar RM urgente de toda la columna y coordinar evaluación oncológica y espinal inmediata.",
+      "Iniciar corticoides y observar durante 24 a 48 horas antes de pedir imágenes."
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
