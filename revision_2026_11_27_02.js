@@ -14613,6 +14613,385 @@
       "Ictericia, fiebre y coluria",
       "Dolor en hipocondrio derecho, ictericia y vómitos"
     ]
+  },
+  {
+    "originalId": "area-4:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "CDC · Clinical Testing and Diagnosis for Hepatitis B, interpretación del panel serológico",
+    "src_url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+    "why": "El anti-HBc documenta contacto natural con el virus. Con HBsAg negativo, anti-HBs positivo e IgM anti-HBc negativa, el patrón corresponde a infección pasada resuelta. Este antecedente importa si se planifica inmunosupresión por el riesgo de reactivación.",
+    "o": {
+      "B": "En la infección aguda se espera IgM anti-HBc positiva y habitualmente HBsAg detectable.",
+      "C": "La infección crónica habitual cursa con persistencia del HBsAg durante al menos seis meses.",
+      "D": "La vacuna induce anti-HBs, pero no anti-HBc porque no contiene antígeno del núcleo."
+    },
+    "stem": "Adulto inmunocompetente: HBsAg negativo, anti-HBs positivo, anti-HBc total positivo e IgM anti-HBc negativa. ¿Cómo se interpreta este perfil?",
+    "options": [
+      "Infección natural por VHB resuelta",
+      "Hepatitis B aguda",
+      "Infección crónica por VHB con HBsAg persistente",
+      "Inmunidad exclusivamente por vacunación"
+    ]
+  },
+  {
+    "originalId": "area-4:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "NIDDK · Dermatitis Herpetiformis, manifestaciones clínicas de la enteropatía por gluten",
+    "src_url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/dermatitis-herpetiformis",
+    "why": "La diarrea, la pérdida de peso y la ferropenia sugieren malabsorción. Las vesículas agrupadas, pruriginosas y simétricas en superficies extensoras orientan a dermatitis herpetiforme, una manifestación cutánea de celiaquía.",
+    "o": {
+      "B": "Crohn puede causar diarrea, anemia y pérdida de peso. Las vesículas simétricas en codos son más características de dermatitis herpetiforme.",
+      "C": "La anemia ferropénica y el adelgazamiento son signos de alarma que requieren buscar enfermedad orgánica.",
+      "D": "La intolerancia a la lactosa puede causar distensión y diarrea tras ingerir lácteos. Por sí sola no explica la dermatitis ni la ferropenia."
+    },
+    "stem": "Paciente de 18 años con diarrea crónica, distensión, pérdida de peso y anemia ferropénica. Presenta vesículas muy pruriginosas agrupadas de manera simétrica en codos y espalda. ¿Cuál es la principal sospecha diagnóstica?",
+    "options": [
+      "Enfermedad celíaca (asociada a dermatitis herpetiforme)",
+      "Enfermedad de Crohn",
+      "Síndrome de intestino irritable",
+      "Intolerancia a la lactosa"
+    ]
+  },
+  {
+    "originalId": "area-4:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "BSG/BASL · Guidelines on the management of ascites in cirrhosis, recomendación 6.1",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788190/",
+    "why": "La paracentesis alivia la distensión. Cuando se extraen más de 5 litros, la guía BSG/BASL indica 8 g de albúmina por litro total extraído: para 7 litros corresponden 56 g EV.",
+    "o": {
+      "A": "Aumentar la ingesta de agua no moviliza la ascitis tensa ni previene la disfunción circulatoria tras el drenaje.",
+      "C": "El TIPS se considera en pacientes seleccionados con ascitis recurrente o refractaria. No es el procedimiento de alivio inicial para todos.",
+      "D": "Los antibióticos tratan infecciones documentadas o sospechadas y tienen indicaciones específicas de profilaxis. No sustituyen la evacuación de la ascitis."
+    },
+    "stem": "Paciente con cirrosis y ascitis tensa sintomática. Se prevé extraer 7 litros. ¿Qué intervención es apropiada?",
+    "options": [
+      "Aumentar los líquidos orales",
+      "Paracentesis evacuadora con reposición de albúmina",
+      "TIPS inmediato en todos los casos",
+      "Antibióticos como única medida sin infección"
+    ]
+  },
+  {
+    "originalId": "area-4:6",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "EASL/EASD/EASO 2024 · MASLD, evaluación secuencial de fibrosis",
+    "src_url": "https://easlcampus.eu/sites/default/files/2024-08/EASL_CPGs_management_of_MASLD.pdf",
+    "why": "Ante un FIB-4 intermedio en una persona con diabetes y esteatosis, la elastografía transitoria mide la rigidez hepática para estimar el riesgo de fibrosis avanzada y orientar la derivación.",
+    "o": {
+      "A": "La esteatosis asociada a diabetes y obesidad puede acompañarse de fibrosis avanzada. El seguimiento sin estratificación puede pasarla por alto.",
+      "B": "No hay datos que hagan de la hepatitis autoinmune la primera hipótesis. Puede estimarse inicialmente el riesgo de fibrosis de forma no invasiva.",
+      "D": "Cambiar el tratamiento de la diabetes no permite estadificar la fibrosis. La decisión metabólica se individualiza."
+    },
+    "stem": "Varón de 55 años con diabetes tipo 2, IMC de 33, esteatosis por ecografía e hipertransaminasemia persistente. Se descartaron otras causas frecuentes y el FIB-4 es de 1,9. ¿Cuál es el siguiente paso para estimar el riesgo de fibrosis avanzada?",
+    "options": [
+      "Limitarse a observar porque la esteatosis no progresa",
+      "Biopsia inmediata por presunta hepatitis autoinmune",
+      "Elastografía hepática transitoria",
+      "Cambiar metformina por pioglitazona como prueba diagnóstica"
+    ]
+  },
+  {
+    "originalId": "area-4:7",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "Tokyo Guidelines 2018 · Initial management of acute biliary infection, tabla 1",
+    "src_url": "https://sites.duke.edu/gifellowship/files/2019/08/Tokyo-guidelines-2018-acute-cholangitis.pdf",
+    "why": "La combinación de inflamación sistémica, ictericia y vía biliar dilatada orienta a colangitis aguda por obstrucción biliar.",
+    "o": {
+      "A": "La colecistitis alitiásica afecta la vesícula y predomina en pacientes con enfermedad crítica. No integra tan bien la ictericia con dilatación del colédoco.",
+      "B": "Un cálculo en colédoco puede explicar la obstrucción, pero la fiebre alta con escalofríos sugiere infección sobreagregada.",
+      "C": "La colecistitis litiásica puede causar fiebre y dolor localizado. La colestasis con dilatación ductal señala compromiso de la vía biliar principal."
+    },
+    "stem": "Mujer de 67 años con dolor en hipocondrio derecho, 39,5 °C de temperatura, escalofríos, coluria e ictericia. La ecografía muestra colédoco dilatado. ¿Qué diagnóstico explica mejor el conjunto?",
+    "options": [
+      "Colecistitis aguda alitiásica",
+      "Coledocolitiasis",
+      "Colecistitis aguda litiásica",
+      "Colangitis ascendente"
+    ]
+  },
+  {
+    "originalId": "area-4:8",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Consenso de Lyon 2.0 · pH-impedanciometría sin tratamiento antisecretor",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846564/",
+    "why": "En un registro de 24 horas sin IBP, un tiempo de exposición ácida superior al 6 % aporta evidencia concluyente de reflujo patológico. Más de 80 episodios por día y una impedancia basal nocturna menor de 1500 ohm son datos de apoyo.",
+    "o": {
+      "B": "La colelitiasis suele causar dolor biliar. No explica la exposición esofágica prolongada al ácido.",
+      "C": "La úlcera puede causar dolor epigástrico o sangrado. Estos parámetros miden reflujo hacia el esófago, no ulceración gastroduodenal.",
+      "D": "La gastritis se evalúa en la mucosa gástrica. No explica por sí sola las alteraciones de la pH-impedanciometría."
+    },
+    "stem": "Paciente con pirosis y regurgitación, sin disfagia ni otros signos de alarma. La pH-impedanciometría de 24 horas sin inhibidor de la bomba de protones muestra tiempo de exposición ácida del 8 %, 85 episodios de reflujo e impedancia basal nocturna media de 1200 ohm. ¿Cuál es el diagnóstico?",
+    "options": [
+      "Enfermedad por reflujo gastroesofágico",
+      "Colelitiasis",
+      "Úlcera péptica",
+      "Gastritis crónica"
+    ]
+  },
+  {
+    "originalId": "area-4:9",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Tokyo Guidelines 2018 · Initial management of acute biliary infection, tabla 1",
+    "src_url": "https://sites.duke.edu/gifellowship/files/2019/08/Tokyo-guidelines-2018-acute-cholangitis.pdf",
+    "why": "Hay inflamación sistémica (fiebre y leucocitosis), colestasis (ictericia y bilirrubina elevada) e imagen de dilatación biliar. Se reúnen los tres dominios diagnósticos de colangitis aguda.",
+    "o": {
+      "A": "Un Murphy positivo orienta a inflamación vesicular, pero la colecistitis aislada no explica bien la ictericia y la dilatación de la vía biliar principal.",
+      "B": "La hepatitis puede producir ictericia y malestar, pero no suele dilatar los conductos biliares.",
+      "D": "La pancreatitis suele provocar dolor epigástrico con elevación de lipasa o imágenes compatibles. No explica mejor esta presentación biliar febril."
+    }
+  },
+  {
+    "originalId": "area-4:10",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Baveno VII · Consenso sobre hipertensión portal, hemorragia variceal aguda",
+    "src_url": "https://air.unimi.it/retrieve/f977c5fa-0474-4b0f-baca-b1ea0ca64fd3/10.1016/j.jhep.2021.12.022",
+    "why": "La hematemesis masiva en una persona con cirrosis, circulación colateral y signos de hipertensión portal obliga a presumir sangrado variceal hasta la endoscopía. La trombocitopenia y el INR no identifican por sí solos la fuente.",
+    "o": {
+      "B": "La rotura de un aneurisma abdominal suele causar hemorragia retroperitoneal o intraperitoneal y dolor abdominal o dorsal. No es la causa típica de hematemesis.",
+      "C": "Una úlcera perforada suele manifestarse con dolor brusco, irritación peritoneal y a veces neumoperitoneo.",
+      "D": "Una úlcera sangrante también puede producir hematemesis y debe buscarse en la endoscopía. Los signos de hipertensión portal aumentan la sospecha inicial de várices."
+    }
+  },
+  {
+    "originalId": "area-4:11",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ACG 2026 · Hepatic Encephalopathy, diagnóstico clínico y factores precipitantes",
+    "src_url": "https://doi.org/10.14309/AJG.0000000000003899",
+    "why": "En una persona con cirrosis, la desorientación e inversión del sueño con asterixis después de un sangrado digestivo sugieren encefalopatía hepática manifiesta. Se buscan otros precipitantes y causas metabólicas, infecciosas o farmacológicas del cambio de sensorio.",
+    "o": {
+      "B": "La meningitis viral suele acompañarse de cefalea, fiebre o signos meníngeos. Faltan esos datos y hay un precipitante de encefalopatía hepática.",
+      "C": "La encefalitis herpética puede dar fiebre, convulsiones o focalidad. En este contexto, la asociación con sangrado y asterixis favorece la causa hepática.",
+      "D": "Una infiltración meníngea suele tener evolución subaguda y puede dar cefalea o déficits neurológicos multifocales. No explica tan bien el cuadro tras la hemorragia."
+    },
+    "stem": "Paciente con cirrosis y hemorragia digestiva reciente ya controlada. Presenta desorientación, inversión del sueño y asterixis bilateral. Está afebril, sin meningismo ni focalidad, con glucemia y sodio normales y sin exposición a sedantes. ¿Cuál es la causa más probable?",
+    "options": [
+      "Encefalopatía hepática",
+      "Meningitis viral",
+      "Encefalitis herpética",
+      "Metástasis meníngeas"
+    ]
+  },
+  {
+    "originalId": "area-4:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Baveno VII · Hemorragia variceal aguda, recomendación 6.21",
+    "src_url": "https://air.unimi.it/retrieve/f977c5fa-0474-4b0f-baca-b1ea0ca64fd3/10.1016/j.jhep.2021.12.022",
+    "why": "La ligadura con bandas ocluye la várice esofágica sangrante. Se combina con el tratamiento vasoactivo y la profilaxis antibiótica iniciados durante la atención inicial.",
+    "o": {
+      "A": "La vitamina K puede corregir un déficit específico, pero no produce hemostasia endoscópica en una várice rota.",
+      "C": "Las plaquetas no constituyen una terapia endoscópica ni sustituyen el control local del sangrado.",
+      "D": "El antibiótico reduce las complicaciones infecciosas del sangrado en la cirrosis, pero no cierra la várice."
+    },
+    "stem": "Paciente cirrótico con hemorragia varicosa esofágica confirmada, tras reanimación inicial e inicio de vasoactivo y antibiótico. ¿Tratamiento endoscópico de elección?",
+    "options": [
+      "Administración de vitamina K",
+      "Ligadura endoscópica de várices esofágicas.",
+      "Transfusión de plaquetas",
+      "Administración de antibióticos"
+    ]
+  },
+  {
+    "originalId": "area-4:13",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "ESGE 2026 · Endoscopic diagnosis and management of peptic ulcer bleeding, úlcera Forrest IIb",
+    "src_url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2026_a-2863-8314.pdf",
+    "why": "Ante un coágulo adherido Forrest IIb, ESGE 2026 sugiere considerar retirarlo en manos expertas y tratar el estigma subyacente si corresponde. La decisión depende de poder controlar el sangrado que se exponga. Se indica además IBP a dosis altas.",
+    "o": {
+      "A": "La cirugía no es la primera medida en un paciente estable con opciones endoscópicas disponibles. Se reserva para hemorragia no controlada cuando fracasan o no son posibles otras intervenciones.",
+      "C": "Una transfusión se decide según hemoglobina y contexto. No controla el foco y no justifica dar el alta frente a un estigma de riesgo.",
+      "D": "Esperar de forma sistemática una segunda endoscopía omite la evaluación y posible hemostasia del estigma durante el procedimiento actual."
+    },
+    "stem": "Paciente estabilizado tras melena asociada a AINE. La endoscopía muestra una úlcera gástrica con coágulo adherido (Forrest IIb). Hay un endoscopista entrenado y medios para tratar una hemorragia activa si se expone. ¿Qué conducta se ajusta a la guía ESGE 2026?",
+    "options": [
+      "Cirugía inmediata de rutina",
+      "Considerar retirar el coágulo, tratar el estigma de alto riesgo si se identifica y administrar IBP a dosis altas",
+      "Transfundir y dar el alta sin evaluar la lesión",
+      "Indicar solo IBP oral a dosis habitual y postergar toda decisión endoscópica por 48 horas"
+    ]
+  },
+  {
+    "originalId": "area-4:14",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Ministerio de Salud de la Nación · Guía para el diagnóstico y tratamiento de la infección por los virus de las hepatitis B y C, antivirales pangenotípicos",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2022-02/hepatitis-virales-guia-infeccion-hepatitis-b-c.pdf",
+    "why": "El ARN detectable confirma infección activa. Corresponde tratar con antivirales de acción directa, habitualmente pangenotípicos, tras evaluar fibrosis, interacciones y situación clínica para elegir el esquema.",
+    "o": {
+      "A": "Los esquemas con interferón y ribavirina tienen peor tolerabilidad y fueron desplazados para esta indicación.",
+      "C": "La lamivudina tiene actividad contra VHB y VIH. No es un tratamiento para el VHC.",
+      "D": "La observación aislada deja una infección activa potencialmente curable y permite que progrese el daño hepático."
+    }
+  },
+  {
+    "originalId": "area-4:15",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "ACG 2024 · Management of Acute Pancreatitis, hidratación, alimentación y tratamiento endoscópico",
+    "src_url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+    "why": "En pancreatitis leve se indican analgesia y cristaloides, preferentemente Ringer lactato, con reevaluación del volumen para evitar sobrecarga. Se ofrece alimentación oral temprana, habitualmente en 24–48 horas, según tolerancia.",
+    "o": {
+      "B": "La CPRE urgente está indicada, por ejemplo, ante colangitis asociada. No aporta beneficio rutinario en una pancreatitis por alcohol sin obstrucción biliar.",
+      "C": "La colecistectomía se indica para prevenir recurrencia en pancreatitis biliar. No trata la etiología alcohólica del caso.",
+      "D": "Los antibióticos profilácticos no mejoran el curso de una pancreatitis sin infección."
+    },
+    "stem": "Paciente estable con pancreatitis aguda leve asociada a alcohol, sin falla orgánica, colangitis ni vómitos persistentes. ¿Qué manejo inicial corresponde?",
+    "options": [
+      "Analgesia, hidratación con cristaloides ajustada a la respuesta y alimentación oral temprana según tolerancia",
+      "CPRE urgente de rutina",
+      "Colecistectomía inmediata",
+      "Antibióticos profilácticos"
+    ]
+  },
+  {
+    "originalId": "area-4:16",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "AGA 2025 · Management of ascites, volume overload, and hyponatremia in cirrhosis, manejo con sodio y diuréticos",
+    "src_url": "https://gastro.org/clinical-guidance/management-of-ascites-volume-overload-and-hyponatremia-in-cirrhosis/",
+    "why": "La ascitis moderada con función renal y natremia conservadas suele manejarse con reducción moderada del sodio y diuréticos, habitualmente espironolactona con o sin furosemida. Se controlan peso, creatinina, sodio y potasio al ajustar las dosis.",
+    "o": {
+      "B": "La paracentesis evacuadora se prioriza en ascitis tensa y sintomática o refractaria. La diagnóstica ya descartó infección.",
+      "C": "La ascitis señala descompensación y justifica evaluar la candidatura a trasplante, pero la intervención inmediata para controlar este volumen es médica.",
+      "D": "El TIPS se considera en pacientes seleccionados con ascitis recurrente o refractaria tras evaluar riesgos. No es el primer paso de este cuadro."
+    },
+    "stem": "Paciente con cirrosis y ascitis moderada no tensa. La paracentesis diagnóstica descarta infección. Función renal y sodio conservados. ¿Cuál es el manejo inicial?",
+    "options": [
+      "Diuréticos y restricción de sodio",
+      "Paracentesis evacuadora de urgencia",
+      "Trasplante hepático",
+      "TIPS"
+    ]
+  },
+  {
+    "originalId": "area-4:17",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "Ministerio de Salud de la Nación · Enfermedad celíaca, recomendaciones de diagnóstico serológico, p. 139",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/manualcuidadoent4_-1-.pdf#page=139",
+    "why": "Con consumo habitual de gluten e IgA total normal, la anti-transglutaminasa tisular IgA es la prueba serológica inicial. El resultado orienta la confirmación diagnóstica y debe interpretarse con la clínica.",
+    "o": {
+      "B": "La biopsia duodenal cumple un papel confirmatorio, especialmente en adultos. No es el análisis serológico solicitado.",
+      "C": "El test de hidrógeno espirado investiga, entre otras causas, malabsorción de lactosa. No detecta la autoinmunidad celíaca.",
+      "D": "La endoscopía permite tomar biopsias duodenales, pero la inspección visual sola no descarta celiaquía ni constituye un análisis de sangre."
+    },
+    "stem": "Mujer de 58 años con diarrea crónica y distensión, sin diagnóstico previo de celiaquía. Consume gluten regularmente y tiene IgA total normal. ¿Qué estudio serológico inicial corresponde ante la sospecha de enfermedad celíaca?",
+    "options": [
+      "Anticuerpo antitransglutaminasa IgA",
+      "Biopsia de intestino delgado",
+      "Test de hidrógeno en el aliento",
+      "Endoscopia digestiva alta"
+    ]
+  },
+  {
+    "originalId": "area-4:18",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Tokyo Guidelines 2018 · Initial management of acute biliary infection, imagen de obstrucción y diagnóstico de colangitis",
+    "src_url": "https://sites.duke.edu/gifellowship/files/2019/08/Tokyo-guidelines-2018-acute-cholangitis.pdf",
+    "why": "La imagen de litiasis distal tras la colecistectomía indica coledocolitiasis, probablemente residual por el intervalo breve. La fiebre, la ictericia y la dilatación proximal indican infección de la vía biliar obstruida.",
+    "o": {
+      "A": "Un absceso subfrénico puede causar fiebre posoperatoria y dolor referido al hombro. No explica un cálculo obstructivo en el colédoco.",
+      "C": "La pancreatitis puede complicar la litiasis, pero requeriría dolor típico, lipasa elevada o imágenes compatibles. No explica mejor la combinación de infección y colestasis.",
+      "D": "Una fuga del muñón cístico suele manifestarse con biloma o salida de bilis. La imagen aquí demuestra una obstrucción intraductal."
+    },
+    "stem": "Tres semanas después de una colecistectomía, un paciente presenta fiebre, ictericia y dolor en hipocondrio derecho. La imagen muestra un cálculo en el colédoco distal con dilatación proximal y sin colección subhepática. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Absceso subfrénico",
+      "Coledocolitiasis residual con colangitis",
+      "Pancreatitis aguda",
+      "Lesión del conducto cístico"
+    ]
+  },
+  {
+    "originalId": "area-4:19",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "src": "Consenso intersociedades argentino · Infecciones por Clostridioides difficile, criterios de diagnóstico",
+    "src_url": "https://www.adeci.org.ar/files/consensos/ICD%20Consenso%20intersociedades%20Medicina%202020%20publicacion.pdf",
+    "why": "La aparición de diarrea sin laxantes y la detección de toxinas en materia fecal no formada sustentan infección por C. difficile. Puede producir pseudomembranas, pero no se necesita demostrarlas para el diagnóstico.",
+    "o": {
+      "A": "No hay antecedente de radioterapia abdominopélvica. La diarrea de inicio reciente después de antibióticos con toxinas detectables favorece una causa infecciosa.",
+      "C": "Una colitis ulcerosa puede causar diarrea sanguinolenta crónica. En este episodio predominan la exposición antibiótica y una prueba de toxinas positiva.",
+      "D": "La colitis isquémica suele dar dolor de comienzo brusco y hematoquecia. No explica tan bien la relación temporal con antibióticos y el hallazgo microbiológico."
+    },
+    "stem": "Paciente con cáncer de colon que, tras un curso de antibióticos, presenta seis deposiciones acuosas por día y febrícula. No recibe laxantes ni radioterapia. Se detectan toxinas A/B de C. difficile en materia fecal no formada. ¿Qué diagnóstico explica mejor el episodio?",
+    "options": [
+      "Colitis por radioterapia",
+      "Infección intestinal por Clostridioides difficile",
+      "Colitis ulcerosa",
+      "Colitis isquémica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:1",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "src": "CDC · Clinical Testing and Diagnosis for Hepatitis B, infección aguda e IgM anti-HBc",
+    "src_url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+    "why": "La aparición reciente de HBsAg junto con IgM anti-HBc, sin anti-HBs, en una persona previamente susceptible es característica de hepatitis B aguda.",
+    "o": {
+      "A": "La IgM anti-HBc también puede detectarse durante una reactivación, pero el HBsAg negativo documentado hace ocho semanas y la exposición posterior favorecen una primoinfección reciente.",
+      "B": "La serología identifica la infección, no su gravedad. La insuficiencia hepática aguda requiere datos clínicos y de función sintética.",
+      "C": "La vacuna induce anti-HBs sin anti-HBc. No explica la aparición de HBsAg e IgM anti-HBc tras una exposición."
+    },
+    "stem": "Paciente previamente susceptible, con HBsAg, anti-HBc y anti-HBs negativos hace ocho semanas. Tras una exposición reciente presenta ictericia, HBsAg positivo, IgM anti-HBc positiva y anti-HBs negativo, sin encefalopatía ni coagulopatía. ¿Qué diagnóstico corresponde?",
+    "options": [
+      "Infección crónica por VHB",
+      "Hepatitis B fulminante",
+      "Inmunidad por vacunación",
+      "Hepatitis B aguda"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "src": "Turkish Society of Gastroenterology · Acute Pancreatitis Committee Consensus Report, tabla del puntaje BISAP",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11670795/",
+    "why": "El deterioro del sensorio, definido por Glasgow menor de 15, suma un punto. El BISAP también considera BUN, respuesta inflamatoria sistémica, edad mayor de 60 años y derrame pleural. Estima riesgo temprano; no define por sí solo pancreatitis grave.",
+    "o": {
+      "A": "El hematocrito y su evolución pueden orientar sobre hemoconcentración y volemia. Un hematocrito mayor del 35 % no es un criterio BISAP.",
+      "B": "La obesidad se asocia con evolución desfavorable, pero el IMC no integra este puntaje.",
+      "D": "El corte de edad del BISAP es mayor de 60 años. Tener 41 años no suma un punto por edad."
+    },
+    "stem": "En las primeras 24 horas de una pancreatitis aguda, ¿cuál de los siguientes hallazgos suma un punto en el BISAP para estimar riesgo de mala evolución?",
+    "options": [
+      "Hematocrito mayor del 35 %",
+      "IMC mayor de 25 kg/m²",
+      "Alteración del sensorio con Glasgow menor de 15",
+      "Edad mayor de 40 años"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-2:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "src": "WSES · Perforated and bleeding peptic ulcer, imágenes iniciales cuando la TC no está disponible",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/",
+    "why": "Cuando no se dispone de TC en tiempo oportuno, una radiografía de tórax de pie puede mostrar aire libre subdiafragmático. Un resultado negativo no descarta perforación. La evaluación quirúrgica y la reanimación no deben demorarse.",
+    "o": {
+      "B": "El hematocrito puede orientar sobre anemia o hemoconcentración, pero no demuestra aire libre ni identifica una perforación.",
+      "C": "La leucocitosis es una respuesta inflamatoria inespecífica. No localiza el origen de la peritonitis.",
+      "D": "La ecografía puede detectar líquido libre y, en manos expertas, aire. Ante la sospecha de úlcera perforada, la guía recomienda radiografía de tórax o abdomen si no se dispone pronto de TC."
+    },
+    "stem": "Varón de 43 años tratado con AINE tras cirugía de rodilla. Consulta por dolor epigástrico brusco y abdomen en tabla. Se sospecha perforación de víscera hueca. Ya se inició la reanimación y se convocó a cirugía. Tolera la posición de pie y no se dispone de TC inmediata. Según WSES, ¿qué estudio inicial se recomienda en este contexto para buscar neumoperitoneo?",
+    "options": [
+      "Radiografía de tórax de pie",
+      "Hematocrito",
+      "Recuento de leucocitos",
+      "Ecografía abdominal"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

@@ -225,9 +225,11 @@ const answerBlock = [
   ...Array.from('CBBADB', (answer, i) => ['area-3', 33 + i, answer, '2026-11-30', 'pdf-lote2-11:' + (i + 1)]),
   ...Array.from('EEC', (answer, i) => ['area-3', 39 + i, answer, '2026-11-30', 'pdf-lote4-11:' + [1, 4, 7][i]]),
   ['area-3', 42, 'C', '2026-11-30', 'pdf-validado-11:1'],
-  ...Array.from('BB', (answer, i) => ['area-4', 1 + i, answer, '2026-11-30'])
+  ...Array.from('BB', (answer, i) => ['area-4', 1 + i, answer, '2026-11-30']),
+  ...Array.from('AABCDACAABBBAAABB', (answer, i) => ['area-4', 3 + i, answer, '2026-11-30']),
+  ...Array.from('DCA', (answer, i) => ['area-4', 20 + i, answer, '2026-11-30', 'pdf-novas-2:' + (i + 1)])
 ];
-assert.equal(answerBlock.length, 860);
+assert.equal(answerBlock.length, 880);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
