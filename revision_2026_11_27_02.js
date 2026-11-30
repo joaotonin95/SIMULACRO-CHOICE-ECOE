@@ -17626,6 +17626,399 @@
       "Atresia duodenal",
       "Vólvulo intestinal"
     ]
+  },
+  {
+    "originalId": "area-8:9",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El mecanismo por tracción, la pronación y la falta de tumefacción o dolor óseo focal orientan a pronación dolorosa. Corresponde una maniobra de reducción, como hiperpronación, y comprobar que la niña vuelva a usar el brazo.",
+    "o": {
+      "B": "Una férula sola no reduce la subluxación. Tras una reducción exitosa con recuperación funcional no suele requerirse inmovilización.",
+      "C": "Esperar sin reducción prolonga el dolor y la limitación si la subluxación persiste.",
+      "D": "La derivación inicial no suele hacer falta en una presentación típica; sí corresponde reevaluar si la reducción falla o hay sospecha de fractura."
+    },
+    "src": "Royal Children’s Hospital · Pulled elbow, maniobras de reducción y reevaluación funcional",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Pulled_elbow/",
+    "stem": "Niña de 2 años que deja de usar el brazo luego de un tirón de la mano. Mantiene el antebrazo pronado, sin deformidad, hinchazón ni dolor óseo focal. ¿Cuál es la conducta inicial ante una pronación dolorosa típica?",
+    "options": [
+      "Realizar una maniobra de reducción por hiperpronación y reevaluar el uso del brazo",
+      "Colocar solo una férula posterior",
+      "Esperar sin intentar la reducción",
+      "Derivar sistemáticamente para cirugía"
+    ]
+  },
+  {
+    "originalId": "area-8:10",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La vacuna contra varicela es a virus vivo atenuado y está contraindicada durante la quimioterapia de inducción por el riesgo de infección vacunal diseminada.",
+    "o": {
+      "A": "La vacuna contra hepatitis B contiene antígeno recombinante. Puede disminuir la respuesta durante la quimioterapia, pero no plantea riesgo de infección por un agente vacunal vivo.",
+      "B": "La triple bacteriana contiene componentes no vivos. El momento de administración se coordina con oncología según el esquema y la respuesta esperable.",
+      "D": "La vacuna antigripal inyectable inactivada no contiene virus replicativo. Se distingue de la formulación intranasal a virus vivo."
+    },
+    "src": "CDC · Altered Immunocompetence, vacunación durante la quimioterapia",
+    "src_url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html",
+    "stem": "Niña de 15 meses con leucemia linfoblástica aguda en quimioterapia de inducción con corticoides. ¿Cuál de estas vacunas está contraindicada por contener un agente vivo atenuado?",
+    "options": [
+      "Hepatitis B recombinante",
+      "Triple bacteriana",
+      "Varicela",
+      "Antigripal inyectable inactivada"
+    ]
+  },
+  {
+    "originalId": "area-8:11",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La prematuridad predispone a enterocolitis necrotizante. La distensión abdominal, la sangre en las deposiciones y el deterioro sistémico son manifestaciones típicas; la neumatosis es un hallazgo radiográfico característico.",
+    "o": {
+      "A": "La atrofia vellositaria se asocia con malabsorción. No explica bien el deterioro neonatal agudo con gas en la pared intestinal.",
+      "B": "El reflujo puede producir regurgitación. No causa neumatosis intestinal ni este síndrome inflamatorio con acidosis.",
+      "C": "El vólvulo es una urgencia ante vómitos biliosos y puede causar isquemia. En este prematuro la combinación de intolerancia alimentaria, hematoquecia y neumatosis favorece enterocolitis necrotizante."
+    },
+    "src": "ACoRN · Cuidados iniciales de recién nacidos en riesgo, condiciones quirúrgicas, radiografía de enterocolitis necrotizante (pág. 208)",
+    "src_url": "https://salud.neuquen.gob.ar/wp-content/uploads/2024/08/cuidados-iniciales-recien-nacidos-riesgo_acorn.pdf",
+    "stem": "Recién nacido pretérmino de bajo peso con intolerancia alimentaria, distensión abdominal, deposiciones con sangre, letargia y acidosis. La radiografía muestra neumatosis intestinal. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Atrofia vellositaria",
+      "Reflujo gastroesofágico",
+      "Vólvulo intestinal",
+      "Enterocolitis necrotizante"
+    ]
+  },
+  {
+    "originalId": "area-8:12",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La membrana abombada con otalgia intensa de más de 48 horas justifica tratar la otitis media aguda. Sin alergia, amoxicilina reciente ni conjuntivitis purulenta, se elige amoxicilina oral 80–90 mg/kg/día en dos tomas, junto con analgesia.",
+    "o": {
+      "A": "Sin mastoiditis ni otra complicación, no corresponde demorar el manejo inicial por una interconsulta sistemática.",
+      "B": "La cefalexina no es de primera elección para los patógenos habituales de la otitis media aguda, y una dosis fija sin referencia al peso es inadecuada.",
+      "C": "La ceftriaxona parenteral se reserva para situaciones seleccionadas, por ejemplo intolerancia oral o determinados fracasos terapéuticos."
+    },
+    "src": "Sociedad Argentina de Pediatría · Noticias Metropolitanas 92 (abril de 2025), otitis media aguda: indicación y elección de antibióticos",
+    "src_url": "https://www.sap.org.ar/docs/Reg%20Metropolitana/Noticias%2092-2025.pdf",
+    "stem": "Niño de 3 años con otalgia intensa de 48 horas, fiebre y membrana timpánica abombada con derrame purulento. Tolera la vía oral, sin alergias, conjuntivitis ni amoxicilina en el último mes. ¿Cuál es el antibiótico inicial más adecuado?",
+    "options": [
+      "Diferir el tratamiento hasta la consulta con otorrinolaringología",
+      "Cefalexina 100 mg sin ajustar por peso",
+      "Ceftriaxona intramuscular como primera elección",
+      "Amoxicilina oral 80–90 mg/kg/día"
+    ]
+  },
+  {
+    "originalId": "area-8:13",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Con presión normal y sin factores de riesgo, la SAP recomienda medirla en el control de salud anual a partir de los tres años.",
+    "o": {
+      "B": "El valor normal debe registrarse. No elimina la indicación de controles preventivos periódicos.",
+      "C": "Un control semestral específico no está indicado por esta medición normal en un niño sano.",
+      "D": "Una dieta hiposódica terapéutica no se justifica por una medición normal y un intervalo de dos años excede el recomendado."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso de prevención cardiovascular en la infancia y la adolescencia, control de presión arterial",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consensos_consenso-de-prevencion-cardiovascular-en-la-infancia-y-la-adolescencia-version-resumida-recomendaciones-90.pdf",
+    "stem": "Niño sano de 3 años, sin obesidad, nefropatía ni medicación que eleve la presión. La TA sistólica y diastólica, medidas con técnica adecuada, están por debajo del percentilo 90 para edad, sexo y talla. ¿Qué seguimiento corresponde?",
+    "options": [
+      "Continuar control de TA anualmente",
+      "Hallazgo no significativo",
+      "Controlar TA cada 6 meses",
+      "Dieta hiposódica y control cada 2 años"
+    ]
+  },
+  {
+    "originalId": "area-8:14",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Entre el nacimiento y los tres meses, la OMS recomienda 14 a 17 horas de sueño por cada 24 horas, repartidas entre el día y la noche. No se esperan como un solo período continuo.",
+    "o": {
+      "A": "Diez a doce horas quedan por debajo de la recomendación de la OMS para un recién nacido.",
+      "B": "La recomendación para menores de tres meses incluye más horas que este intervalo. El tiempo total incluye las siestas.",
+      "C": "Ocho a diez horas corresponden a una duración muy inferior a la recomendada para esta edad."
+    },
+    "src": "OMS · Making sure newborns and children under 5 years sleep safely, duración del sueño por edad",
+    "src_url": "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/making-sure-newborns-and-children-under-5-years-sleep-safely",
+    "stem": "Juan tiene cinco días, nació a término y está sano. Según la OMS, ¿cuál es el intervalo recomendado de sueño en 24 horas, incluidas las siestas?",
+    "options": [
+      "10 a 12 horas",
+      "11 a 13 horas",
+      "8 a 10 horas",
+      "14 a 17 horas"
+    ]
+  },
+  {
+    "originalId": "area-8:15",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Puede volver ese día si está afebril, se siente bien y puede participar de las actividades. En el eritema infeccioso no complicado el exantema aparece después del período habitual de contagio.",
+    "o": {
+      "A": "En el eritema infeccioso típico, el período de mayor contagio precede al exantema. No se exige esperar cinco días desde su inicio.",
+      "B": "No existe una exclusión escolar fija de siete días después de la erupción típica en una niña inmunocompetente que está bien.",
+      "C": "El exantema puede persistir o reaparecer con el sol o el calor, aun cuando haya pasado la etapa contagiosa."
+    },
+    "src": "American Academy of Pediatrics · Fifth Disease (Parvovirus B19): What Parents Need to Know, contagiosidad y asistencia escolar",
+    "src_url": "https://www.healthychildren.org/english/health-issues/conditions/skin/pages/fifth-disease-parvovirus-b19.aspx",
+    "stem": "Niña inmunocompetente de 6 años con eritema infeccioso típico por parvovirus B19. Está afebril, se siente bien y el exantema que comenzó en las mejillas reaparece con la luz solar. ¿Cuándo puede reintegrarse a la escuela?",
+    "options": [
+      "A los 5 días de iniciado el exantema",
+      "A los 7 días",
+      "Cuando desaparezca el exantema",
+      "Puede concurrir ese mismo día"
+    ]
+  },
+  {
+    "originalId": "area-8:16",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Alrededor del año, la mayoría llama a alguno de sus cuidadores «mamá», «papá» u otro nombre especial con significado. La pinza fina y ponerse de pie con apoyo también son hitos de esta edad.",
+    "o": {
+      "A": "Seguir órdenes es una habilidad de comprensión. La pregunta pide el hito de lenguaje expresivo típico del año.",
+      "B": "El balbuceo aparece antes. Al año se espera además que pueda usar una denominación específica para una figura de cuidado.",
+      "C": "No se exige un repertorio de cuatro a seis palabras para alcanzar este hito de los 12 meses."
+    },
+    "src": "CDC · Milestones by 1 Year, lenguaje y comunicación",
+    "src_url": "https://www.cdc.gov/act-early/milestones/1-year.html",
+    "stem": "Un niño de 12 meses se pone de pie con apoyo y toma objetos pequeños en pinza. Según los hitos de los CDC, ¿qué logro de lenguaje expresivo se espera alrededor de esta edad?",
+    "options": [
+      "Seguir instrucciones con gestos",
+      "Emitir únicamente balbuceo monosilábico",
+      "Usar necesariamente cuatro a seis palabras distintas de nombres familiares",
+      "Llamar a un cuidador «mamá», «papá» u otro nombre especial"
+    ]
+  },
+  {
+    "originalId": "area-8:17",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una convulsión que persiste cinco minutos requiere tratamiento de rescate y soporte de funciones vitales. Sin acceso venoso, el diazepam rectal es una benzodiazepina de primera línea entre estas opciones.",
+    "o": {
+      "B": "La absorción del diazepam intramuscular es poco predecible para controlar una crisis en curso.",
+      "C": "El lorazepam intramuscular no es la vía recomendada en este algoritmo. La indicación de lorazepam intravenoso presupone acceso venoso y soporte disponible.",
+      "D": "La fenitoína intravenosa es una opción de segunda línea si persiste la crisis tras benzodiazepinas. Aquí además falta la vía venosa."
+    },
+    "src": "NICE · NG217, sección 7.1, tratamiento inicial de la convulsión de cinco minutos o más",
+    "src_url": "https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+    "stem": "Niño de 2 años con fiebre y convulsión generalizada que continúa tras cinco minutos, sin acceso IV. ¿Rescate entre estas opciones?",
+    "options": [
+      "Diazepam rectal.",
+      "Diazepam IM",
+      "Lorazepam IM",
+      "Fenitoína EV"
+    ]
+  },
+  {
+    "originalId": "area-8:18",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La enfermedad de Legg-Calvé-Perthes produce osteonecrosis de la cabeza femoral en la infancia. La claudicación progresiva y la limitación de la abducción y rotación interna concuerdan con la RM.",
+    "o": {
+      "B": "La artritis séptica suele dar dolor agudo intenso, limitación marcada y con frecuencia fiebre. No explica mejor dos meses de claudicación con osteonecrosis epifisaria.",
+      "C": "La displasia del desarrollo puede provocar alteraciones de la marcha, pero su hallazgo característico es la alteración de la relación entre el fémur y el acetábulo.",
+      "D": "La sinovitis transitoria suele seguir a una infección viral y mejora en días. No produce la osteonecrosis de la RM."
+    },
+    "src": "American Academy of Orthopaedic Surgeons · Perthes Disease, presentación y diagnóstico",
+    "src_url": "https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/",
+    "stem": "Niño de 7 años con claudicación progresiva durante dos meses, afebril, limitación de rotación interna y abducción de cadera. RM muestra osteonecrosis epifisaria femoral. ¿Diagnóstico?",
+    "options": [
+      "Legg-Calvé-Perthes.",
+      "Artritis séptica",
+      "Luxación congénita de cadera",
+      "Sinovitis transitoria"
+    ]
+  },
+  {
+    "originalId": "area-8:19",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Se solicitan bilirrubina total y directa para distinguir predominio no conjugado de colestasis. La fracción directa elevada obliga a acelerar la evaluación, especialmente con acolia o coluria.",
+    "o": {
+      "A": "La prueba de antiglobulina directa ayuda a investigar hemólisis inmune cuando hay indicios. No distingue las fracciones de bilirrubina ni descarta colestasis.",
+      "B": "La ictericia por leche materna es posible, pero en un recién nacido de término que sigue ictérico después de los 14 días se deben medir las fracciones.",
+      "C": "La ecografía hepatobiliar puede ser necesaria si hay colestasis, pero no reemplaza el dosaje inicial."
+    },
+    "src": "Sociedad Argentina de Pediatría · Consenso de hiperbilirrubinemia del primer trimestre de la vida, ictericia después de los 14 días",
+    "src_url": "https://www.sap.org.ar/docs/pdf/consensos_consenso-de-hiperbilirrubinemia-del-primer-trimestre-de-la-vida-99.pdf",
+    "stem": "Recién nacido de término de 15 días, en buen estado general, con ictericia que persiste desde la primera semana. Tiene el mismo grupo y factor que la madre. Según la SAP, ¿qué estudio debe priorizarse?",
+    "options": [
+      "Solicitar prueba de Coombs",
+      "No realizar estudios, continuar lactancia",
+      "Solicitar ecografía abdominal",
+      "Solicitar dosaje de bilirrubina total y fraccionada"
+    ]
+  },
+  {
+    "originalId": "area-8:20",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El grado de deshidratación y la presencia de shock determinan la prioridad y la vía de rehidratación. Se valoran estado general, perfusión, mucosas, diuresis y tolerancia oral.",
+    "o": {
+      "A": "El cultivo se selecciona por datos como sangre en las heces, brote o enfermedad grave. No determina la urgencia de rehidratar.",
+      "B": "Los análisis se reservan según gravedad, evolución y necesidad de tratamiento intravenoso. No reemplazan la evaluación clínica inicial.",
+      "C": "La ecografía se solicita si el cuadro sugiere una causa quirúrgica u otro diagnóstico. No se indica de rutina por diarrea aguda."
+    },
+    "src": "Sociedad Argentina de Pediatría · Diarrea aguda en la infancia, evaluación clínica del estado de hidratación",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consenso-de-diarreas-agudas-en-la-infancia.pdf"
+  },
+  {
+    "originalId": "area-8:21",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Se ofrecen líquidos y analgesia adecuada para que pueda beber. Se indica reevaluación si disminuye la diuresis, no tolera líquidos, persiste la fiebre o empeora el estado general.",
+    "o": {
+      "A": "La presentación típica de enfermedad mano-pie-boca se diagnostica clínicamente. Las serologías virales no cambian el manejo de un caso leve.",
+      "B": "El hisopado de fauces no es necesario para la combinación típica de úlceras orales y lesiones acrales en un niño estable.",
+      "C": "Es un cuadro viral. Los antibióticos no acortan su evolución ni alivian las úlceras."
+    },
+    "src": "CDC · HFMD Symptoms and Complications, manifestaciones clínicas y deshidratación",
+    "src_url": "https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html",
+    "stem": "Niña de 18 meses con fiebre, úlceras orales dolorosas y vesículas en palmas y plantas. Está alerta, bebe y orina normalmente, sin signos de gravedad. ¿Cuál es la conducta?",
+    "options": [
+      "Solicitar serologías virales",
+      "Solicitar hisopado de fauces",
+      "Indicar tratamiento antibiótico",
+      "Indicar tratamiento sintomático y pautas de alarma"
+    ]
+  },
+  {
+    "originalId": "area-8:22",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Un conviviente menor de cinco años tiene riesgo aumentado de progresar a enfermedad tras una exposición reciente. Descartada TB activa, corresponde iniciar tratamiento preventivo y asegurar seguimiento, según la sensibilidad del caso fuente y el protocolo local.",
+    "o": {
+      "A": "La evaluación clínica y radiológica sirve para descartar enfermedad y la prueba de infección puede aportar información. Una vez cumplida esa evaluación, limitarse a repetir estudios deja al niño sin prevención.",
+      "C": "Esperar síntomas pierde la oportunidad de prevenir formas graves en un niño pequeño.",
+      "D": "El estudio microbiológico se orienta a sospecha de enfermedad activa. No sustituye el tratamiento preventivo del contacto evaluado."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, 5.ª edición (2026), contactos pediátricos y tratamiento preventivo",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf",
+    "stem": "Niño de 4 años conviviente de adulto con TB pulmonar bacteriológicamente confirmada y sensible. Se descartó TB activa en el niño. ¿Conducta?",
+    "options": [
+      "Realizar Rx de tórax y PPD",
+      "Iniciar tratamiento preventivo de tuberculosis según esquema apropiado.",
+      "Conducta expectante hasta inicio de síntomas",
+      "Solicitar cultivo de esputo"
+    ]
+  },
+  {
+    "originalId": "area-8:23",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La combinación de episodios recurrentes de obstrucción, sibilancias bilaterales, tos y respuesta previa al broncodilatador orienta a exacerbación asmática. En la guardia se valora de inmediato su gravedad.",
+    "o": {
+      "B": "La fibrosis quística puede causar enfermedad respiratoria crónica, pero serían más sugerentes tos productiva persistente, infecciones recurrentes o mala progresión ponderal.",
+      "C": "La TB suele dar síntomas persistentes y debe valorarse según exposición. Explica peor los episodios variables con respuesta al broncodilatador.",
+      "D": "La bronquiolitis típica ocurre en lactantes. En una escolar con episodios recurrentes es más probable asma."
+    },
+    "src": "Sociedad Argentina de Pediatría · Asma bronquial en niños de 6 años o más, actualización 2021, exacerbaciones",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/consensos_guia-de-diagnostico-y-tratamiento-asma-bronquial-en-ninos-menores-de-6-anos-actualizacion-2021-118.pdf",
+    "stem": "Malena, de 8 años, tiene episodios previos de tos y sibilancias que mejoraron con salbutamol y períodos asintomáticos entre ellos. Hoy consulta por disnea, tiraje subcostal y sibilancias bilaterales. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Exacerbación asmática",
+      "Fibrosis quística",
+      "Tuberculosis pulmonar",
+      "Bronquiolitis aguda"
+    ]
+  },
+  {
+    "originalId": "area-8:24",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Corresponde buscar el foco de fiebre y observar la recuperación clínica. El antitérmico se usa por malestar y no previene de manera fiable nuevas crisis. Se explican a la familia los signos de alarma y cómo actuar si recurre.",
+    "o": {
+      "A": "La punción lumbar está indicada ante sospecha de infección del sistema nervioso central. No es sistemática en una niña inmunizada, recuperada y sin signos meníngeos.",
+      "B": "El EEG no se indica de rutina después de una convulsión febril simple en un niño con examen neurológico normal.",
+      "D": "La neuroimagen no es de rutina en una crisis breve, generalizada y aislada, sin focalidad ni alteración persistente de la conciencia."
+    },
+    "src": "Royal Children’s Hospital · Febrile seizure, evaluación de la crisis febril simple",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+    "stem": "Niña de 2 años, previamente sana y vacunada, con fiebre de 39 °C y primera convulsión generalizada de dos minutos que cedió espontáneamente. Está otra vez alerta, sin focalidad, rigidez de nuca ni recurrencias. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Indicar punción lumbar de rutina",
+      "Indicar electroencefalograma urgente",
+      "Evaluar el origen de la fiebre, observar clínicamente y ofrecer antitérmico si tiene malestar",
+      "Solicitar TC de cerebro de rutina"
+    ]
+  },
+  {
+    "originalId": "area-8:25",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La dificultad respiratoria y la fatiga con las tomas, sumadas al soplo, hepatomegalia y mala recuperación del peso, sugieren insuficiencia cardíaca. Se requiere evaluación y estabilización urgentes en el hospital, con oximetría y ecocardiografía para definir la causa.",
+    "o": {
+      "B": "Una ingesta baja puede contribuir al peso, pero atribuirlo solo a hipogalactia no explica la dificultad respiratoria ni la hepatomegalia.",
+      "C": "El cuadro no describe el pródromo ni las sibilancias habituales de bronquiolitis. Indicar salbutamol en casa demoraría evaluar una posible cardiopatía grave.",
+      "D": "Corregir la técnica de alimentación no resuelve el compromiso respiratorio y circulatorio sugerido por el examen."
+    },
+    "src": "Royal Cornwall Hospitals · Heart Murmur Neonatal Clinical Guideline, criterios de evaluación e internación urgente",
+    "src_url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/Neonatal/HeartMurmurNeonatalClinicalGuideline..pdf",
+    "stem": "Marina, de 15 días, presenta taquipnea, tiraje subcostal, sudoración y fatiga al tomar el pecho. Se auscultan un soplo sistólico y se palpa hepatomegalia. Todavía pesa menos que al nacer. ¿Qué diagnóstico y conducta deben priorizarse?",
+    "options": [
+      "Insuficiencia cardíaca, solicitar evaluación por guardia e internación",
+      "Hipogalactia, complementar con fórmula",
+      "Bronquiolitis, salbutamol cada 4h",
+      "Falla en técnica alimentaria, pautas de puericultura"
+    ]
+  },
+  {
+    "originalId": "area-8:26",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El inicio agudo tras una infección respiratoria, el buen estado general y la posibilidad de apoyar favorecen sinovitis transitoria. Requiere reevaluar si aparece fiebre, deja de apoyar, empeora o no mejora.",
+    "o": {
+      "A": "El síndrome de Guillain-Barré suele producir debilidad y disminución de reflejos. No explica una limitación dolorosa aislada de la cadera con fuerza conservada.",
+      "B": "La enfermedad de Perthes suele causar claudicación persistente o progresiva durante semanas. Es menos probable con inicio agudo y mejoría rápida.",
+      "D": "La artritis séptica es una urgencia. El dolor intenso, la fiebre o la imposibilidad de apoyar elevarían la sospecha. La mejoría clínica rápida hace más probable la sinovitis transitoria."
+    },
+    "src": "Royal Children’s Hospital · The limping or non-weight bearing child, sinovitis transitoria y signos de alarma",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/",
+    "stem": "Niño de 5 años con claudicación de un día tras un catarro. Está afebril y en buen estado, puede apoyar, tiene leve limitación dolorosa de cadera y mejora con analgesia. Sin trauma ni debilidad muscular. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Síndrome de Guillain-Barré",
+      "Enfermedad de Perthes",
+      "Sinovitis transitoria de cadera",
+      "Artritis séptica de cadera"
+    ]
+  },
+  {
+    "originalId": "area-8:27",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Se solicitan anticuerpos IgA antitransglutaminasa tisular e IgA total mientras el niño consume gluten. La IgA total permite detectar un déficit que podría hacer falsamente negativa la prueba y requerir ensayos IgG.",
+    "o": {
+      "A": "La búsqueda de parásitos, en particular Giardia, tiene lugar en la evaluación de diarrea prolongada según exposición. No mide la respuesta autoinmune al gluten.",
+      "B": "La detección de virus en materia fecal responde a una hipótesis infecciosa. No permite investigar específicamente enfermedad celíaca.",
+      "D": "Los azúcares reductores pueden orientar a malabsorción de carbohidratos en algunos contextos. No son una prueba de tamizaje de celiaquía."
+    },
+    "src": "AEP y SEGHNP · Orientación diagnóstica de la diarrea crónica, evaluación inicial de malabsorción en pediatría",
+    "src_url": "https://static.aeped.es/protocolos_seghnp_aep_2023_a24b7228e1.pdf",
+    "stem": "Niño de 3 años con diarrea de dos meses, distensión abdominal y descenso de peso. Consume gluten a diario. Dentro de la evaluación inicial de malabsorción, ¿qué prueba se prioriza para investigar específicamente enfermedad celíaca?",
+    "options": [
+      "Estudio coproparasitológico",
+      "Panel viral en materia fecal",
+      "IgA antitransglutaminasa tisular e IgA total sérica",
+      "Azúcares reductores en materia fecal"
+    ]
+  },
+  {
+    "originalId": "area-8:28",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Se indica evaluación auditiva y fonoaudiológica, junto con valoración del desarrollo global. Que el niño se comunique con gestos no excluye hipoacusia ni una dificultad del lenguaje.",
+    "o": {
+      "A": "La asistencia al jardín puede favorecer oportunidades de comunicación. Posponerla no aclara ni trata la causa del retraso.",
+      "B": "Esperar un año perdería tiempo para evaluar una posible hipoacusia u otra dificultad del desarrollo.",
+      "C": "Ante una preocupación clara a los tres años no corresponde diferir durante seis meses la evaluación inicial."
+    },
+    "src": "American Family Physician · Speech and Language Delay in Children (2023), indicaciones de fonoaudiología y audiología",
+    "src_url": "https://www.aafp.org/afp/2023/0800/speech-language-delay-children",
+    "stem": "Niño de 3 años que usa pocas palabras sueltas y no las combina. Señala para pedir y la familia suele entenderlo. ¿Cuál es la recomendación inicial?",
+    "options": [
+      "No iniciar jardín hasta mejor lenguaje",
+      "Control de salud habitual en 1 año",
+      "Reevaluar en 6 meses",
+      "Realizar evaluación de la audición y lenguaje"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

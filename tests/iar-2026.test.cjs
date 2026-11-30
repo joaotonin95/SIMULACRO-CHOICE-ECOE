@@ -252,9 +252,10 @@ const answerBlock = [
   ['area-7', 76, 'E', '2026-11-30', 'pdf-lote4-4:1'],
   ['area-7', 77, 'D', '2026-11-30', 'pdf-lote4-4:3'],
   ['area-7', 78, 'B', '2026-11-30', 'pdf-lote4-4:4'],
-  ...Array.from('ABAAAAAA', (answer, i) => ['area-8', 1 + i, answer, '2026-11-30'])
+  ...Array.from('ABAAAAAA', (answer, i) => ['area-8', 1 + i, answer, '2026-11-30']),
+  ...Array.from('ACDDADDDAADDDBACACCD', (answer, i) => ['area-8', 9 + i, answer, '2026-11-30'])
 ];
-assert.equal(answerBlock.length, 1020);
+assert.equal(answerBlock.length, 1040);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
