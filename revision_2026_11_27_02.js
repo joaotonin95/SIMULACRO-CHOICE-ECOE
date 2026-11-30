@@ -19151,6 +19151,385 @@
     },
     "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, 5.ª edición (2026), toxicidad óptica y discriminación cromática",
     "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf#page=142"
+  },
+  {
+    "originalId": "area-9:12",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En una persona con neoplasia hematológica y neutropenia prolongada, la TC de tórax busca lesiones compatibles y el galactomanano sérico aporta evidencia micológica. Ninguno confirma por sí solo invasión tisular; si es factible se complementan con lavado broncoalveolar.",
+    "o": {
+      "A": "Un cultivo de esputo puede aportar información, pero un resultado negativo no excluye aspergilosis. La punción lumbar no es parte de la evaluación inicial de un foco pulmonar sin signos neurológicos.",
+      "C": "El fondo de ojo no evalúa el pulmón y los hemocultivos convencionales rara vez identifican Aspergillus. No sustituyen la evaluación pulmonar dirigida.",
+      "D": "La RM abdominal y el cultivo de orina no estudian el foco respiratorio sospechado."
+    },
+    "src": "IDSA · Guía de aspergilosis, recomendaciones sobre galactomanano y tomografía en sospecha de aspergilosis pulmonar invasiva",
+    "src_url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/practice-guidelines-for-the-diagnosis-and-management-of-aspergillosis-2016-update-by-the-infectious-diseases-society-of-america.pdf#page=3",
+    "stem": "Adulto en inducción por leucemia aguda, con neutropenia prolongada, fiebre persistente y síntomas respiratorios. No recibe profilaxis activa contra mohos. Ante sospecha de aspergilosis pulmonar invasiva, ¿cuál es la mejor combinación inicial entre estas opciones?",
+    "options": [
+      "Cultivo de esputo y punción lumbar",
+      "Galactomanano sérico y TC de tórax",
+      "Fondo de ojo y hemocultivos como únicos estudios",
+      "RM de abdomen y urocultivo"
+    ]
+  },
+  {
+    "originalId": "area-9:13",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El algoritmo argentino indica penicilina G benzatínica 2.400.000 UI IM en una dosis para sífilis primaria durante la gestación. Se documenta la dosis y se organiza el seguimiento serológico y de las parejas.",
+    "o": {
+      "B": "La doxiciclina no es el tratamiento recomendado para prevenir sífilis congénita. Si hay alergia se evalúa y, cuando corresponde, se desensibiliza para administrar penicilina.",
+      "C": "La azitromicina no asegura tratamiento fetal adecuado y no sustituye a la penicilina durante el embarazo.",
+      "D": "La ceftriaxona no es el esquema validado en el algoritmo nacional para prevención de sífilis congénita."
+    },
+    "src": "Ministerio de Salud de la Nación · Algoritmos ETMI-Plus 2025, tratamiento de la sífilis en la embarazada, pág. 23",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/06-25-algoritmos_vih_sifilis_hepatitis_b_y_chagas_2025.pdf#page=23",
+    "stem": "Embarazada sin alergias, con chancro reciente y sífilis primaria confirmada, sin signos neurológicos, oculares ni auditivos. Según el algoritmo argentino ETMI-Plus, ¿qué tratamiento corresponde?",
+    "options": [
+      "Penicilina G benzatina intramuscular",
+      "Doxiciclina oral",
+      "Azitromicina oral",
+      "Ceftriaxona intramuscular"
+    ]
+  },
+  {
+    "originalId": "area-9:14",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El aislamiento e identificación de M. tuberculosis en esputo confirman enfermedad pulmonar activa. En la evaluación inicial también se solicita una prueba molecular rápida; la PPD positiva solo demuestra sensibilización.",
+    "o": {
+      "A": "La serología no es una prueba recomendada para confirmar tuberculosis activa.",
+      "B": "La biopsia puede aportar una muestra útil si predominan adenopatías. Los granulomas por sí solos no identifican la especie y obtener tejido no equivale a una confirmación microbiológica.",
+      "D": "La PCR en sangre no es el estudio inicial habitual para confirmar TB pulmonar en un adulto que produce esputo."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina, 5.ª edición (2026), diagnóstico bacteriológico de TB pulmonar",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf#page=40",
+    "stem": "Adulto con tos productiva, fiebre prolongada, adelgazamiento, infiltrado pulmonar y adenopatías hiliares. La PPD mide 15 mm. ¿Cuál de estos resultados confirma bacteriológicamente tuberculosis pulmonar activa?",
+    "options": [
+      "Serología positiva para tuberculosis",
+      "Granulomas en biopsia ganglionar sin identificación microbiológica",
+      "Cultivo de esputo positivo e identificado como Mycobacterium tuberculosis",
+      "PPD positiva más PCR negativa en sangre"
+    ]
+  },
+  {
+    "originalId": "area-9:15",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Se controla con la misma prueba no treponémica cuantitativa, idealmente en el mismo laboratorio: si se inició con VDRL, se repite VDRL. Un descenso de 1:64 a 1:16 representa dos diluciones. No deben compararse directamente títulos de RPR y VDRL.",
+    "o": {
+      "A": "El FTA-Abs suele permanecer reactivo aun tras un tratamiento eficaz. No permite medir la respuesta por descenso de títulos.",
+      "B": "El TPHA también es treponémico y puede persistir positivo durante años. No sirve para este seguimiento cuantitativo.",
+      "D": "El Western blot no es el método para controlar la respuesta al tratamiento de la sífilis."
+    },
+    "src": "Ministerio de Salud de la Nación · Abordaje de la sífilis en personas adultas, seguimiento con pruebas no treponémicas",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/abordaje_de_la_sifilis_en_personas_adultas_2662024_0.pdf#page=24"
+  },
+  {
+    "originalId": "area-9:16",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El contacto con agua dulce potencialmente contaminada con orina de animales, seguido de fiebre, mialgias intensas e ictericia, orienta a leptospirosis. Se evalúa compromiso renal y hepático y se solicitan pruebas según el momento clínico.",
+    "o": {
+      "B": "Una hepatitis viral puede causar ictericia y náuseas, pero la exposición acuática y el predominio de mialgias en pantorrillas favorecen leptospirosis.",
+      "C": "La fiebre tifoidea se adquiere por ingestión de alimentos o agua contaminados y suele causar un cuadro febril entérico. No explica tan bien esta combinación.",
+      "D": "La malaria requiere exposición epidemiológica compatible, habitualmente en una zona con transmisión vectorial. El canotaje por sí mismo no implica ese riesgo."
+    },
+    "src": "Ministerio de Salud de la Nación · Leptospirosis: cómo reconocerla y prevenirla, exposición y manifestaciones clínicas",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/leptospirosis.pdf#page=2",
+    "stem": "Joven con fiebre aguda, mialgias intensas en pantorrillas, náuseas e ictericia una semana después de practicar canotaje en agua dulce tras una inundación. No viajó a zonas con malaria. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Leptospirosis",
+      "Hepatitis viral aguda",
+      "Fiebre tifoidea",
+      "Malaria"
+    ]
+  },
+  {
+    "originalId": "area-9:17",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La bedaquilina inhibe la ATP sintasa micobacteriana e interfiere con la producción de energía. Se usa en combinación dentro de esquemas seleccionados para tuberculosis resistente.",
+    "o": {
+      "B": "La isoniacida actúa sobre la síntesis de ácidos micólicos de la pared, no sobre la ATP sintasa.",
+      "C": "La rifampicina inhibe la ARN polimerasa dependiente de ADN.",
+      "D": "El etambutol inhibe arabinosiltransferasas implicadas en la síntesis de componentes de la pared micobacteriana."
+    },
+    "src": "FDA · Sirturo (bedaquilina), información de prescripción 2025, sección 12.4, mecanismo de acción",
+    "src_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204384s020lbl.pdf"
+  },
+  {
+    "originalId": "area-9:18",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Según la pauta argentina, si predominó la injuria hepatocelular se reintroduce primero rifampicina. Se controla el hepatograma antes de agregar otro fármaco, habitualmente tras 5–7 días. Luego de toxicidad moderada o grave no se reincorpora pirazinamida si se toleran rifampicina e isoniacida.",
+    "o": {
+      "B": "Empezar por isoniacida corresponde al algoritmo cuando predominó colestasis. El caso especifica un patrón hepatocelular.",
+      "C": "La pirazinamida tiene riesgo importante de hepatotoxicidad. Reintroducirla en primer lugar tras una reacción moderada no es la conducta indicada.",
+      "D": "Reiniciar simultáneamente los fármacos impide reconocer el responsable si reaparece la lesión y expone a nueva toxicidad."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina (2026), sección 5.4.2, reintroducción después de hepatotoxicidad",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf#page=138",
+    "stem": "Paciente con TB sensible y hepatotoxicidad moderada de patrón hepatocelular durante el tratamiento. Recibe un esquema alternativo supervisado; se descartaron otras causas y el hepatograma se normalizó. Según las pautas argentinas de 2026, ¿cómo iniciar la reintroducción de los fármacos hepatotóxicos?",
+    "options": [
+      "Reintroducir primero rifampicina y controlar el hepatograma antes de agregar isoniacida",
+      "Empezar siempre por isoniacida, sea cual sea el patrón de lesión",
+      "Empezar por pirazinamida",
+      "Reiniciar simultáneamente rifampicina, isoniacida y pirazinamida"
+    ]
+  },
+  {
+    "originalId": "area-9:19",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El IGRA mide la respuesta de interferón gamma a antígenos que no están presentes en la BCG. Un resultado positivo apoya infección, pero no diferencia por sí solo infección latente de enfermedad activa.",
+    "o": {
+      "A": "La baciloscopía busca bacilos en una muestra clínica cuando se sospecha enfermedad activa. No detecta infección latente.",
+      "B": "La PPD puede reaccionar por vacunación con BCG y requiere interpretación clínica. En personas vacunadas, la prueba sanguínea ofrece mayor especificidad frente a ese antecedente.",
+      "C": "Obtener esputo no mide la respuesta inmune a M. tuberculosis. El estudio de esputo se utiliza si hay sospecha de enfermedad respiratoria activa."
+    },
+    "src": "CDC · Testing for Tuberculosis: Blood Test, elección de prueba en personas vacunadas con BCG",
+    "src_url": "https://www.cdc.gov/tb/testing/blood-test.html",
+    "stem": "Adulto vacunado con BCG, en estudio por contacto con tuberculosis. ¿Qué prueba de infección tuberculosa tiene la ventaja de que la vacunación previa no causa un resultado positivo?",
+    "options": [
+      "Baciloscopia",
+      "Prueba PPD",
+      "Esputo",
+      "IGRA (Interferón-Gamma Release Assays)"
+    ]
+  },
+  {
+    "originalId": "area-9:20",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La linfadenitis tuberculosa puede dar adenopatías cervicales indoloras, progresivas y a veces fistulizadas. Una muestra del ganglio para estudio molecular, cultivo e histología ayuda a confirmar la causa.",
+    "o": {
+      "B": "La TB pleural suele producir derrame, dolor pleurítico o disnea. No explica directamente una masa ganglionar cervical fistulizada.",
+      "C": "La TB meníngea produce un síndrome neurológico subagudo, con cefalea y posible compromiso del sensorio o de pares craneales.",
+      "D": "La enfermedad osteoarticular suele dar dolor localizado y limitación funcional, no este patrón ganglionar."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina (2026), linfadenitis tuberculosa, evaluación de TB extrapulmonar",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf#page=46",
+    "stem": "Persona con VIH que presenta adenopatías cervicales indoloras de crecimiento progresivo, una de ellas fistulizada. En el estudio de posible tuberculosis extrapulmonar, ¿qué localización corresponde al cuadro?",
+    "options": [
+      "Tuberculosis ganglionar",
+      "Tuberculosis pleural",
+      "TBC meníngea",
+      "TBC ósea"
+    ]
+  },
+  {
+    "originalId": "area-9:21",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La isoniacida puede causar neuropatía periférica asociada al metabolismo de la vitamina B6. La piridoxina se indica como prevención en personas de riesgo, por ejemplo con diabetes, malnutrición o consumo problemático de alcohol.",
+    "o": {
+      "A": "El etambutol se asocia especialmente con neuropatía óptica. La tiamina no es la prevención específica de esta complicación por isoniacida.",
+      "C": "La rifampicina puede causar hepatotoxicidad e interacciones farmacológicas. El ácido fólico no previene la neuropatía típica del caso.",
+      "D": "La pirazinamida suele asociarse a hiperuricemia, artralgias y hepatotoxicidad. La vitamina C no es la profilaxis indicada."
+    },
+    "src": "Ministerio de Salud de la Nación · Pautas técnicas de tuberculosis en la Argentina (2026), capítulo 5, neuropatía periférica y piridoxina",
+    "src_url": "https://panel.aam.org.ar/img_up/24042026.0.pdf#page=141"
+  },
+  {
+    "originalId": "area-9:22",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "En personas con VIH, alrededor del 90 % de los episodios de neumonía por P. jirovecii ocurre con CD4 inferiores a 200/µL. La disnea progresiva y la tos no productiva son características, aunque para confirmar se requiere estudio específico.",
+    "o": {
+      "A": "La tuberculosis puede presentarse con cualquier recuento de CD4 y forma parte del diagnóstico diferencial, pero no tiene la distribución por CD4 descrita.",
+      "B": "La aspergilosis invasiva se relaciona especialmente con neutropenia prolongada y otros factores de riesgo. El cuadro y la asociación epidemiológica aquí apuntan a otra infección.",
+      "C": "La candidiasis esofágica produce sobre todo disfagia u odinofagia. No explica la neumonía intersticial con hipoxemia."
+    },
+    "src": "NIH · Guidelines for Opportunistic Infections in Adults and Adolescents With HIV, Pneumocystis Pneumonia, epidemiología y clínica",
+    "src_url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf",
+    "stem": "Persona con VIH avanzado, tos seca, disnea subaguda e infiltrados bilaterales difusos. ¿Qué neumonía oportunista ocurre en la gran mayoría de los casos con CD4 menores de 200/µL?",
+    "options": [
+      "Tuberculosis",
+      "Aspergilosis",
+      "Candidiasis esofágica",
+      "Neumonía por Pneumocystis jirovecii"
+    ]
+  },
+  {
+    "originalId": "area-9:23",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La fiebre con neutrófilos por debajo de 500/µL es una urgencia. En este paciente de alto riesgo se obtienen hemocultivos de inmediato y se inicia sin demora un antibiótico EV con actividad antipseudomónica según epidemiología local, como cefepima o piperacilina/tazobactam.",
+    "o": {
+      "B": "La transfusión de granulocitos no es el tratamiento inicial habitual y no reemplaza la cobertura antimicrobiana.",
+      "C": "Los hemocultivos son necesarios, pero esperar su resultado antes del antibiótico aumenta el riesgo de progresión a sepsis.",
+      "D": "La internación está indicada por el alto riesgo. La observación sin antibióticos resulta insuficiente aun sin un foco clínico identificable."
+    },
+    "src": "Douglas y cols. · Consensus guidelines for initial management of neutropenic fever (2025), evaluación y antibióticos empíricos",
+    "src_url": "https://onlinelibrary.wiley.com/doi/10.1111/imj.70248",
+    "stem": "Adulto en inducción por leucemia con fiebre de 38,5 °C y 400 neutrófilos/µL. Se prevé neutropenia prolongada. No hay foco evidente. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Tomar hemocultivos y comenzar sin demora antibiótico EV empírico antipseudomónico",
+      "Indicar primero transfusión de granulocitos",
+      "Tomar hemocultivos y esperar el resultado",
+      "Internar y observar sin antimicrobianos"
+    ]
+  },
+  {
+    "originalId": "area-9:24",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Dolutegravir con tenofovir y emtricitabina o lamivudina combina un inhibidor de integrasa de segunda generación con dos análogos nucleós(t)idos. En coinfección con VHB, tenofovir más emtricitabina o lamivudina aporta dos fármacos activos contra VHB.",
+    "o": {
+      "A": "Un inhibidor de proteasa potenciado puede ser útil en situaciones particulares, pero no es el componente preferido de rutina en este escenario sin resistencia conocida.",
+      "B": "La monoterapia con un inhibidor no nucleósido es inadecuada y favorece el fracaso virológico.",
+      "D": "La combinación de un inhibidor de proteasa con uno de entrada no es un esquema inicial estándar y no proporciona la base requerida contra VHB."
+    },
+    "src": "NIH · Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV, tabla 6a (2026)",
+    "src_url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-arv/tables-adult-adolescent-arv.pdf#page=19",
+    "stem": "Adulto con VIH y hepatitis B crónica, sin tratamiento previo ni exposición a cabotegravir de acción prolongada, con función renal conservada y sin resistencia conocida. ¿Qué esquema inicial cubre ambas infecciones?",
+    "options": [
+      "Un inhibidor de proteasa potenciado con lamivudina sola",
+      "Un inhibidor no nucleósido en monoterapia",
+      "Dolutegravir más tenofovir y emtricitabina o lamivudina",
+      "Inhibidor de proteasa más inhibidor de entrada"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Corresponde actualizar la vacuna doble bacteriana del adulto porque transcurrieron más de diez años. Es una indicación de calendario; la cirugía electiva sin herida no genera por sí sola indicación de inmunoglobulina.",
+    "o": {
+      "A": "Pasaron 18 años desde el refuerzo documentado. El esquema primario completo no elimina la indicación de refuerzo decenal en el calendario argentino.",
+      "C": "La inmunoglobulina se reserva para ciertas exposiciones con riesgo tetánico según la herida y los antecedentes vacunales. No se justifica en esta consulta.",
+      "D": "La inmunoglobulina aislada no actualiza la inmunidad activa ni corresponde por una cirugía limpia programada."
+    },
+    "src": "Ministerio de Salud de la Nación · Calendario de vacunación, personas de 15 a 64 años, refuerzo de doble bacteriana",
+    "src_url": "https://www.argentina.gob.ar/salud/vacunas/vacunacion-adultos",
+    "stem": "Adulto de 45 años en evaluación para cirugía abdominal electiva. No tiene una herida de riesgo. Completó el esquema antitetánico y su última dosis documentada fue a los 27 años. Según el calendario argentino, ¿qué corresponde?",
+    "options": [
+      "Ninguna intervención",
+      "Aplicar un refuerzo de doble bacteriana del adulto",
+      "Vacuna e inmunoglobulina antitetánica como requisito quirúrgico",
+      "Solo inmunoglobulina antitetánica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Mantener las uñas cortas, evitar el rascado y lavar las manos reduce las excoriaciones y el riesgo de infección secundaria. Conviene consultar por enrojecimiento creciente, dolor, calor local o supuración.",
+    "o": {
+      "A": "Los antibióticos profilácticos no previenen de rutina la sobreinfección de una varicela no complicada. Se evalúan si aparecen signos de infección bacteriana.",
+      "B": "Prohibir el baño no protege las lesiones. La higiene suave puede ayudar con el prurito y el cuidado de la piel.",
+      "D": "Abrir las vesículas lesiona la barrera cutánea y favorece la infección."
+    },
+    "src": "CDC · How to Treat Chickenpox, prevención de la infección de las lesiones",
+    "src_url": "https://www.cdc.gov/chickenpox/treatment/index.html",
+    "stem": "En un niño con varicela no complicada, ¿qué medida de cuidado de la piel ayuda a evitar lesiones por rascado y sobreinfección bacteriana?",
+    "options": [
+      "Antibiótico oral profiláctico",
+      "Prohibir el baño",
+      "Mantener las uñas cortas, reducir el rascado y lavar las manos",
+      "Destapar cada vesícula con una aguja"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La intoxicación alimentaria estafilocócica suele comenzar bruscamente entre 30 minutos y ocho horas después de comer, con náuseas, vómitos, cólicos y a veces diarrea. El cuadro compartido tras cuatro horas es compatible.",
+    "o": {
+      "A": "La salmonelosis suele tener incubación más larga y puede acompañarse de fiebre. El comienzo simultáneo y rápido dominado por vómitos favorece intoxicación por toxina preformada.",
+      "C": "La shigelosis suele acompañarse de fiebre y diarrea inflamatoria, a veces con sangre. El inicio a las cuatro horas es menos característico.",
+      "D": "Escherichia coli comprende varios patotipos; la presentación abrupta con vómitos a pocas horas de la comida sugiere más una intoxicación estafilocócica entre estas opciones."
+    },
+    "src": "CDC · About Staph Food Poisoning, síntomas e intervalo de incubación",
+    "src_url": "https://www.cdc.gov/staph-food-poisoning/about/",
+    "stem": "Dos adultos presentan vómitos bruscos y diarrea acuosa sin fiebre ni sangre cuatro horas después de compartir un helado. ¿Cuál es la causa más probable entre las opciones?",
+    "options": [
+      "Salmonella Enteritidis",
+      "Staphylococcus aureus",
+      "Shigella spp.",
+      "Escherichia coli enterotoxigénica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:4",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Ante una exposición significativa en una embarazada sin evidencia de inmunidad, CDC recomienda VariZIG cuanto antes y hasta diez días después de la exposición. Puede prevenir o atenuar la enfermedad.",
+    "o": {
+      "A": "La vacuna a virus vivo atenuado está contraindicada durante la gestación. Puede plantearse la vacunación posparto si sigue siendo susceptible.",
+      "B": "Los antibióticos actúan contra bacterias y no previenen la varicela tras la exposición.",
+      "C": "La profilaxis se indica antes de que aparezca la enfermedad. La presencia de vesículas obliga a evaluar tratamiento, no a esperar para hacer profilaxis."
+    },
+    "src": "CDC · Clinical Guidance for People at Risk for Severe Varicella, profilaxis posexposición con VariZIG",
+    "src_url": "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html",
+    "stem": "Según CDC, una embarazada susceptible con IgG negativa tuvo contacto estrecho significativo con varicela ayer. Está asintomática. ¿Qué profilaxis posexposición se recomienda en EE. UU. cuando está disponible?",
+    "options": [
+      "Vacuna viva contra la varicela",
+      "Antibióticos",
+      "Esperar la aparición de vesículas para indicar profilaxis",
+      "Inmunoglobulina específica contra varicela-zóster lo antes posible"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La vesícula biliar es el sitio clásico de persistencia en portadores crónicos, en especial si hay litiasis. La eliminación por las heces puede continuar después de la recuperación clínica.",
+    "o": {
+      "A": "Los divertículos del colon no son la localización característica de la portación crónica de S. Typhi.",
+      "C": "El intestino delgado participa en la infección aguda. No es la respuesta clásica para el sitio anatómico de persistencia crónica.",
+      "D": "La eliminación fecal no implica que el colon sea el principal sitio de persistencia. El reservorio epidemiológico es humano y la pregunta se refiere a la localización dentro del portador."
+    },
+    "src": "British Infection Association · Guidelines for the diagnosis and management of enteric fever (2022), portación crónica",
+    "src_url": "https://www.britishinfection.org/application/files/6816/5461/2016/EFpublished__guidance_13042022.pdf#page=14",
+    "stem": "En una persona portadora crónica de Salmonella enterica serovar Typhi, ¿qué sitio anatómico se asocia clásicamente con la persistencia de la bacteria?",
+    "options": [
+      "Los divertículos del colón",
+      "Vesícula biliar",
+      "Intestino delgado",
+      "Intestino grueso"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:6",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La vancomicina EV es una opción para bacteriemia por SAMR susceptible. Además se requiere controlar el foco, retirar el catéter infectado, documentar la negativización de hemocultivos y evaluar endocarditis o focos secundarios.",
+    "o": {
+      "A": "La cefalotina no es activa contra SAMR. Agregar gentamicina no corrige esa limitación y aumenta el riesgo de nefrotoxicidad.",
+      "B": "El imipenem no ofrece cobertura adecuada para una bacteriemia por S. aureus resistente a meticilina.",
+      "C": "Ampicilina/sulbactam no supera la resistencia a meticilina. No corresponde como tratamiento dirigido."
+    },
+    "src": "Tong y cols. · Management of Staphylococcus aureus Bacteremia: A Review, JAMA (2025), tratamiento del SAMR y control del foco",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/40193249/",
+    "stem": "Adulto con bacteriemia asociada a catéter por Staphylococcus aureus resistente a meticilina, sensible a vancomicina. Además de retirar el catéter y estudiar complicaciones, ¿qué antibiótico dirigido corresponde entre estas opciones?",
+    "options": [
+      "Cefalotina con gentamicina",
+      "Imipenem",
+      "Ampicilina con sulbactam",
+      "Vancomicina intravenosa"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-6:7",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La esterasa leucocitaria positiva en la primera porción de orina documenta inflamación uretral. Puede usarse esa muestra para pruebas moleculares sin hisopado. Según CDC, con 70 kg y clamidia no descartada corresponden ceftriaxona 500 mg IM una vez y doxiciclina 100 mg oral cada 12 horas por siete días.",
+    "o": {
+      "A": "La penicilina benzatínica se emplea para sífilis, pero no aporta cobertura empírica adecuada para gonorrea uretral.",
+      "C": "La clindamicina no constituye cobertura estándar para clamidia y esta combinación no es el esquema empírico recomendado.",
+      "D": "La cefixima es alternativa en determinadas circunstancias, pero el metronidazol no trata la clamidia. La ceftriaxona está disponible en el caso."
+    },
+    "src": "CDC · STI Treatment Guidelines, Urethritis and Cervicitis, diagnóstico en primera orina y cobertura empírica",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+    "stem": "Varón de 70 kg con antecedente de secreción uretral purulenta, sin secreción visible hoy. Rechaza hisopado uretral, acepta muestra de primera orina y la esterasa leucocitaria es positiva. Sin microscopía inmediata ni alergias. Se envía prueba molecular para gonococo y clamidia. Según CDC, ¿qué tratamiento empírico corresponde?",
+    "options": [
+      "Penicilina benzatínica más doxiciclina",
+      "Ceftriaxona más doxiciclina",
+      "Espectinomicina más clindamicina",
+      "Cefixima más metronidazol"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
