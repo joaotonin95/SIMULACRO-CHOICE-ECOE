@@ -21788,6 +21788,378 @@
       "Sífilis ocular",
       "Toxoplasmosis ocular"
     ]
+  },
+  {
+    "originalId": "area-17:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Conviene preguntar por frotamiento ocular repetido o vigoroso y desalentar ese hábito. Si hay picazón, tratar su causa ayuda a evitar el estímulo mecánico sobre la córnea.",
+    "o": {
+      "A": "Los anteojos corrigen el defecto refractivo y no ejercen presión sobre la córnea.",
+      "C": "La iluminación artificial al leer no es el factor mecánico asociado con la ectasia.",
+      "D": "Los lentes con filtro UV no provocan frotamiento ni se consideran un factor de riesgo de queratocono."
+    },
+    "src": "Mayo Clinic, Queratocono, factores de riesgo (2026)",
+    "src_url": "https://www.mayoclinic.org/es/diseases-conditions/keratoconus/symptoms-causes/syc-20351352",
+    "stem": "En un adolescente con queratocono, ¿qué hábito conviene identificar y desalentar por su asociación con la progresión de la ectasia?",
+    "options": [
+      "Usar anteojos para leer",
+      "Frotarse los ojos con frecuencia",
+      "Leer con luz artificial",
+      "Usar lentes con filtro ultravioleta"
+    ]
+  },
+  {
+    "originalId": "area-17:3",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La fiebre con bacteriemia por estreptococo del grupo viridans en dos juegos separados y una vegetación valvular apoya endocarditis infecciosa. Las manchas de Roth son un fenómeno inmunológico compatible, aunque inespecífico.",
+    "o": {
+      "A": "La toxocariasis ocular puede producir un granuloma retiniano. No explica la bacteriemia con vegetación.",
+      "B": "La sífilis secundaria puede comprometer el ojo, pero el aislamiento bacteriano repetido y la vegetación señalan un foco endocárdico.",
+      "D": "La retinopatía diabética puede producir hemorragias retinianas. No explica la fiebre ni los hallazgos microbiológicos y ecográficos."
+    },
+    "src": "Duke-ISCVID 2023, criterios para endocarditis infecciosa, tablas 1 y 2",
+    "src_url": "https://www.iscvid.org/wp-content/uploads/2023/07/2023-The-2023-Duke-ISCVID-Criteria-for-Infective-Endocarditis-Fowler-CID-May-4-2023-Final.pdf#page=4",
+    "stem": "Un adulto con fiebre prolongada y pérdida de peso presenta hemorragias retinianas con centro pálido (manchas de Roth). Dos juegos de hemocultivos separados aíslan Streptococcus sanguinis y el ecocardiograma muestra una vegetación mitral. ¿Qué diagnóstico integra estos hallazgos?",
+    "options": [
+      "Toxocara",
+      "Sífilis secundaria",
+      "Endocarditis bacteriana",
+      "Retinopatía diabética"
+    ]
+  },
+  {
+    "originalId": "area-17:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Una presión de 14 mmHg está dentro del intervalo de referencia habitual, aproximadamente 10 a 21 mmHg. Una medición aislada no confirma ni descarta glaucoma.",
+    "o": {
+      "B": "22 mmHg queda por encima del intervalo habitual, aunque el diagnóstico requiere integrar otros hallazgos.",
+      "C": "30 mmHg es un valor elevado y requiere evaluación en su contexto clínico.",
+      "D": "5 mmHg es un valor bajo, compatible con hipotonía ocular."
+    },
+    "src": "MedlinePlus, Tonometría, interpretación de los resultados",
+    "src_url": "https://www.medlineplus.gov/ency/article/003447.htm",
+    "stem": "¿Cuál de estas mediciones por tonometría se encuentra dentro del intervalo de referencia habitual de presión intraocular en adultos?",
+    "options": [
+      "14 mmHg",
+      "22 mmHg",
+      "30 mmHg",
+      "5 mmHg"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-8:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La midriasis es dilatación pupilar. Tras una contusión ocular puede haber desgarro del esfínter del iris; al comparar ambas pupilas hay que mantener igual iluminación.",
+    "o": {
+      "A": "Un diámetro aislado de 2 a 5 mm no define dilatación patológica sin considerar iluminación y pupila contralateral.",
+      "C": "Una pupila pequeña corresponde a miosis, no a midriasis.",
+      "D": "El reflejo puede estar disminuido o ausente si se lesionó el esfínter. La reactividad y el diámetro son características distintas."
+    },
+    "src": "EyeWiki, Anterior Segment Trauma, evaluación pupilar y lesión del esfínter del iris",
+    "src_url": "https://eyewiki.aao.org/Anterior_Segment_Trauma%3A_Evaluation%2C_Considerations_and_Initial_Management",
+    "stem": "Después de una contusión ocular se observa midriasis unilateral por lesión del esfínter del iris. Con ambos ojos bajo la misma iluminación, ¿qué hallazgo describe la midriasis?",
+    "options": [
+      "Diámetro entre 2 y 5 mm",
+      "La pupila del ojo lesionado está dilatada respecto de la contralateral.",
+      "Diámetro menor a 2 mm.",
+      "Ausencia de reflejo pupilar."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-8:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Los campos temporales se proyectan en las hemirretinas nasales. Sus fibras cruzan en el quiasma, donde una lesión central puede producir hemianopsia bitemporal.",
+    "o": {
+      "A": "La lesión del nervio óptico derecho genera un defecto monocular derecho.",
+      "B": "El tracto óptico izquierdo conduce el hemicampo derecho de ambos ojos. Su lesión produce un defecto homónimo.",
+      "D": "Una lesión focal del labio superior de la cisura calcarina afecta el campo inferior contralateral y no ambos campos temporales."
+    },
+    "src": "StatPearls, Anatomy, Head and Neck: Eye Nerves, vía óptica",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549919/"
+  },
+  {
+    "originalId": "area-18:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El insomnio es un efecto adverso frecuente del bupropión. Conviene revisar el horario de las tomas si aparece después de iniciar el tratamiento.",
+    "o": {
+      "B": "El perfil habitual es activador; la somnolencia no es la manifestación característica entre estas opciones.",
+      "C": "Puede aumentar el peso al dejar de fumar, pero eso no lo convierte en el efecto característico del bupropión.",
+      "D": "La disfunción sexual se asocia más a otros antidepresivos, en especial serotoninérgicos."
+    },
+    "src": "Ministerio de Salud de la Nación, Guía de práctica clínica de tratamiento de la adicción al tabaco, bupropión",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/gpc-tabaco-breve-08-2024.pdf#page=20",
+    "stem": "En una persona que inicia bupropión para dejar de fumar, ¿cuál de estas manifestaciones es un efecto adverso frecuente que conviene anticipar?",
+    "options": [
+      "Insomnio",
+      "Somnolencia",
+      "Aumento de peso",
+      "Disfunción sexual"
+    ]
+  },
+  {
+    "originalId": "area-18:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El artículo 23 asigna estas decisiones al equipo de salud sin autorización judicial previa. Si la internación fue involuntaria, corresponde informar al juez. La ley contempla una excepción para internaciones del artículo 34 del Código Penal.",
+    "o": {
+      "B": "La obligación de informar no equivale a obtener autorización judicial previa para cada alta o salida.",
+      "C": "El control judicial protege derechos durante la internación involuntaria. No concentra en el juez la decisión clínica ordinaria de externación.",
+      "D": "La ley atribuye la facultad al equipo de salud, no exclusivamente al psiquiatra condicionado a una autorización previa."
+    },
+    "src": "Ley argentina 26.657, artículo 23, alta, externación y permisos de salida",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/s2d1.libro_.ley_26.657_salud_mentalweb.pdf#page=20",
+    "stem": "En una internación involuntaria por salud mental en la Argentina, fuera del supuesto del artículo 34 del Código Penal, ¿a quién atribuye el artículo 23 de la Ley 26.657 la decisión clínica de alta, externación o permiso de salida?",
+    "options": [
+      "Al equipo de salud, sin autorización judicial previa y con el deber de informar al juez.",
+      "Equipo de salud con autorización del juez",
+      "El juez",
+      "Únicamente el psiquiatra con autorización del juez"
+    ]
+  },
+  {
+    "originalId": "area-18:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El temblor, la diaforesis y las alucinaciones tras interrumpir bruscamente el alcohol orientan a abstinencia. Una benzodiacepina como lorazepam controla los síntomas y reduce el riesgo de convulsiones; la tiamina previene complicaciones carenciales. Requiere vigilancia clínica.",
+    "o": {
+      "A": "Las vitaminas solas no controlan la hiperexcitabilidad ni previenen adecuadamente las convulsiones de abstinencia.",
+      "C": "El disulfiram puede emplearse en prevención de recaídas en pacientes seleccionados; no trata la abstinencia aguda.",
+      "D": "La hidratación puede ser necesaria, pero no reemplaza el tratamiento específico de la abstinencia sintomática."
+    },
+    "src": "ASAM, Clinical Practice Guideline on Alcohol Withdrawal Management, tratamiento hospitalario",
+    "src_url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "stem": "Un hombre de 48 años con consumo diario elevado de alcohol queda internado por pancreatitis y deja de beber de golpe. A las 48 horas presenta temblor, diaforesis, agitación y alucinaciones visuales. Además del monitoreo y sostén, ¿qué tratamiento corresponde para la abstinencia y la prevención de complicaciones carenciales?",
+    "options": [
+      "Complejo vitamínico B",
+      "Lorazepam y tiamina",
+      "Disulfiram",
+      "Hidratación y antitérmicos"
+    ]
+  },
+  {
+    "originalId": "area-18:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El apetito puede disminuir o aumentar durante un episodio depresivo mayor, con o sin cambios de peso. Este síntoma no es obligatorio para el diagnóstico.",
+    "o": {
+      "A": "En algunos pacientes se conserva, pero afirmar que siempre permanece igual desconoce ambas variaciones posibles.",
+      "C": "El aumento puede ocurrir, pero también hay pacientes con hiporexia.",
+      "D": "La disminución es frecuente, aunque también puede haber aumento."
+    },
+    "src": "Manual Merck, Depressive Disorders, criterios del episodio depresivo mayor",
+    "src_url": "https://www.merckmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+    "stem": "¿Cómo puede modificarse el apetito durante un episodio depresivo mayor?",
+    "options": [
+      "Siempre se conserva",
+      "Puede disminuir o aumentar",
+      "Solo puede aumentar",
+      "Solo puede disminuir"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-7:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Un delirio persecutorio persistente por más de un mes con funcionamiento relativamente preservado fuera de ese tema orienta a trastorno delirante, una vez descartadas sustancias, enfermedad médica y otras causas psiquiátricas.",
+    "o": {
+      "A": "El delirium altera atención y conciencia, con comienzo agudo y evolución fluctuante.",
+      "B": "La manía requiere un síndrome afectivo con aumento de actividad o energía, ausente en el caso.",
+      "C": "El trastorno psicótico breve dura menos de un mes y no explica seis meses de evolución."
+    },
+    "src": "Manual MSD, Delusional Disorder, criterios clínicos",
+    "src_url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/delusional-disorder?ruleredirectid=741ruleredirectid%3D450",
+    "stem": "Adulto con convicción persecutoria fija desde hace seis meses, funcionamiento conservado fuera del tema delirante y sin síntomas negativos, desorganización, episodio afectivo ni consumo de sustancias. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Delirium",
+      "Episodio maníaco",
+      "Trastorno psicótico breve",
+      "Trastorno delirante"
+    ]
+  },
+  {
+    "originalId": "area-19:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Un catarro leve con buen estado general no obliga a postergar una dosis indicada de doble bacteriana. Se verifica el esquema y se aplica si corresponde.",
+    "o": {
+      "B": "No hace falta esperar la desaparición de todos los síntomas respiratorios leves.",
+      "C": "Una infección leve de vías aéreas superiores no es una contraindicación de esta vacuna.",
+      "D": "Una demora fija de siete días no aporta beneficio cuando el cuadro es leve y la dosis está indicada."
+    },
+    "src": "Ministerio de Salud de la Nación, Manual del vacunador, falsas contraindicaciones",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2018-10/0000000437cnt-2011-10_biblio-manual-vacunador_2011.pdf#page=23",
+    "stem": "Un adulto de 36 años tiene indicado un refuerzo de doble bacteriana. Presenta catarro leve, está afebril, en buen estado general y sin antecedentes de reacción grave a la vacuna. ¿Qué conducta corresponde hoy?",
+    "options": [
+      "Puede vacunarse",
+      "Debe esperar a estar asintomático",
+      "Está contraindicada",
+      "Postergar la vacuna por siete días aunque el catarro sea leve."
+    ]
+  },
+  {
+    "originalId": "area-19:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "A los 16 años puede consentir el test de VIH en forma autónoma y confidencial. Tras una exposición reciente también se evalúa de inmediato la necesidad de profilaxis posexposición; un test basal negativo no excluye transmisión en ese episodio.",
+    "o": {
+      "B": "El consentimiento de los padres no es requisito para realizar el test a esa edad.",
+      "C": "Omitir la oferta de test impide conocer el estado basal y planificar seguimiento.",
+      "D": "Derivar no reemplaza la oferta de test ni debe demorar la evaluación de una exposición reciente."
+    },
+    "src": "Ministerio de Salud de la Nación, Cómo saber si tenés VIH, acceso al test en adolescentes",
+    "src_url": "https://www.argentina.gob.ar/salud/vih-sida/como-saber-si-tenes-vih",
+    "stem": "Una persona de 16 años consulta en la Argentina después de que se rompió el preservativo. Además de evaluar de inmediato la profilaxis posexposición y otras medidas preventivas según el riesgo, ¿qué corresponde respecto del test basal de VIH?",
+    "options": [
+      "Ofrecer el test con el consentimiento de la propia persona adolescente.",
+      "Pedir serología con consentimiento de los padres",
+      "No realizar ningún estudio",
+      "Derivar a infectología"
+    ]
+  },
+  {
+    "originalId": "area-19:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La circunferencia de cintura es una longitud obtenida directamente con cinta y sirve como indicador de adiposidad central. Se mide con técnica estandarizada al final de una espiración habitual.",
+    "o": {
+      "B": "El IMC se calcula con peso y talla y no informa por sí solo dónde se distribuye la grasa.",
+      "C": "El peso se mide con balanza y se expresa en kilogramos.",
+      "D": "La relación cintura-cadera requiere dos perímetros y una división; es un cociente sin unidades."
+    },
+    "src": "OMS/OPS, Manual STEPS, medición del perímetro de cintura",
+    "src_url": "https://www3.paho.org/hq/dmdocuments/2009/STEPSmanualES.pdf#page=172",
+    "stem": "¿Qué medición antropométrica, expresada en centímetros y obtenida con una cinta alrededor del abdomen, permite valorar adiposidad central sin calcular un cociente?",
+    "options": [
+      "Circunferencia de la cintura",
+      "IMC",
+      "Peso",
+      "Relación cintura-cadera"
+    ]
+  },
+  {
+    "originalId": "area-19:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Comentar un diagnóstico identificable en un ascensor al alcance de terceros vulnera el deber de reserva sobre la información clínica. Ese deber alcanza a quienes acceden a los datos por su trabajo.",
+    "o": {
+      "A": "La autonomía protege las decisiones de la persona sobre su atención. El hecho describe divulgación de datos.",
+      "C": "La asistencia protege el acceso a la atención profesional; no se describe una negativa de atención.",
+      "D": "El trato digno es otro derecho. La obligación específica vinculada con la difusión del diagnóstico es la confidencialidad."
+    },
+    "src": "Ley argentina 26.529, artículo 2 inciso d, confidencialidad",
+    "src_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26529-160432/actualizacion",
+    "stem": "Personal de un hospital conversa en el ascensor sobre el diagnóstico de una paciente identificable, al alcance de terceros ajenos a su atención. ¿Qué derecho de la Ley 26.529 protege específicamente la reserva de esta información?",
+    "options": [
+      "Autonomía",
+      "Confidencialidad",
+      "Asistencia",
+      "Trato digno y respetuoso"
+    ]
+  },
+  {
+    "originalId": "area-19:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La USPSTF recomienda medir la presión en adultos desde los 18 años. Si resulta elevada, se confirma fuera del consultorio antes de iniciar tratamiento en el contexto de pesquisa habitual.",
+    "o": {
+      "B": "La ergometría no mide la presión basal como método de detección de hipertensión.",
+      "C": "La TC coronaria no es una prueba de pesquisa de hipertensión.",
+      "D": "La troponina se usa para investigar lesión miocárdica en un contexto clínico apropiado; no detecta hipertensión asintomática."
+    },
+    "src": "USPSTF, Hypertension in Adults: Screening, recomendación y aplicación",
+    "src_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening/",
+    "stem": "Adulto de 28 años sin síntomas ni diagnóstico previo de hipertensión. Según USPSTF, ¿qué práctica de pesquisa cardiovascular está indicada en esta consulta?",
+    "options": [
+      "Medir la presión arterial con técnica estandarizada",
+      "Solicitar ergometría de rutina",
+      "Solicitar TC coronaria de rutina",
+      "Pedir troponina de alta sensibilidad"
+    ]
+  },
+  {
+    "originalId": "area-19:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El médico de familia brinda atención integral y continua, coordinada según las necesidades de la persona. La responsabilidad longitudinal comprende prevención, problemas agudos y seguimiento de condiciones crónicas.",
+    "o": {
+      "A": "La especialidad no se restringe a un único tipo de problema ni a un órgano.",
+      "C": "Negar características definitorias omite competencias como continuidad, integralidad y coordinación.",
+      "D": "La atención de episodios agudos es solo una parte del trabajo longitudinal."
+    },
+    "src": "WONCA Europe, European Definition of General Practice/Family Medicine, continuidad longitudinal",
+    "src_url": "https://www.woncaeurope.org/file/41f61fb9-47d5-4721-884e-603f4afa6588/WONCA_European_Definitions_2_v7.pdf#page=2"
+  },
+  {
+    "originalId": "area-19:7",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El artículo 91 incluye expresamente la pérdida de la capacidad de engendrar o concebir entre los resultados clasificados como lesiones gravísimas.",
+    "o": {
+      "A": "La afectación de la función reproductiva describe el daño, pero no es la categoría de gravedad solicitada.",
+      "B": "Una pérdida funcional de esta magnitud no encuadra en la categoría residual de lesiones leves.",
+      "C": "El debilitamiento permanente de una función se distingue de la pérdida expresamente contemplada en el artículo 91."
+    },
+    "src": "Código Penal argentino, Ley 11.179, artículo 91, texto actualizado",
+    "src_url": "https://www.argentina.gob.ar/normativa/nacional/ley-11179-16546/actualizacion"
+  },
+  {
+    "originalId": "area-19:8",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Se clasifica a personas inicialmente sin infarto según una exposición ya elegida y se las sigue hacia adelante para detectar casos incidentes. Es una cohorte prospectiva.",
+    "o": {
+      "A": "En un ensayo aleatorizado el investigador asigna la intervención al azar; aquí solo registra la dieta.",
+      "C": "En casos y controles se selecciona según el desenlace y se reconstruye la exposición previa.",
+      "D": "Un estudio transversal mide exposición y desenlace en un corte, sin seguir a la cohorte para observar incidencia."
+    },
+    "src": "CDC, Field Epidemiology Manual, Designing and Conducting Analytic Studies in the Field",
+    "src_url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
+    "stem": "Un equipo registra la adherencia habitual a la dieta mediterránea en personas sin infarto previo, sin asignarles una dieta. Las sigue durante cinco años para comparar la incidencia de infarto según la exposición inicial. ¿Qué diseño utilizó?",
+    "options": [
+      "Ensayo clínico aleatorizado",
+      "Estudio de cohorte prospectivo",
+      "Estudio de casos y controles",
+      "Estudio transversal"
+    ]
+  },
+  {
+    "originalId": "area-19:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La eficacia clínica es el beneficio que logra una intervención en condiciones ideales y controladas. Aquí se mide un desenlace en participantes de un ensayo.",
+    "o": {
+      "A": "La efectividad refiere al desempeño en condiciones habituales de atención.",
+      "C": "La potencia compara la dosis o concentración necesaria para alcanzar un efecto determinado.",
+      "D": "La actividad intrínseca describe la capacidad de un ligando de activar su receptor; no cuantifica el beneficio clínico del ensayo."
+    },
+    "src": "Manual MSD, Evaluating Drug Efficacy and Safety, eficacia y efectividad",
+    "src_url": "https://www.msdmanuals.com/professional/clinical-pharmacology/concepts-in-pharmacotherapy/evaluating-drug-efficacy-and-safety",
+    "stem": "En un ensayo clínico bajo condiciones ideales y controladas se mide cuánto reduce un fármaco el riesgo de un desenlace clínico. ¿Cómo se denomina ese beneficio?",
+    "options": [
+      "Efectividad",
+      "Eficacia",
+      "Potencia farmacológica",
+      "Actividad intrínseca"
+    ]
+  },
+  {
+    "originalId": "area-19:10",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El denominador del valor predictivo positivo incluye a todas las personas con test positivo. Se divide el número de verdaderos positivos por la suma de verdaderos y falsos positivos.",
+    "o": {
+      "B": "Entre quienes dan negativo, la proporción sin enfermedad corresponde al valor predictivo negativo.",
+      "C": "Entre quienes dan positivo, la proporción sin enfermedad es el complemento del valor predictivo positivo.",
+      "D": "Entre quienes dan negativo, la proporción con enfermedad es el complemento del valor predictivo negativo."
+    },
+    "src": "Johns Hopkins Center for Health Security, Understanding the Accuracy of Diagnostic and Serology Tests, valores predictivos",
+    "src_url": "https://centerforhealthsecurity.org/sites/default/files/2022-11/201207-sensitivity-specificty-factsheet.pdf#page=3"
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
