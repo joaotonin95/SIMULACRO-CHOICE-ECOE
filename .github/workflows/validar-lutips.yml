@@ -1,0 +1,21 @@
+name: Validar biblioteca LUTIPS
+on:
+  push:
+    paths:
+      - 'lutips.html'
+      - 'lutips/**'
+      - 'app.js'
+      - 'tests/lutips.test.cjs'
+      - '.github/workflows/validar-lutips.yml'
+  pull_request:
+  workflow_dispatch:
+jobs:
+  lutips-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validar importação integral e revisão científica separada
+        run: node tests/lutips.test.cjs
