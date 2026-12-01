@@ -13,30 +13,7 @@ for(const [id,n,j,stem,opt,why,o,src,src_url] of [["iar-2026-completo",3,2,"Homb
 
 for(const [id,n,j,stem,opt,why,wrong,src,src_url] of []){const q=EX.find(e=>e.id===id).qs.find(q=>q.n===n);q.q=(stem||q.q)+' [Adaptada para estudio.]';q.o[j]=opt;if(id==='area-5'&&n===20)q.o[3]='Anticuerpos anti-transglutaminasa';const o={};q.o.forEach((_,i)=>{if(i!==j)o['ABCDE'[i]]=wrong.shift()});KEY[id][n]={a:'ABCDE'[j],why,o,src,src_url,status:'fundamentada',calificable:true};}
 
-const clinicalRevisions = [
-  {
-    ids:[['area-20',4]],stem:'Se prescribe vancomicina IV 1 g, diluida hasta un volumen final de 200 mL, a pasar en 2 horas. ¿A qué velocidad se programa la bomba?',
-    options:['200 mL/h','50 mL/h','100 mL/h','150 mL/h'],a:'C',
-    why:'200 mL divididos por 2 horas dan 100 mL/h. La concentración es 5 mg/mL y se administran aproximadamente 8,3 mg/min.',
-    o:{A:'Completaría la infusión en una hora.',B:'Demoraría cuatro horas.',D:'Demoraría 80 minutos.'},
-    src:'FDA, Vancomycin Injection, sección 2',src_url:'https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/050671s032lbl.pdf'
-  },
-  {
-    ids:[['area-20',8]],stem:'Varón de 62 años con diabetes tipo 2, hipertensión confirmada y cociente albúmina/creatinina urinario persistentemente en 410 mg/g. Potasio normal. ¿Qué clase debe integrar el tratamiento inicial por su beneficio renal?',
-    options:['Betabloqueante','IECA o ARA II','Tiazida como única medida de protección renal','Solo cambios del estilo de vida'],a:'B',
-    why:'En diabetes con hipertensión y albuminuria grave, la ADA recomienda un IECA o un ARA II a la máxima dosis tolerada, con control de creatinina y potasio.',
-    o:{A:'Puede tener una indicación cardíaca, pero no aporta la protección renal específica solicitada.',C:'Sirve para controlar la presión y puede combinarse, pero no sustituye el bloqueo del sistema renina-angiotensina en este caso.',D:'Los cambios de hábitos acompañan al tratamiento farmacológico.'},
-    src:'ADA Standards of Care in Diabetes 2026, recomendación 10.10',src_url:'https://doi.org/10.2337/dc26-S010'
-  }
-];
-for (const {ids, stem, options, ...key} of clinicalRevisions) {
-  for (const [id, number] of ids) {
-    const question = EX.find(exam => exam.id === id).qs.find(q => q.n === number);
-    question.q = stem + ' [Adaptada para estudio.]';    question.reviewVersion = 'nov26';
-    question.o = options;
-    KEY[id][number] = {...key, status:'fundamentada', calificable:true};
-  }
-}
+
 
 const additionalRevisions = [
 {"id":"iar-2026-completo","n":21,"stem":"Un estudiante de 19 años presenta fiebre, meningismo y púrpura de rápida progresión. El Gram del LCR informa diplococos gramnegativos. ¿Cuál es el agente más probable?","a":"C","why":"Neisseria meningitidis es un diplococo gramnegativo. El neumococo es grampositivo, Listeria es un bacilo grampositivo y H. influenzae es un cocobacilo.","src":"Chapter 14: Meningococcal Disease | Pink Book | CDC","src_url":"https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-14-meningococcal-disease.html"},
@@ -51,8 +28,6 @@ for (const {id, n, stem, options, ...key} of additionalRevisions) {
 }
 
 const specialtyRevisions = [
-{"id":"area-19","n":11,"stem":"Un fumador que aún consume cigarrillos fijó una fecha de abandono dentro de dos semanas y armó un plan para ese día. En el modelo de etapas de cambio, ¿en qué etapa se encuentra respecto del abandono completo?","a":"B","why":"La intención de actuar en los próximos 30 días acompañada de un plan concreto corresponde a preparación. La etapa de acción comienza con el cambio de conducta definido, aquí el abandono completo.","src":"## 3. ASSESS READINESS TO QUIT","src_url":"https://smokingcessationleadership.ucsf.edu/sites/smokingcessationleadership.ucsf.edu/files/2023-08/KS-Tobacco-Guideline-Behavioral-Health-Care-Implementation-Toolkit.pdf"},
-{"id":"area-19","n":12,"stem":"En el proceso argentino de donación, durante la selección de un potencial donante fallecido, ¿cómo se establece qué órganos pueden ofrecerse para trasplante?","options":["Mediante evaluación médica de viabilidad, función y riesgos de los órganos","Por edad cronológica como único criterio","Por el grupo sanguíneo como único dato","Ofreciendo todos los órganos sin evaluación clínica"],"a":"A","why":"La selección requiere valorar las condiciones del donante y la viabilidad de cada órgano. Los criterios aislados no bastan para determinar la aptitud.","src":"Etapas del proceso | Argentina.gob.ar","src_url":"https://www.argentina.gob.ar/salud/incucai/comunidad-hospitalaria/pasos-operativos"},
 ];
 for (const {id, n, stem, options, ...key} of specialtyRevisions) {
   const question = EX.find(exam => exam.id === id).qs.find(q => q.n === n);

@@ -22160,6 +22160,371 @@
     },
     "src": "Johns Hopkins Center for Health Security, Understanding the Accuracy of Diagnostic and Serology Tests, valores predictivos",
     "src_url": "https://centerforhealthsecurity.org/sites/default/files/2022-11/201207-sensitivity-specificty-factsheet.pdf#page=3"
+  },
+  {
+    "originalId": "area-19:11",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La persona aún fuma, pero fijó una fecha próxima y organizó cómo dejar el cigarrillo. Esas decisiones concretas la ubican en preparación para el abandono.",
+    "o": {
+      "A": "En contemplación considera dejarlo, sin el compromiso inmediato y el plan que ya presenta.",
+      "C": "En precontemplación no se plantea abandonar en el futuro próximo.",
+      "D": "Para el objetivo de dejar de fumar por completo, la acción comienza cuando efectivamente deja de consumir."
+    },
+    "src": "Ministerio de Salud de la Nación, GPC de tratamiento de la adicción al tabaco, etapas de cambio",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/gpc-tabaco-breve-08-2024.pdf#page=10",
+    "stem": "Un fumador que aún consume cigarrillos fijó una fecha de abandono dentro de dos semanas y armó un plan para ese día. En el modelo de etapas de cambio, ¿en qué etapa se encuentra respecto del abandono completo?",
+    "options": [
+      "Contemplación",
+      "Preparación",
+      "Precontemplación",
+      "Acción"
+    ]
+  },
+  {
+    "originalId": "area-19:12",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El equipo evalúa antecedentes, función, estudios y riesgos de transmisión para establecer la aptitud de cada órgano. En un mismo donante pueden ser aptos algunos órganos y otros no.",
+    "o": {
+      "B": "La edad aporta información clínica, pero sola no determina la viabilidad de todos los órganos.",
+      "C": "El grupo sanguíneo interviene en la compatibilidad con el receptor; no mide la función del órgano ni excluye riesgos transmisibles.",
+      "D": "Ofrecer órganos sin evaluación impediría identificar disfunción o riesgos relevantes para el receptor."
+    },
+    "src": "INCUCAI, Etapas del proceso, selección del donante",
+    "src_url": "https://www.argentina.gob.ar/salud/incucai/comunidad-hospitalaria/pasos-operativos",
+    "stem": "En el proceso argentino de donación, durante la selección de un potencial donante fallecido, ¿cómo se establece qué órganos pueden ofrecerse para trasplante?",
+    "options": [
+      "Mediante evaluación médica de viabilidad, función y riesgos de los órganos",
+      "Por edad cronológica como único criterio",
+      "Por el grupo sanguíneo como único dato",
+      "Ofreciendo todos los órganos sin evaluación clínica"
+    ]
+  },
+  {
+    "originalId": "area-19:13",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Al prolongarse el tiempo que cada persona vive con melanoma, se acumulan más casos existentes. Si el tratamiento se administra después del diagnóstico y no cambia la aparición de casos nuevos, la incidencia permanece igual.",
+    "o": {
+      "A": "La mayor supervivencia aumenta el tiempo vivido con la enfermedad y el caso no indica aumento de casos nuevos.",
+      "C": "El tratamiento no previene casos incidentes ni acorta la duración de la enfermedad.",
+      "D": "Aunque la incidencia permanezca estable, la duración mayor modifica la prevalencia."
+    },
+    "src": "Health Knowledge, Measures of disease frequency and disease burden, incidencia, duración y prevalencia",
+    "src_url": "https://www.healthknowledge.org.uk/e-learning/epidemiology/practitioners/measures-disease-frequency-burden",
+    "stem": "En una población estable, una inmunoterapia se administra únicamente después del diagnóstico de melanoma. Prolonga el tiempo que los pacientes viven con la enfermedad sin curarlos; no modifica la detección ni el riesgo de aparición de casos nuevos. Con el paso del tiempo, ¿qué cambio se espera?",
+    "options": [
+      "Disminuirá prevalencia y aumentará incidencia",
+      "Aumentará prevalencia e incidencia permanecerá igual",
+      "Disminuirá incidencia y prevalencia",
+      "Incidencia y prevalencia sin cambios"
+    ]
+  },
+  {
+    "originalId": "area-19:14",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La razón compara dos cantidades mediante una división. En la comparación propuesta, el numerador no forma parte del denominador: se comparan dos grupos del mismo servicio.",
+    "o": {
+      "A": "El cociente entre dos recuentos es una medida cuantitativa.",
+      "C": "Una tasa de incidencia requiere relacionar casos nuevos con el tiempo en riesgo. Esta comparación no utiliza seguimiento.",
+      "D": "El riesgo absoluto estima la probabilidad de un evento en personas en riesgo durante un intervalo; el cociente entre dos grupos no la expresa."
+    },
+    "src": "Indicadores selectos para la evaluación de las condiciones de salud, sección 1, razón y proporción",
+    "src_url": "https://omm.org.mx/wp-content/uploads/2020/04/Indicadores-selectos-para-la-evaluaci%C3%B3n-de-las-condiciones-de-salud.pdf#page=15",
+    "stem": "En un servicio se divide la cantidad de consultas de primera vez por la cantidad de consultas de seguimiento. ¿Qué característica de una razón ilustra este indicador?",
+    "options": [
+      "Indicador cualitativo",
+      "Compara dos cantidades mediante un cociente, sin exigir que el numerador esté incluido en el denominador.",
+      "Mide frecuencia de enfermedad en un período",
+      "Medida de riesgo absoluto"
+    ]
+  },
+  {
+    "originalId": "area-20:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El propranolol bloquea receptores beta-2 bronquiales además de beta-1. Puede provocar broncoespasmo y reducir la respuesta al broncodilatador de rescate; el asma figura entre sus contraindicaciones.",
+    "o": {
+      "B": "El enalapril puede provocar tos, pero no ejerce el bloqueo beta-2 del propranolol.",
+      "C": "El amlodipino es un bloqueante cálcico y no antagoniza la broncodilatación beta-2.",
+      "D": "El losartán bloquea el receptor de angiotensina II y no presenta esta contraindicación por asma."
+    },
+    "src": "DailyMed, ficha de propranolol clorhidrato, contraindicaciones",
+    "src_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54154f18-2f15-d247-e063-6294a90a7412",
+    "stem": "Un adulto con asma bronquial e hipertensión necesita tratamiento antihipertensivo. ¿Cuál de estos fármacos está contraindicado por su bloqueo beta no selectivo?",
+    "options": [
+      "Propranolol",
+      "Enalapril",
+      "Amlodipino",
+      "Losartán"
+    ]
+  },
+  {
+    "originalId": "area-20:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El etoricoxib pertenece a los coxibs. En el intervalo terapéutico inhibe selectivamente la COX-2, reduciendo la producción de prostaglandinas asociadas a la inflamación.",
+    "o": {
+      "B": "El ibuprofeno inhibe en forma reversible ambas isoenzimas de la ciclooxigenasa.",
+      "C": "La aspirina acetila la ciclooxigenasa y, a dosis bajas, predomina su efecto sobre COX-1 plaquetaria.",
+      "D": "El naproxeno es un AINE no selectivo, con inhibición de COX-1 y COX-2."
+    },
+    "src": "ANMAT, disposición 3741/2024, farmacodinamia del etoricoxib",
+    "src_url": "https://boletin.anmat.gob.ar/abril_2024/Dispo_3741-24.pdf#page=5"
+  },
+  {
+    "originalId": "area-20:3",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El antecedente de infarto exige prevención secundaria intensiva. Con LDL de 182 mg/dL y triglicéridos de 145 mg/dL, corresponde reemplazar el gemfibrozilo por una estatina de alta intensidad si la tolera. Luego se controla el LDL para decidir si agregar ezetimibe u otro tratamiento.",
+    "o": {
+      "A": "Simvastatina y gemfibrozilo no deben combinarse por el riesgo de miopatía y rabdomiólisis.",
+      "B": "Los cambios de alimentación, actividad física y otros hábitos acompañan el tratamiento. Solos son insuficientes en este escenario.",
+      "D": "Agregar únicamente ezetimibe al fibrato omite la estatina de base en un paciente sin intolerancia conocida."
+    },
+    "src": "Sociedad Argentina de Cardiología, Consenso de prevención cardiovascular, manejo lipídico en muy alto riesgo",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/Consenso-de-prevencion-cardiovascular.-version-resumida-1-1.pdf#page=10",
+    "stem": "Un varón de 63 años con antecedente de infarto toma gemfibrozilo como único hipolipemiante. LDL 182 mg/dL, triglicéridos 145 mg/dL, sin intolerancia ni contraindicación para estatinas. ¿Qué cambio farmacológico corresponde priorizar?",
+    "options": [
+      "Agregar simvastatina al gemfibrozil",
+      "Insistir en cambio de vida",
+      "Suspender el gemfibrozilo e iniciar una estatina de alta intensidad.",
+      "Agregar ezetimibe"
+    ]
+  },
+  {
+    "originalId": "area-20:4",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La bomba se programa con volumen final dividido por tiempo: 200 mL en 2 horas equivalen a 100 mL/h. Con 1.000 mg en 120 minutos se administran aproximadamente 8,3 mg/min.",
+    "o": {
+      "A": "A 200 mL/h el volumen completo pasaría en una hora, la mitad del tiempo indicado.",
+      "B": "A 50 mL/h se necesitarían cuatro horas para administrar 200 mL.",
+      "D": "A 150 mL/h los 200 mL pasarían en 80 minutos."
+    },
+    "src": "FDA, Vancomycin Injection, sección 2, administración por infusión IV",
+    "src_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/050671s032lbl.pdf#page=5",
+    "stem": "Se prescribe vancomicina IV 1 g, diluida hasta un volumen final de 200 mL, a pasar en 2 horas. ¿A qué velocidad se programa la bomba?",
+    "options": [
+      "200 mL/h",
+      "50 mL/h",
+      "100 mL/h",
+      "150 mL/h"
+    ]
+  },
+  {
+    "originalId": "area-20:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El procedimiento citado admite hasta 2 mL en el deltoides de un adulto según el desarrollo muscular. La selección del sitio también debe respetar el volumen, la formulación y las instrucciones del producto.",
+    "o": {
+      "B": "1,5 mL está dentro del intervalo, pero no es el límite superior del procedimiento citado.",
+      "C": "1 mL puede ser apropiado en otras circunstancias; es inferior al máximo que fija este protocolo para el adulto descripto.",
+      "D": "3 mL supera el límite deltoideo de este protocolo y obliga a reconsiderar el sitio o la administración según el producto."
+    },
+    "src": "Blue Ridge EMS, Procedure 24: Intramuscular Injections, volumen por sitio en adultos",
+    "src_url": "https://vabrems.org/wp-content/uploads/2024/07/BREMS-Protocols-Update-for-9-2023.pdf#page=264",
+    "stem": "Según el procedimiento 24 de Blue Ridge EMS para inyecciones intramusculares, en un adulto con masa deltoidea suficiente y un medicamento compatible con ese sitio, ¿qué volumen máximo por inyección admite el protocolo?",
+    "options": [
+      "Hasta 2 ml",
+      "Hasta 1.5 ml",
+      "Hasta 1 ml",
+      "Hasta 3 ml"
+    ]
+  },
+  {
+    "originalId": "area-20:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El ácido acetilsalicílico acetila en forma irreversible la COX-1 plaquetaria. Disminuye la síntesis de tromboxano A₂ y su efecto persiste en las plaquetas expuestas durante el resto de su vida.",
+    "o": {
+      "B": "El ibuprofeno inhibe la ciclooxigenasa de manera reversible.",
+      "C": "El celecoxib actúa preferentemente sobre COX-2; no produce esa inhibición plaquetaria irreversible.",
+      "D": "El paracetamol es analgésico y antipirético. No reproduce el mecanismo antiagregante de la aspirina."
+    },
+    "src": "StatPearls, COX Inhibitors, mecanismo antiagregante de la aspirina",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549795/?report=reader",
+    "stem": "¿Cuál de estos fármacos reduce la síntesis plaquetaria de tromboxano mediante acetilación irreversible de la COX-1?",
+    "options": [
+      "Ácido acetilsalicílico",
+      "Ibuprofeno",
+      "Celecoxib",
+      "Paracetamol"
+    ]
+  },
+  {
+    "originalId": "area-20:7",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La carga de yodo inhibe transitoriamente la organificación y la síntesis hormonal. Si la glándula no escapa a ese efecto de Wolff-Chaikoff, puede aparecer hipotiroidismo primario con TSH elevada y T4 libre baja.",
+    "o": {
+      "A": "El mecanismo no es recaptación aumentada de T3 y T4 desde la circulación.",
+      "C": "El bloqueo del receptor de TSH no es el mecanismo característico de la carga de yodo.",
+      "D": "La amiodarona también inhibe la conversión de T4 a T3, incluso en pacientes eutiroideos. Eso no explica por sí solo la falla persistente de síntesis con T4 libre baja."
+    },
+    "src": "Endotext, Immune System Effects on the Endocrine System, hipotiroidismo inducido por amiodarona",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279139/",
+    "stem": "Tras seis meses de amiodarona, una paciente presenta astenia, intolerancia al frío, bradicardia, TSH de 24 mUI/L y T4 libre baja. ¿Qué mecanismo explica el hipotiroidismo primario por la carga de yodo?",
+    "options": [
+      "Aumento de recaptación de T3 y T4",
+      "Inhibición persistente de la síntesis hormonal por falta de escape al efecto de Wolff-Chaikoff.",
+      "Bloqueo de receptores de TSH",
+      "Disminución de conversión periférica de T4 a T3"
+    ]
+  },
+  {
+    "originalId": "area-20:8",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Con diabetes, hipertensión y albuminuria de 410 mg/g se recomienda un IECA o un ARA II, titulado a la máxima dosis tolerada, con control de creatinina y potasio. Se elige uno de los dos.",
+    "o": {
+      "A": "Un betabloqueante puede indicarse por otra razón cardiovascular. No sustituye el bloqueo del sistema renina-angiotensina indicado por la albuminuria.",
+      "C": "Una tiazida puede mejorar el control tensional, pero como única medida omite el tratamiento señalado por la albuminuria grave.",
+      "D": "Las medidas de estilo de vida son complementarias y no cubren por sí solas la indicación farmacológica."
+    },
+    "src": "ADA, Standards of Care in Diabetes 2026, sección 11, recomendación 11.6a",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/",
+    "stem": "Varón de 62 años con diabetes tipo 2, hipertensión confirmada y cociente albúmina/creatinina urinario persistentemente en 410 mg/g. Potasio normal. ¿Qué clase debe integrar el tratamiento inicial por su beneficio renal?",
+    "options": [
+      "Betabloqueante",
+      "IECA o ARA II",
+      "Tiazida como única medida de protección renal",
+      "Solo cambios del estilo de vida"
+    ]
+  },
+  {
+    "originalId": "area-21:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La tráquea normal está revestida por epitelio cilíndrico pseudoestratificado ciliado con células caliciformes. El moco retiene partículas y los cilios desplazan las secreciones hacia la faringe.",
+    "o": {
+      "A": "El epitelio plano simple favorece intercambios, como en la superficie alveolar, y no es el revestimiento traqueal normal.",
+      "B": "El epitelio cúbico simple aparece en vías aéreas más distales y otros órganos, no como epitelio típico de la tráquea.",
+      "D": "El epitelio de transición o urotelio reviste sectores de la vía urinaria."
+    },
+    "src": "Duke University, Respiratory Histology, mucosa traqueal",
+    "src_url": "https://histology.oit.duke.edu/DPT/Respiratory/Respiratory-vs2.html"
+  },
+  {
+    "originalId": "area-21:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El infiltrado mononuclear con macrófagos y linfocitos es característico de inflamación crónica. Puede coexistir con destrucción tisular y reparación por fibrosis.",
+    "o": {
+      "A": "El predominio neutrofílico es típico de muchas respuestas agudas y puede señalar actividad aguda sobre un proceso crónico.",
+      "C": "El tejido de granulación indica reparación, pero por sí solo no define la composición celular del infiltrado crónico.",
+      "D": "Los eosinófilos pueden predominar en procesos particulares, como alergia o parasitosis. No son el patrón general."
+    },
+    "src": "StatPearls, Pathology, Inflammation, infiltrado celular crónico",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534820/",
+    "stem": "En un tejido con inflamación crónica inespecífica, ¿qué composición del infiltrado celular es más característica?",
+    "options": [
+      "Predominio de neutrófilos",
+      "Infiltrado de linfocitos y macrófagos",
+      "Abundancia de tejido de granulación",
+      "Presencia de eosinófilos"
+    ]
+  },
+  {
+    "originalId": "area-21:3",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La lesión duodenal tipo Marsh 3 combina atrofia vellositaria, hiperplasia de criptas y aumento de linfocitos intraepiteliales. Se interpreta con la clínica, la serología y la exposición al gluten.",
+    "o": {
+      "A": "El aumento de células caliciformes por sí solo no corresponde a la lesión histológica característica.",
+      "B": "Los granulomas orientan a otras causas, como enfermedad de Crohn o determinadas infecciones.",
+      "D": "El depósito extracelular de amiloide corresponde a amiloidosis, no a la enteropatía por gluten."
+    },
+    "src": "Ministerio de Salud de la Nación, Documento de consenso de enfermedad celíaca, clasificación histológica de Marsh",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/0000001142cnt-documento_de_consenso_2017.pdf#page=27",
+    "stem": "En una persona que consume gluten y tiene serología compatible con celiaquía, ¿qué combinación caracteriza la lesión duodenal de tipo Marsh 3?",
+    "options": [
+      "Aumento de células caliciformes",
+      "Presencia de granulomas",
+      "Hiperplasia de criptas y atrofia de vellosidades",
+      "Depósito de amiloide"
+    ]
+  },
+  {
+    "originalId": "area-21:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La bilirrubina conjugada elevada explica la coluria. Las heces acólicas indican falta de pigmento biliar en el intestino y obligan a descartar de manera urgente obstrucción, especialmente atresia biliar. La clínica sola no confirma la causa.",
+    "o": {
+      "A": "La hemólisis produce principalmente hiperbilirrubinemia indirecta y no explica la acolia persistente; una Coombs negativa por sí sola no excluye toda hemólisis.",
+      "C": "La ictericia fisiológica es de predominio indirecto y no produce acolia.",
+      "D": "Crigler-Najjar tipo I altera la conjugación y causa hiperbilirrubinemia no conjugada, distinta del patrón observado."
+    },
+    "src": "Sociedad Latinoamericana de Gastroenterología, Hepatología y Nutrición Pediátrica, revisión de colestasis neonatal",
+    "src_url": "https://actaojs.org.ar/ojs/index.php/acta/article/view/134",
+    "stem": "Un recién nacido tiene ictericia progresiva, coluria, heces acólicas persistentes y bilirrubina directa elevada. ¿Cuál de estas causas debe descartarse de manera urgente?",
+    "options": [
+      "Enfermedad hemolítica",
+      "Obstrucción de vías biliares",
+      "Ictericia fisiológica exacerbada",
+      "Síndrome de Crigler-Najjar tipo I"
+    ]
+  },
+  {
+    "originalId": "area-21:5",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El hipotálamo, especialmente su región preóptica, integra la información térmica y coordina respuestas como sudoración, cambios vasomotores y producción de calor.",
+    "o": {
+      "A": "El tálamo participa en el relevo sensorial, pero no es el principal centro integrador termorregulador.",
+      "C": "El cerebelo coordina movimiento y equilibrio, sin cumplir el papel central señalado.",
+      "D": "El bulbo participa en circuitos autonómicos efectores, pero el principal centro de integración térmica es hipotalámico."
+    },
+    "src": "StatPearls, Physiology, Temperature Regulation, integración central",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK507838/?report=reader"
+  },
+  {
+    "originalId": "area-21:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Los cuerpos de Nissl corresponden a retículo endoplásmico rugoso y polirribosomas del soma y las dendritas. Sus ribosomas traducen ARN mensajero para producir proteínas.",
+    "o": {
+      "A": "La propagación del potencial de acción depende de los canales de membrana, en particular en el axón.",
+      "C": "Las vesículas presinápticas almacenan neurotransmisores listos para liberarse.",
+      "D": "La mielina que producen células gliales proporciona aislamiento eléctrico al axón."
+    },
+    "src": "National Library of Medicine, MeSH, Nissl Bodies, estructura neuronal",
+    "src_url": "https://www.ncbi.nlm.nih.gov/mesh/A11.284.430.214.190.500.610"
+  },
+  {
+    "originalId": "area-21:7",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El túbulo contorneado proximal presenta células cúbicas con microvellosidades apicales abundantes que forman el borde en cepillo. Las numerosas mitocondrias aportan energía para la reabsorción.",
+    "o": {
+      "A": "El túbulo distal tiene menos microvellosidades y carece de un borde en cepillo prominente.",
+      "B": "El colector suele mostrar límites celulares definidos y no presenta este borde apical denso.",
+      "D": "Los segmentos finos del asa son planos; la rama ascendente gruesa tampoco exhibe el borde en cepillo característico del proximal."
+    },
+    "src": "Mustansiriyah University, Histology of the Urinary System, proximal convoluted tubule",
+    "src_url": "https://uomustansiriyah.edu.iq/media/lectures/2/2_2017_03_08%2101_22_40_PM.pdf#page=9"
+  },
+  {
+    "originalId": "area-22:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El comienzo brusco, la ausencia de pulsos en un solo miembro, los pulsos contralaterales conservados y la fibrilación auricular sin anticoagulación favorecen una embolia arterial. El déficit motor amenaza la viabilidad del miembro y exige evaluación vascular inmediata.",
+    "o": {
+      "A": "La TVP suele causar edema y dolor. En la forma habitual se conservan los pulsos y el pie no se enfría de manera súbita.",
+      "B": "La tromboflebitis superficial produce dolor y un cordón venoso palpable, sin pérdida brusca de pulsos distales.",
+      "D": "La erisipela se manifiesta con eritema, calor y dolor cutáneo; no explica el pie frío sin pulsos."
+    },
+    "src": "ESVS, Clinical Practice Guidelines on the Management of Acute Limb Ischaemia, presentación clínica",
+    "src_url": "https://www.ersebeszet.com/wp-content/uploads/2020/01/2020-ESVS-Clinical-Practice-Guidelines-on-the-Management-of-Acute-Limb-Ischaemia.pdf#page=8",
+    "stem": "Un varón de 75 años con fibrilación auricular sin anticoagulación, sin claudicación previa, presenta dolor súbito, pie derecho frío y debilidad de instalación rápida. No se palpan pulsos distales derechos y los contralaterales están conservados. ¿Cuál es la causa más probable?",
+    "options": [
+      "TVP",
+      "Tromboflebitis",
+      "Embolia arterial aguda.",
+      "Erisipela"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
