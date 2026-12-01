@@ -21030,6 +21030,371 @@
       "Anticuerpos anti-RNA de doble hebra",
       "Anti-Sm o anti-ADN de doble cadena medido con un ensayo de especificidad adecuada."
     ]
+  },
+  {
+    "originalId": "area-12:9",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En la AR activa se inicia precozmente un fármaco modificador como metotrexato, con seguimiento de actividad y ajuste hasta alcanzar el objetivo terapéutico.",
+    "o": {
+      "B": "Los AINE alivian dolor y rigidez, pero no previenen por sí solos la progresión estructural.",
+      "C": "Los glucocorticoides pueden utilizarse por períodos breves en situaciones seleccionadas. Dosis altas como única estrategia no sustituyen al modificador.",
+      "D": "El ejercicio y la fisioterapia ayudan a conservar la función, pero no controlan por sí solos la inflamación articular persistente."
+    },
+    "src": "Sociedad Argentina de Reumatología, recomendaciones para el tratamiento de la AR (2025), estrategia inicial",
+    "src_url": "https://www.ojs.reumatologia.org.ar/index.php/revistaSAR/article/download/927/659",
+    "stem": "Mujer de 48 años con artritis reumatoide activa recién diagnosticada, sin embarazo ni contraindicaciones para metotrexato. ¿Cuál de estas estrategias incluye un fármaco modificador de la enfermedad de primera línea?",
+    "options": [
+      "Iniciar metotrexato y control estricto",
+      "Indicar AINEs",
+      "Corticoides orales en dosis altas",
+      "Fisioterapia y ejercicio"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-12:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El metotrexato semanal es un modificador sintético convencional. Al controlar la sinovitis puede reducir el daño estructural en manos, muñecas y rodillas.",
+    "o": {
+      "B": "Los glucocorticoides sistémicos pueden actuar como puente. La monoterapia prolongada no es la estrategia de base por sus efectos adversos.",
+      "C": "Los AINE son sintomáticos y no evitan las erosiones de la AR.",
+      "D": "La infiltración puede aliviar una articulación inflamada, pero no controla como tratamiento de base la actividad poliarticular."
+    },
+    "src": "Sociedad Argentina de Reumatología, recomendaciones para el tratamiento de la AR (2025), drogas modificadoras convencionales",
+    "src_url": "https://www.ojs.reumatologia.org.ar/index.php/revistaSAR/article/download/927/659",
+    "stem": "Una mujer de 36 años tiene artritis reumatoidea activa con sinovitis en manos, muñecas y rodillas. Sin embarazo ni contraindicaciones para metotrexato, ¿qué fármaco modificador convencional corresponde considerar como tratamiento de base para prevenir daño estructural?",
+    "options": [
+      "Metotrexato semanal.",
+      "Glucocorticoides sistémicos.",
+      "Antiinflamatorios no esteroideos.",
+      "Glucocorticoides intraarticulares"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-12:2",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Las fracturas vertebrales sin traumatismo importante en la posmenopausia orientan a fragilidad ósea por osteoporosis. También corresponde evaluar causas secundarias y signos de fractura patológica.",
+    "o": {
+      "B": "Las metástasis pueden causar colapso vertebral, pero el caso no aporta antecedente tumoral ni lesión focal sospechosa.",
+      "C": "Paget suele mostrar remodelado focal con engrosamiento cortical y trabecular. Los aplastamientos aislados no lo sugieren como primera causa.",
+      "D": "El osteoblastoma suele presentarse como una lesión focal dolorosa en personas más jóvenes."
+    },
+    "src": "FASGO, Consenso de Osteoporosis 2025, fracturas vertebrales por fragilidad",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_Osteoporosis_FASGO_2025.pdf#page=17",
+    "stem": "Mujer posmenopáusica con aplastamientos vertebrales atraumáticos, sin antecedentes oncológicos ni signos de infección. ¿Cuál es la causa frecuente que debe investigarse?",
+    "options": [
+      "Osteoporosis.",
+      "Metástasis",
+      "Enfermedad de paget",
+      "Osteoblastoma"
+    ]
+  },
+  {
+    "originalId": "area-13:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "En un niño, las pápulas pequeñas, perladas y con depresión central en la cara y el cuello son características del molusco contagioso.",
+    "o": {
+      "A": "Las verrugas vulgares suelen ser rugosas e hiperqueratósicas.",
+      "B": "Las verrugas planas tienen superficie aplanada y habitualmente carecen de depresión central.",
+      "D": "Los condilomas suelen ser papilomatosos y de localización anogenital."
+    },
+    "src": "CDC, Clinical Overview of Molluscum Contagiosum, presentación clínica",
+    "src_url": "https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/index.html"
+  },
+  {
+    "originalId": "area-13:2",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Las estrías blancas entrecruzadas y adherentes en la mucosa yugal dan el aspecto reticular del liquen plano oral. La morfología orienta más que el antecedente de hepatitis C.",
+    "o": {
+      "A": "La leucoplasia suele formar una placa blanca persistente sin el dibujo en red característico.",
+      "B": "La mordedura crónica suele producir una superficie irregular o deshilachada sobre la línea oclusal.",
+      "C": "Las placas de la candidiasis pseudomembranosa habitualmente se desprenden al raspado."
+    },
+    "src": "DermNet, Oral lichen planus, forma reticular",
+    "src_url": "https://dermnetnz.org/topics/oral-lichen-planus"
+  },
+  {
+    "originalId": "area-13:3",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "En un niño de 18 meses con escabiosis clásica puede indicarse permetrina tópica al 5 %, aprobada desde los dos meses. También deben evaluarse y tratarse simultáneamente los contactos estrechos para evitar reinfestación.",
+    "o": {
+      "A": "El lindano no se administra por vía oral. Su toxicidad neurológica limita además el uso tópico.",
+      "B": "La concentración recomendada para tratar escabiosis es 5 %, no 2,5 %.",
+      "C": "Una dosis oral fija sin conocer el peso es inapropiada. La seguridad de ivermectina oral no está establecida en menores de 15 kg."
+    },
+    "src": "CDC, Clinical Care of Scabies, terapia de primera línea",
+    "src_url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html"
+  },
+  {
+    "originalId": "area-13:4",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El ibuprofeno no es un tratamiento específico de eficacia establecida para la neuralgia posherpética. El dolor quemante y la alodinia meses después de cicatrizar la erupción orientan a dolor neuropático.",
+    "o": {
+      "A": "La gabapentina oral es una opción para dolor neuropático posherpético; se ajusta según tolerancia y función renal.",
+      "C": "La capsaicina en parche de alta concentración es una opción tópica para dolor localizado, aplicada bajo supervisión.",
+      "D": "El parche de lidocaína puede utilizarse sobre piel íntegra en la zona de alodinia localizada."
+    },
+    "src": "AAFP, Herpes Zoster and Postherpetic Neuralgia, tratamiento del dolor persistente",
+    "src_url": "https://www.aafp.org/assets/image/upload/v1/Journals/Automation/AFP/2017/1115/p656-pdf.pdf#page=4",
+    "stem": "Una mujer de 65 años tiene dolor quemante y alodinia en D6 cuatro meses después de cicatrizar un herpes zóster. ¿Cuál de estas opciones carece de eficacia específica establecida como tratamiento de la neuralgia posherpética?",
+    "options": [
+      "Gabapentina oral",
+      "Ibuprofeno oral",
+      "Parche de capsaicina al 8 %",
+      "Parche de lidocaína al 5 %"
+    ]
+  },
+  {
+    "originalId": "area-13:5",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Las pápulas firmes y perladas con depresión central que persisten y aparecen en otras zonas son compatibles con molusco contagioso. El rascado puede favorecer la autoinoculación.",
+    "o": {
+      "B": "Los habones de la urticaria son evanescentes y no dejan pápulas umbilicadas persistentes.",
+      "C": "La varicela suele dar brotes de vesículas y costras en distintos estadios, con evolución más rápida.",
+      "D": "El liquen plano típico presenta pápulas violáceas y aplanadas, de aspecto distinto."
+    },
+    "src": "CDC, Clinical Overview of Molluscum Contagiosum, lesiones y evolución",
+    "src_url": "https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/index.html",
+    "stem": "Una niña de cinco años tiene pápulas firmes, perladas, con depresión central, que persisten desde hace varias semanas en cuello, tórax y cara. Algunas le pican. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Molusco contagioso",
+      "Urticaria",
+      "Varicela",
+      "Liquen plano"
+    ]
+  },
+  {
+    "originalId": "area-13:6",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La alopecia en parches de aspecto apolillado puede acompañar la sífilis secundaria. Las adenopatías y el exantema palmoplantar, junto con serologías concordantes y sin tratamiento previo, sostienen el diagnóstico.",
+    "o": {
+      "A": "La alopecia areata puede causar placas sin pelo, pero no explica el exantema, las adenopatías y ambas pruebas reactivas.",
+      "B": "El hipotiroidismo suele ocasionar afinamiento o caída difusa, sin este conjunto de manifestaciones cutáneas e infecciosas.",
+      "D": "La ferropenia puede producir caída difusa del cabello y no explica el compromiso palmoplantar con serologías reactivas."
+    },
+    "src": "Ministerio de Salud de la Nación, Abordaje de la sífilis en personas adultas, sífilis secundaria",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/abordaje_de_la_sifilis_en_personas_adultas_2662024_0.pdf#page=22",
+    "stem": "Paciente con alopecia parcheada de aspecto apolillado, adenopatías generalizadas, exantema palmoplantar y pruebas treponémica y no treponémica reactivas sin tratamiento previo. ¿Qué diagnóstico integra el cuadro?",
+    "options": [
+      "Alopecia areata",
+      "Hipotiroidismo",
+      "Sífilis secundaria",
+      "Anemia por deficiencia de hierro"
+    ]
+  },
+  {
+    "originalId": "area-14:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El 35 % de plasmocitos clonales supera el umbral medular del 10 %. Las lesiones osteolíticas atribuibles al clon constituyen daño óseo definitorio de mieloma activo.",
+    "o": {
+      "A": "Las metástasis prostáticas suelen ser osteoblásticas y no explican esta proliferación plasmocitaria clonal.",
+      "C": "El pulmón puede originar metástasis líticas, pero eso no integra el componente monoclonal y la plasmocitosis medular.",
+      "D": "Algunos linfomas secretan inmunoglobulinas; este patrón de plasmocitosis clonal con lesiones líticas favorece mieloma."
+    },
+    "src": "International Myeloma Foundation, criterios IMWG para diagnóstico de mieloma múltiple",
+    "src_url": "https://www.myeloma.org/newly-diagnosed/multiple-myeloma-diagnostic-criteria",
+    "stem": "Adulto con dolor óseo, lesiones osteolíticas, componente monoclonal y 35 % de células plasmáticas clonales en médula. ¿Qué diagnóstico integra los hallazgos?",
+    "options": [
+      "Cáncer de próstata",
+      "Mieloma múltiple",
+      "Metástasis óseas de pulmón",
+      "Linfoma"
+    ]
+  },
+  {
+    "originalId": "area-14:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Con Hb de 5,9 g/dL y síntomas atribuibles a la anemia, la transfusión de concentrado de glóbulos rojos aumenta de inmediato la capacidad de transportar oxígeno. Se reevalúa la respuesta clínica.",
+    "o": {
+      "A": "El folato repone una deficiencia si existe, pero requiere producción de nuevos eritrocitos.",
+      "B": "La eritropoyetina tiene indicaciones oncológicas limitadas y su efecto tarda; no corrige esta urgencia.",
+      "D": "El hierro endovenoso aporta sustrato para la eritropoyesis. No aumenta de inmediato la masa eritrocitaria."
+    },
+    "src": "AABB, Red Blood Cell Transfusion: 2023 International Guidelines, recomendación 2",
+    "src_url": "https://jamanetwork.com/journals/jama/fullarticle/2810754",
+    "stem": "Paciente oncológico internado durante quimioterapia, con Hb de 5,9 g/dL, disnea y taquicardia atribuibles a la anemia. ¿Qué intervención corrige de inmediato el déficit de transporte de oxígeno?",
+    "options": [
+      "Ácido fólico",
+      "Eritropoyetina",
+      "Transfusión de glóbulos rojos",
+      "Hierro endovenoso"
+    ]
+  },
+  {
+    "originalId": "area-14:3",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "En un adulto estable con ferropenia confirmada y absorción conservada, se puede comenzar con una sal ferrosa oral una vez por día, por ejemplo 50 a 100 mg de hierro elemental. Se controla la respuesta y se investiga la causa de la pérdida.",
+    "o": {
+      "B": "El hierro IV se considera si la vía oral es ineficaz, no se tolera, está contraindicada o se requiere una reposición rápida.",
+      "C": "La transfusión se reserva para circunstancias seleccionadas de anemia grave sintomática o inestabilidad. No repone adecuadamente los depósitos.",
+      "D": "El ácido fólico corrige déficit de folato, no la falta de hierro."
+    },
+    "src": "British Society of Gastroenterology, guía de anemia ferropénica en adultos, reposición inicial",
+    "src_url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Adults.pdf#page=12",
+    "stem": "Un adulto estable tiene anemia ferropénica confirmada, sin sangrado activo, malabsorción ni intolerancia digestiva. Mientras se estudia la causa, ¿cuál es la reposición inicial más apropiada?",
+    "options": [
+      "Iniciar una sal ferrosa oral que aporte 50 a 100 mg de hierro elemental una vez al día.",
+      "Hierro endovenoso",
+      "Transfusión",
+      "Ácido fólico"
+    ]
+  },
+  {
+    "originalId": "area-14:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La leucocitosis granulocítica con desviación a la izquierda, basofilia y esplenomegalia sugiere LMC. La detección de BCR::ABL1 en este contexto identifica la neoplasia.",
+    "o": {
+      "B": "La LLC se caracteriza por expansión clonal de linfocitos B maduros y no por proliferación granulocítica con BCR::ABL1.",
+      "C": "La policitemia vera se presenta con eritrocitosis y suele asociarse a variantes de JAK2.",
+      "D": "La mielofibrosis primaria puede causar esplenomegalia, pero se asocia a fibrosis medular y no a la fusión característica de LMC."
+    },
+    "src": "National Cancer Institute, Chronic Myeloid Leukemia Treatment (PDQ), diagnóstico molecular",
+    "src_url": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq",
+    "stem": "Paciente de 50 años con leucocitosis de 30.000/µL, desviación granulocítica a la izquierda, basofilia y esplenomegalia. La médula muestra expansión mieloide y se detecta el transcripto BCR::ABL1. ¿Qué diagnóstico integra estos hallazgos?",
+    "options": [
+      "Leucemia mieloide crónica",
+      "Leucemia linfocítica crónica",
+      "Policitemia vera",
+      "Mielofibrosis"
+    ]
+  },
+  {
+    "originalId": "area-14:5",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La hipogammaglobulinemia reduce la disponibilidad de anticuerpos funcionales y predispone a infecciones bacterianas respiratorias recurrentes en la LLC.",
+    "o": {
+      "A": "Una segunda neoplasia puede aparecer durante la evolución de la LLC, pero no es el mecanismo humoral que muestra el proteinograma.",
+      "B": "La anemia hemolítica autoinmune es otra complicación de la LLC. Destruye eritrocitos y no explica el descenso de inmunoglobulinas.",
+      "D": "La trombosis venosa puede ocurrir en personas con cáncer, pero no explica el defecto de anticuerpos."
+    },
+    "src": "Chronic Lymphocytic Leukemia Overview, sección Complications of CLL",
+    "src_url": "https://assets.ctfassets.net/oxk84luk3sv0/4fMMXE0RDWOH7OO4hELhR6/5e9e9af4f74ad63c56ad823c3495d117/Chronic_Lymphocytic_Leukemia_Overview.pdf#page=19",
+    "stem": "Un paciente con leucemia linfocítica crónica tiene infecciones respiratorias bacterianas recurrentes y descenso de la fracción gamma en el proteinograma. ¿Qué complicación inmunológica explica mejor este patrón?",
+    "options": [
+      "Segundas neoplasias",
+      "Anemia hemolítica autoinmune",
+      "Hipogammaglobulinemia",
+      "Trombosis venosas"
+    ]
+  },
+  {
+    "originalId": "area-14:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La trombocitopenia marcada y aislada, con sangrado mucoso, coagulación normal y sin esquistocitos, orienta a trombocitopenia inmune. Es un diagnóstico de exclusión que exige buscar causas secundarias.",
+    "o": {
+      "A": "La hemofilia suele producir hemartrosis y sangrado profundo con plaquetas normales.",
+      "C": "Una leucemia puede causar sangrado, pero suelen aparecer blastos u otras alteraciones hematológicas. El patrón aislado favorece PTI.",
+      "D": "En la coagulación intravascular diseminada suele haber consumo de factores y alteración de las pruebas de coagulación."
+    },
+    "src": "Sociedad Argentina de Hematología, Guías de diagnóstico y tratamiento, Trombocitopenia inmune",
+    "src_url": "https://sah.org.ar/docs/guias/2023/Guia_SAH_2023.pdf#page=265"
+  },
+  {
+    "originalId": "area-14:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Las células de Reed-Sternberg en un fondo inflamatorio mixto, con CD30 y CD15 positivos y CD45 negativo, respaldan linfoma de Hodgkin clásico en el ganglio afectado.",
+    "o": {
+      "B": "Algunos linfomas no Hodgkin tienen células de aspecto similar. El contexto histológico y el inmunofenotipo descriptos favorecen Hodgkin clásico.",
+      "C": "Una metástasis de carcinoma muestra diferenciación epitelial, no este patrón de células de Reed-Sternberg.",
+      "D": "La tuberculosis ganglionar suele mostrar inflamación granulomatosa, a menudo con necrosis caseosa."
+    },
+    "src": "National Cancer Institute, Hodgkin Lymphoma Treatment (PDQ), clasificación e inmunofenotipo",
+    "src_url": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq",
+    "stem": "Un paciente presenta una adenopatía cervical indolora de crecimiento progresivo. En la biopsia hay células de Reed-Sternberg en un fondo inflamatorio mixto, CD30 y CD15 positivas, CD45 negativas. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Linfoma de Hodgkin",
+      "Linfoma no Hodgkin",
+      "Carcinoma metastásico",
+      "Tuberculosis ganglionar"
+    ]
+  },
+  {
+    "originalId": "area-14:8",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Los macroovalocitos y neutrófilos hipersegmentados orientan a megaloblastosis. Se miden vitamina B12 y folato; la neuropatía favorece déficit de B12 y obliga a evitar tratar solo con folato.",
+    "o": {
+      "A": "El VIH puede investigarse si hay indicación clínica, pero no identifica cuál de estas deficiencias produce la megaloblastosis.",
+      "B": "La punción lumbar no es el estudio inicial para neuropatía asociada a este patrón hematológico.",
+      "D": "La colonoscopia puede estar indicada por otros motivos. No identifica la carencia vitamínica responsable del frotis."
+    },
+    "src": "Sociedad Argentina de Hematología, Guías de diagnóstico y tratamiento, Anemia megaloblástica",
+    "src_url": "https://www.sah.org.ar/docs/guias/2023/Guia_SAH_2023.pdf#page=126"
+  },
+  {
+    "originalId": "area-14:9",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La combinación de fiebre persistente, pancitopenia, hiperferritinemia marcada, hipofibrinogenemia y hemofagocitosis medular sugiere activación macrofágica asociada a LES. Ningún hallazgo aislado confirma el síndrome; se buscan desencadenantes en paralelo.",
+    "o": {
+      "A": "Un linfoma puede desencadenar el síndrome y debe investigarse según el contexto. El enunciado no aporta evidencia de un clon linfoide.",
+      "C": "La infección puede coexistir y debe descartarse con urgencia. No se describe shock, y el patrón conjunto señala hiperinflamación.",
+      "D": "Una trombocitopenia farmacológica aislada no explica el descenso de las tres series ni la hipofibrinogenemia."
+    },
+    "src": "EULAR/ACR, puntos a considerar ante sospecha de HLH o síndrome de activación macrofágica, tabla 1",
+    "src_url": "https://ard.bmj.com/content/annrheumdis/82/10/1271.full.pdf?with-ds=yes#page=4",
+    "stem": "Una paciente con LES presenta fiebre persistente, pancitopenia, ferritina de 14.000 ng/mL, hipofibrinogenemia y hemofagocitosis en el aspirado medular. Está hemodinámicamente estable. ¿Qué síndrome debés sospechar mientras investigás infecciones y otros desencadenantes?",
+    "options": [
+      "Linfoma no Hodgkin asociado a LES",
+      "Síndrome hemofagocítico",
+      "Septicemia con shock séptico",
+      "Trombocitopenia inducida por fármacos"
+    ]
+  },
+  {
+    "originalId": "area-14:10",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La saturación de transferrina baja con ferritina relativamente conservada sugiere escasa disponibilidad de hierro para la médula pese a depósitos presentes. En la ERC puede coexistir una respuesta insuficiente de eritropoyetina.",
+    "o": {
+      "A": "El déficit de folato suele causar macrocitosis y no explica por sí mismo la combinación de ferritina y saturación descripta.",
+      "C": "La ferropenia sistémica por agotamiento de depósitos suele reducir la ferritina. En ERC, la inflamación puede elevarla, por lo que estos datos no demuestran depósitos vacíos.",
+      "D": "La hemólisis se buscaría con reticulocitos, LDH, bilirrubina y haptoglobina; no se diagnostica por esta discordancia entre ferritina y saturación."
+    },
+    "src": "KDIGO 2026, Anemia in CKD, eritropoyesis restringida por hierro",
+    "src_url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=32",
+    "stem": "En un adulto con ERC estadio 4 y anemia normocítica, la ferritina es de 350 ng/mL y la saturación de transferrina es del 15 %. ¿Qué alteración de la disponibilidad de hierro sugiere este perfil según KDIGO?",
+    "options": [
+      "Déficit de folato",
+      "Eritropoyesis restringida por hierro",
+      "Ferropenia sistémica con depósitos agotados demostrados",
+      "Hemólisis intravascular"
+    ]
+  },
+  {
+    "originalId": "area-14:11",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La pérdida de función renal avanzada limita el aumento de eritropoyetina que correspondería al grado de anemia. Esto explica la anemia normocítica con respuesta reticulocitaria baja cuando no se identifican carencias u otras causas.",
+    "o": {
+      "B": "La vitamina B12 está conservada y no se describe un patrón megaloblástico.",
+      "C": "La hemólisis suele aumentar los reticulocitos si la médula responde. Los marcadores de hemólisis son normales.",
+      "D": "Una pérdida aguda suele asociarse a sangrado y luego a respuesta regenerativa. La evolución lenta sin pérdidas favorece el mecanismo renal."
+    },
+    "src": "KDIGO 2026, Anemia in CKD, mecanismos y evaluación de anemia hipoproliferativa",
+    "src_url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=32",
+    "stem": "Un paciente de 71 años con diabetes, HTA y ERC estadio 5 presenta anemia normocítica de instalación gradual y reticulocitos bajos. Tiene reservas y disponibilidad de hierro adecuadas, B12 y folato normales, sin datos de hemólisis, inflamación activa ni sangrado. ¿Qué mecanismo renal explica mejor la anemia?",
+    "options": [
+      "Producción de eritropoyetina insuficiente para el grado de anemia",
+      "Deficiencia de vitamina B12",
+      "Hemólisis",
+      "Hemorragia aguda"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
