@@ -421,9 +421,29 @@ const answerBlock = [
   ['area-21', 5, 'B', '2026-11-30', 'area-21:5'],
   ['area-21', 6, 'B', '2026-11-30', 'area-21:6'],
   ['area-21', 7, 'C', '2026-11-30', 'area-21:7'],
-  ['area-22', 1, 'C', '2026-11-30', 'area-22:1']
+  ['area-22', 1, 'C', '2026-11-30', 'area-22:1'],
+  ['area-22', 2, 'B', '2026-11-30', 'area-22:2'],
+  ['area-22', 3, 'B', '2026-11-30', 'area-22:3'],
+  ['area-22', 4, 'B', '2026-11-30', 'pdf-novas-12:3'],
+  ['area-22', 5, 'B', '2026-11-30', 'pdf-lote2-5:2'],
+  ['iar-2026-completo', 1, 'B', '2026-11-30', 'iar-2026-completo:1'],
+  ['iar-2026-completo', 2, 'B', '2026-11-30', 'iar-2026-completo:2'],
+  ['iar-2026-completo', 3, 'C', '2026-11-30', 'iar-2026-completo:3'],
+  ['iar-2026-completo', 4, 'A', '2026-11-30', 'iar-2026-completo:4'],
+  ['iar-2026-completo', 5, 'C', '2026-11-30', 'iar-2026-completo:5'],
+  ['iar-2026-completo', 6, 'A', '2026-11-30', 'iar-2026-completo:6'],
+  ['iar-2026-completo', 7, 'A', '2026-11-30', 'iar-2026-completo:7'],
+  ['iar-2026-completo', 8, 'B', '2026-11-30', 'iar-2026-completo:8'],
+  ['iar-2026-completo', 9, 'D', '2026-11-30', 'iar-2026-completo:9'],
+  ['iar-2026-completo', 10, 'D', '2026-11-30', 'iar-2026-completo:10'],
+  ['iar-2026-completo', 11, 'D', '2026-11-30', 'iar-2026-completo:11'],
+  ['iar-2026-completo', 12, 'D', '2026-11-30', 'iar-2026-completo:12'],
+  ['iar-2026-completo', 13, 'C', '2026-11-30', 'iar-2026-completo:13'],
+  ['iar-2026-completo', 14, 'C', '2026-11-30', 'iar-2026-completo:14'],
+  ['iar-2026-completo', 15, 'D', '2026-11-30', 'iar-2026-completo:15'],
+  ['iar-2026-completo', 16, 'C', '2026-11-30', 'iar-2026-completo:16']
 ];
-assert.equal(answerBlock.length, 1280);
+assert.equal(answerBlock.length, 1300);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);

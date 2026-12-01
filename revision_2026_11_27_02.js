@@ -22525,6 +22525,343 @@
       "Embolia arterial aguda.",
       "Erisipela"
     ]
+  },
+  {
+    "originalId": "area-22:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El dolor intenso desproporcionado al examen abdominal y la fibrilación auricular sin anticoagulación hacen sospechar isquemia mesentérica aguda de origen embólico. La acidosis y el lactato elevado apoyan la gravedad, pero no confirman por sí solos el diagnóstico.",
+    "o": {
+      "A": "La obstrucción suele dar dolor cólico, distensión y alteración del tránsito. La presentación vascular explica mejor este conjunto.",
+      "C": "La diverticulitis suele producir dolor localizado con sensibilidad a la palpación, más que esta discordancia entre dolor y examen.",
+      "D": "En la colitis ulcerosa son más característicos la diarrea con sangre y la urgencia evacuatoria."
+    },
+    "src": "WSES, Acute mesenteric ischemia: updated guidelines, sospecha clínica",
+    "src_url": "https://doi.org/10.1186/s13017-022-00443-x"
+  },
+  {
+    "originalId": "area-22:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La angio-TC abdominal y pelviana con contraste IV permite evaluar la permeabilidad arterial y venosa mesentérica, el realce de la pared intestinal y signos de complicación. Se solicita sin demora ante una sospecha fundada, aunque el paciente esté anticoagulado.",
+    "o": {
+      "A": "Una radiografía simple puede ser normal al inicio y no muestra la oclusión vascular.",
+      "C": "La ecografía convencional no permite excluir isquemia mesentérica aguda ni sustituye al estudio vascular urgente.",
+      "D": "La TC sin contraste no permite valorar de forma adecuada la perfusión intestinal ni los defectos de relleno vasculares."
+    },
+    "src": "WSES, Acute mesenteric ischemia: updated guidelines, recomendación de angio-TC urgente",
+    "src_url": "https://doi.org/10.1186/s13017-022-00443-x",
+    "stem": "Un adulto con fibrilación auricular anticoagulada presenta dolor abdominal súbito intenso sin peritonismo. Hay sospecha de isquemia mesentérica aguda y se dispone de tomografía. ¿Qué estudio debe solicitarse sin demora?",
+    "options": [
+      "Radiografía abdominal",
+      "Angio-TC de abdomen y pelvis con contraste IV y fases arterial y venosa.",
+      "Ecografía abdominal",
+      "TC sin contraste"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-12:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La claudicación aislada de pantorrilla con pulso femoral conservado y pulsos distales disminuidos orienta al segmento femoropoplíteo. La femoral superficial es un sitio típico; los síntomas por sí solos no identifican un punto exacto de estenosis.",
+    "o": {
+      "A": "Una lesión ilíaca significativa suele reducir el pulso femoral y puede causar claudicación más proximal.",
+      "C": "La femoral profunda irriga sobre todo el muslo y aporta circulación colateral a la pierna.",
+      "D": "Una lesión aislada de tibial posterior no explica la disminución del pulso poplíteo."
+    },
+    "src": "Current Medical Diagnosis & Treatment 2026, Chronic Occlusive Disease: Femoral and Popliteal Arteries",
+    "src_url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=3594&sectionid=299405974",
+    "stem": "Un paciente presenta claudicación reproducible limitada a la pantorrilla. El pulso femoral está conservado y el poplíteo disminuido. Entre estas arterias, ¿cuál es un sitio típico de la lesión responsable?",
+    "options": [
+      "Ilíaca externa",
+      "Femoral superficial",
+      "Femoral profunda",
+      "Tibial posterior."
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-5:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Las venas soleas drenan el músculo sóleo y forman parte del sistema venoso profundo distal. Un trombo confinado a ellas es una trombosis venosa muscular de la pantorrilla.",
+    "o": {
+      "A": "La vena femoral se ubica en el muslo y corresponde al sistema profundo proximal.",
+      "C": "Las venas ilíacas son pélvicas y proximales, no intramusculares de la pantorrilla.",
+      "D": "La vena cava inferior se ubica en el abdomen y recibe el retorno de ambas ilíacas comunes."
+    },
+    "src": "Society of Hospital Medicine, guía de tromboembolismo venoso, sección VIII, trombosis distal de pantorrilla",
+    "src_url": "https://www.hospitalmedicine.org/globalassets/clinical-topics/clinical-pdf/shm_vte_treatment_guide.pdf#page=48",
+    "stem": "En una ecografía se identifica una TVP distal intramuscular confinada a la pantorrilla. ¿Cuál de estas localizaciones corresponde a esa descripción?",
+    "options": [
+      "Sector femoral en el muslo",
+      "Plexo venoso de los músculos soleos.",
+      "Sector ilíaco",
+      "Vena cava inferior"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La descendente anterior irriga la pared anterior y habitualmente el ápex. Una cicatriz transmural extensa en ese territorio puede adelgazarse y abombarse, formando un aneurisma verdadero anteroapical.",
+    "o": {
+      "A": "Una oclusión del tronco izquierdo compromete un territorio mucho más extenso; no es la arteria típicamente vinculada al aneurisma anteroapical localizado.",
+      "C": "La circunfleja irriga principalmente la pared lateral y, según la dominancia, parte de la posterior.",
+      "D": "La coronaria derecha suele irrigar la pared inferior en circulación de dominancia derecha."
+    },
+    "src": "Clinical Cardiology, Postinfarction ventricular aneurysms, localización y territorio coronario",
+    "src_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/clc.4960180905#page=2",
+    "stem": "Después de un infarto transmural anterior aparece un aneurisma verdadero anteroapical del ventrículo izquierdo. ¿Qué arteria coronaria irriga típicamente ese territorio?",
+    "options": [
+      "Tronco de la arteria coronaria izquierda",
+      "Arteria descendente anterior",
+      "Arteria circunfleja",
+      "Arteria coronaria derecha"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La dermatitis herpetiforme es la manifestación cutánea característica de la enfermedad celíaca. Suele producir lesiones muy pruriginosas y simétricas en superficies extensoras, aun con pocos síntomas digestivos.",
+    "o": {
+      "A": "La dermatitis atópica también causa prurito, pero no es la dermatosis específica de la enteropatía por gluten.",
+      "C": "El granuloma anular suele producir pápulas en anillo; no es la manifestación cutánea clásica de celiaquía.",
+      "D": "La rosácea se presenta en la región centrofacial y no explica la asociación específica con gluten."
+    },
+    "src": "Sociedad Argentina de Dermatología, Consenso de diagnóstico y tratamiento de dermatitis herpetiforme",
+    "src_url": "https://sad.org.ar/wp-content/uploads/2024/12/SAD-Consenso-de-Diagnostico-y-Tratamiento-de-Dermatitis-Herpetiforme-GF.pdf#page=8"
+  },
+  {
+    "originalId": "iar-2026-completo:3",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "En el caso adaptado, el dolor pleurítico que mejora al inclinarse hacia adelante y el informe de elevación difusa del ST con descenso del PR orientan a pericarditis aguda.",
+    "o": {
+      "A": "Un infarto anteroseptal suele producir cambios en un territorio coronario; la distribución difusa y el componente postural favorecen pericarditis.",
+      "B": "El dolor de pared torácica puede variar con los movimientos, pero no explica las alteraciones electrocardiográficas descriptas.",
+      "D": "La disección aórtica suele presentarse con dolor súbito intenso y no da típicamente este patrón difuso de ST y PR."
+    },
+    "src": "ESC 2025, Guidelines for the management of myocarditis and pericarditis, presentación clínica y ECG",
+    "src_url": "https://doi.org/10.1093/eurheartj/ehaf192",
+    "stem": "Hombre de 34 años con dolor pleurítico que mejora al inclinarse hacia adelante y roce pericárdico. En este caso adaptado, el informe del ECG describe elevación difusa del ST y descenso del PR. ¿Cuál es el diagnóstico más probable? La imagen histórica adjunta es ilustrativa y no se requiere para responder.",
+    "options": [
+      "Infarto anteroseptal",
+      "Dolor osteomuscular",
+      "Pericarditis aguda",
+      "Disección aórtica"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El oxígeno se titula a la necesidad clínica y la gasometría. En una exacerbación con riesgo de retención de CO₂ suele buscarse inicialmente una SpO₂ de 88–92 %. Una máscara al 50 % de rutina, sin titulación, puede agravar la hipercapnia.",
+    "o": {
+      "B": "Un curso corto de corticoides sistémicos está indicado en exacerbaciones moderadas o graves, salvo contraindicación.",
+      "C": "Con aumento de purulencia y de disnea o volumen de esputo puede estar indicado un antibiótico.",
+      "D": "Los broncodilatadores inhalados de acción corta son parte del manejo inicial; puede agregarse ipratropio a un agonista beta-2 de acción corta."
+    },
+    "src": "GOLD 2027, publicado en noviembre de 2026, manejo de exacerbaciones",
+    "src_url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf#page=124"
+  },
+  {
+    "originalId": "iar-2026-completo:5",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El metotrexato semanal es un modificador convencional inicial apropiado ante AR activa moderada a alta sin contraindicaciones. No se espera a que aparezcan erosiones para iniciar el control de la enfermedad.",
+    "o": {
+      "A": "La prednisona puede emplearse como puente en casos seleccionados. Como monoterapia no reemplaza la estrategia modificadora.",
+      "B": "La hidroxicloroquina puede considerarse con actividad baja; la actividad y los factores pronósticos del caso justifican una estrategia de mayor eficacia.",
+      "D": "Un anti-TNF no suele ser el primer paso en una paciente que todavía no recibió modificadores convencionales."
+    },
+    "src": "Sociedad Argentina de Reumatología, recomendaciones para el tratamiento de la artritis reumatoidea (2025)",
+    "src_url": "https://www.ojs.reumatologia.org.ar/index.php/revistaSAR/article/download/927/659#page=1",
+    "stem": "Mujer de 32 años con artritis reumatoidea de actividad moderada-alta, poliartritis simétrica persistente, FR y anti-CCP positivos, sin erosiones. No está embarazada ni planea embarazo, y no tiene contraindicaciones para metotrexato. ¿Qué modificador convencional se prefiere iniciar?",
+    "options": [
+      "Prednisona como monoterapia",
+      "Hidroxicloroquina y observación",
+      "Metotrexato",
+      "Anti-TNF como primera terapia"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:6",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La superficie anterior del tórax representa aproximadamente el 9 % y la del abdomen otro 9 %. Juntas forman el 18 % de la superficie corporal en un adulto.",
+    "o": {
+      "B": "El 9 % corresponde solo a una de esas dos regiones, o a un miembro superior completo.",
+      "C": "El 27 % excede el tronco anterior y exigiría sumar otra región del 9 %.",
+      "D": "El 36 % incluye tanto el tronco anterior como el posterior."
+    },
+    "src": "Summa Health, EMS Trauma Emergencies, Rule of Nines del adulto",
+    "src_url": "https://www.summahealth.org/-/media/project/summahealth/website/page-content/ems/ems-protocols/patient-care-protocols/trauma-emergencies.pdf?la=en#page=18",
+    "stem": "En un adulto, según la regla de los nueve, ¿qué porcentaje corresponde al tronco anterior completo?",
+    "options": [
+      "18%.",
+      "9%",
+      "27%",
+      "36%"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:7",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "Los AINE son la primera opción farmacológica para dolor y rigidez por espondiloartritis axial, junto con ejercicio y según riesgo gastrointestinal, renal y cardiovascular.",
+    "o": {
+      "B": "Los inmunosupresores convencionales no son la primera estrategia para síntomas exclusivamente axiales.",
+      "C": "Los FAME sintéticos convencionales no han mostrado beneficio suficiente en enfermedad puramente axial; algunos se usan en artritis periférica.",
+      "D": "Sin evidencia de infección, los antibióticos no tratan la inflamación axial."
+    },
+    "src": "ASAS-EULAR, recomendaciones para espondiloartritis axial, actualización 2022, recomendaciones 5 y 8",
+    "src_url": "https://ard.bmj.com/content/annrheumdis/early/2022/10/21/ard-2022-223296.full.pdf#page=5",
+    "stem": "Un adulto con espondiloartritis axial confirmada, dolor lumbar inflamatorio y rigidez matinal no tiene artritis periférica ni contraindicaciones para AINE. Además del ejercicio, ¿cuál es la primera opción farmacológica habitual?",
+    "options": [
+      "Antiinflamatorios no esteroideos",
+      "Inmunosupresores convencionales",
+      "FAME convencionales",
+      "Antibióticos"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:8",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La pirimetamina y la sulfadiazina actúan contra Toxoplasma. La leucovorina es ácido folínico y se agrega para disminuir el riesgo de mielotoxicidad por pirimetamina.",
+    "o": {
+      "A": "Anfotericina B más flucitosina se emplea en la inducción de la meningitis criptocócica, no en este esquema antitoxoplásmico.",
+      "C": "Trimetoprima-sulfametoxazol también es una opción inicial válida para toxoplasmosis cerebral, pero no contiene pirimetamina ni requiere ese rescate con leucovorina.",
+      "D": "El ganciclovir actúa contra citomegalovirus y no corresponde a la combinación solicitada."
+    },
+    "src": "NIH, infecciones oportunistas en adultos y adolescentes con VIH, tratamiento agudo de encefalitis toxoplásmica",
+    "src_url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/toxoplasma-gondii-encephalitis-adult-adolescent-oi.pdf?v=1795102723#page=1",
+    "stem": "Paciente con VIH avanzado y encefalitis toxoplásmica. ¿Qué esquema inicial incluye ácido folínico para reducir la toxicidad medular de pirimetamina?",
+    "options": [
+      "Anfotericina B más flucitosina",
+      "Pirimetamina, sulfadiazina y leucovorina",
+      "Trimetoprima-sulfametoxazol",
+      "Ganciclovir"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:9",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La cifra muy elevada con síntomas exige buscar lesión aguda neurológica, retiniana, cardíaca, renal o aórtica y evaluar desencadenantes. La evidencia de lesión aguda define la emergencia y orienta cómo reducir la presión.",
+    "o": {
+      "A": "La presión sistólica aislada no informa si hay daño agudo de órgano.",
+      "B": "La presión arterial media puede guiar el seguimiento, pero no sustituye la evaluación clínica de lesión aguda.",
+      "C": "La función hepática aislada no evalúa las principales complicaciones que se deben descartar con urgencia."
+    },
+    "src": "Ministerio de Salud de la Nación, GPC nacional de hipertensión arterial, elevación grave de la presión",
+    "src_url": "https://www.mendoza.gov.ar/salud/wp-content/uploads/sites/7/2021/11/Version-breve-Guia-Nacional-practica-clinica-hipertension-arterial-2019.pdf#page=57"
+  },
+  {
+    "originalId": "iar-2026-completo:10",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "El nomograma de Rumack–Matthew relaciona la concentración con el tiempo desde una ingesta aguda de hora conocida. Entre 4 y 24 horas, una concentración en la línea de tratamiento o por encima indica acetilcisteína. No se aplica a ingestas repetidas de cronología incierta.",
+    "o": {
+      "A": "Glasgow evalúa el nivel de conciencia, no el riesgo hepático según concentración de paracetamol.",
+      "B": "El llamado índice de severidad por analgésicos no es la herramienta validada para ubicar el nivel plasmático en función del tiempo.",
+      "C": "El Poisoning Severity Score describe gravedad clínica, pero no establece este umbral de tratamiento."
+    },
+    "src": "Dart y cols., manejo de intoxicación por paracetamol, consenso 2023, nomograma revisado",
+    "src_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062"
+  },
+  {
+    "originalId": "iar-2026-completo:11",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La inhibición de la acetilcolinesterasa aumenta la acetilcolina sináptica. El exceso muscarínico explica miosis, broncorrea y bradicardia; la estimulación nicotínica explica las fasciculaciones.",
+    "o": {
+      "A": "Un bloqueo nicotínico aislado no explica el conjunto de manifestaciones muscarínicas.",
+      "B": "La monoaminooxidasa participa en el metabolismo de monoaminas, no en la degradación de acetilcolina.",
+      "C": "El bloqueo de canales de sodio no produce este patrón de exceso colinérgico."
+    },
+    "src": "Asociación Toxicológica Argentina, intoxicación por compuestos organofosforados, mecanismo y cuadro clínico",
+    "src_url": "https://toxicologia.org.ar/wp-content/uploads/2021/06/COFA-.ATA2020.-modificado-21.pdf#page=1"
+  },
+  {
+    "originalId": "iar-2026-completo:12",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Los linfocitos CD4 de perfil Th1 producen interferón gamma y favorecen la activación de macrófagos. La interacción entre estas células contribuye a organizar el granuloma tuberculoso.",
+    "o": {
+      "A": "Los linfocitos B pueden participar en la respuesta, pero la producción de anticuerpos no es el mecanismo central solicitado.",
+      "B": "Los neutrófilos pueden intervenir en la inflamación; su acción exclusiva no explica la organización granulomatosa.",
+      "C": "El complemento participa en la inmunidad innata, pero no sustituye la interacción entre linfocitos T y macrófagos."
+    },
+    "src": "British Society for Immunology, Tuberculosis, respuesta celular y granuloma",
+    "src_url": "https://www.immunology.org/sites/default/files/2022-08/Tuberculosis.pdf#page=2"
+  },
+  {
+    "originalId": "iar-2026-completo:13",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El ácido fórmico y su base conjugada, el formiato, se acumulan tras metabolizar el metanol. La alteración de la respiración mitocondrial contribuye a la toxicidad óptica y a la acidosis con brecha aniónica elevada.",
+    "o": {
+      "A": "El formaldehído es un intermediario que se transforma rápidamente en formiato, principal responsable del daño visual.",
+      "B": "El lactato puede elevarse en cuadros graves, pero no es el metabolito del metanol que explica la toxicidad óptica típica.",
+      "D": "El acetaldehído es el producto de oxidación inicial del etanol, no del metanol."
+    },
+    "src": "Médecins Sans Frontières, International Methanol Poisoning Protocol, toxicidad por formiato",
+    "src_url": "https://methanolpoisoning.msf.org/wp-content/uploads/2023/03/MSF_International_Methanol-Poisoning_Protocol_v2_20230110_EN.pdf#page=5"
+  },
+  {
+    "originalId": "iar-2026-completo:14",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Después de una reposición adecuada, la necesidad de vasopresores para sostener PAM de al menos 65 mmHg y un lactato mayor de 2 mmol/L cumplen los criterios clínicos de shock séptico en este paciente con sepsis.",
+    "o": {
+      "A": "Sepsis es correcta como categoría amplia; los datos circulatorios y metabólicos permiten la clasificación más específica solicitada.",
+      "B": "Bacteriemia implica bacterias en sangre. No se informa hemocultivo positivo ni es un requisito para shock séptico.",
+      "D": "SIRS describe una respuesta inflamatoria y no identifica específicamente el shock asociado con sepsis."
+    },
+    "src": "Sepsis-3, criterios clínicos de shock séptico, JAMA 2016",
+    "src_url": "https://jamanetwork.com/journals/jama/fullarticle/2492876",
+    "stem": "Un adulto con neumonía y sepsis, tras reposición de volumen adecuada, necesita vasopresores para mantener PAM de 65 mmHg y tiene lactato de 4 mmol/L. ¿Cuál es la clasificación más específica según Sepsis-3?",
+    "options": [
+      "Sepsis",
+      "Bacteriemia",
+      "Shock séptico",
+      "SIRS"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:15",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La sinusitis crónica junto con hemoptisis y lesión renal sugiere compromiso de vía aérea superior y síndrome pulmonar-renal. El ANCA contra PR3 refuerza la sospecha de granulomatosis con poliangeítis y se interpreta con la clínica y, cuando corresponde, la biopsia.",
+    "o": {
+      "A": "La poliarteritis nodosa compromete arterias medianas y habitualmente respeta los capilares pulmonares y los glomérulos.",
+      "B": "Behçet suele manifestarse con aftas orales y genitales recurrentes; el patrón otorrinolaringológico y renal con PR3 favorece otro diagnóstico.",
+      "C": "La crioglobulinemia puede causar glomerulonefritis, pero suele asociarse a púrpura y consumo de complemento. No explica tan bien la combinación con sinusitis y PR3."
+    },
+    "src": "Manual MSD, Granulomatosis con poliangeítis, manifestaciones y diagnóstico",
+    "src_url": "https://www.msdmanuals.com/es/professional/trastornos-de-los-tejidos-musculoesquel%C3%A9tico-y-conectivo/vasculitis/granulomatosis-con-poliange%C3%ADtis?ruleredirectid=753"
+  },
+  {
+    "originalId": "iar-2026-completo:16",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El umbral clásico es un recuento de CD4 inferior a 200 células/mm³. La gran mayoría de los episodios asociados a VIH se observa por debajo de ese nivel. Para decidir profilaxis también importa la situación del tratamiento antirretroviral y la carga viral.",
+    "o": {
+      "A": "500 células/mm³ no es el umbral que delimita el grupo donde se concentra la mayoría de los casos.",
+      "B": "350 células/mm³ tampoco es el punto de corte epidemiológico clásico para esta neumonía.",
+      "D": "Por debajo de 100 el riesgo es aún mayor, pero usar ese límite dejaría fuera al grupo de riesgo entre 100 y 199."
+    },
+    "src": "NIH, Pneumocystis Pneumonia, epidemiología en adultos y adolescentes con VIH",
+    "src_url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
+    "stem": "En personas con VIH, ¿cuál es el umbral clásico de CD4 por debajo del cual se concentra la gran mayoría de los episodios de neumonía por Pneumocystis jirovecii?",
+    "options": [
+      "500 células/mm³",
+      "350 células/mm³",
+      "200 células/mm³",
+      "100 células/mm³"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
