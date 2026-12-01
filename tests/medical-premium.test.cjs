@@ -9,6 +9,9 @@ const appJs = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
 const data = html.match(/<script[^>]*id=["']data["'][^>]*>([\s\S]*?)<\/script>/i);
 assert.ok(data, 'Question data missing');
 assert.match(html, /id="medical-premium"/, 'Medical Premium CSS missing');
+assert.match(html, /id="no-timer-controls"/, 'Timer suppression CSS missing');
+assert.match(appJs, /function removeTimerWidgets\(/, 'Timer removal function missing');
+assert.ok((appJs.match(/removeTimerWidgets\(\);/g)||[]).length>=2, 'Timer removal must run on home and quiz renders');
 for (const selector of ['.hero-copy','.hero-art','.metrics','.exams','.quiz-layout','.quiz-side','.quiz-brand']) {
   assert.ok(html.includes(selector), 'Missing style ' + selector);
 }
