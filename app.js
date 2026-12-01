@@ -15,28 +15,6 @@ for(const [id,n,j,stem,opt,why,wrong,src,src_url] of []){const q=EX.find(e=>e.id
 
 const clinicalRevisions = [
   {
-    ids: [['area-16',1]],
-    stem:'Adolescente con escroto agudo. La evaluación clínica deja dudas sobre torsión y se dispone de imagen inmediata sin demorar la evaluación quirúrgica. ¿Qué estudio permite valorar la perfusión testicular?',
-    options:['Ecografía Doppler','Radiografía simple','TC sin contraste','RM sin contraste'],a:'A',
-    why:'El Doppler compara el flujo de ambos testículos. Puede persistir flujo en una torsión parcial. Si la sospecha clínica es alta, se indica exploración quirúrgica urgente.',
-    o:{B:'La radiografía no muestra flujo intratesticular.',C:'La TC no es el estudio inicial del escroto agudo.',D:'La RM demora la evaluación y no es la primera elección.'},
-    src:'EAU, Paediatric Urology 2026, Acute scrotum',src_url:'https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Paediatric-Urology-2026.pdf'
-  },
-  {
-    ids:[['area-16',3]],stem:'Varón de 22 años con dolor epididimario progresivo, secreción uretral y nueva pareja sexual. Se descartó torsión. Sin alergias ni factores de riesgo para enterobacterias. Se toman muestras para gonococo y clamidia. ¿Qué tratamiento iniciar?',
-    options:['Exploración quirúrgica','Ceftriaxona IM más doxiciclina oral y analgesia','Orquiectomía','Drenaje de absceso'],a:'B',
-    why:'La epididimitis probablemente gonocócica o clamidial requiere cobertura empírica para ambos microorganismos mientras se esperan los resultados.',
-    o:{A:'Se descartó torsión y la presentación es infecciosa.',C:'La epididimitis no complicada se trata con antibióticos.',D:'No se describe una colección.'},
-    src:'Guía europea de epididimoorquitis 2024, publicada en 2025',src_url:'https://doi.org/10.1111/jdv.20865'
-  },
-  {
-    ids:[['area-17',1]],stem:'Una paciente con panuveítis, exantema palmoplantar y pruebas treponémica y no treponémica reactivas sin tratamiento previo presenta pérdida visual. ¿Qué infección explica el cuadro y requiere tratamiento específico urgente?',
-    options:['Tuberculosis','Sarcoidosis','Sífilis ocular','Toxoplasmosis ocular'],a:'C',
-    why:'La panuveítis puede ser manifestación de sífilis. El exantema y ambas pruebas reactivas orientan el diagnóstico. Requiere evaluación oftalmológica y tratamiento según el esquema de neurosífilis.',
-    o:{A:'La tuberculosis puede causar uveítis, pero no explica esta combinación de exantema y serología.',B:'Es una enfermedad inflamatoria granulomatosa.',D:'Es otra causa de uveítis posterior, pero el cuadro sistémico y la serología orientan a sífilis.'},
-    src:'CDC, Neurosyphilis, Ocular Syphilis, & Otosyphilis, 2026',src_url:'https://www.cdc.gov/syphilis/hcp/neurosyphilis-ocular-syphilis-otosyphilis/'
-  },
-  {
     ids:[['area-17',2]],stem:'En un adolescente con queratocono, ¿qué hábito conviene identificar y desalentar por su asociación con la progresión de la ectasia?',
     options:['Usar anteojos para leer','Frotarse los ojos con frecuencia','Leer con luz artificial','Usar lentes con filtro ultravioleta'],a:'B',
     why:'El frotamiento ocular repetido se asocia con progresión del queratocono. Conviene preguntar por prurito y tratar la causa que favorece el frotamiento.',
@@ -82,8 +60,6 @@ for (const {id, n, stem, options, ...key} of additionalRevisions) {
 
 const specialtyRevisions = [
 {"id":"pdf-novas-7","n":3,"stem":"Adulto con convicción persecutoria fija desde hace seis meses, funcionamiento conservado fuera del tema delirante y sin síntomas negativos, desorganización, episodio afectivo ni consumo de sustancias. ¿Cuál es el diagnóstico más probable?","options":["Delirium","Episodio maníaco","Trastorno psicótico breve","Trastorno delirante"],"a":"D","why":"El delirio persistente y circunscrito con funcionamiento relativamente conservado orienta al trastorno delirante. La duración y la ausencia de síndrome confusional o afectivo descartan las otras opciones.","src":"Delusional disorder (Concept Id: C0011251) - MedGen - NCBI","src_url":"https://www.ncbi.nlm.nih.gov/medgen/8276"},
-{"id":"area-15","n":2,"stem":"Mujer posmenopáusica con osteoporosis que requiere tratamiento farmacológico, función renal conservada, sin enfermedad esofágica ni riesgo muy alto que justifique iniciar un anabólico. ¿Qué fármaco oral de primera línea reduce el riesgo de fractura de cadera?","options":["Calcitonina intranasal","Calcio como monoterapia","Alendronato","Paracetamol"],"a":"C","why":"El alendronato es un bisfosfonato con eficacia para prevenir fracturas de cadera. Calcio y vitamina D pueden complementar el tratamiento cuando corresponda.","src":"NOGG 2024: Clinical guideline for the prevention and treatment of osteoporosis","src_url":"https://www.nogg.org.uk/sites/nogg/download/NOGG-Guideline-2024.pdf?v5="},
-{"id":"pdf-lote3b-12","n":1,"stem":"Tras una caída, la radiografía de cadera muestra un trazo extracapsular que se extiende entre el trocánter mayor y el menor. ¿Cómo se clasifica la fractura?","a":"E","why":"La localización entre ambos trocánteres define una fractura intertrocantérica. Las fracturas del cuello femoral son más proximales.","src":"Hip Fractures - OrthoInfo - AAOS","src_url":"https://www.orthoinfo.org/bodypart/hip-thigh/hip-fractures/"},
 {"id":"area-19","n":3,"stem":"¿Qué medición antropométrica, expresada en centímetros y obtenida con una cinta alrededor del abdomen, permite valorar adiposidad central sin calcular un cociente?","a":"A","why":"La circunferencia de cintura cuantifica la distribución abdominal de grasa. La relación cintura-cadera requiere dos mediciones y el IMC emplea peso y talla.","src":"Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in Overweight and Obesity—2026","src_url":"https://drc.bmj.com/content/bmjdrc/13/Suppl_1/e006247.full.pdf"},
 {"id":"area-19","n":5,"stem":"Adulto de 28 años sin síntomas ni diagnóstico previo de hipertensión. Según USPSTF, ¿qué práctica de pesquisa cardiovascular está indicada en esta consulta?","options":["Medir la presión arterial con técnica estandarizada","Solicitar ergometría de rutina","Solicitar TC coronaria de rutina","Pedir troponina de alta sensibilidad"],"a":"A","why":"La pesquisa de hipertensión se recomienda a partir de los 18 años. Ante valores elevados se confirma fuera del consultorio antes de iniciar tratamiento en situaciones no urgentes.","src":"Recommendation: Hypertension in Adults: Screening | United States Preventive Services Taskforce","src_url":"https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening/"},
 {"id":"area-19","n":11,"stem":"Un fumador que aún consume cigarrillos fijó una fecha de abandono dentro de dos semanas y armó un plan para ese día. En el modelo de etapas de cambio, ¿en qué etapa se encuentra respecto del abandono completo?","a":"B","why":"La intención de actuar en los próximos 30 días acompañada de un plan concreto corresponde a preparación. La etapa de acción comienza con el cambio de conducta definido, aquí el abandono completo.","src":"## 3. ASSESS READINESS TO QUIT","src_url":"https://smokingcessationleadership.ucsf.edu/sites/smokingcessationleadership.ucsf.edu/files/2023-08/KS-Tobacco-Guideline-Behavioral-Health-Care-Implementation-Toolkit.pdf"},

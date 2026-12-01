@@ -21395,6 +21395,399 @@
       "Hemólisis",
       "Hemorragia aguda"
     ]
+  },
+  {
+    "originalId": "pdf-novas-5:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El déficit aislado de folato altera la síntesis de ADN en los precursores eritroides y típicamente produce macrocitosis con macroovalocitos. Un déficit simultáneo de hierro puede enmascararla.",
+    "o": {
+      "A": "Las formas sideroblásticas congénitas suelen ser microcíticas. En formas adquiridas puede haber macrocitosis, por lo que se especificó el subtipo en la opción.",
+      "B": "La ferropenia establecida limita la síntesis de hemoglobina y suele producir microcitosis.",
+      "D": "La disminución de síntesis de globina en las talasemias suele dar microcitosis."
+    },
+    "src": "Sociedad Argentina de Hematología, guía de anemia megaloblástica",
+    "src_url": "https://www.sah.org.ar/docs/guias/2023/Guia_SAH_2023.pdf#page=126",
+    "stem": "¿Cuál de estas anemias nutricionales o hereditarias produce típicamente macrocitosis por un defecto en la síntesis de ADN?",
+    "options": [
+      "Anemia sideroblástica congénita ligada al X.",
+      "Anemia ferropénica.",
+      "Anemia por déficit de folato.",
+      "Talasemias."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-5:2",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El RDW expresa la dispersión del tamaño de los eritrocitos. Aumenta cuando conviven células de tamaños diferentes, incluso si el VCM promedio es normal.",
+    "o": {
+      "A": "La HCM indica la cantidad media de hemoglobina por eritrocito.",
+      "C": "El hematocrito mide la fracción del volumen sanguíneo ocupada por los eritrocitos.",
+      "D": "El VCM expresa el tamaño promedio; no mide la variación entre células."
+    },
+    "src": "Manual MSD, Evaluation of Anemia, índices eritrocitarios",
+    "src_url": "https://www.msdmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/evaluation-of-anemia?autoredirectid=37881"
+  },
+  {
+    "originalId": "pdf-novas-5:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La granulomatosis con poliangeítis puede comprometer vía aérea superior, pulmón y riñón. Un síndrome pulmonar-renal puede combinar hemorragia alveolar y glomerulonefritis.",
+    "o": {
+      "A": "La arteritis de Takayasu afecta principalmente la aorta y sus grandes ramas.",
+      "C": "La vasculitis cutánea de vasos pequeños puede limitarse a la piel. El compromiso visceral importante no es obligatorio.",
+      "D": "La granulomatosis eosinofílica con poliangeítis se asocia a asma y eosinofilia, no a una disminución característica de eosinófilos."
+    },
+    "src": "Manual MSD, Granulomatosis with Polyangiitis, presentación clínica",
+    "src_url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/granulomatosis-with-polyangiitis-gpa?ruleredirectid=743",
+    "stem": "¿Cuál de las siguientes asociaciones entre una vasculitis y su manifestación clínica es correcta?",
+    "options": [
+      "Takayasu afecta principalmente vasos pequeños.",
+      "La granulomatosis con poliangeítis puede afectar pulmón y riñón.",
+      "La vasculitis cutánea de vasos pequeños exige compromiso visceral grave.",
+      "La granulomatosis eosinofílica con poliangeítis se caracteriza por eosinopenia."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-5:4",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Un varón mayor con ferropenia y pérdida de peso requiere buscar con prioridad una fuente digestiva, incluida neoplasia, mediante endoscopia alta y colonoscopia. Se repone hierro y se continúa alrededor de tres meses después de normalizar la Hb para recuperar depósitos.",
+    "o": {
+      "A": "La transfusión no es sistemática por una Hb de 7,9 g/dL en este paciente estable. Además, dar hierro sin investigar la pérdida puede retrasar el diagnóstico causal.",
+      "B": "La evaluación endoscópica es adecuada, pero dos unidades de rutina no están justificadas por estos datos y no reemplazan la reposición de hierro.",
+      "D": "Suspender el hierro apenas se normaliza la Hb puede dejar los depósitos sin reponer."
+    },
+    "src": "British Society of Gastroenterology, anemia ferropénica del adulto, estudio inicial y duración de la reposición",
+    "src_url": "https://gut.bmj.com/content/gutjnl/70/11/2030.full.pdf#page=2",
+    "stem": "Varón de 67 años con astenia leve y pérdida involuntaria de 6 kg en dos meses. Está hemodinámicamente estable, sin sangrado manifiesto, disnea ni signos de isquemia. Hb 7,9 g/dL, VCM 75 fL, ferritina 12 ng/mL y capacidad total de fijación de hierro elevada. Tolera la vía oral. ¿Cuál es la estrategia inicial más apropiada?",
+    "options": [
+      "Transfundir dos unidades de rutina e indicar hierro sin investigar pérdidas.",
+      "Transfundir dos unidades de rutina y realizar endoscopia alta y colonoscopia sin reposición de hierro.",
+      "Investigar con endoscopia alta y colonoscopia, reponer hierro oral y continuarlo unos tres meses después de normalizar la hemoglobina.",
+      "Investigar con endoscopia alta y colonoscopia y suspender el hierro apenas se normalice la hemoglobina."
+    ]
+  },
+  {
+    "originalId": "pdf-novas-5:5",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "Fiebre, escalofríos, hipotensión, dolor lumbar y hemoglobinuria al comenzar la transfusión, con incompatibilidad ABO documentada, indican hemólisis aguda intravascular. Se suspende la transfusión de inmediato y se avisa a hemoterapia.",
+    "o": {
+      "A": "La contaminación bacteriana también puede producir fiebre y shock, pero la incompatibilidad y la hemoglobinuria orientan directamente a hemólisis.",
+      "B": "Una reacción febril no hemolítica carece de evidencia de destrucción eritrocitaria y no explica la hemoglobinuria.",
+      "C": "Una reacción alérgica leve al plasma suele dar urticaria o prurito y no produce esta hemólisis."
+    },
+    "src": "Australian Red Cross Lifeblood, Acute haemolytic transfusion reactions",
+    "src_url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions",
+    "stem": "A los cinco minutos de iniciar una transfusión de glóbulos rojos aparecen fiebre, escalofríos, hipotensión, dolor lumbar y orina oscura con hemoglobinuria. Al revisar la unidad se comprueba incompatibilidad ABO. ¿Qué reacción es más probable?",
+    "options": [
+      "Contaminación bacteriana de la sangre",
+      "Reacción febril secundaria a la transfusión",
+      "Reacción alérgica leve a proteínas plasmáticas.",
+      "Reacción transfusional hemolítica"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-5:6",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La reticulocitosis, LDH y bilirrubina elevadas e haptoglobina indetectable orientan a hemólisis. La antiglobulina directa busca inmunoglobulina o complemento unidos a los eritrocitos y ayuda a reconocer un mecanismo inmunitario.",
+    "o": {
+      "A": "La sangre oculta en materia fecal investiga pérdidas digestivas y no el mecanismo de destrucción eritrocitaria.",
+      "C": "El estudio de carencias puede complementar la evaluación, pero no distingue una hemólisis inmunitaria.",
+      "D": "El aspirado medular no es el primer paso cuando ya existe una respuesta reticulocitaria y se busca el mecanismo de la hemólisis."
+    },
+    "src": "Sociedad Argentina de Hematología, algoritmo diagnóstico de anemia hemolítica",
+    "src_url": "https://www.sah.org.ar/docs/guias/2023/Guia_SAH_2023.pdf#page=70",
+    "stem": "Un adulto con anemia, ictericia y esplenomegalia tiene reticulocitos elevados, LDH de 1.300 U/L, aumento de bilirrubina indirecta y haptoglobina indetectable. ¿Qué prueba inicial ayuda a identificar un mecanismo inmunitario?",
+    "options": [
+      "Test de sangre oculto en heces",
+      "Prueba de antiglobulina directa (Coombs directa).",
+      "Determinación de hierro, colabamina y ac fólico",
+      "Aspirado de medula ósea"
+    ]
+  },
+  {
+    "originalId": "pdf-novas-5:7",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La combinación de falla medular de instalación rápida y blastos mieloperoxidasa positivos orienta a leucemia mieloide aguda. A diferencia de los otros cuadros, el prurito no es una pista clínica característica de presentación.",
+    "o": {
+      "A": "El linfoma de Hodgkin puede producir prurito generalizado. No se caracteriza por mieloblastos circulantes.",
+      "B": "La micosis fungoide es un linfoma cutáneo de células T que puede dar placas pruriginosas persistentes.",
+      "C": "La mastocitosis puede causar prurito y rubor por liberación de mediadores. No explica este patrón de blastos mieloides."
+    },
+    "src": "StatPearls, Acute Myeloid Leukemia, presentación y evaluación diagnóstica",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507875/?report=classic",
+    "stem": "En la evaluación de enfermedades hematológicas asociadas a prurito, ¿cuál se presenta más típicamente con falla medular aguda y blastos mieloperoxidasa positivos que con prurito como manifestación característica?",
+    "options": [
+      "Linfoma de hodgkin",
+      "Micosis fungoide",
+      "Mastositosis sistémica",
+      "Leucemia aguda mieloblástica"
+    ]
+  },
+  {
+    "originalId": "pdf-lote2-5:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "En la ferropenia establecida sin tratar suelen bajar VCM y HCM. El RDW aumenta al coexistir eritrocitos de distinto tamaño y la respuesta reticulocitaria es insuficiente para el grado de anemia.",
+    "o": {
+      "A": "Un VCM normal es posible al inicio, pero el RDW bajo no es característico de la ferropenia establecida.",
+      "C": "La microcitosis y la hipocromía son compatibles, pero se espera aumento del RDW, no descenso.",
+      "D": "Un VCM alto con respuesta reticulocitaria intensa orienta a otro mecanismo, como regeneración después de una hemorragia."
+    },
+    "src": "Sociedad Argentina de Hematología, Guías de diagnóstico y tratamiento, anemia ferropénica",
+    "src_url": "https://www.sah.org.ar/docs/guias/2023/Guia_SAH_2023.pdf#page=14",
+    "stem": "En una anemia ferropénica establecida, sin tratamiento ni otra causa de anemia, ¿qué patrón de índices y respuesta reticulocitaria es el más habitual?",
+    "options": [
+      "VCM normal, HCM baja, RDW bajo y respuesta reticulocitaria baja.",
+      "VCM bajo, HCM baja, RDW alto y respuesta reticulocitaria baja.",
+      "VCM bajo, HCM baja, RDW bajo y respuesta reticulocitaria baja.",
+      "VCM alto, HCM baja, RDW alto y respuesta reticulocitaria alta."
+    ]
+  },
+  {
+    "originalId": "pdf-lote4-5:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Una ferritina baja señala depósitos agotados. La transferrina suele aumentar y la falta de hierro para sintetizar hemoglobina favorece la microcitosis.",
+    "o": {
+      "A": "La ferritina baja apoya ferropenia, pero el descenso simultáneo de transferrina no es el patrón típico de ferropenia aislada.",
+      "C": "La saturación de transferrina suele disminuir cuando hay poco hierro disponible.",
+      "D": "La ferremia baja con ferritina alta orienta más a restricción de hierro por inflamación, aunque pueden coexistir causas.",
+      "E": "Un VCM y una ferremia normales, por sí solos, no demuestran que los depósitos estén agotados."
+    },
+    "src": "British Society of Gastroenterology, anemia ferropénica, marcadores séricos",
+    "src_url": "https://gut.bmj.com/content/gutjnl/70/11/2030.full.pdf#page=2",
+    "stem": "¿Qué combinación de hallazgos es más característica de ferropenia aislada establecida en un adulto sin inflamación?",
+    "options": [
+      "Microcitosis y descenso de la transferrina y de la ferritina",
+      "Microcitosis, aumento de la transferrina y descenso de la ferritina",
+      "Normocitosis, ferremia baja y aumento de la saturación de la transferrina",
+      "Microcitosis, ferremia baja y ferritina alta",
+      "Normocitosis, ferremia normal"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-5:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La sangre extravasada en la dermis no se desplaza al presionar con un vidrio transparente. Por eso el componente purpúrico persiste, mientras que el eritema por vasodilatación blanquea.",
+    "o": {
+      "A": "El blanqueamiento a la presión caracteriza al eritema vascular.",
+      "C": "Una lesión mixta puede tener un halo eritematoso que blanquee. El componente purpúrico en sí persiste.",
+      "D": "La presión permite examinar una lesión ya presente; no es necesaria para que aparezca la púrpura.",
+      "E": "La aparición de lesiones nuevas no es el criterio evaluado por vitropresión."
+    },
+    "src": "Manual Merck, Description of Skin Lesions, petequias y púrpura",
+    "src_url": "https://www.merckmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/description-of-skin-lesions?ItemId=v958254"
+  },
+  {
+    "originalId": "area-15:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El inicio brusco al impulsarse, la sensación de golpe posterior y la ausencia de flexión plantar al comprimir la pantorrilla indican rotura del tendón de Aquiles.",
+    "o": {
+      "B": "La rotura del tendón rotuliano compromete la extensión activa de la rodilla, no la respuesta del pie al comprimir la pantorrilla.",
+      "C": "La lesión del cruzado anterior produce inestabilidad de rodilla y puede dar hemartrosis.",
+      "D": "Una lesión del ligamento deltoideo da dolor medial de tobillo y no interrumpe la transmisión de fuerza del tríceps sural."
+    },
+    "src": "American Academy of Orthopaedic Surgeons, Achilles Tendon Rupture, signos y exploración",
+    "src_url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/",
+    "stem": "Durante un salto, un deportista siente una «patada» detrás del tobillo. Presenta un defecto palpable por encima del calcáneo y el pie no hace flexión plantar al comprimir la pantorrilla. ¿Qué estructura se lesionó?",
+    "options": [
+      "Tendón de Aquiles",
+      "Tendón rotuliano",
+      "Ligamento cruzado anterior",
+      "Ligamento deltoideo del tobillo"
+    ]
+  },
+  {
+    "originalId": "area-15:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El alendronato oral es una opción inicial en osteoporosis posmenopáusica con riesgo de fractura y sin contraindicaciones digestivas o renales. Reduce fracturas vertebrales y de cadera.",
+    "o": {
+      "A": "La calcitonina intranasal no es una opción oral ni de primera línea para prevenir fracturas de cadera.",
+      "B": "Completar el aporte de calcio es una medida de base. Por sí sola es insuficiente cuando ya se indicó tratamiento farmacológico.",
+      "D": "El paracetamol puede aliviar dolor, pero no reduce el riesgo de fractura."
+    },
+    "src": "FASGO, Consenso de Osteoporosis 2025, bisfosfonatos",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_Osteoporosis_FASGO_2025.pdf#page=52",
+    "stem": "Mujer posmenopáusica con osteoporosis que requiere tratamiento farmacológico, función renal conservada, sin enfermedad esofágica ni riesgo muy alto que justifique iniciar un anabólico. ¿Qué fármaco oral de primera línea reduce el riesgo de fractura de cadera?",
+    "options": [
+      "Calcitonina intranasal",
+      "Calcio como monoterapia",
+      "Alendronato",
+      "Paracetamol"
+    ]
+  },
+  {
+    "originalId": "area-15:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Con probabilidad clínica alta y síntomas unilaterales, la ecografía venosa con compresión es el estudio inicial. La falta de compresibilidad de una vena profunda apoya el diagnóstico.",
+    "o": {
+      "A": "La radiografía muestra huesos, pero no evalúa la compresibilidad venosa.",
+      "C": "La angio-TC pulmonar investiga embolia pulmonar; no es la primera imagen para esta sospecha aislada en la pierna.",
+      "D": "La RM puede servir en circunstancias seleccionadas, pero no desplaza a la ecografía disponible como estudio inicial."
+    },
+    "src": "Sociedad Argentina de Cardiología, Consenso de emergencias cardiovasculares, diagnóstico de TVP",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/05/Consenso-emergencias-cardiovasculares-8.pdf#page=39",
+    "stem": "Tras una inmovilización prolongada, una mujer de 50 años presenta edema unilateral y dolor sobre el trayecto venoso profundo. La probabilidad clínica de TVP es alta. ¿Cuál es el estudio por imágenes inicial si está disponible de inmediato?",
+    "options": [
+      "Radiografía de pierna",
+      "Ecografía venosa con compresión y Doppler.",
+      "Angio-TC",
+      "Resonancia magnética"
+    ]
+  },
+  {
+    "originalId": "area-15:4",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El dolor súbito, el testículo elevado y horizontal y la ausencia del reflejo cremastérico generan alta sospecha de torsión. Se activa urología y se explora de urgencia para intentar preservar el testículo.",
+    "o": {
+      "B": "Los antibióticos corresponden a una infección probable; indicarlos como única medida demoraría la destorsión.",
+      "C": "Si la sospecha es alta y el Doppler retrasa el quirófano, no se espera el estudio para explorar.",
+      "D": "El reposo y la elevación no revierten la isquemia por torsión del cordón."
+    },
+    "src": "EAU 2026, Paediatric Urology, escroto agudo y torsión testicular",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Paediatric-Urology-2026.pdf#page=9",
+    "stem": "Un adolescente presenta dolor testicular intenso de comienzo súbito, náuseas, testículo elevado y horizontal, y reflejo cremastérico ausente. El urólogo tiene alta sospecha de torsión y esperar el Doppler demoraría la cirugía. ¿Cuál es la conducta?",
+    "options": [
+      "Exploración quirúrgica urgente",
+      "Analgésicos y antibióticos",
+      "Eco Doppler para confirmar diagnóstico",
+      "Reposo y elevación testicular"
+    ]
+  },
+  {
+    "originalId": "pdf-lote3b-12:1",
+    "verifiedOn": "2026-11-30",
+    "a": "E",
+    "why": "El trazo extracapsular entre el trocánter mayor y el menor se localiza en la región trocantérica del fémur proximal.",
+    "o": {
+      "A": "El reborde acetabular pertenece a la pelvis, no al fémur proximal.",
+      "B": "Una fractura cervical compromete el cuello femoral y no corresponde al trazo entre los trocánteres.",
+      "C": "Una luxación implica pérdida de congruencia entre cabeza femoral y acetábulo, no el trazo óseo descripto.",
+      "D": "Las ramas iliopubiana e isquiopubiana forman parte del anillo pélvico anterior."
+    },
+    "src": "AO Foundation, Surgery Reference, fracturas trocantéricas del fémur proximal",
+    "src_url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-femur/trochanteric-fracture-intertrochanteric/definition",
+    "stem": "Tras una caída, la radiografía de cadera muestra un trazo extracapsular que se extiende entre el trocánter mayor y el menor. ¿Cómo se clasifica la fractura?",
+    "options": [
+      "Fractura del reborde acetabular",
+      "Fractura de la región cervical de la cadera",
+      "Luxación anterior de la cadera",
+      "Fractura de las ramas ilio e isquiopubiana derechas",
+      "Fractura de la región trocantérica"
+    ]
+  },
+  {
+    "originalId": "pdf-validado-12:1",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La reperfusión puede aumentar el edema dentro de un compartimiento cerrado. La tensión, el dolor desproporcionado al estiramiento pasivo y las parestesias requieren evaluación quirúrgica inmediata. Un pulso distal palpable no descarta el síndrome.",
+    "o": {
+      "A": "La gangrena indica necrosis establecida. El examen orienta a una complicación aguda que debe tratarse antes de llegar a ese daño.",
+      "C": "Una neuropraxia puede producir déficit sensitivo o motor, pero no explica el compartimiento tenso ni el dolor con estiramiento pasivo.",
+      "D": "El síndrome de dolor regional complejo suele evolucionar más tarde y no explica el cuadro agudo posreperfusión.",
+      "E": "El embolismo graso puede seguir a una fractura femoral, pero suele dar manifestaciones respiratorias o neurológicas sistémicas."
+    },
+    "src": "British Orthopaedic Association, BOASt Diagnosis and Management of Compartment Syndrome (2025)",
+    "src_url": "https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf#page=1",
+    "stem": "Horas después de fijar una fractura femoral y reparar la arteria femoral, el muslo se encuentra tenso. El dolor es desproporcionado y aumenta con el estiramiento pasivo. Aparecen parestesias, aunque persiste pulso distal. ¿Qué complicación local debe sospecharse de inmediato?",
+    "options": [
+      "Gangrena isquémica.",
+      "Síndrome compartimental.",
+      "Neuroapraxia del nervio ciático.",
+      "Distrofia simpático-refleja.",
+      "Embolismo graso."
+    ]
+  },
+  {
+    "originalId": "area-16:1",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "El Doppler color permite comparar el flujo testicular de ambos lados. Si los datos clínicos siguen sugiriendo torsión, el flujo conservado no excluye una torsión parcial o intermitente y no debe demorar la exploración.",
+    "o": {
+      "B": "La radiografía simple no muestra la perfusión testicular.",
+      "C": "La TC sin contraste no evalúa adecuadamente el flujo escrotal y expone a radiación.",
+      "D": "La RM sin contraste no es el estudio inmediato de elección para valorar la perfusión en este contexto."
+    },
+    "src": "EAU 2026, Paediatric Urology, evaluación del escroto agudo",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Paediatric-Urology-2026.pdf#page=9",
+    "stem": "Adolescente con escroto agudo. La evaluación clínica deja dudas sobre torsión y se dispone de imagen inmediata sin demorar la evaluación quirúrgica. ¿Qué estudio permite valorar la perfusión testicular?",
+    "options": [
+      "Ecografía Doppler",
+      "Radiografía simple",
+      "TC sin contraste",
+      "RM sin contraste"
+    ]
+  },
+  {
+    "originalId": "area-16:2",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Proteus mirabilis es el agente característico más frecuente de estas infecciones. Su ureasa alcaliniza la orina y favorece la precipitación de fosfato amónico magnésico, la estruvita.",
+    "o": {
+      "A": "Klebsiella aerogenes, antes Enterobacter aerogenes, no es el agente predominante asociado con estos cálculos.",
+      "B": "Algunos estafilococos producen ureasa y pueden participar en cálculos infecciosos, pero S. aureus no es el agente más frecuente.",
+      "D": "E. coli es frecuente en infecciones urinarias comunes, pero la mayoría de sus cepas no produce ureasa."
+    },
+    "src": "EAU 2026, Urolithiasis, cálculos infecciosos y bacterias productoras de ureasa",
+    "src_url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urolithiasis-2026.pdf#page=65",
+    "stem": "En un paciente con orina alcalina e infecciones urinarias recurrentes, el análisis del cálculo identifica estruvita. ¿Cuál de estos microorganismos es el agente ureasa positivo más frecuentemente asociado?",
+    "options": [
+      "Enterobacter aerogenes",
+      "Staphylococcus aureus",
+      "Proteus mirabilis",
+      "E. coli"
+    ]
+  },
+  {
+    "originalId": "area-16:3",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Se inicia ceftriaxona IM más doxiciclina oral sin esperar los resultados, con analgesia. En el esquema CDC la doxiciclina se mantiene diez días. Corresponde evaluar también a las parejas sexuales.",
+    "o": {
+      "A": "La exploración se prioriza ante sospecha persistente de torsión. El caso ya la descartó y es compatible con infección.",
+      "C": "La orquiectomía no es el tratamiento de una epididimitis no complicada.",
+      "D": "No se describe una colección que requiera drenaje."
+    },
+    "src": "CDC, STI Treatment Guidelines, epididimitis por gonococo o clamidia",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf#page=101",
+    "stem": "Varón de 22 años con dolor epididimario progresivo, secreción uretral y nueva pareja sexual. Se descartó torsión. Sin alergias ni factores de riesgo para enterobacterias. Se toman muestras para gonococo y clamidia. ¿Qué tratamiento iniciar?",
+    "options": [
+      "Exploración quirúrgica",
+      "Ceftriaxona IM más doxiciclina oral y analgesia",
+      "Orquiectomía",
+      "Drenaje de absceso"
+    ]
+  },
+  {
+    "originalId": "area-17:1",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La panuveítis con pérdida visual, el exantema palmoplantar y la serología concordante sugieren sífilis ocular. Requiere evaluación oftalmológica urgente y tratamiento con el esquema de neurosífilis.",
+    "o": {
+      "A": "La tuberculosis ocular puede producir uveítis, pero no integra tan bien el exantema y la evidencia serológica de sífilis activa.",
+      "B": "La sarcoidosis es una causa inflamatoria de uveítis. No explica el patrón clínico y serológico de infección treponémica.",
+      "D": "La toxoplasmosis ocular suele producir retinocoroiditis focal y no explica estas manifestaciones sistémicas."
+    },
+    "src": "Ministerio de Salud de la Nación, Abordaje de la sífilis en personas adultas, compromiso ocular",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/abordaje_de_la_sifilis_en_personas_adultas_2662024_0.pdf#page=15",
+    "stem": "Una paciente con panuveítis, exantema palmoplantar y pruebas treponémica y no treponémica reactivas sin tratamiento previo presenta pérdida visual. ¿Qué infección explica el cuadro y requiere tratamiento específico urgente?",
+    "options": [
+      "Tuberculosis",
+      "Sarcoidosis",
+      "Sífilis ocular",
+      "Toxoplasmosis ocular"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
