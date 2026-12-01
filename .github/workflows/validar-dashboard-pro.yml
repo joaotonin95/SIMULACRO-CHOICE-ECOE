@@ -6,6 +6,9 @@ on:
       - 'app.js'
       - 'dashboard-pro.css'
       - 'tests/dashboard-pro.test.cjs'
+      - 'lutips.html'
+      - 'lutips/**'
+      - 'tests/lutips.test.cjs'
       - '.github/workflows/validar-dashboard-pro.yml'
   pull_request:
   workflow_dispatch:
@@ -19,3 +22,5 @@ jobs:
           node-version: '22'
       - name: Verificar layout, gabaritos, respostas salvas e ausência de temporizador
         run: node tests/dashboard-pro.test.cjs
+      - name: Verificar acervo LUTIPS, 1004 páginas e revisões
+        run: node tests/lutips.test.cjs
