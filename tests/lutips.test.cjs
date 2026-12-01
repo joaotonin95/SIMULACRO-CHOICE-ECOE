@@ -38,5 +38,18 @@ for(const r of reviews){
  assert.ok(Array.isArray(r.options)&&r.options.length>=2);
  assert.equal(Object.keys(r.wrong).length,r.options.length-(r.status==='validado'?1:0),'Faltan explicaciones de alternativas');
 }
+const questionScript=fs.readFileSync(path.join(root,'lutips/questoes.js'),'utf8');
+new vm.Script(questionScript,{filename:'lutips/questoes.js'}).runInContext(ctx,{timeout:20000});
+const indexed=ctx.window.LUTIPS_QUESTIONS;
+assert.ok(indexed.length>1000,'Question index is incomplete');
+for(const r of reviews){
+  const q=indexed.find(q=>q.page===r.page&&q.number===r.n);
+  assert.ok(q,'Scientifically reviewed question missing from question index: '+r.page+':'+r.n);
+  assert.equal(q.options.length,r.options.length,'Option parsing mismatch on reviewed question '+r.n);
+}
+assert.match(html,/id="questions"/,'Missing questions tab');
+assert.match(html,/id="qsearch"/,'Missing question search');
+assert.match(html,/lutips\/questoes\.js/,'Question index script not loaded');
+
 assert.doesNotMatch(fs.readFileSync(path.join(root,'lutips/viewer.js'),'utf8'),/setInterval|countdown|timer-toggle/);
-console.log('PASS LUTIPS: 1004 páginas, '+reviews.length+' revisiones registradas, aba separada e sem temporizador');
+console.log('PASS LUTIPS: 1004 páginas, '+indexed.length+' registros de questões, '+reviews.length+' revisiones, sin temporizador');
