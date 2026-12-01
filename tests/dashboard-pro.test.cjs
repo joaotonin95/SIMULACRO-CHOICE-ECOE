@@ -1,0 +1,74 @@
+// Dashboard Pro 2.0 regression suite — node tests/dashboard-pro.test.cjs
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const vm=require('node:vm');
+const root=path.resolve(__dirname,'..');
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const appJs=fs.readFileSync(path.join(root,'app.js'),'utf8');
+const css=fs.readFileSync(path.join(root,'dashboard-pro.css'),'utf8');
+assert.match(html,/dashboard-pro\.css\?v=2\.0\.0/,'Dashboard stylesheet not linked');
+for(const selector of ['.dash-shell','.dash-sidebar','.dash-nav-btn','.dash-main','.dash-continue','.metrics','.quiz-layout']){
+  assert.ok(css.includes(selector),'Missing dashboard style '+selector);
+}
+assert.match(css,/@media\(max-width:760px\)/,'Responsive sidebar missing');
+assert.doesNotMatch(appJs,/timerKey|timerRefresh|timerPause|timerLoad|setInterval|id="timer-toggle"/,'Timer logic returned');
+const data=html.match(/<script[^>]*id=["']data["'][^>]*>([\s\S]*?)<\/script>/i);
+assert.ok(data,'Question data missing');
+const storage=new Map(),elements=new Map();
+const app={
+ innerHTML:'',
+ querySelectorAll(selector){
+  if(selector==='[data-dash-nav]'){
+   return [...this.innerHTML.matchAll(/data-dash-nav="([^"]+)"/g)].map(m=>({dataset:{dashNav:m[1]},onclick:null}));
+  }
+  if(selector==='[data-e]'){
+   return [...this.innerHTML.matchAll(/data-e="([^"]+)"/g)].map(m=>({dataset:{e:m[1]},onclick:null}));
+  }
+  if(selector==='[data-y]'){
+   return [...this.innerHTML.matchAll(/data-y="([^"]+)"/g)].map(m=>({dataset:{y:m[1]},onclick:null}));
+  }
+  return [];
+ },
+ querySelector(){return null}
+};
+const doc={
+ getElementById(id){
+  if(id==='data')return {textContent:data[1]};
+  if(id==='app')return app;
+  if(!elements.has(id))elements.set(id,{onclick:null,oninput:null,scrollIntoView(){}});
+  return elements.get(id);
+ },
+ addEventListener(){},activeElement:null
+};
+const ctx=vm.createContext({
+ document:doc,window:{addEventListener(){},scrollTo(){}},
+ localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},
+ console
+});
+for(const m of html.matchAll(/<script\s+src=["']([^"']+)["'][^>]*><\/script>/gi)){
+ new vm.Script(fs.readFileSync(path.join(root,m[1]),'utf8'),{filename:m[1]}).runInContext(ctx,{timeout:15000});
+}
+assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1532);
+assert.equal(vm.runInContext('EX.length',ctx),32);
+for(const token of ['dash-shell','dash-sidebar','dash-nav','dash-continue','dash-resume','search-exams','data-e=','data-y=']){
+ assert.ok(app.innerHTML.includes(token),'Home missing '+token);
+}
+assert.ok(app.innerHTML.includes('Acertos entre respuestas calificadas'),'Performance dashboard missing');
+const nav=app.querySelectorAll('[data-dash-nav]');
+assert.equal(nav.length,4);
+vm.runInContext('openExam("iar-2026-completo")',ctx);
+assert.equal(storage.get('sim:last-exam'),'iar-2026-completo');
+for(const token of ['dash-shell','quiz-layout','quiz-side','data-o="A"','id="prev"','id="next"','id="review"','id="reset"']){
+ assert.ok(app.innerHTML.includes(token),'Quiz missing '+token);
+}
+assert.ok(!app.innerHTML.includes('timer-toggle'),'Timer UI returned');
+vm.runInContext('S.st={80:{a:"B",c:1,ok:true}};S.i=79;save();quiz()',ctx);
+assert.equal(JSON.parse(storage.get('sim:iar-2026-completo'))[80].a,'B','Answer not saved');
+assert.ok(app.innerHTML.includes('assets/ecg-iar-2026-80.png'),'ECG missing');
+assert.ok(app.innerHTML.includes('1 correctas'),'Scoring missing');
+vm.runInContext('home()',ctx);
+assert.ok(app.innerHTML.includes('1 de 88 preguntas respondidas'),'Resume progress missing');
+assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
+assert.ok(app.innerHTML.includes('1.532')===false || app.innerHTML.includes('1532'),'Unexpected question count format');
+console.log('PASS Dashboard Pro 2.0: 1532 questions, 32 exams, sidebar, resume, scoring, ECG, persistence and no timer');
