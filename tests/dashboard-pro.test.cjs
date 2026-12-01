@@ -54,7 +54,8 @@ assert.equal(vm.runInContext('EX.length',ctx),32);
 for(const token of ['dash-shell','dash-sidebar','dash-nav','dash-continue','dash-resume','search-exams','data-e=','data-y=']){
  assert.ok(app.innerHTML.includes(token),'Home missing '+token);
 }
-assert.ok(app.innerHTML.includes('Aciertos en respuestas calificadas'),'Performance dashboard missing');
+assert.equal((app.innerHTML.match(/class="metric"/g)||[]).length,4,'Four performance indicators missing');
+assert.ok(app.innerHTML.includes('Respondidas'),'Answered question indicator missing');
 const nav=app.querySelectorAll('[data-dash-nav]');
 assert.equal(nav.length,4);
 vm.runInContext('openExam("iar-2026-completo")',ctx);
