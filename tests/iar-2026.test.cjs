@@ -441,9 +441,29 @@ const answerBlock = [
   ['iar-2026-completo', 13, 'C', '2026-11-30', 'iar-2026-completo:13'],
   ['iar-2026-completo', 14, 'C', '2026-11-30', 'iar-2026-completo:14'],
   ['iar-2026-completo', 15, 'D', '2026-11-30', 'iar-2026-completo:15'],
-  ['iar-2026-completo', 16, 'C', '2026-11-30', 'iar-2026-completo:16']
+  ['iar-2026-completo', 16, 'C', '2026-11-30', 'iar-2026-completo:16'],
+  ['iar-2026-completo', 17, 'D', '2026-11-30', 'iar-2026-completo:17'],
+  ['iar-2026-completo', 18, 'A', '2026-11-30', 'iar-2026-completo:18'],
+  ['iar-2026-completo', 19, 'B', '2026-11-30', 'iar-2026-completo:19'],
+  ['iar-2026-completo', 20, 'A', '2026-11-30', 'iar-2026-completo:20'],
+  ['iar-2026-completo', 21, 'C', '2026-11-30', 'iar-2026-completo:21'],
+  ['iar-2026-completo', 22, 'A', '2026-11-30', 'iar-2026-completo:22'],
+  ['iar-2026-completo', 23, 'A', '2026-11-30', 'iar-2026-completo:23'],
+  ['iar-2026-completo', 24, 'C', '2026-11-30', 'iar-2026-completo:24'],
+  ['iar-2026-completo', 25, 'C', '2026-11-30', 'iar-2026-completo:25'],
+  ['iar-2026-completo', 26, 'B', '2026-11-30', 'iar-2026-completo:26'],
+  ['iar-2026-completo', 27, 'C', '2026-11-30', 'iar-2026-completo:27'],
+  ['iar-2026-completo', 28, 'B', '2026-11-30', 'iar-2026-completo:28'],
+  ['iar-2026-completo', 29, 'B', '2026-11-30', 'iar-2026-completo:29'],
+  ['iar-2026-completo', 30, 'A', '2026-11-30', 'iar-2026-completo:30'],
+  ['iar-2026-completo', 31, 'C', '2026-11-30', 'iar-2026-completo:31'],
+  ['iar-2026-completo', 32, 'C', '2026-11-30', 'iar-2026-completo:32'],
+  ['iar-2026-completo', 33, 'C', '2026-11-30', 'iar-2026-completo:33'],
+  ['iar-2026-completo', 34, 'A', '2026-11-30', 'iar-2026-completo:34'],
+  ['iar-2026-completo', 35, 'C', '2026-11-30', 'iar-2026-completo:35'],
+  ['iar-2026-completo', 36, 'D', '2026-11-30', 'iar-2026-completo:36']
 ];
-assert.equal(answerBlock.length, 1300);
+assert.equal(answerBlock.length, 1320);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);

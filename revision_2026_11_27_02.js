@@ -22862,6 +22862,350 @@
       "200 células/mm³",
       "100 células/mm³"
     ]
+  },
+  {
+    "originalId": "iar-2026-completo:17",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La podagra es el ataque agudo de gota en la primera metatarsofalángica. Es la localización clásica de comienzo, con dolor intenso, eritema y tumefacción de instalación rápida.",
+    "o": {
+      "A": "La rodilla también puede afectarse, pero no corresponde a la podagra.",
+      "B": "El tobillo es otra localización posible de gota; el patrón clásico inicial compromete la base del dedo gordo.",
+      "C": "La cadera es una localización infrecuente como presentación inicial."
+    },
+    "src": "NICE NG219, diagnóstico de gota, recomendaciones 1.1.1 y 1.1.2",
+    "src_url": "https://www.nice.org.uk/guidance/ng219/resources/gout-diagnosis-and-management-pdf-66143783599045#page=6"
+  },
+  {
+    "originalId": "iar-2026-completo:18",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La leucocitosis y el deterioro renal indican gravedad. En un primer episodio sin hipotensión, íleo ni megacolon, la vancomicina oral alcanza concentraciones terapéuticas en el colon y es una opción apropiada. La fidaxomicina también es una opción, ausente de la lista.",
+    "o": {
+      "B": "El metronidazol oral no es el tratamiento inicial recomendado para este episodio grave.",
+      "C": "La ciprofloxacina no trata esta infección y puede favorecer la alteración de la microbiota asociada al cuadro.",
+      "D": "La rifaximina puede formar parte de estrategias para recurrencias seleccionadas, pero no corresponde como monoterapia inicial de este episodio."
+    },
+    "src": "Consenso argentino intersociedades sobre infección por Clostridioides difficile, tratamiento del primer episodio grave",
+    "src_url": "https://www.adeci.org.ar/files/consensos/ICD%20Consenso%20intersociedades%20Medicina%202020%20publicacion.pdf#page=9",
+    "stem": "Un adulto presenta un primer episodio confirmado de infección por C. difficile tras recibir cefalosporinas. Tiene 22.000 leucocitos/µL y deterioro renal, sin hipotensión, íleo ni megacolon. ¿Cuál de estos tratamientos iniciales es apropiado?",
+    "options": [
+      "Vancomicina oral",
+      "Metronidazol oral",
+      "Ciprofloxacina",
+      "Rifaximina como monoterapia inicial"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:19",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La aparición de una arritmia importante con compromiso hemodinámico obliga a interrumpir la prueba y restablecer el soporte ventilatorio según el protocolo. Si se interrumpe antes de alcanzar el estímulo requerido, la ausencia de respiración por sí sola no demuestra apnea válida.",
+    "o": {
+      "A": "La saturación propuesta permanece estable con oxigenación adecuada y no constituye el criterio de suspensión por desaturación.",
+      "C": "Alcanzar un minuto de prueba sin esfuerzo respiratorio no justifica concluirla ni demuestra que se logró el estímulo hipercápnico requerido.",
+      "D": "Una frecuencia sinusal de 105/min aislada, con perfusión y presión conservadas, no equivale a una arritmia grave."
+    },
+    "src": "Argentina, Resolución 716/2019, anexo I, prueba de apnea, segunda etapa",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/resolucion_716_2019_anexo_i.pdf#page=9",
+    "stem": "En un adulto que reúne los prerrequisitos del protocolo argentino de determinación de muerte por criterios neurológicos, ¿qué hallazgo durante la prueba de apnea exige interrumpirla y restablecer el soporte ventilatorio?",
+    "options": [
+      "Saturación estable de 98 % con la oxigenación del protocolo.",
+      "Arritmia grave con inestabilidad hemodinámica.",
+      "Ausencia de esfuerzo respiratorio al primer minuto, sin haber alcanzado el estímulo requerido.",
+      "Frecuencia sinusal de 105/min sin hipotensión ni deterioro de la perfusión."
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:20",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La celulitis en expansión y la sepsis constituyen indicaciones clínicas de antibióticos sistémicos. Deben acompañarse de reanimación, evaluación de profundidad y control del foco según los hallazgos.",
+    "o": {
+      "B": "El exudado superficial puede reflejar colonización. Obtenerlo no trata la sepsis ni debe demorar el antibiótico.",
+      "C": "Los vendajes pueden contribuir al cuidado local, pero no alcanzan concentraciones sistémicas ni controlan la celulitis extensa.",
+      "D": "Redistribuir la presión es necesario para la cicatrización; no sustituye el tratamiento antimicrobiano urgente."
+    },
+    "src": "NICE CG179, manejo de lesiones por presión en adultos, recomendaciones 1.4.18–1.4.21",
+    "src_url": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-pdf-35109760631749#page=22",
+    "stem": "Paciente con lesión por presión sacra, celulitis en expansión y signos de sepsis. Junto con reanimación y evaluación del foco, ¿qué intervención debe iniciarse sin demora?",
+    "options": [
+      "Antibióticos sistémicos",
+      "Cultivar exudado superficial",
+      "Vendajes salinos tres veces al día",
+      "Cambios posturales cada dos horas"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:21",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Los diplococos gramnegativos en LCR, el meningismo y la púrpura rápidamente progresiva en un joven orientan a enfermedad meningocócica invasiva.",
+    "o": {
+      "A": "El neumococo puede causar meningitis, pero es un diplococo grampositivo.",
+      "B": "Listeria es un bacilo grampositivo, no un diplococo gramnegativo.",
+      "D": "Haemophilus influenzae es un cocobacilo gramnegativo; su morfología no coincide con los diplococos informados."
+    },
+    "src": "CDC, Clinical Overview of Meningococcal Disease, agente y presentaciones invasivas",
+    "src_url": "https://www.cdc.gov/meningococcal/hcp/clinical/index.html",
+    "stem": "Un estudiante de 19 años presenta fiebre, meningismo y púrpura de rápida progresión. El Gram del LCR informa diplococos gramnegativos. ¿Cuál es el agente más probable?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Listeria monocytogenes",
+      "Neisseria meningitidis",
+      "Haemophilus influenzae"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:22",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La relación VEF1/CVF por debajo del límite inferior normal documenta un patrón obstructivo. Para diagnosticar asma se integra con los síntomas y evidencia de variabilidad del flujo espiratorio.",
+    "o": {
+      "B": "El volumen residual puede aumentar por atrapamiento aéreo y no se mide con espirometría simple.",
+      "C": "El volumen de reserva espiratorio aislado no establece obstrucción al flujo.",
+      "D": "La capacidad pulmonar total disminuida confirma restricción. No es el índice espirométrico que define obstrucción."
+    },
+    "src": "ERS/ATS, estándar técnico de interpretación de pruebas de función pulmonar, patrón obstructivo",
+    "src_url": "https://vvlr-afp.be/wp-content/uploads/2025/03/ERS-ATS-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests_ERJ_2021.pdf#page=18",
+    "stem": "En un adulto con sospecha de asma, ¿qué parámetro espirométrico, reducido respecto del límite inferior normal, demuestra limitación obstructiva al flujo espiratorio?",
+    "options": [
+      "Relación VEF1/CVF",
+      "Volumen residual",
+      "Volumen de reserva espiratorio",
+      "Capacidad pulmonar total"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:23",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "S. aureus es un microorganismo típico de endocarditis. Su aislamiento en dos o más juegos separados de hemocultivos cumple el criterio microbiológico mayor; en el caso hay tres juegos positivos.",
+    "o": {
+      "B": "La fiebre mayor de 38 °C es un criterio menor.",
+      "C": "Los fenómenos vasculares reconocidos por Duke se incluyen entre los criterios menores.",
+      "D": "Los nódulos de Osler son un fenómeno inmunológico y corresponden a un criterio menor."
+    },
+    "src": "Duke-ISCVID 2023, criterios microbiológicos mayores y criterios menores de endocarditis",
+    "src_url": "https://academic.oup.com/view-large/506714378",
+    "stem": "Un paciente con prótesis valvular presenta fiebre y nódulos de Osler. Tres juegos separados de hemocultivos desarrollan S. aureus. ¿Cuál de los siguientes es un criterio mayor de Duke-ISCVID?",
+    "options": [
+      "Hemocultivos positivos para microorganismos típicos",
+      "Fiebre >38 °C",
+      "Fenómenos vasculares",
+      "Nódulos de Osler"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:24",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El CO ocupa sitios de unión de la hemoglobina y aumenta la afinidad por oxígeno de los sitios restantes. Así disminuyen el contenido arterial y la descarga tisular de oxígeno. La oximetría convencional puede ser falsamente tranquilizadora.",
+    "o": {
+      "A": "La inhibición de acetilcolinesterasa explica la toxicidad colinérgica de ciertos insecticidas, no la formación de carboxihemoglobina.",
+      "B": "La metahemoglobina contiene hierro oxidado; es distinta de la hemoglobina unida a CO.",
+      "D": "El CO también puede afectar la respiración celular, pero un mecanismo exclusivamente mitocondrial omite su efecto sobre la hemoglobina."
+    },
+    "src": "U.S. EPA, Carbon Monoxide, Acute Exposure Guideline Levels, toxicidad de la carboxihemoglobina",
+    "src_url": "https://www.epa.gov/sites/default/files/2014-11/documents/carbon_monoxide_final_volume8_2010.pdf#page=67"
+  },
+  {
+    "originalId": "iar-2026-completo:25",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "El flumazenil puede precipitar abstinencia y convulsiones si hay dependencia de benzodiacepinas, o desenmascarar la toxicidad de una coingesta proconvulsivante. En la ingesta incierta se priorizan la vía aérea y la ventilación.",
+    "o": {
+      "A": "Una crisis hipertensiva no es el riesgo principal que limita el uso del antagonista en este contexto.",
+      "B": "La razón no es que el flumazenil cause depresión respiratoria irreversible. La hipoventilación por los depresores requiere soporte.",
+      "D": "El flumazenil actúa en el receptor de benzodiacepinas y no revierte ni bloquea el metabolismo del etanol."
+    },
+    "src": "AHA 2025, circunstancias especiales de reanimación, intoxicación por benzodiacepinas",
+    "src_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/"
+  },
+  {
+    "originalId": "iar-2026-completo:26",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "Un tumor neuroendocrino apendicular bien diferenciado de 8 mm, resecado por completo y sin factores adversos, se trata con la apendicectomía ya realizada. No requiere vigilancia oncológica específica de rutina.",
+    "o": {
+      "A": "La hemicolectomía derecha no aporta una indicación adicional en este tumor pequeño R0 de bajo riesgo.",
+      "C": "La radioterapia adyuvante no está indicada después de la resección completa de esta lesión.",
+      "D": "La linfadenectomía regional aislada no está indicada sin enfermedad ganglionar ni otros factores de riesgo."
+    },
+    "src": "An Update on Appendiceal Neuroendocrine Tumors, tratamiento y seguimiento por tamaño y márgenes",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10271885/",
+    "stem": "Tras apendicectomía, anatomía patológica informa un tumor neuroendocrino bien diferenciado G1 de 8 mm en la punta, limitado a la submucosa, sin invasión linfovascular y con márgenes libres (R0). ¿Qué conducta oncológica corresponde?",
+    "options": [
+      "Reoperar y realizar hemicolectomía derecha",
+      "Considerar suficiente la apendicectomía, sin reoperación ni vigilancia oncológica específica de rutina.",
+      "Radioterapia",
+      "Linfadenectomía regional"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:27",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Con seis respiraciones por minuto, el peligro inmediato es la hipoventilación. Se abre la vía aérea, se asiste la ventilación con oxígeno y se administra naloxona titulada a recuperar ventilación eficaz, con vigilancia por recurrencia.",
+    "o": {
+      "A": "El flumazenil antagoniza benzodiacepinas. No desplaza opioides de sus receptores.",
+      "B": "El carbón no corrige la hipoventilación y aumenta el riesgo de aspiración si la vía aérea no está protegida.",
+      "D": "La atropina no revierte la depresión respiratoria por opioides. Observar sin ventilar demora el tratamiento vital."
+    },
+    "src": "RCEM y NPIS, Acute Opioid Toxicity Best Practice Guideline, algoritmo de guardia",
+    "src_url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf#page=6"
+  },
+  {
+    "originalId": "iar-2026-completo:28",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "La cefalea temporal nueva y la claudicación mandibular en una adulta mayor con síntomas de polimialgia y VSG elevada orientan a arteritis de células gigantes. Se inician glucocorticoides sistémicos a dosis altas de inmediato y se organiza confirmación urgente para prevenir pérdida visual.",
+    "o": {
+      "A": "Los AINE pueden disminuir dolor, pero no previenen la isquemia ocular por vasculitis.",
+      "C": "La biopsia o la ecografía temporal ayudan a confirmar la sospecha; esperar su resultado retrasa la protección de la visión.",
+      "D": "El metotrexato puede usarse como ahorrador de corticoides en casos seleccionados. Su monoterapia no controla esta urgencia."
+    },
+    "src": "British Society for Rheumatology, guía de arteritis de células gigantes, tratamiento ante sospecha clínica alta",
+    "src_url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024"
+  },
+  {
+    "originalId": "iar-2026-completo:29",
+    "verifiedOn": "2026-11-30",
+    "a": "B",
+    "why": "El enalapril, un IECA, reduce mortalidad en insuficiencia cardíaca con FE reducida y es una opción si no se puede usar un ARNI. La congestión también requiere tratamiento, pero aliviarla y reducir mortalidad son objetivos distintos.",
+    "o": {
+      "A": "La furosemida es útil para aliviar congestión. No tiene el beneficio demostrado en supervivencia del enalapril.",
+      "C": "La digoxina puede reducir internaciones en pacientes seleccionados, sin beneficio demostrado sobre mortalidad global.",
+      "D": "La hidroclorotiazida puede complementar la diuresis o tratar hipertensión. No es una terapia modificadora de supervivencia en este cuadro."
+    },
+    "src": "Sociedad Argentina de Cardiología, Consenso de insuficiencia cardíaca, tratamiento de la IC con FE reducida",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2024/05/COMPLETO-H_22082023.pdf#page=26"
+  },
+  {
+    "originalId": "iar-2026-completo:30",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "A los 90 minutos del inicio, con demora prevista para angioplastia primaria superior a 120 minutos y sin contraindicaciones, corresponde fibrinólisis inmediata seguida de traslado a un centro con hemodinamia. Si falla la reperfusión, se indica angioplastia de rescate.",
+    "o": {
+      "B": "Esperar tres horas sin reperfusión expone a pérdida adicional de miocardio cuando la fibrinólisis es factible.",
+      "C": "La anticoagulación es coadyuvante, pero no sustituye la estrategia de reperfusión indicada.",
+      "D": "Con síntomas y ECG diagnósticos de IAM con elevación del ST no se espera la troponina para reperfundir."
+    },
+    "src": "Ministerio de Salud de la Nación, guía nacional de infarto con elevación del ST, elección de estrategia de reperfusión",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-01/GPC-infarto.pdf#page=14"
+  },
+  {
+    "originalId": "iar-2026-completo:31",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Ante una muerte violenta corresponde activar la vía policial o judicial prevista y preservar el cuerpo y los elementos de interés pericial. El médico asistencial constata el fallecimiento; la determinación forense de la causa sigue el circuito judicial.",
+    "o": {
+      "A": "Certificarla como natural es incompatible con el antecedente traumático violento y omite la investigación.",
+      "B": "Entregar el cuerpo directamente puede interferir con las pericias y la disposición judicial.",
+      "D": "Omitir la notificación impide la intervención que exige este supuesto."
+    },
+    "src": "GCBA, Protocolo para el tratamiento de cadáveres en hospitales, intervención judicial",
+    "src_url": "https://buenosaires.gob.ar/sites/default/files/2024-05/Protocolo%20para%20el%20tratamiento%20de%20cad%C3%A1veres%2C%20nacidos%20muertos%2C%20segmentos%20y%20partes%20anat%C3%B3micas%20en%20hospitales%20del%20GCBA.pdf#page=72",
+    "stem": "En un hospital del GCBA se constata una muerte traumática violenta. ¿Qué acción institucional corresponde respecto de la causa de muerte?",
+    "options": [
+      "Certificar causa natural",
+      "Entregar directamente el cuerpo",
+      "Solicitar intervención policial o judicial y preservar los elementos periciales",
+      "Omitir la notificación"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:32",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La afasia y la hemiparesia incapacitantes comenzaron hace 70 minutos. La TC excluye hemorragia y la PA es inferior a 185/110 mmHg. Confirmada la elegibilidad, alteplasa IV es una opción de reperfusión; tenecteplasa también está recomendada, pero no figura entre las alternativas.",
+    "o": {
+      "A": "La aspirina sola no aprovecha la oportunidad de reperfusión en esta paciente elegible.",
+      "B": "La heparina IV no es un trombolítico y aumenta el riesgo de sangrado sin sustituir la reperfusión.",
+      "D": "La estreptoquinasa no es un trombolítico recomendado para el ACV isquémico agudo."
+    },
+    "src": "AHA/ASA 2026, manejo temprano del ACV isquémico, sección 4.6, trombólisis IV",
+    "src_url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+    "stem": "Mujer de 75 años con afasia y hemiparesia incapacitantes de inicio conocido hace 70 minutos. TC sin hemorragia, glucemia normal, PA 170/95 mmHg y sin contraindicaciones para trombólisis. Entre estas opciones, ¿qué tratamiento de reperfusión corresponde?",
+    "options": [
+      "Aspirina",
+      "Heparina IV",
+      "Alteplasa IV",
+      "Estreptoquinasa"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:33",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "Una lesión central endobronquial accesible permite obtener tejido por broncoscopía flexible. La biopsia aporta el diagnóstico histológico que no pueden dar las imágenes por sí solas.",
+    "o": {
+      "A": "La espirometría mide función pulmonar y puede ayudar a evaluar operabilidad; no identifica el tipo de lesión.",
+      "B": "La TC con contraste caracteriza la localización y la extensión. En este caso ya orientó la elección de la biopsia.",
+      "D": "La PET-TC aporta información metabólica y de estadificación; la captación no identifica por sí sola el tipo histológico."
+    },
+    "src": "NICE NG122, Lung cancer: diagnosis and management, selección de la técnica de biopsia",
+    "src_url": "https://www.nice.org.uk/guidance/ng122/resources/lung-cancer-diagnosis-and-management-pdf-66141655525573#page=12",
+    "stem": "Un fumador presenta hemoptisis y pérdida de peso. La TC con contraste muestra una lesión pulmonar central endobronquial de 3 cm accesible por broncoscopía, sin adenopatías sospechosas ni metástasis visibles. ¿Qué estudio permite confirmar la histología de la lesión?",
+    "options": [
+      "Espirometría",
+      "TC con contraste",
+      "Broncoscopía con biopsia",
+      "PET-TC"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:34",
+    "verifiedOn": "2026-11-30",
+    "a": "A",
+    "why": "La sospecha de infección urinaria con hipotensión, confusión e hiperlactatemia exige iniciar antimicrobianos empíricos de inmediato, idealmente dentro de la primera hora ante posible shock séptico. En paralelo se reanima, se obtienen cultivos sin demoras relevantes y se busca obstrucción u otro foco que requiera control.",
+    "o": {
+      "B": "Los vasopresores pueden ser necesarios ante hipotensión persistente, pero como única intervención no tratan la infección ni cubren la reanimación integral.",
+      "C": "Los hemocultivos se toman antes si es posible sin retraso significativo. Esperar sus resultados posterga indebidamente los antibióticos.",
+      "D": "Los corticoides no sustituyen antibióticos ni reanimación inicial; pueden considerarse en shock con necesidad persistente de vasopresores."
+    },
+    "src": "Surviving Sepsis Campaign 2026, tiempo hasta el inicio del tratamiento antimicrobiano",
+    "src_url": "https://achpccg.com/wp-content/uploads/2026/04/surviving_sepsis_campaign__international.5.pdf#page=22",
+    "stem": "Un adulto presenta probable sepsis urinaria, confusión, TA 85/55 mmHg y lactato elevado. En paralelo con soporte hemodinámico y búsqueda del foco, ¿qué intervención etiológica debe iniciarse sin demora?",
+    "options": [
+      "Antibióticos empíricos de amplio espectro lo antes posible",
+      "Vasopresores inmediatamente como única medida",
+      "Esperar los resultados de los hemocultivos antes de iniciar antibióticos.",
+      "Corticoides IV como primera intervención"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:35",
+    "verifiedOn": "2026-11-30",
+    "a": "C",
+    "why": "La tirotoxicosis acompañada de hipertermia, alteración del sensorio y fibrilación auricular rápida sugiere tormenta tiroidea. La descompensación sistémica, no un valor hormonal aislado, define la emergencia. El dolor cervical posterior a una infección es compatible con tiroiditis como desencadenante.",
+    "o": {
+      "A": "Una infección puede coexistir o precipitar el episodio y debe investigarse. No explica por sí sola toda la descompensación tirotóxica.",
+      "B": "El pánico no explica fiebre alta, delirium ni la tirotoxicosis documentada.",
+      "D": "El feocromocitoma puede producir crisis adrenérgicas, pero no explica la disfunción tiroidea y la clínica cervical."
+    },
+    "src": "Endotext, Thyroid Storm, manifestaciones y diagnóstico clínico",
+    "src_url": "https://www.endotext.org/wp-content/uploads/word/thyroid-storm.pdf#page=4"
+  },
+  {
+    "originalId": "iar-2026-completo:36",
+    "verifiedOn": "2026-11-30",
+    "a": "D",
+    "why": "La deprescripción acordada de una estatina de prevención primaria puede reducir carga terapéutica cuando el beneficio esperado excede el horizonte de vida. Se individualiza según objetivos, pronóstico y riesgo cardiovascular reciente.",
+    "o": {
+      "A": "La vacunación antigripal busca prevenir una infección; es prevención primaria.",
+      "B": "El fondo de ojo usado como pesquisa busca detectar complicaciones tempranas y corresponde a prevención secundaria.",
+      "C": "Ajustar un antihipertensivo puede servir para distintos objetivos. En este caso, la medida explícita para evitar una intervención de escaso beneficio es retirar la estatina."
+    },
+    "src": "Kutner y cols., JAMA Internal Medicine, suspensión de estatinas en enfermedad avanzada con expectativa de vida limitada",
+    "src_url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2204034",
+    "stem": "Paciente con enfermedad avanzada, pronóstico de meses y sin evento cardiovascular reciente toma estatina para prevención primaria. Decide junto con su médico reducir tratamientos de escaso beneficio en ese plazo. ¿Qué intervención ejemplifica prevención cuaternaria?",
+    "options": [
+      "Vacunación antigripal",
+      "Fondo de ojo",
+      "Ajuste antihipertensivo",
+      "Suspensión de estatina"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
