@@ -8,7 +8,7 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const appJs=fs.readFileSync(path.join(root,'app.js'),'utf8');
 const css=fs.readFileSync(path.join(root,'dashboard-pro.css'),'utf8');
 assert.match(html,/dashboard-pro\.css\?v=2\.0\.0/,'Dashboard stylesheet not linked');
-for(const selector of ['.dash-shell','.dash-sidebar','.dash-nav-btn','.dash-main','.dash-continue','.metrics','.quiz-layout']){
+for(const selector of ['.dash-shell','.dash-sidebar','.dash-nav-btn','.dash-main','.metrics','.quiz-layout']){
   assert.ok(css.includes(selector),'Missing dashboard style '+selector);
 }
 assert.match(css,/@media\(max-width:760px\)/,'Responsive sidebar missing');
@@ -51,14 +51,15 @@ for(const m of html.matchAll(/<script\s+src=["']([^"']+)["'][^>]*><\/script>/gi)
 }
 assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1532);
 assert.equal(vm.runInContext('EX.length',ctx),32);
-for(const token of ['dash-shell','dash-sidebar','dash-nav','dash-continue','dash-resume','search-exams','data-e=','data-y=']){
+for(const token of ['dash-shell','dash-sidebar','dash-nav','search-exams','data-e=','data-y=']){
  assert.ok(app.innerHTML.includes(token),'Home missing '+token);
 }
 assert.equal((app.innerHTML.match(/class="metric"/g)||[]).length,4,'Four performance indicators missing');
 assert.ok(app.innerHTML.includes('Respondidas'),'Answered question indicator missing');
 const nav=app.querySelectorAll('[data-dash-nav]');
-assert.equal(nav.length,5);
-assert.ok(app.innerHTML.includes('data-dash-nav="lutips"'),'LUTIPS tab missing');
+assert.deepEqual(nav.map(b=>b.dataset.dashNav),['home','exams','specialty'],'Sidebar must contain exactly Inicio, Simulados, Especialidades');
+assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume|CONTINUAR PRACTICANDO|data-dash-nav="year2026"|data-dash-nav="lutips"/,'Removed UI returned');
+assert.match(app.innerHTML,/href="lutips\.html"/,'LUTIPS library link missing');
 vm.runInContext('openExam("iar-2026-completo")',ctx);
 assert.equal(storage.get('sim:last-exam'),'iar-2026-completo');
 for(const token of ['dash-shell','quiz-layout','quiz-side','data-o="A"','id="prev"','id="next"','id="review"','id="reset"']){
@@ -70,7 +71,8 @@ assert.equal(JSON.parse(storage.get('sim:iar-2026-completo'))[80].a,'B','Answer 
 assert.ok(app.innerHTML.includes('assets/ecg-iar-2026-80.png'),'ECG missing');
 assert.ok(app.innerHTML.includes('1 correctas'),'Scoring missing');
 vm.runInContext('home()',ctx);
-assert.ok(app.innerHTML.includes('1 de 88 preguntas respondidas'),'Resume progress missing');
+assert.ok(app.innerHTML.includes('88 preguntas · 1 respondidas'),'Saved progress missing from exam library');
+assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume/,'Removed resume card returned');
 assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
 assert.ok(app.innerHTML.includes('1.532')===false || app.innerHTML.includes('1532'),'Unexpected question count format');
-console.log('PASS Dashboard Pro 2.0: 1532 questions, 32 exams, sidebar, resume, scoring, ECG, persistence and no timer');
+console.log('PASS Dashboard Pro 2.0: 1532 questions, 32 exams, sidebar, library link, scoring, ECG, persistence and no timer');

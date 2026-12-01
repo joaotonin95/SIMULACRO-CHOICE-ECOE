@@ -4,7 +4,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const root=path.resolve(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'lutips.html'),'utf8');
 const home=fs.readFileSync(path.join(root,'app.js'),'utf8');
-assert.ok(home.includes("['lutips','▤','Biblioteca LUTIPS']"),'Falta aba LUTIPS no menu');
+assert.match(home,/href="lutips\.html"/,'Falta acesso à biblioteca LUTIPS na área de simulados');
+assert.ok(!home.includes("['lutips','▤','Biblioteca LUTIPS']"),'LUTIPS não deve aparecer no menu lateral');
 assert.match(html,/id="reader"/);
 assert.match(html,/id="reviews"/);
 assert.match(html,/id="search"/);

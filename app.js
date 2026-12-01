@@ -157,13 +157,12 @@ function removeTimerWidgets(){
 
 /* Dashboard Pro 2.0: navegación visual; preserva las claves y respuestas. */
 function dashShellStart(active){
- const nav=[['home','⌂','Inicio'],['exams','▤','Simulados'],['specialty','✚','Especialidades'],];
+ const nav=[['home','⌂','Inicio'],['exams','▤','Simulados'],['specialty','✚','Especialidades']];
  return '<div class="dash-shell"><aside class="dash-sidebar" aria-label="Navegación principal"><div class="dash-logo"><span class="dash-logo-mark" aria-hidden="true">+</span><span class="dash-logo-name">CHOICES<small>UAI · MEDICINA</small></span></div><p class="dash-nav-label">PLATAFORMA</p><nav class="dash-nav" aria-label="Secciones">'+nav.map(([id,icon,label])=>'<button class="dash-nav-btn'+(active===id?' active':'')+'" data-dash-nav="'+id+'" type="button"><span class="dash-nav-ico" aria-hidden="true">'+icon+'</span>'+label+'</button>').join('')+'</nav><div class="dash-sidebar-bottom"><strong>Final de Carrera · UAI</strong>Practicá a tu ritmo. Tus respuestas se guardan en este dispositivo.</div></aside><section class="dash-main">';
 }
 function bindDashboardNav(){
  app.querySelectorAll('[data-dash-nav]').forEach(b=>b.onclick=()=>{
   const dest=b.dataset.dashNav;
-  if(dest==='lutips'){window.location.assign('lutips.html');return;}
   if(dest==='specialty')S.year='Por especialidad';
   home();
   if(dest==='exams')document.getElementById('exam-library')?.scrollIntoView?.({behavior:'smooth',block:'start'});
@@ -181,12 +180,9 @@ function home(){
   const total=EX.reduce((a,e)=>a+e.qs.length,0),answered=EX.reduce((a,e)=>a+Object.values(load(e.id)).filter(answer=>answer?.c).length,0);
   const graded=EX.reduce((a,e)=>{const st=load(e.id);return a+e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])).length},0);
   const correct=EX.reduce((a,e)=>{const st=load(e.id);return a+e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])&&st[q.n].a===(KEY[e.id]||{})[q.n].a).length},0);
-  let recentId=null;try{recentId=localStorage.getItem('sim:last-exam')}catch{}
-  const resume=EX.find(e=>e.id===recentId)||EX.find(e=>Object.values(load(e.id)).some(v=>v?.c))||EX.find(e=>String(e.year)===String(S.year))||EX[0];
-  const resumeDone=resume?resume.qs.filter(q=>load(resume.id)[q.n]?.c).length:0;
   let h=dashShellStart('home')+'<div class="dash-topline"><span class="dash-breadcrumb">CHOICES / Panel de estudios</span><span class="dash-pill"><i class="dash-status-dot"></i> Estudio libre</span></div><header class="hero dash-welcome"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> BIENVENIDO A TU ESPACIO DE ESTUDIO</div><h1>Prepará tu <span>Final de Carrera</span></h1><p class="sub">Practicá con simulacros organizados por año y especialidad. Revisá las explicaciones y seguí tu progreso a tu ritmo.</p><div class="hero-tags"><span>✓ Respuestas guardadas</span><span>✦ Correcciones fundamentadas</span></div></div></header><div class="metrics"><div class="metric"><div class="metric-icon" aria-hidden="true">▦</div><strong>'+total+'</strong><span>Preguntas disponibles</span></div><div class="metric"><div class="metric-icon" aria-hidden="true">▤</div><strong>'+EX.length+'</strong><span>Simulacros</span></div><div class="metric"><div class="metric-icon" aria-hidden="true">✓</div><strong>'+answered+'</strong><span>Respondidas</span></div><div class="metric"><div class="metric-icon" aria-hidden="true">◎</div><strong>'+(graded?Math.round(100*correct/graded)+'%':'—')+'</strong><span>Aciertos en respuestas calificadas</span></div></div>';
   // El acceso a los exámenes continúa desde la biblioteca de simulacros.
-  h+='<div id="exam-library" class="section-title-row"><div><div class="section-kicker">BIBLIOTECA DE EXÁMENES</div><h2 class="section-heading">Elegí tu simulacro</h2></div><span class="section-counter">Por año y especialidad</span></div><div class="years" aria-label="Categorías de simulacros">';
+  h+='<div id="exam-library" class="section-title-row"><div><div class="section-kicker">BIBLIOTECA DE EXÁMENES</div><h2 class="section-heading">Elegí tu simulacro</h2></div><a class="chip" href="lutips.html" aria-label="Abrir Biblioteca LUTIPS" style="text-decoration:none;color:var(--acc);font-weight:700">Biblioteca LUTIPS →</a></div><div class="years" aria-label="Categorías de simulacros">';
   ys.forEach(y=>h+='<button class="chip'+(String(y)===String(S.year)?' on':'')+'" data-y="'+y+'">'+y+'</button>');
   h+='</div><input class="search-exams" id="search-exams" type="search" placeholder="Buscar simulacros en esta categoría…" aria-label="Buscar simulacros"><div class="exams">';
   EX.filter(e=>String(e.year)===String(S.year)).forEach(e=>{const st=load(e.id),n=Object.keys(st).length,k=Object.values(st).filter(v=>v.c).length;
