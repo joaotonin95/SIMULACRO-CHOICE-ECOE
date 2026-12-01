@@ -159,9 +159,9 @@ function bindDashboardNav(){
   if(dest==='exams')document.getElementById('exam-library')?.scrollIntoView?.({behavior:'smooth',block:'start'});
  });
 }
-function openExam(id){
+function openExam(id,continueProgress=false){
  const exam=EX.find(e=>e.id===id);if(!exam)return;
- S.ex=exam;S.year=exam.year;S.st=load(exam.id);S.i=0;S.review=false;
+ S.ex=exam;S.year=exam.year;S.st=load(exam.id);S.i=continueProgress?Math.max(0,exam.qs.findIndex(q=>!S.st[q.n]?.c)):0;S.review=false;
  try{localStorage.setItem('sim:last-exam',exam.id)}catch{}
  quiz();
 }
@@ -181,7 +181,7 @@ function home(){
   h+='</div><input class="search-exams" id="search-exams" type="search" placeholder="Buscar simulacros en esta categoría…" aria-label="Buscar simulacros"><div class="exams">';
   EX.filter(e=>String(e.year)===String(S.year)).forEach(e=>{const st=load(e.id),n=Object.keys(st).length,k=Object.values(st).filter(v=>v.c).length;
     const excluded=e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length;h+='<button class="ex" data-e="'+e.id+'"><b>'+e.name+'</b><span>'+e.qs.length+' preguntas · '+k+' respondidas'+(excluded?' · '+excluded+' sin puntuación definitiva':'')+'</span><div class="bar"><i style="width:'+(100*k/e.qs.length)+'%"></i></div></button>'});
-  app.innerHTML=h+'</div></section></div>';removeTimerWidgets();bindDashboardNav();if(resume)document.getElementById('dash-resume').onclick=()=>openExam(resume.id);document.getElementById('search-exams').oninput=function(){const t=this.value.toLocaleLowerCase();app.querySelectorAll('.ex').forEach(b=>b.hidden=!b.textContent.toLocaleLowerCase().includes(t));};
+  app.innerHTML=h+'</div></section></div>';removeTimerWidgets();bindDashboardNav();if(resume)document.getElementById('dash-resume').onclick=()=>openExam(resume.id,true);document.getElementById('search-exams').oninput=function(){const t=this.value.toLocaleLowerCase();app.querySelectorAll('.ex').forEach(b=>b.hidden=!b.textContent.toLocaleLowerCase().includes(t));};
   app.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{S.year=ys.find(y=>String(y)===b.dataset.y);home()});
   app.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openExam(b.dataset.e));
 }
