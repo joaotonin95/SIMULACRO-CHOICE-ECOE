@@ -52,8 +52,78 @@ function renderReviews(){
  $('reviewlist').innerHTML=h||'<div class="empty">Todavía no se completaron revisiones individuales.</div>';
  document.querySelectorAll('[data-reviewpage]').forEach(b=>b.onclick=()=>{tab('reader');showPage(Number(b.dataset.reviewpage));});
 }
+
+/* Lectura individual de preguntas. Las no revisadas quedan SIN calificar. */
+const questions=(window.LUTIPS_QUESTIONS||[]);
+const reviewMap=new Map(reviews.map(r=>[r.page+':'+r.n,r]));
+let qquery='',qfilter='all',qpage=0;
+const QPAGE=15;
+const savedAnswers=(()=>{
+ try{return JSON.parse(localStorage.getItem('lutips:answers')||'{}')||{}}
+ catch{return {}}
+})();
+function selectedReview(q){return reviewMap.get(q.page+':'+q.number)}
+function filteredQuestions(){
+ const term=lc(qquery);
+ return questions.filter(q=>{
+  const r=selectedReview(q);
+  if(qfilter==='validated'&&r?.status!=='validado')return false;
+  if(qfilter==='pending'&&r?.status==='validado')return false;
+  return !term||lc(q.number+' '+q.stem+' '+q.original).includes(term);
+ });
+}
+function renderQuestions(){
+ const filtered=filteredQuestions();
+ const maxPage=Math.max(0,Math.ceil(filtered.length/QPAGE)-1);
+ qpage=Math.min(qpage,maxPage);
+ const start=qpage*QPAGE,subset=filtered.slice(start,start+QPAGE);
+ $('qsummary').textContent=filtered.length+' registros de preguntas identificados automáticamente por su numeración. Los textos fragmentados deben cotejarse con la página original. Solo '+reviews.filter(r=>r.status==='validado').length+' claves tienen revisión inicial.';
+ $('qposition').textContent=filtered.length?(start+1)+'–'+(start+subset.length)+' de '+filtered.length:'Sin coincidencias';
+ $('qprev').disabled=qpage===0;$('qnext').disabled=qpage>=maxPage;
+ let h='';
+ for(const q of subset){
+  const review=selectedReview(q),valid=review?.status==='validado';
+  const chosen=savedAnswers[q.id],opts=q.options;
+  h+='<article class="question-card"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Revisión científica registrada':'Pendiente de validación')+'</span> <span class="note">Página '+q.page+' · Nº '+q.number+'</span>';
+  h+='<h3>'+escapeText(q.number+'. '+q.stem)+'</h3>';
+  if(opts.length>=2){
+   h+='<div class="answers">';
+   opts.forEach((option,i)=>{
+    const letter=q.letters[i],selected=chosen===letter;
+    h+='<button class="answer choice-btn'+(selected?' selected':'')+'" type="button" data-question="'+escapeText(q.id)+'" data-answer="'+letter+'"><b>'+letter+'</b><span>'+escapeText(option)+'</span></button>';
+   });
+   h+='</div>';
+  }else{
+   h+='<p class="note">No se recuperaron todas las alternativas en la extracción automática. Consultá el texto completo de la página original.</p>';
+  }
+  if(chosen){
+   if(valid){
+    h+='<div class="review-body"><strong>'+(chosen===review.answer?'✓ Respuesta correcta.':'Respuesta incorrecta. Clave revisada: '+escapeText(review.answer)+'.')+'</strong><p>'+escapeText(review.why)+'</p>';
+    for(const [letter,reason] of Object.entries(review.wrong||{}))h+='<p><b>'+letter+'.</b> '+escapeText(reason)+'</p>';
+    h+='<a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Consultar fuente científica</a></div>';
+   }else if(review){
+    h+='<div class="review-body"><b>Pregunta discutible · sin puntaje.</b><p>'+escapeText(review.why)+'</p><a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Fuente científica</a></div>';
+   }else{
+    h+='<div class="review-body">Tu respuesta ('+escapeText(chosen)+') quedó guardada en este dispositivo. <b>Sin puntuación:</b> todavía no existe revisión individual de la clave con evidencia actual.</div>';
+   }
+  }
+  h+='<div class="choice-footer"><button class="pagepick" type="button" data-qpage="'+q.page+'">Consultar transcripción original · pág. '+q.page+'</button> '+(q.options.length<2?' <span>Enunciado incompleto o mal extraído.</span>':'')+'</div></article>';
+ }
+ $('qlist').innerHTML=h||'<div class="empty">No hay preguntas que coincidan con la búsqueda.</div>';
+ $('qlist').querySelectorAll('[data-question]').forEach(b=>b.onclick=()=>{
+  savedAnswers[b.dataset.question]=b.dataset.answer;
+  try{localStorage.setItem('lutips:answers',JSON.stringify(savedAnswers))}catch{}
+  renderQuestions();
+ });
+ $('qlist').querySelectorAll('[data-qpage]').forEach(b=>b.onclick=()=>{tab('reader');showPage(Number(b.dataset.qpage));window.scrollTo({top:0,behavior:'smooth'});});
+}
+$('qsearch').addEventListener('input',e=>{qquery=e.target.value.trim();qpage=0;renderQuestions()});
+$('qstatus').addEventListener('change',e=>{qfilter=e.target.value;qpage=0;renderQuestions()});
+$('qprev').onclick=()=>{qpage=Math.max(0,qpage-1);renderQuestions()};
+$('qnext').onclick=()=>{qpage++;renderQuestions()};
+
 $('prev').onclick=()=>showPage(page-1);$('next').onclick=()=>showPage(page+1);
 $('pageno').addEventListener('change',e=>showPage(e.target.value));
 $('search').addEventListener('input',e=>{search=e.target.value.trim();listPages()});
-showPage(page);listPages();renderReviews();
+showPage(page);listPages();renderReviews();renderQuestions();
 })();
