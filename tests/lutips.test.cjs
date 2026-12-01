@@ -36,7 +36,7 @@ for(const r of reviews){
  if(r.status==='validado')assert.ok('ABCDE'.includes(r.answer),'Clave validada sin respuesta');
  else assert.equal(r.answer,null,'Pregunta discutible no debe ser calificada');
  assert.ok(Array.isArray(r.options)&&r.options.length>=2);
- assert.equal(Object.keys(r.wrong).length,r.options.length-1,'Faltan explicaciones de alternativas');
+ assert.equal(Object.keys(r.wrong).length,r.options.length-(r.status==='validado'?1:0),'Faltan explicaciones de alternativas');
 }
 assert.doesNotMatch(fs.readFileSync(path.join(root,'lutips/viewer.js'),'utf8'),/setInterval|countdown|timer-toggle/);
 console.log('PASS LUTIPS: 1004 páginas, '+reviews.length+' revisiones registradas, aba separada e sem temporizador');
