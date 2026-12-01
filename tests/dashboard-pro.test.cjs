@@ -57,7 +57,8 @@ for(const token of ['dash-shell','dash-sidebar','dash-nav','dash-continue','dash
 assert.equal((app.innerHTML.match(/class="metric"/g)||[]).length,4,'Four performance indicators missing');
 assert.ok(app.innerHTML.includes('Respondidas'),'Answered question indicator missing');
 const nav=app.querySelectorAll('[data-dash-nav]');
-assert.equal(nav.length,4);
+assert.equal(nav.length,5);
+assert.ok(app.innerHTML.includes('data-dash-nav="lutips"'),'LUTIPS tab missing');
 vm.runInContext('openExam("iar-2026-completo")',ctx);
 assert.equal(storage.get('sim:last-exam'),'iar-2026-completo');
 for(const token of ['dash-shell','quiz-layout','quiz-side','data-o="A"','id="prev"','id="next"','id="review"','id="reset"']){
