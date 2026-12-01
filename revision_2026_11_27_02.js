@@ -23206,6 +23206,343 @@
       "Ajuste antihipertensivo",
       "Suspensión de estatina"
     ]
+  },
+  {
+    "originalId": "iar-2026-completo:37",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Sin dosis acreditadas corresponde completar dos dosis con componente antisarampionoso y antirrubeólico desde el año de vida, tres de doble bacteriana de adultos con refuerzo cada diez años y el esquema contra hepatitis B.",
+    "o": {
+      "A": "Con antecedentes indocumentados, una sola dosis viral deja incompleto el esquema. La antigripal a esta edad depende de la indicación individual.",
+      "C": "Neumococo no es universal a los 27 años sin factores de riesgo y se omiten vacunas de recuperación esenciales.",
+      "D": "La vacuna antitetánica no se administra anualmente; HPV no es obligatoria para todas las personas de 30 años."
+    },
+    "src": "Ministerio de Salud de la Nación, Calendario Nacional de Vacunación, 15 a 64 años",
+    "src_url": "https://www.argentina.gob.ar/salud/vacunas/vacunacion-adultos",
+    "stem": "Mujer de 27 años, inmunocompetente, sin embarazo ni factores de riesgo. No tiene carné y tampoco se encuentran dosis documentadas en el registro. ¿Qué esquema de recuperación corresponde en Argentina?",
+    "options": [
+      "Triple viral una dosis, dT y antigripal universal",
+      "Dos dosis de doble o triple viral, esquema primario de doble bacteriana con refuerzos y esquema contra hepatitis B",
+      "Antigripal y neumococo para todas",
+      "HPV obligatorio hasta 30 y dT anual"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:38",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "La microcitosis y la ferritina de 8 ng/mL indican ferropenia. Si está estable y tolera la vía oral, se inicia una sal ferrosa que aporte 50–100 mg de hierro elemental una vez al día. Corresponde evaluar y tratar el sangrado menstrual y controlar la respuesta de la hemoglobina.",
+    "o": {
+      "A": "Hb 8,9 g/dL en paciente estable no constituye por sí sola indicación de transfusión.",
+      "B": "El hierro IV se considera si hay intolerancia, mala absorción, falta de respuesta o necesidad de reposición rápida, no necesariamente como primera medida.",
+      "D": "El ácido fólico no corrige la ferropenia demostrada por ferritina baja."
+    },
+    "src": "British Society of Gastroenterology, manejo de la anemia ferropénica en adultos, tratamiento oral inicial",
+    "src_url": "https://gut.bmj.com/content/gutjnl/70/11/2030.full.pdf#page=12",
+    "stem": "Adulta con sangrado menstrual abundante crónico, hemoglobina de 8,9 g/dL, VCM de 68 fL y ferritina de 8 ng/mL. Está estable, sin sangrado activo ni síntomas de hipoxia, y tolera la vía oral. ¿Cómo iniciás la reposición de hierro?",
+    "options": [
+      "Transfusión 2 unidades",
+      "Hierro sacarato IV semanal",
+      "Sal ferrosa por vía oral que aporte 50–100 mg de hierro elemental una vez al día",
+      "Ácido fólico"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:39",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "El túbulo proximal recupera cerca de dos tercios del sodio filtrado, abundante agua y, en condiciones normales, casi toda la glucosa y los aminoácidos. En el síndrome de Fanconi, la pérdida de estos solutos explica la glucosuria con glucemia normal y la aminoaciduria.",
+    "o": {
+      "A": "La reabsorción proximal masiva no depende de aldosterona; ésta regula sobre todo nefrona distal.",
+      "C": "Secreción de potasio dependiente de aldosterona corresponde al túbulo distal/conector y colector.",
+      "D": "ADH regula concentración final principalmente en conductos colectores."
+    },
+    "src": "Rose y Post, Clinical Physiology of Acid-Base and Electrolyte Disorders, capítulo 3, Proximal Tubule",
+    "src_url": "https://www.digital.avicennamch.com/updata/services/file_file/551_20190402003015.pdf#page=89",
+    "stem": "En el síndrome de Fanconi se observa glucosuria con glucemia normal y aminoaciduria. ¿Qué función cumple normalmente el segmento tubular afectado?",
+    "options": [
+      "Reabsorción fina dependiente de aldosterona",
+      "Reabsorbe cerca de dos tercios del sodio, abundante agua y casi toda la glucosa y los aminoácidos filtrados",
+      "Secreción distal de potasio",
+      "Concentración final dependiente de ADH"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:40",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "El escaso espesor de los neumocitos I facilita la difusión de oxígeno y dióxido de carbono. Los tipo II sintetizan surfactante y proliferan para reponer células alveolares lesionadas.",
+    "o": {
+      "A": "Invierte las funciones principales de ambos tipos.",
+      "C": "La secreción de moco corresponde a otras células epiteliales, no a los neumocitos I.",
+      "D": "La fagocitosis corresponde principalmente a macrófagos alveolares y el intercambio gaseoso ocurre sobre la barrera formada predominantemente por células tipo I."
+    },
+    "src": "Duke University, Histology of the Respiratory System, epitelio alveolar",
+    "src_url": "https://histology.oit.duke.edu/MBS/Videos/Histo/Histo03-Respiratory/Respiratory_System_NOTES_2015.pdf#page=7"
+  },
+  {
+    "originalId": "iar-2026-completo:41",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Ante una neumonía necrotizante posinfluenza con sospecha de S. aureus resistente a meticilina, vancomicina o linezolid aportan cobertura específica. Se mantiene además el esquema empírico para neumonía grave hasta poder ajustarlo a la microbiología.",
+    "o": {
+      "A": "Ceftriaxona carece de cobertura fiable de MRSA.",
+      "B": "Piperacilina-tazobactam sola no cubre MRSA.",
+      "D": "Metronidazol trata anaerobios, no MRSA."
+    },
+    "src": "IDSA, Community-Acquired Pneumonia Clinical Pathway, tabla 4, cobertura de MRSA en neumonía grave",
+    "src_url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/cap-clinical-pathway-overview.pdf#page=8",
+    "stem": "Adulto internado por neumonía necrotizante grave posinfluenza. El equipo sospecha Staphylococcus aureus resistente a meticilina. ¿Qué antibiótico aporta esa cobertura al esquema empírico inicial?",
+    "options": [
+      "Ceftriaxona",
+      "Piperacilina-tazobactam sola",
+      "Linezolid o vancomicina",
+      "Metronidazol"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:42",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Si las muestras simultáneas tienen volúmenes comparables y aíslan el mismo microorganismo, que la del catéter se positivice al menos dos horas antes apoya el origen intravascular. En este caso la diferencia es de tres horas.",
+    "o": {
+      "A": "El mismo aislamiento en ambas muestras y la mayor rapidez de crecimiento en la extraída del catéter apoyan infección relacionada con el dispositivo.",
+      "B": "No se describen síntomas urinarios ni un urocultivo concordante.",
+      "D": "El tiempo diferencial localiza un posible foco en el catéter. Para diagnosticar endocarditis hacen falta otros elementos clínicos, microbiológicos o ecocardiográficos."
+    },
+    "src": "Sociedad Argentina de Terapia Intensiva, recomendaciones sobre infecciones asociadas a catéteres, tiempo diferencial de positivización",
+    "src_url": "https://www.sati.org.ar/wp-content/uploads/2022/04/2008-Recomendaciones-Infecciones-Asociadas-a-Cateteres.pdf#page=32"
+  },
+  {
+    "originalId": "iar-2026-completo:43",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "En un adulto con fuerte sospecha de meningitis bacteriana neumocócica, fuera de un brote y sin contraindicación, corresponde iniciar dexametasona antes o junto con el primer antibiótico. Si se demora la punción lumbar, se toman hemocultivos de inmediato si es factible y se inicia el antibiótico sin esperar.",
+    "o": {
+      "A": "La dexametasona puede reducir complicaciones de meningitis neumocócica cuando se administra oportunamente.",
+      "B": "Iniciarla tras conocer germen suele perder ventana de beneficio.",
+      "D": "Petequias sugieren meningococo, no son condición para indicar dexametasona."
+    },
+    "src": "OMS, WHO guidelines on meningitis diagnosis, treatment and care (2025), capítulo 3, corticoides adyuvantes",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/",
+    "stem": "Adulto con fuerte sospecha de meningitis bacteriana neumocócica, fuera de un brote, sin contraindicación para corticoides. Se demora la punción lumbar. ¿Cuándo corresponde iniciar dexametasona?",
+    "options": [
+      "Nunca",
+      "Solo tras identificar germen",
+      "Antes o con primera dosis de antibiótico ante sospecha de neumococo",
+      "Solo con petequias"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:44",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "La hipertensión portal favorece la salida de líquido. La vasodilatación esplácnica reduce el volumen arterial efectivo y activa mecanismos renales que retienen sodio y agua, lo que perpetúa la ascitis.",
+    "o": {
+      "A": "Páncreas no es el mecanismo de ascitis portal.",
+      "C": "Alteración linfática puede contribuir, pero no explica sola retención renal de sodio y vasodilatación esplácnica.",
+      "D": "En cirrosis avanzada suele haber hipoalbuminemia, no hiperproteinemia."
+    },
+    "src": "BSG/BASL, Guidelines on the management of ascites in cirrhosis, patogenia",
+    "src_url": "https://www.bsg.org.uk/getattachment/996905b2-c070-4141-bfdd-f42238eeacab/gutjnl-2020-321790-full_.pdf?lang%253Den-US=#page=4"
+  },
+  {
+    "originalId": "iar-2026-completo:45",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Con un umbral preespecificado de 0,05, el valor p de 0,03 permite rechazar la hipótesis nula para ese contraste. La importancia clínica requiere conocer la magnitud del efecto y su incertidumbre.",
+    "o": {
+      "A": "p<0,05 no informa tamaño de efecto ni superioridad clínica.",
+      "C": "El valor p tampoco permite afirmar irrelevancia clínica. Para eso hay que comparar el efecto estimado y su intervalo con una diferencia clínicamente importante.",
+      "D": "p=0,03 no demuestra ni descarta por sí solo sesgo o invalidez metodológica."
+    },
+    "src": "American Statistical Association, Statement on Statistical Significance and P-Values, principios 1 y 5",
+    "src_url": "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf",
+    "stem": "Un ensayo definió un único contraste primario y un nivel de significación de 0,05 antes del análisis. Se obtuvo p = 0,03. ¿Qué conclusión corresponde?",
+    "options": [
+      "Superioridad clínica demostrada",
+      "Diferencia estadísticamente significativa bajo umbral 0,05",
+      "Irrelevancia clínica",
+      "Estudio inválido"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:46",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "El riesgo relativo divide el riesgo observado en expuestos por el de los no expuestos durante el mismo período. Un RR de 3 indica el triple de riesgo. La diferencia absoluta depende del riesgo basal.",
+    "o": {
+      "A": "RR=3 implica aumento, no reducción de riesgo.",
+      "C": "RR=1 indica ausencia de asociación en escala de riesgos; RR=3 no.",
+      "D": "RR=3 indica asociación cuantitativa, aunque requiere IC y control de confusión."
+    },
+    "src": "CDC, Principles of Epidemiology in Public Health Practice, lección 3, medidas de asociación",
+    "src_url": "https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdf#page=219",
+    "stem": "En una cohorte seguida durante el mismo período, el riesgo relativo del desenlace en expuestos respecto de no expuestos fue 3. ¿Cómo se interpreta esa estimación?",
+    "options": [
+      "Riesgo disminuye tres veces",
+      "El riesgo estimado en los expuestos es el triple del observado en los no expuestos",
+      "No asociación",
+      "Irrelevante"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:47",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "En el Romberg clásico la persona se sostiene con los ojos abiertos y pierde estabilidad al cerrarlos. Una lesión cerebelosa importante suele causar oscilación o caída aun con la vista disponible.",
+    "o": {
+      "A": "Polineuropatía sensitiva altera propiocepción y provoca Romberg positivo.",
+      "B": "Déficit B12 puede causar degeneración de cordones posteriores y Romberg positivo.",
+      "C": "Trastorno vestibular unilateral puede generar inestabilidad al cerrar ojos."
+    },
+    "src": "StatPearls, Romberg Test, interpretación y significación clínica",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK563187/"
+  },
+  {
+    "originalId": "iar-2026-completo:48",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "Desde la membrana basal hacia la superficie, los queratinocitos atraviesan los estratos basal, espinoso y granuloso. En la piel gruesa de palmas y plantas se distinguen luego el lúcido y, en la superficie, el córneo.",
+    "o": {
+      "B": "Granulosa se sitúa por encima de espinosa, no al revés.",
+      "C": "Lúcida se ubica superficial a granulosa, no por debajo.",
+      "D": "Córnea es la capa más superficial, no lúcida."
+    },
+    "src": "OpenStax, Anatomy and Physiology 2e, sección 5.1, capas de la piel",
+    "src_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+  },
+  {
+    "originalId": "iar-2026-completo:49",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Al inflar brevemente el balón en una rama de la arteria pulmonar se interrumpe el flujo local. La columna de sangre distal transmite una presión que, en condiciones apropiadas, permite estimar la presión de la aurícula izquierda.",
+    "o": {
+      "A": "En aurícula derecha se mide presión auricular derecha o venosa central, no wedge.",
+      "C": "En ventrículo derecho se mide presión ventricular derecha; desinflar allí no produce enclavamiento.",
+      "D": "La arteria femoral es acceso arterial sistémico y no permite medir presión de enclavamiento pulmonar."
+    },
+    "src": "Massachusetts General Hospital, medición de la presión de enclavamiento de la arteria pulmonar",
+    "src_url": "https://advances.massgeneral.org/pulmonary/journal.aspx?id=1844"
+  },
+  {
+    "originalId": "iar-2026-completo:50",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "Tras un traumatismo temporal, la lesión clásica es la de la arteria meníngea media. La sangre separa la duramadre del cráneo y genera la colección biconvexa. El intervalo lúcido es compatible, aunque puede faltar.",
+    "o": {
+      "A": "Venas puente son fuente típica de hematoma subdural.",
+      "B": "Vena meníngea media no es la fuente clásica de hematoma epidural postraumático.",
+      "C": "Arterias comunicantes se asocian a aneurismas/subaracnoidea, no hematoma epidural típico."
+    },
+    "src": "StatPearls, Epidural Hematoma, etiología y presentación clínica",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK518982/?report=reader"
+  },
+  {
+    "originalId": "iar-2026-completo:51",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "A las 33 semanas, ante alta probabilidad de parto en los próximos siete días y sin curso previo, se indica betametasona 12 mg intramuscular y una segunda dosis a las 24 horas. El curso completo suma 24 mg.",
+    "o": {
+      "A": "Betametasona 12 mg cada 12 h por 4 dosis da dosis total excesiva y frecuencia incorrecta.",
+      "B": "Dexametasona habitual es 6 mg IM cada 12 h por 4 dosis; 8 mg x4 no es pauta estándar.",
+      "C": "Dos dosis de 2 mg suman apenas 4 mg. La pauta alternativa habitual con dexametasona es 6 mg IM cada 12 horas por cuatro dosis."
+    },
+    "src": "Ministerio de Salud de Neuquén, guía de parto pretérmino, esquema de corticoides antenatales",
+    "src_url": "https://salud.neuquen.gob.ar/wp-content/uploads/2024/08/Ministerio-Salud-Neuquen_Salud-de-la-embarazada-Guia-parto-pretermino.pdf#page=26",
+    "stem": "Gestante de 33 semanas, sin infección clínica ni curso previo de corticoides, con alta probabilidad de parto en los próximos siete días. ¿Qué esquema de maduración pulmonar fetal corresponde?",
+    "options": [
+      "Betametasona 12 mg IM cada 12 h por 4 dosis",
+      "Dexametasona 8 mg IM por 4 dosis",
+      "Dexametasona 2 mg IM cada 24 h por 2 dosis",
+      "Betametasona 12 mg IM cada 24 h por 2 dosis"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:52",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "En una persona con consumo crónico de alcohol, la combinación de confusión, ataxia y nistagmo sugiere déficit de tiamina. Se administra tiamina parenteral de inmediato por el riesgo de secuelas.",
+    "o": {
+      "B": "Piridoxina B6 se asocia a neuropatía/convulsiones en déficit, no tríada clásica Wernicke.",
+      "C": "Cobalamina B12 puede producir ataxia sensitiva y anemia, no tríada aguda de Wernicke.",
+      "D": "Vitamina C deficiente produce escorbuto, no encefalopatía de Wernicke."
+    },
+    "src": "Manual Merck profesional, Encefalopatía de Wernicke, diagnóstico y tratamiento",
+    "src_url": "https://www.merckmanuals.com/es-us/professional/temas-especiales/drogas-il%C3%ADcitas-y-t%C3%B3xicas/encefalopat%C3%ADa-de-wernicke"
+  },
+  {
+    "originalId": "iar-2026-completo:53",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "El dolor relacionado con la carga durante la jornada, el alivio con reposo y la rigidez de apenas diez minutos favorecen lumbalgia mecánica. El patrón orienta el diagnóstico y se completa con la búsqueda de signos de alarma.",
+    "o": {
+      "B": "Dolor inflamatorio suele mejorar con ejercicio y empeorar con reposo, rigidez prolongada.",
+      "C": "Infección espinal suele asociar dolor persistente no mecánico y posibles signos sistémicos.",
+      "D": "Neoplasia puede dar dolor nocturno persistente y signos de alarma, no patrón laboral típico."
+    },
+    "src": "VA/DoD, Clinical Practice Guideline for the Diagnosis and Treatment of Low Back Pain, evaluación inicial y diagnóstico diferencial",
+    "src_url": "https://www.healthquality.va.gov/guidelines/pain/lbp/VADoDLBPCPGFinal508.pdf#page=20"
+  },
+  {
+    "originalId": "iar-2026-completo:54",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Con prueba de embarazo positiva y estabilidad hemodinámica, la ecografía transvaginal permite localizar la gestación y estudiar los anexos. La vía transabdominal amplía el campo y el Doppler aporta información vascular cuando se evalúa una causa anexial.",
+    "o": {
+      "A": "La TC con contraste implica radiación y no es el estudio inicial para localizar una gestación o evaluar los anexos en una paciente estable.",
+      "B": "La radiografía simple no permite localizar el saco gestacional ni valorar adecuadamente los ovarios.",
+      "D": "La TC sin contraste también emplea radiación y aporta menos información ginecoobstétrica inicial que la ecografía."
+    },
+    "src": "American College of Radiology, Acute Pelvic Pain in the Reproductive Age Group, variante 1",
+    "src_url": "https://acsearch.acr.org/docs/69503/Narrative/#page=1",
+    "stem": "Mujer de 24 años con dolor pélvico agudo, prueba de embarazo positiva y estabilidad hemodinámica. Se sospecha una causa ginecológica. ¿Qué imagen inicial corresponde?",
+    "options": [
+      "TC con contraste",
+      "Radiografía simple de abdomen",
+      "Ecografía pélvica transvaginal y transabdominal con Doppler",
+      "TC sin contraste"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:55",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "La peritonitis con aire libre indica perforación. Junto con la reanimación y los antibióticos, se requiere control quirúrgico inmediato mediante colectomía subtotal con ileostomía terminal y conservación del muñón rectal.",
+    "o": {
+      "B": "La azatioprina tiene un inicio de acción lento y carece de utilidad para controlar una perforación.",
+      "C": "La ciclosporina puede utilizarse como rescate en pacientes seleccionados con colitis grave refractaria. Con peritonitis y perforación, diferir la cirugía agravaría la contaminación abdominal.",
+      "D": "La sulfasalazina se usa en formas menos graves y no controla la perforación ni la sepsis abdominal."
+    },
+    "src": "British Society of Gastroenterology, guidelines on inflammatory bowel disease in adults (2025), cirugía en colitis ulcerosa aguda grave",
+    "src_url": "https://gut.bmj.com/content/74/Suppl_2/s1/",
+    "stem": "Paciente con colitis ulcerosa aguda grave y megacolon tóxico que desarrolla peritonitis y neumoperitoneo. ¿Cuál es el tratamiento definitivo urgente?",
+    "options": [
+      "Colectomía subtotal urgente",
+      "Azatioprina",
+      "Ciclosporina IV",
+      "Sulfasalazina oral"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:56",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "La obstrucción del tracto de salida del ventrículo derecho causa el soplo eyectivo y favorece el cortocircuito de derecha a izquierda a través de la comunicación interventricular. Ponerse en cuclillas eleva la resistencia vascular sistémica y alivia la crisis.",
+    "o": {
+      "A": "Ductus persistente típicamente causa soplo continuo y no crisis hipercianóticas que mejoran en cuclillas.",
+      "B": "La comunicación interauricular tipo ostium secundum habitualmente produce flujo de izquierda a derecha y desdoblamiento fijo del segundo ruido. No explica estas crisis hipercianóticas.",
+      "D": "Estenosis pulmonar aislada no explica tan bien cianosis neonatal y crisis hipercianóticas clásicas."
+    },
+    "src": "Manual MSD profesional, Tetralogía de Fallot, crisis hipercianóticas",
+    "src_url": "https://www.msdmanuals.com/es/professional/pediatr%C3%ADa/anomal%C3%ADas-cardiovasculares-cong%C3%A9nitas/tetralog%C3%ADa-de-fallot",
+    "stem": "Niño con cianosis desde lactancia, crisis hipercianóticas que mejoran en cuclillas y soplo eyectivo. Diagnóstico.",
+    "options": [
+      "Ductus persistente",
+      "Comunicación interauricular tipo ostium secundum",
+      "Tetralogía de Fallot",
+      "Estenosis pulmonar aislada"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

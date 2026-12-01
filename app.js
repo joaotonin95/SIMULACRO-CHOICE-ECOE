@@ -16,7 +16,6 @@ for(const [id,n,j,stem,opt,why,wrong,src,src_url] of []){const q=EX.find(e=>e.id
 
 
 const additionalRevisions = [
-{"id":"iar-2026-completo","n":54,"stem":"Mujer de 24 años con dolor pélvico agudo, prueba de embarazo positiva y estabilidad hemodinámica. Se sospecha una causa ginecológica. ¿Qué imagen inicial corresponde?","options":["TC con contraste","Radiografía simple de abdomen","Ecografía pélvica transvaginal y transabdominal con Doppler","TC sin contraste"],"a":"C","why":"La ecografía evalúa la localización de la gestación y los anexos. La radiografía no responde estas preguntas y el uso inicial de TC no se justifica en este escenario.","src":"Preview","src_url":"https://acsearch.acr.org/list/TopicNarrativePdf?topicId=161"},
 ];
 for (const {id, n, stem, options, ...key} of additionalRevisions) {
   const question = EX.find(exam => exam.id === id).qs.find(q => q.n === n);
@@ -59,10 +58,6 @@ applyDatedReviews([
 ]);
 
 applyDatedReviews([
-  {"ids":["iar-2026-completo:55"],"stem":"Paciente con colitis ulcerosa aguda grave y megacolon tóxico que desarrolla peritonitis y neumoperitoneo. ¿Cuál es el tratamiento definitivo urgente?","a":"A","why":"La perforación exige control quirúrgico. La operación habitual es colectomía subtotal con ileostomía terminal. El rescate farmacológico no controla la perforación.","src":"The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Surgical Management of Ulcerative Colitis","src_url":"https://fascrs.org/getattachment/Healthcare-Providers/Education/Clinical-Practice-Guidelines/2021-Ulcerative-Colitis-CPG.pdf?lang=en-US"},
-]);
-
-applyDatedReviews([
   {"ids":["iar-2026-completo:64"],"stem":"Tras una laparotomía sale líquido serohemático por la herida. En la evaluación quirúrgica se comprueba separación de la fascia con piel intacta y vísceras contenidas. ¿Qué complicación presenta?","a":"B","options":["Íleo","Dehiscencia fascial contenida","Evisceración","Seroma con fascia íntegra"],"why":"La discontinuidad fascial define la dehiscencia. La salida de vísceras a través de la piel indicaría evisceración.","src":"Fascial Dehiscence","src_url":"https://www.ncbi.nlm.nih.gov/books/NBK551644/"},
 ]);
 
@@ -78,9 +73,6 @@ applyDatedReviews([
   {"ids":["iar-agosto-2026:59"],"stem":"Gestante de 37 semanas con dolor abdominal súbito, sangrado oscuro, útero hipertónico y bradicardia fetal persistente. ¿Qué diagnóstico es más probable?","a":"B","options":["Trabajo de parto normal","Desprendimiento prematuro de placenta normoinserta","Placenta previa no complicada","Amenaza de parto pretérmino"],"why":"La hipertonía dolorosa y el compromiso fetal orientan a desprendimiento. Requiere evaluación obstétrica y estabilización urgentes.","src":"Placental Abruption (Abruptio Placentae) - Gynecology and Obstetrics - Merck Manual Professional Edition","src_url":"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae"},
   {"ids":["iar-agosto-2026:76"],"stem":"Adulto mayor hospitalizado con neumonía hipoxémica durante circulación de influenza. La sospecha es alta, lleva cuatro días de síntomas y la PCR está pendiente. ¿Qué conducta antiviral corresponde?","a":"A","options":["Iniciar oseltamivir sin esperar la PCR y brindar soporte","Antibiótico como único tratamiento viral","Alta sin oxígeno","Omitir antiviral por haber pasado 48 horas"],"why":"En hospitalizados con influenza sospechada se inicia antiviral cuanto antes, incluso después de 48 horas. La prueba no debe retrasarlo.","src":"Influenza Antiviral Medications: Summary for Clinicians | Influenza (Flu) | CDC","src_url":"https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"},
   {"ids":["iar-agosto-2026:89"],"stem":"Adulto mayor con ampollas tensas pruriginosas y depósitos lineales de IgG y C3 en membrana basal. Puede realizar tratamiento tópico correctamente. ¿Qué opción inicial es apropiada?","a":"D","options":["Antibiótico como monoterapia","Antifúngico","Antihistamínico solo","Corticoide tópico de alta potencia como clobetasol"],"why":"El cuadro corresponde a penfigoide ampollar. Los corticoides tópicos potentes son tratamiento principal cuando su aplicación es factible.","src":"Updated S2 K guidelines for the management of bullous pemphigoid initiated by the European Academy of Dermatology and Venereology (EADV)","src_url":"https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.18220"}
-]);
-
-applyDatedReviews([
 ]);
 
 // Reúne las importaciones sin cambiar la identidad de las respuestas guardadas.
