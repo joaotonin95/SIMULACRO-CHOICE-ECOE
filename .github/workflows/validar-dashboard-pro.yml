@@ -1,0 +1,21 @@
+name: Validar Dashboard Pro 2.0
+on:
+  push:
+    paths:
+      - 'index.html'
+      - 'app.js'
+      - 'dashboard-pro.css'
+      - 'tests/dashboard-pro.test.cjs'
+      - '.github/workflows/validar-dashboard-pro.yml'
+  pull_request:
+  workflow_dispatch:
+jobs:
+  dashboard-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar layout, gabaritos, respostas salvas e ausência de temporizador
+        run: node tests/dashboard-pro.test.cjs
