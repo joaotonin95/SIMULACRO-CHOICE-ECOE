@@ -1,0 +1,42 @@
+// Biblioteca LUTIPS: integridade do acervo e das revisões científicas.
+// node tests/lutips.test.cjs
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..');
+const html=fs.readFileSync(path.join(root,'lutips.html'),'utf8');
+const home=fs.readFileSync(path.join(root,'app.js'),'utf8');
+assert.ok(home.includes("['lutips','▤','Biblioteca LUTIPS']"),'Falta aba LUTIPS no menu');
+assert.match(html,/id="reader"/);
+assert.match(html,/id="reviews"/);
+assert.match(html,/id="search"/);
+const paths=Array.from(html.matchAll(/<script defer src="([^"]+)"/g),m=>m[1].split('?')[0]);
+const dataPaths=paths.filter(p=>/^lutips\/pages-\d{4}-\d{4}\.js$/.test(p));
+assert.equal(dataPaths.length,21,'Fragmentos de acervo ausentes');
+const ctx=vm.createContext({window:{}});
+for(const file of [...dataPaths,'lutips/revisiones.js']){
+  const content=fs.readFileSync(path.join(root,file),'utf8');
+  new vm.Script(content,{filename:file}).runInContext(ctx,{timeout:20000});
+}
+const pages=ctx.window.LUTIPS_PAGES;
+assert.equal(pages.length,1004,'Nem todas as páginas foram importadas');
+pages.sort((a,b)=>a[0]-b[0]);
+for(let i=0;i<1004;i++){
+  assert.equal(pages[i][0],i+1,'Página ausente ou duplicada');
+  assert.equal(typeof pages[i][1],'string');
+}
+assert.ok(pages[2][1].includes('EXAMEN 1'),'Primeira seção não corresponde ao PDF');
+const reviews=ctx.window.LUTIPS_REVIEWS;
+assert.ok(reviews.length>=8);
+const seen=new Set();
+for(const r of reviews){
+ const id=r.page+':'+r.n;
+ assert.ok(!seen.has(id),'Revisão duplicada: '+id);seen.add(id);
+ assert.ok(r.page>=1&&r.page<=1004);
+ assert.ok(r.stem&&r.why&&r.source&&/^https:\/\//.test(r.url));
+ assert.ok(['validado','discutible'].includes(r.status));
+ if(r.status==='validado')assert.ok('ABCDE'.includes(r.answer),'Clave validada sin respuesta');
+ else assert.equal(r.answer,null,'Pregunta discutible no debe ser calificada');
+ assert.ok(Array.isArray(r.options)&&r.options.length>=2);
+ assert.equal(Object.keys(r.wrong).length,r.options.length-1,'Faltan explicaciones de alternativas');
+}
+assert.doesNotMatch(fs.readFileSync(path.join(root,'lutips/viewer.js'),'utf8'),/setInterval|countdown|timer-toggle/);
+console.log('PASS LUTIPS: 1004 páginas, '+reviews.length+' revisiones registradas, aba separada e sem temporizador');
