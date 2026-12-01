@@ -147,12 +147,13 @@ function removeTimerWidgets(){
 
 /* Dashboard Pro 2.0: navegación visual; preserva las claves y respuestas. */
 function dashShellStart(active){
- const nav=[['home','⌂','Inicio'],['exams','▤','Simulados'],['specialty','✚','Especialidades'],['year2026','▦','Exámenes 2026']];
+ const nav=[['home','⌂','Inicio'],['exams','▤','Simulados'],['specialty','✚','Especialidades'],['year2026','▦','Exámenes 2026'],['lutips','▤','Biblioteca LUTIPS']];
  return '<div class="dash-shell"><aside class="dash-sidebar" aria-label="Navegación principal"><div class="dash-logo"><span class="dash-logo-mark" aria-hidden="true">+</span><span class="dash-logo-name">CHOICES<small>UAI · MEDICINA</small></span></div><p class="dash-nav-label">PLATAFORMA</p><nav class="dash-nav" aria-label="Secciones">'+nav.map(([id,icon,label])=>'<button class="dash-nav-btn'+(active===id?' active':'')+'" data-dash-nav="'+id+'" type="button"><span class="dash-nav-ico" aria-hidden="true">'+icon+'</span>'+label+'</button>').join('')+'</nav><div class="dash-sidebar-bottom"><strong>Final de Carrera · UAI</strong>Practicá a tu ritmo. Tus respuestas se guardan en este dispositivo.</div></aside><section class="dash-main">';
 }
 function bindDashboardNav(){
  app.querySelectorAll('[data-dash-nav]').forEach(b=>b.onclick=()=>{
   const dest=b.dataset.dashNav;
+  if(dest==='lutips'){window.location.assign('lutips.html');return;}
   if(dest==='specialty')S.year='Por especialidad';
   if(dest==='year2026')S.year='2026';
   home();
