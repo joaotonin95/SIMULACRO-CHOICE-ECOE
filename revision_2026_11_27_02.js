@@ -23543,6 +23543,371 @@
       "Tetralogía de Fallot",
       "Estenosis pulmonar aislada"
     ]
+  },
+  {
+    "originalId": "iar-2026-completo:57",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Durante la sístole, el flujo retrógrado del ventrículo izquierdo hacia la aurícula izquierda produce el soplo holosistólico que predomina en el ápex e irradia a la axila. La congestión pulmonar explica la disnea y la ortopnea.",
+    "o": {
+      "A": "Estenosis mitral causa soplo diastólico de baja frecuencia con chasquido de apertura, no holosistólico apical.",
+      "C": "Insuficiencia aórtica produce soplo diastólico decreciente en borde esternal.",
+      "D": "Estenosis aórtica causa soplo sistólico eyectivo irradiado a carótidas, no pansistólico a axila."
+    },
+    "src": "StatPearls, Mitral Regurgitation, examen físico",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553135/?report=reader"
+  },
+  {
+    "originalId": "iar-2026-completo:58",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "La sequedad de mucosas y la ausencia de lágrimas sugieren déficit de agua y electrolitos. Con perfusión conservada y capacidad para beber, corresponde ofrecer sales de rehidratación oral en tomas pequeñas y frecuentes, reponer pérdidas y reevaluar.",
+    "o": {
+      "B": "Hidratación IV se reserva para shock, deshidratación grave o fracaso/contraindicación de vía oral.",
+      "C": "No suspender alimentación durante 24 horas; mantener lactancia y reiniciar dieta apropiada.",
+      "D": "Antibióticos no están indicados de rutina en gastroenteritis acuosa sin sospecha bacteriana específica."
+    },
+    "src": "Sociedad Argentina de Pediatría, Diarrea aguda en la infancia, tratamiento de la deshidratación",
+    "src_url": "https://www.sap.org.ar/docs/profesionales/consensos/diarreagu.pdf#page=7",
+    "stem": "Niño de 18 meses con diarrea acuosa sin sangre, mucosas secas y ausencia de lágrimas. Está alerta, bebe con ganas y conserva la perfusión. ¿Cómo iniciás la rehidratación?",
+    "options": [
+      "Sales de rehidratación oral",
+      "Hidratación IV inmediata",
+      "Ayuno 24 h",
+      "Antibióticos empíricos"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:59",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "La crisis fue generalizada, breve, única y con recuperación completa. En este niño corresponde observar la evolución, buscar el foco febril y explicar a la familia cómo actuar ante una recurrencia. Los antitérmicos alivian el malestar.",
+    "o": {
+      "A": "Con recuperación completa y examen neurológico normal, una TC de rutina no aporta a la evaluación de una convulsión febril simple.",
+      "B": "Una crisis febril simple aislada no justifica iniciar anticonvulsivantes de mantenimiento.",
+      "C": "Sin signos de meningitis ni otros datos de alarma, la punción lumbar no se indica de rutina en este niño vacunado."
+    },
+    "src": "Royal Children’s Hospital Melbourne, Febrile seizure, investigaciones y manejo",
+    "src_url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+    "stem": "Niño vacunado de 2 años, primera convulsión febril generalizada de dos minutos, única en 24 h, con recuperación completa y sin signos meníngeos. ¿Cuál es la conducta inicial?",
+    "options": [
+      "TC cerebral",
+      "Anticonvulsivante crónico",
+      "Punción lumbar rutinaria",
+      "Observación clínica y manejo de fiebre"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:60",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "El infiltrado nuevo, la fiebre y las secreciones purulentas sugieren neumonía. Al iniciarse al quinto día de ventilación invasiva, corresponde clasificarla como neumonía asociada a ventilación mecánica.",
+    "o": {
+      "A": "Neumonía comunitaria ocurre fuera del hospital o al ingreso, no tras cinco días ventilado.",
+      "B": "Neumonía asociada a cuidados es término antiguo e inespecífico; aquí cumple definición de NAV.",
+      "D": "Aspiración puede contribuir, pero contexto y tiempo definen neumonía asociada a ventilador."
+    },
+    "src": "ATS/IDSA, Hospital-Acquired and Ventilator-Associated Pneumonia, definiciones",
+    "src_url": "https://www.idsociety.org/practice-guideline/hap_vap/",
+    "stem": "Adulto internado sin neumonía al ingreso. Al quinto día de intubación y ventilación invasiva presenta fiebre, secreciones purulentas y un infiltrado pulmonar nuevo. Según el momento de aparición y el soporte respiratorio, ¿cómo se clasifica la neumonía sospechada?",
+    "options": [
+      "Neumonía comunitaria",
+      "Neumonía asociada a cuidados",
+      "Neumonía asociada a ventilación mecánica",
+      "Neumonía aspirativa"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:61",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "El reactivo antiglobulina reconoce inmunoglobulina o complemento fijados a los glóbulos rojos del paciente. En la hemólisis autoinmunitaria por anticuerpos calientes, el hallazgo típico es IgG en la superficie eritrocitaria, a veces junto con C3.",
+    "o": {
+      "A": "Coombs directo detecta inmunoglobulinas/complemento adheridos a hematíes; anticuerpos libres se detectan con prueba indirecta.",
+      "C": "Fragmentación eritrocitaria se observa en frotis, no es lo que detecta antiglobulina directa.",
+      "D": "El déficit de C3 no es el objeto de la prueba; ésta puede detectar C3 depositado."
+    },
+    "src": "Manual MSD profesional, Generalidades sobre la anemia hemolítica, prueba de antiglobulina directa",
+    "src_url": "https://www.msdmanuals.com/es/professional/hematolog%C3%ADa/anemias-causadas-por-hem%C3%B3lisis/generalidades-sobre-la-anemia-hemol%C3%ADtica"
+  },
+  {
+    "originalId": "iar-2026-completo:62",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "La deficiencia funcional de C1 inhibidor permite generar bradicinina en exceso. El aumento de permeabilidad produce edema profundo, habitualmente sin ronchas. El edema laríngeo exige atención inmediata.",
+    "o": {
+      "A": "Histamina media angioedema alérgico frecuentemente con urticaria/prurito, no el hereditario típico.",
+      "C": "IgE es mecanismo de hipersensibilidad inmediata, no mediador principal del déficit de C1 inhibidor.",
+      "D": "IgG no es mediador del angioedema hereditario."
+    },
+    "src": "World Allergy Organization, guía 2025 sobre angioedema hereditario, publicada en 2026, fisiopatología",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184495/",
+    "stem": "Paciente con angioedema hereditario por déficit de C1 inhibidor que presenta edema laríngeo sin urticaria. ¿Cuál es el principal mediador del edema?",
+    "options": [
+      "Histamina",
+      "Bradicinina",
+      "IgE",
+      "IgG"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:63",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Una saturación persistente del 87 % en aire ambiente requiere oxígeno e internación. La dificultad para alimentarse obliga además a valorar hidratación y seguridad de la vía oral, con vigilancia del trabajo respiratorio.",
+    "o": {
+      "A": "El salbutamol de rutina no corrige la hipoxemia ni ofrece un beneficio sostenido en este primer cuadro típico de bronquiolitis.",
+      "B": "La bronquiolitis suele ser viral y no se describe un foco bacteriano que justifique antibióticos.",
+      "D": "Los corticoides sistémicos no mejoran en forma consistente la evolución de la bronquiolitis típica."
+    },
+    "src": "Sociedad Argentina de Pediatría, Recomendaciones para el manejo de las infecciones respiratorias agudas bajas en menores de 2 años, bronquiolitis",
+    "src_url": "https://www.sap.org.ar/storage/app/media/pdf/consensos_consenso-irab-2021-121.pdf#page=9",
+    "stem": "Lactante sano de cuatro meses con bronquiolitis, saturación persistente de 87 % en aire ambiente y dificultad para alimentarse. ¿Cuál es la conducta inicial?",
+    "options": [
+      "Salbutamol rutinario",
+      "Antibióticos empíricos",
+      "Oxígeno cuando existe hipoxemia y medidas de sostén",
+      "Corticoides sistémicos"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:64",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "La salida de líquido serohemático alerta sobre una falla del cierre profundo. La separación comprobada de los bordes fasciales establece el diagnóstico y la piel cerrada mantiene las vísceras contenidas.",
+    "o": {
+      "A": "El íleo altera el tránsito intestinal y suele causar distensión o vómitos. No explica la separación anatómica de la fascia.",
+      "C": "La evisceración implica exteriorización de vísceras a través de la herida. Aquí permanecen contenidas.",
+      "D": "Un seroma puede drenar por la herida, pero no explica el defecto fascial comprobado."
+    },
+    "src": "StatPearls, Fascial Dehiscence, presentación clínica y evaluación",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK551644/",
+    "stem": "Tras una laparotomía sale líquido serohemático por la herida. En la evaluación quirúrgica se comprueba separación de la fascia con piel intacta y vísceras contenidas. ¿Qué complicación presenta?",
+    "options": [
+      "Íleo",
+      "Dehiscencia fascial contenida",
+      "Evisceración",
+      "Seroma con fascia íntegra"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:65",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "La fiebre con signos meníngeos en este lactante exige tratamiento urgente. Se obtienen hemocultivos y, si es segura y no demora el tratamiento, una punción lumbar antes de los antibióticos IV. Si la punción se demora, se inicia el antibiótico sin esperarla.",
+    "o": {
+      "B": "TC antes de PL no es sistemática y no debe retrasar antibióticos ante meningitis bacteriana sospechada.",
+      "C": "Antitérmicos solos retrasan tratamiento de una infección potencialmente mortal.",
+      "D": "Corticoides aislados sin antibióticos no tratan meningitis bacteriana."
+    },
+    "src": "NICE NG240, meningitis bacteriana, estudios y tratamiento inicial",
+    "src_url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=32",
+    "stem": "Lactante de 8 meses con fiebre, fontanela abombada y rigidez de nuca. Durante la evaluación inicial, ¿qué conducta corresponde ante la sospecha de meningitis bacteriana?",
+    "options": [
+      "Obtener hemocultivos e iniciar antibióticos IV urgentes; efectuar punción lumbar previa si es segura y no retrasa el tratamiento",
+      "TC antes de PL de rutina",
+      "Antitérmicos y observar",
+      "Corticoides sin antibióticos"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:66",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "La asociación entre S. gallolyticus subsp. gallolyticus y neoplasia colorrectal justifica estudiar el colon aun sin síntomas digestivos. La colonoscopia permite identificar lesiones y biopsiarlas.",
+    "o": {
+      "A": "TC cerebral se solicita ante sospecha de complicaciones neurológicas, no como cribado de neoplasia colorrectal.",
+      "B": "PET-CT puede ser útil en endocarditis protésica seleccionada, pero no reemplaza evaluación colónica.",
+      "D": "EDA evalúa tracto digestivo alto, no neoplasia colorrectal asociada a S. gallolyticus."
+    },
+    "src": "American College of Physicians, MKSAP, septiembre de 2025, evaluación colónica en infección por S. gallolyticus",
+    "src_url": "https://www.acponline.org/about-acp/acp-global-engagement/global-engagement-update/global-engagement-communications-archive/september-2025/update-your-knowledge-with-mksap-qa/update-your-knowledge-with-mksap-qa-answer-and-critique",
+    "stem": "Paciente con endocarditis por Streptococcus gallolyticus subsp. gallolyticus, sin evaluación colónica reciente. Tras estabilizarlo, ¿qué estudio corresponde para buscar una neoplasia asociada?",
+    "options": [
+      "TC cerebral",
+      "PET-TC",
+      "Colonoscopia",
+      "Endoscopia digestiva alta"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:67",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "En una adulta lúcida y estable, el equipo debe escuchar, explicar cada práctica y pedir autorización antes del examen o la toma de muestras. La persona puede aceptar algunas intervenciones y rechazar otras.",
+    "o": {
+      "A": "La denuncia no es requisito para recibir atención médica.",
+      "B": "Retirar la ropa sin explicarle el procedimiento ni obtener su acuerdo vulnera su autonomía.",
+      "D": "La intervención judicial no es condición para ofrecer asistencia, profilaxis o cuidados urgentes."
+    },
+    "src": "Ministerio de Salud de la Nación, Protocolo para la atención integral de personas víctimas de violaciones sexuales, recepción y consentimiento informado",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2021-08/Protocolo_VVS_2021.pdf#page=22",
+    "stem": "Adulta lúcida y estable en un espacio seguro tras una agresión sexual. ¿Qué corresponde antes de examinarla y tomar muestras?",
+    "options": [
+      "Exigir denuncia",
+      "Retirar la ropa sin explicación",
+      "Escucharla, explicar las prácticas y obtener consentimiento",
+      "Condicionar la atención a peritaje judicial"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:68",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "En un adulto sano que puede tratarse en su casa, sin alergia ni factores de resistencia, la amoxicilina oral es el tratamiento empírico inicial recomendado en el algoritmo argentino. Ofrece cobertura frente al neumococo.",
+    "o": {
+      "A": "Piperacilina-tazobactam IV es demasiado amplio para NAC leve ambulatoria sin riesgos especiales.",
+      "B": "Meropenem se reserva para infecciones graves por microorganismos resistentes.",
+      "D": "Vancomicina sola no cubre adecuadamente patógenos habituales de NAC ni es empírico ambulatorio."
+    },
+    "src": "Ministerio de Salud de la Nación, Manejo ambulatorio de neumonía adquirida en la comunidad, recomendaciones terapéuticas de primera línea",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2023-12/algoritmo-neumonia-adquirida-comunidad-reagudizacion-de-epoc-bronquitis.pdf#page=12",
+    "stem": "Adulto joven previamente sano con neumonía adquirida en la comunidad leve, apto para manejo ambulatorio, sin alergia a penicilina ni factores de riesgo de microorganismos resistentes. Según la recomendación argentina, ¿qué antibiótico oral es de primera línea?",
+    "options": [
+      "Piperacilina-tazobactam",
+      "Meropenem",
+      "Amoxicilina por vía oral",
+      "Vancomicina"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:69",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "El salbutamol inhalado produce broncodilatación rápida. Puede administrarse con inhalador de dosis medida y aerocámara, con reevaluación precoz de la respuesta y del requerimiento de oxígeno u otros tratamientos según la gravedad.",
+    "o": {
+      "B": "Antibióticos IV no están indicados en exacerbación asmática viral sin infección bacteriana.",
+      "C": "Corticoide inhalado es tratamiento controlador, pero no reemplaza broncodilatación de rescate durante crisis.",
+      "D": "Antihistamínicos no resuelven broncoespasmo agudo."
+    },
+    "src": "Sociedad Argentina de Pediatría, Guía de diagnóstico y tratamiento del asma bronquial en niños de 6 años o más, crisis asmática",
+    "src_url": "https://www.sap.org.ar/storage/app/media/pdf/consensos_guia-de-diagnostico-y-tratamiento-asma-bronquial-en-ninos-menores-de-6-anos-actualizacion-2021-118.pdf#page=33"
+  },
+  {
+    "originalId": "iar-2026-completo:70",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Hay dos motivos para consultar de inmediato por oxigenoterapia hiperbárica: la exposición durante el embarazo y la pérdida de conciencia. Mientras se organiza la evaluación se inicia oxígeno al 100 %, aunque la oximetría convencional indique un valor normal.",
+    "o": {
+      "A": "Pulsioximetría convencional puede ser falsamente normal en intoxicación por CO.",
+      "B": "La desaparición de los síntomas por sí sola no es un criterio de gravedad. En esta paciente persisten indicaciones de evaluación por el embarazo y el síncope previo.",
+      "D": "Broncoespasmo no es criterio único ni necesario para considerar terapia hiperbárica."
+    },
+    "src": "CDC, Clinical Guidance for Carbon Monoxide Poisoning, tratamiento y embarazo",
+    "src_url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/"
+  },
+  {
+    "originalId": "iar-2026-completo:71",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "Se mide la presión en ambos brazos con técnica estandarizada. Si se confirma una diferencia sostenida, se registra cuál tiene la presión más alta y se usa ese brazo en los controles.",
+    "o": {
+      "B": "Elegir siempre el izquierdo puede omitir valores más elevados en el derecho.",
+      "C": "Usar el brazo de menor presión puede subestimar la presión habitual y modificar decisiones terapéuticas.",
+      "D": "Alternar al azar introduce variabilidad cuando hay una diferencia entre brazos."
+    },
+    "src": "Consenso Argentino de Hipertensión Arterial 2025, medición de presión arterial y elección del brazo",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2025/08/COMPLETO-E-41.pdf#page=16",
+    "stem": "En la primera consulta por posible hipertensión, ¿cómo se eligen los brazos para medir la presión arterial?",
+    "options": [
+      "Medir ambos al inicio y usar el de mayor presión si se confirma la diferencia",
+      "Usar siempre el izquierdo",
+      "Usar el de menor presión",
+      "Alternar al azar"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:72",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "El dolor cervical izquierdo después de una torsión, seguido de afasia y debilidad derecha, orienta a isquemia del hemisferio izquierdo por disección carotídea. Corresponde activar la evaluación urgente de ACV con imágenes cerebrales y vasculares.",
+    "o": {
+      "A": "Diagnóstico funcional/conversivo no debe asumirse ante déficit focal súbito con dolor cervical y deporte de contacto.",
+      "B": "Rotura aneurismática suele causar cefalea súbita intensa/hemorragia subaracnoidea; dolor cervical y hemiparesia favorecen disección.",
+      "D": "Una lesión medular cervical puede causar déficit motor, pero no explica la afasia, que localiza el compromiso en el hemisferio cerebral dominante."
+    },
+    "src": "American Heart Association, Treatment and Outcomes of Cervical Artery Dissection in Adults, presentación y evaluación",
+    "src_url": "https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000457#page=3",
+    "stem": "Durante un partido de rugby, un joven sufre una torsión del cuello. Presenta dolor cervical izquierdo seguido de afasia y hemiparesia derecha de inicio súbito. ¿Qué diagnóstico vascular debe sospecharse?",
+    "options": [
+      "Crisis conversiva",
+      "Rotura aneurismática",
+      "Disección carotídea",
+      "Lesión medular cervical"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:73",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "Para las crisis breves de dolor facial en descarga de la neuralgia trigeminal, la carbamazepina es una opción inicial de primera línea. Reduce la descarga neuronal repetitiva mediante bloqueo de canales de sodio.",
+    "o": {
+      "A": "Diclofenac no es primera línea para descargas paroxísticas neuropáticas de neuralgia trigeminal.",
+      "B": "El naproxeno actúa sobre dolor inflamatorio y no es el tratamiento inicial recomendado para estas descargas neuropáticas.",
+      "C": "Paracetamol no controla de forma adecuada la neuralgia trigeminal típica."
+    },
+    "src": "NICE CG173, dolor neuropático, recomendación 1.1.13 para neuralgia del trigémino",
+    "src_url": "https://www.nice.org.uk/guidance/cg173/resources/neuropathic-pain-in-adults-pharmacological-management-in-nonspecialist-settings-pdf-35109750554053#page=13"
+  },
+  {
+    "originalId": "iar-2026-completo:74",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "La evaluación primaria identifica y trata amenazas vitales inmediatas. El desbridamiento quirúrgico definitivo de una fractura expuesta se organiza después de la estabilización inicial. Una hemorragia que amenaza la vida sí se controla de inmediato.",
+    "o": {
+      "A": "Asegurar vía aérea con protección cervical es el paso A del ABCDE.",
+      "B": "Evaluación neurológica rápida corresponde a D (disability).",
+      "D": "Evaluar hemorragia y perfusión corresponde a C (circulation)."
+    },
+    "src": "Queensland Trauma Education, evaluación del adulto traumatizado, Primary Survey",
+    "src_url": "https://qte.csds.qld.edu.au/wp-content/uploads/sites/7/2024/12/QTE-PrintableResources-AT-BAAFT-IS-1.pdf#page=10",
+    "stem": "Durante la evaluación primaria de un adulto con trauma, ¿cuál de estas acciones corresponde a una etapa posterior a la estabilización inicial?",
+    "options": [
+      "Vía aérea y protección cervical",
+      "Evaluación neurológica",
+      "Desbridamiento quirúrgico definitivo de una fractura expuesta",
+      "Evaluación circulatoria"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:75",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "La cefalea de comienzo reciente, la claudicación mandibular y la VSG elevada a los 75 años hacen muy probable una arteritis de células gigantes. Ante el riesgo de pérdida visual irreversible se inicia glucocorticoide en dosis altas el mismo día y se organiza confirmación urgente mediante ecografía arterial experta o biopsia.",
+    "o": {
+      "A": "La claudicación mandibular y los marcadores inflamatorios elevados no corresponden a migraña habitual.",
+      "B": "La RM por tumor no debe retrasar el tratamiento urgente de una sospecha de arteritis de células gigantes.",
+      "C": "Cefalea tensional no explica el conjunto de claudicación mandibular y VSG muy elevada."
+    },
+    "src": "British Society for Rheumatology, Guideline on diagnosis and treatment of giant cell arteritis, tratamiento inmediato y confirmación",
+    "src_url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+    "stem": "Paciente de 75 años con cefalea temporal nueva, claudicación mandibular y VSG de 100 mm/h. No presenta síntomas visuales. ¿Qué conducta inicial corresponde?",
+    "options": [
+      "Tratar migraña",
+      "Solicitar RM por tumor",
+      "Tratar cefalea tensional",
+      "Iniciar glucocorticoide en dosis altas de inmediato y coordinar evaluación especializada y confirmación diagnóstica urgente"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:76",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "La anamnesis permite reconocer un patrón anginoso: molestia opresiva precipitada por el esfuerzo que cede en pocos minutos con reposo. Los estudios complementarios sirven para investigar la causa y estimar el riesgo.",
+    "o": {
+      "B": "Ecocardiografía valora función, estructura y posibles causas alternativas, no establece por sí sola angina.",
+      "C": "ECG puede ser normal en angina y sirve para identificar isquemia/urgencia, no sustituye anamnesis.",
+      "D": "Prueba de esfuerzo puede apoyar diagnóstico de enfermedad coronaria, pero no define el síntoma anginoso clínico."
+    },
+    "src": "NICE CG95, dolor torácico de inicio reciente, recomendación 1.3.3.1",
+    "src_url": "https://www.nice.org.uk/guidance/cg95/resources/full-guideline-pdf-245282221#page=20",
+    "stem": "En un adulto con dolor torácico recurrente de esfuerzo y patrón estable, ¿qué elemento permite reconocer inicialmente el síndrome anginoso?",
+    "options": [
+      "Características del dolor obtenidas en la anamnesis",
+      "Ecocardiografía",
+      "ECG",
+      "Prueba de esfuerzo"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
