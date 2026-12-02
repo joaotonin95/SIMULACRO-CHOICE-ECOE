@@ -24870,6 +24870,301 @@
     },
     "src": "FASGO, Consenso de embarazo ectópico 2025, indicaciones de tratamiento quirúrgico",
     "src_url": "https://www.fasgo.org.ar/images/Consenso_Embarazo_ectopico_FASGO_2025.pdf#page=33"
+  },
+  {
+    "originalId": "iar-agosto-2026:57",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "A las 35 semanas, la hipertensión grave con síntomas neurológicos, trombocitopenia y lesión hepática exige estabilizar a la madre, tratar la presión grave persistente sin demora y administrar sulfato de magnesio para prevenir eclampsia. Luego corresponde finalizar el embarazo por la vía obstétrica indicada. La variabilidad fetal conservada no elimina el riesgo materno.",
+    "o": {
+      "A": "Esperar hasta las 40 semanas prolonga la exposición a eclampsia, ACV y deterioro multiorgánico.",
+      "B": "El reposo domiciliario impide el tratamiento urgente y la vigilancia maternofetal necesarios.",
+      "C": "La tocólisis busca demorar el nacimiento, algo contraindicado con este deterioro materno."
+    },
+    "src": "FASGO, Consenso sobre trastornos hipertensivos del embarazo 2025, conducta ante preeclampsia con criterios de gravedad",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_THE_FASGO_Diciembre_2025.pdf#page=33"
+  },
+  {
+    "originalId": "iar-agosto-2026:58",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "El útero flácido con sangrado inmediato orienta a atonía. Se pide ayuda y se inician en paralelo masaje uterino, oxitocina IV, cristaloides y ácido tranexámico IV dentro de las tres horas del nacimiento. Se cuantifica el sangrado, se buscan desgarros o restos y se escala el control si persiste la hemorragia.",
+    "o": {
+      "A": "La placenta salió íntegra y el útero está flácido. Un legrado sistemático demoraría el tratamiento de la atonía.",
+      "B": "La taquicardia y la hipotensión anuncian shock hemorrágico e impiden el alta.",
+      "D": "Esperar permite que progrese la pérdida sanguínea mientras la atonía continúa."
+    },
+    "src": "OMS, Hemorragia posparto, guía rápida actualizada en julio de 2026, paquete de primera respuesta",
+    "src_url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card_sp_aug26.pdf#page=1"
+  },
+  {
+    "originalId": "iar-agosto-2026:59",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "El dolor súbito con útero hipertónico y bradicardia fetal sugiere separación prematura de la placenta con alteración del intercambio placentario. La hemorragia visible puede subestimar la pérdida real si hay sangrado oculto.",
+    "o": {
+      "A": "Las contracciones del parto normal tienen pausas de relajación. La hipertonía sostenida con sangrado y bradicardia exige buscar una complicación.",
+      "C": "La placenta previa suele producir sangrado indoloro, habitualmente sin hipertonía entre contracciones.",
+      "D": "La gestación ya alcanzó las 37 semanas. La amenaza de parto pretérmino tampoco explica el patrón de sufrimiento fetal agudo."
+    },
+    "src": "Manual MSD profesional, Desprendimiento prematuro de placenta, manifestaciones clínicas",
+    "src_url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae",
+    "stem": "Gestante de 37 semanas con dolor abdominal súbito, sangrado oscuro, útero hipertónico y bradicardia fetal persistente. ¿Qué diagnóstico es más probable?",
+    "options": [
+      "Trabajo de parto normal",
+      "Desprendimiento prematuro de placenta normoinserta",
+      "Placenta previa no complicada",
+      "Amenaza de parto pretérmino"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:60",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La metrorragia indolora del tercer trimestre obliga a localizar la placenta. En una gestante estable, la ecografía transvaginal permite medir con seguridad la relación entre el borde placentario y el orificio cervical interno. Se difiere el tacto digital hasta descartar placenta previa.",
+    "o": {
+      "B": "El tacto digital puede separar tejido placentario sobre el cuello y desencadenar una hemorragia intensa.",
+      "C": "La amniotomía no localiza la placenta y expone a la madre y al feto a riesgos innecesarios.",
+      "D": "La radiografía no es un estudio apropiado para determinar la relación placentaria con el cuello uterino."
+    },
+    "src": "RCOG, Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management, 2026",
+    "src_url": "https://doi.org/10.1111/1471-0528.70239"
+  },
+  {
+    "originalId": "iar-agosto-2026:61",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La fiebre de 39 °C, la taquicardia fetal, el dolor uterino y el líquido maloliente tras rotura prolongada sugieren infección intraamniótica. Se inician antibióticos IV de amplio espectro y se conduce el nacimiento sin demoras evitables. La vía se decide por criterios obstétricos.",
+    "o": {
+      "A": "La tocólisis prolongaría la exposición a la infección en una gestación de término.",
+      "B": "Posponer los antibióticos aumenta el riesgo de sepsis materna y neonatal.",
+      "C": "Una infección intraamniótica aislada no obliga a cesárea. Si no hay contraindicación puede continuarse por vía vaginal."
+    },
+    "src": "FASGO, Consenso de rotura prematura de membranas, conducta ante corioamnionitis",
+    "src_url": "https://www.fasgo.org.ar/archivos/consensos/Consenso_FASGO_2018_Rotura_prematura_de_membranas.pdf#page=13"
+  },
+  {
+    "originalId": "iar-agosto-2026:62",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La retracción de la cabeza y la falta de desprendimiento con tracción axial suave indican distocia de hombros. Se pide ayuda y se inicia McRoberts con hiperflexión de los muslos, asociando presión suprapúbica para desimpactar el hombro anterior. Si no se libera, se pasa sin demora a las maniobras siguientes.",
+    "o": {
+      "A": "Aumentar la tracción sobre la cabeza eleva el riesgo de lesión del plexo braquial.",
+      "B": "Esperar sin maniobras prolonga la impactación y la exposición a hipoxia.",
+      "D": "La presión sobre el fondo uterino puede impactar más el hombro. La presión indicada es suprapúbica."
+    },
+    "src": "RCOG, Shoulder Dystocia, Green-top Guideline 42, 2026, manejo inicial",
+    "src_url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258"
+  },
+  {
+    "originalId": "iar-agosto-2026:63",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "El dolor unilateral súbito con vómitos, ovario edematoso y masa anexial hace probable una torsión. El flujo arterial puede persistir por doble irrigación o torsión parcial. Corresponde laparoscopia urgente para confirmar el diagnóstico y destorsionar, intentando preservar el ovario.",
+    "o": {
+      "A": "Un antibiótico no restituye el flujo a un anexo torsionado.",
+      "C": "El Doppler con flujo conservado no permite descartar torsión cuando el cuadro clínico es tan sugestivo.",
+      "D": "Esperar una semana puede causar lesión isquémica irreversible y pérdida del ovario."
+    },
+    "src": "StatPearls, Ovarian Torsion, evaluación y tratamiento quirúrgico",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560675/"
+  },
+  {
+    "originalId": "iar-agosto-2026:64",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "El absceso tuboovárico es criterio de internación. En una paciente estable sin rotura se inicia tratamiento parenteral con cobertura de patógenos genitales y anaerobios, con reevaluación estrecha. La rotura, el deterioro o la falta de respuesta obligan a considerar drenaje o cirugía.",
+    "o": {
+      "B": "Sin antibióticos, la colección puede progresar a rotura y sepsis.",
+      "C": "La estabilidad y la ausencia de rotura permiten comenzar un manejo conservador. Una histerectomía inicial no está justificada por el tamaño aislado.",
+      "D": "La infección suele ser bacteriana y polimicrobiana. Un antifúngico aislado deja sin cobertura los patógenos esperables."
+    },
+    "src": "CDC, STI Treatment Guidelines, Pelvic Inflammatory Disease, absceso tuboovárico y regímenes parenterales",
+    "src_url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+  },
+  {
+    "originalId": "iar-agosto-2026:65",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La migración del dolor y la TC confirman apendicitis aguda no complicada. Si se elige tratamiento quirúrgico, la apendicectomía laparoscópica es el abordaje estándar cuando hay recursos y experiencia. Algunos pacientes seleccionados pueden optar por tratamiento antibiótico tras discutir riesgos y preferencias.",
+    "o": {
+      "A": "Una colostomía desvía el tránsito colónico y no es el tratamiento de una apendicitis localizada.",
+      "B": "La TC no muestra una colección susceptible de drenaje.",
+      "C": "La observación sin tratamiento ni un plan protocolizado no equivale a una estrategia antibiótica seleccionada."
+    },
+    "src": "WSES, Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the Jerusalem Guidelines, publicada en 2026",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/41604201/",
+    "stem": "Adulto de 27 años con apendicitis aguda no complicada confirmada por TC, sin absceso ni plastrón. Tras discutir las opciones elige tratamiento quirúrgico. Hay equipo con experiencia laparoscópica. ¿Qué procedimiento corresponde? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Colostomía",
+      "Drenaje percutáneo sin absceso",
+      "Observación sin tratamiento",
+      "Apendicectomía laparoscópica"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:66",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "El dolor continuo con Murphy positivo, fiebre, cálculos e inflamación ecográfica indica colecistitis aguda litiásica. En una paciente operable y sin disfunción orgánica se prefiere colecistectomía laparoscópica temprana durante la internación, además del manejo inicial del dolor y la infección.",
+    "o": {
+      "A": "Diferir la cirugía en todas las pacientes expone a nuevos episodios e internaciones durante la espera.",
+      "B": "La fiebre persistente y la inflamación documentada requieren tratamiento y evaluación quirúrgica.",
+      "D": "La CPRE se indica ante compromiso de la vía biliar principal en situaciones seleccionadas. No resuelve la inflamación vesicular aislada."
+    },
+    "src": "WSES, 2020 updated guidelines for acute calculous cholecystitis, oportunidad de la colecistectomía",
+    "src_url": "https://link.springer.com/article/10.1186/s13017-020-00336-x"
+  },
+  {
+    "originalId": "iar-agosto-2026:67",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La tríada de fiebre, ictericia y dolor, sumada a hipotensión y confusión, indica colangitis grave. Se inician reanimación y antibióticos IV mientras se organiza la descompresión urgente de la vía biliar, preferentemente por CPRE, tan pronto como el estado permita el procedimiento.",
+    "o": {
+      "A": "El inhibidor de la bomba de protones reduce acidez gástrica y no drena la vía biliar infectada.",
+      "C": "Una colecistectomía programada deja sin resolver la obstrucción séptica del colédoco.",
+      "D": "Esperar sin controlar el foco permite que progrese el shock séptico."
+    },
+    "src": "ASGE, Guideline on the management of cholangitis, drenaje endoscópico y oportunidad de intervención",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/34023065/"
+  },
+  {
+    "originalId": "iar-agosto-2026:68",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "El dolor típico y la lipasa elevada confirman pancreatitis aguda. En la forma biliar leve, sin colangitis ni datos de obstrucción persistente, corresponden analgesia, fluidos guiados por respuesta, alimentación precoz según tolerancia y colecistectomía antes del alta para prevenir recurrencias.",
+    "o": {
+      "B": "La bilirrubina normal, la vía biliar no dilatada y la ausencia de colangitis no justifican CPRE urgente de rutina.",
+      "C": "Sin infección documentada o sospechada, los antibióticos profilácticos no mejoran la evolución.",
+      "D": "Se puede reiniciar alimentación oral según tolerancia; esperar obligatoriamente a que se normalice la lipasa prolonga el ayuno."
+    },
+    "src": "Guía iberolatinoamericana iLATAM-AP 2026, pancreatitis aguda biliar, CPRE y colecistectomía",
+    "src_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ueg2.70190"
+  },
+  {
+    "originalId": "iar-agosto-2026:69",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La obstrucción en asa cerrada con menor realce de la pared y líquido libre indica intestino amenazado por estrangulación. La defensa refuerza la sospecha de isquemia. Corresponden reanimación y exploración urgente para liberar la obstrucción y valorar la viabilidad intestinal.",
+    "o": {
+      "A": "La prueba de manejo conservador se reserva para ausencia de peritonitis, estrangulación o isquemia.",
+      "B": "Un laxante no libera el asa cerrada y puede aumentar la distensión proximal.",
+      "C": "La colonoscopia no llega al sitio de obstrucción del intestino delgado ni restituye su perfusión."
+    },
+    "src": "WSES, Bologna guidelines for adhesive small bowel obstruction, indicaciones de exploración urgente",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/"
+  },
+  {
+    "originalId": "iar-agosto-2026:70",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "Una hernia inguinal agudamente irreductible con eritema, obstrucción y lactato elevado plantea estrangulación. Requiere cirugía de urgencia para liberar el contenido y evaluar si el intestino necesita resección.",
+    "o": {
+      "A": "El alta es insegura por el riesgo de isquemia progresiva, necrosis y perforación.",
+      "B": "Una faja no libera el anillo que comprime el contenido herniario.",
+      "D": "Con sospecha de estrangulación, forzar la reducción puede devolver intestino isquémico al abdomen y ocultar la lesión."
+    },
+    "src": "HerniaSurge, actualización 2023 de las guías internacionales sobre hernia inguinal, urgencias",
+    "src_url": "https://scientiasalut.gencat.cat/bitstream/handle/11351/10571/update_international_herniasurge_guidelines_groin_hernia_management_2023.pdf?isAllowed=y&sequence=1#page=26"
+  },
+  {
+    "originalId": "iar-agosto-2026:71",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "El absceso diverticular de 6 cm supera el umbral orientativo de 4–5 cm y tiene un acceso seguro. En una paciente estable, se combina drenaje percutáneo con antibióticos contra gramnegativos entéricos y anaerobios. Si el foco no se controla, se reevalúa la necesidad de cirugía.",
+    "o": {
+      "A": "Sin peritonitis generalizada y con drenaje factible, no es obligatorio comenzar con resección de urgencia.",
+      "C": "El absceso requiere control del foco y antimicrobianos; dar el alta sin tratamiento expone a sepsis.",
+      "D": "La colonoscopia no drena el absceso y durante el episodio agudo aumenta el riesgo de perforación."
+    },
+    "src": "WSES, 2020 update on acute colonic diverticulitis, tratamiento de abscesos grandes",
+    "src_url": "https://link.springer.com/article/10.1186/s13017-020-00313-4",
+    "stem": "Paciente de 61 años con diverticulitis sigmoidea, absceso pericólico de 6 cm accesible por vía percutánea, estabilidad hemodinámica y ausencia de peritonitis generalizada. ¿Qué conducta inicial corresponde? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Cirugía radical obligatoria",
+      "Antibióticos EV y drenaje percutáneo",
+      "Alta sin tratamiento",
+      "Colonoscopia inmediata"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:72",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "El aire libre con dolor epigástrico súbito y abdomen rígido indica perforación de víscera hueca con peritonitis. Se inicia reanimación y cobertura antibiótica IV y se realiza control quirúrgico urgente. La mejoría de la presión con fluidos no demuestra que la perforación se haya sellado.",
+    "o": {
+      "B": "La insuflación puede aumentar la fuga. La endoscopia diagnóstica no debe demorar el control de la perforación.",
+      "C": "Un IBP reduce la secreción ácida, pero no resuelve el defecto ni la contaminación peritoneal.",
+      "D": "El manejo conservador se limita a casos muy seleccionados con perforación sellada y sin peritonitis."
+    },
+    "src": "WSES, Perforated and bleeding peptic ulcer, neumoperitoneo y peritonitis",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/"
+  },
+  {
+    "originalId": "iar-agosto-2026:73",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La fibrilación auricular sin anticoagulación y el dolor abrupto desproporcionado al examen orientan a embolia mesentérica. La angio-TC urgente con contraste permite detectar la oclusión y evaluar el intestino para decidir revascularización y eventual cirugía. El lactato elevado apoya la gravedad, pero es inespecífico.",
+    "o": {
+      "A": "La radiografía puede ser normal al inicio y no localiza la oclusión vascular.",
+      "B": "La colonoscopia evalúa la mucosa colónica y puede demorar el diagnóstico de una embolia arterial mesentérica.",
+      "C": "Una ecografía convencional no caracteriza de manera fiable la permeabilidad arterial ni la extensión de la isquemia."
+    },
+    "src": "WSES, Acute mesenteric ischemia: updated guidelines, diagnóstico mediante angio-TC",
+    "src_url": "https://wjes.biomedcentral.com/counter/pdf/10.1186/s13017-022-00443-x#page=6"
+  },
+  {
+    "originalId": "iar-agosto-2026:74",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "En un adulto estable con extravasación arterial esplénica, la angiografía con embolización permite controlar el sangrado y preservar el bazo. Se requiere vigilancia clínica y hematológica, acceso a radiología intervencionista y capacidad de operar si se inestabiliza.",
+    "o": {
+      "A": "La extravasación indica sangrado activo y hace inseguro el alta.",
+      "B": "La observación sin controles puede pasar por alto la descompensación hemorrágica.",
+      "D": "En un paciente estable con un foco tratable por embolización, la esplenectomía no es sistemática."
+    },
+    "src": "WSES, consenso 2022 sobre trauma esplénico, embolización ante extravasación arterial",
+    "src_url": "https://guidance.nattrauma.org/media/1d3bc4qd/s13017-022-00457-5.pdf#page=17"
+  },
+  {
+    "originalId": "iar-agosto-2026:75",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "Los accesos de tos con vómitos posteriores y escasa fiebre tras una fase catarral orientan a coqueluche. A los 18 días de tos, la PCR para B. pertussis en muestra de nasofaringe posterior tiene buen rendimiento. La vacunación en la infancia no excluye infección en la adultez.",
+    "o": {
+      "A": "Un panel dirigido exclusivamente a virus no investiga B. pertussis.",
+      "C": "La búsqueda de Bordetella en sangre no es el método diagnóstico habitual de esta infección respiratoria.",
+      "D": "La radiografía puede evaluar complicaciones, pero no identifica al agente causal."
+    },
+    "src": "Ministerio de Salud de la Nación, Coqueluche: guía de vigilancia, prevención y control, diciembre de 2025, diagnóstico por laboratorio",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/20251215-guiacoqueluche_23122025.pdf#page=13",
+    "stem": "Mujer de 31 años con tos de 18 días, inicialmente catarral y ahora en accesos con vómitos postusivos. Está afebril, sin antibióticos previos y con vacunación completa en la infancia. El panel para virus respiratorios fue negativo. ¿Qué estudio dirigido conviene solicitar ahora? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "PCR de virus respiratorios",
+      "PCR nasofaríngea para Bordetella pertussis",
+      "Hemocultivo",
+      "Radiografía confirmatoria"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:76",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La hospitalización por neumonía hipoxémica durante circulación de influenza justifica oseltamivir empírico inmediato, junto con oxígeno y soporte. Se toma la muestra para diagnóstico sin esperar el resultado para tratar. En enfermedad grave el inicio después de las primeras 48 horas sigue estando indicado.",
+    "o": {
+      "B": "Los antibióticos pueden ser necesarios si se sospecha coinfección bacteriana. Como único tratamiento no tienen actividad antiviral.",
+      "C": "La hipoxemia requiere oxígeno, vigilancia y manejo hospitalario.",
+      "D": "El mayor beneficio con tratamiento temprano no convierte las 48 horas en un límite para tratar al paciente internado."
+    },
+    "src": "Ministerio de Salud de la Nación, Boletín Epidemiológico Nacional 788, indicaciones de antivirales para influenza",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2025/01/ben_788_se_51_vf2.pdf#page=30",
+    "stem": "Adulto mayor hospitalizado con neumonía hipoxémica durante circulación de influenza. La sospecha es alta, lleva cuatro días de síntomas y la PCR está pendiente. ¿Qué conducta antiviral corresponde?",
+    "options": [
+      "Iniciar oseltamivir sin esperar la PCR y brindar soporte",
+      "Antibiótico como único tratamiento viral",
+      "Alta sin oxígeno",
+      "Omitir antiviral por haber pasado 48 horas"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

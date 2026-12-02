@@ -561,9 +561,29 @@ const answerBlock = [
   ['iar-agosto-2026', 52, 'A', '2026-12-02', 'iar-agosto-2026:52'],
   ['iar-agosto-2026', 53, 'D', '2026-12-02', 'iar-agosto-2026:53'],
   ['iar-agosto-2026', 54, 'C', '2026-12-02', 'iar-agosto-2026:54'],
-  ['iar-agosto-2026', 56, 'A', '2026-12-02', 'iar-agosto-2026:56']
+  ['iar-agosto-2026', 56, 'A', '2026-12-02', 'iar-agosto-2026:56'],
+  ['iar-agosto-2026', 57, 'D', '2026-12-02', 'iar-agosto-2026:57'],
+  ['iar-agosto-2026', 58, 'C', '2026-12-02', 'iar-agosto-2026:58'],
+  ['iar-agosto-2026', 59, 'B', '2026-12-02', 'iar-agosto-2026:59'],
+  ['iar-agosto-2026', 60, 'A', '2026-12-02', 'iar-agosto-2026:60'],
+  ['iar-agosto-2026', 61, 'D', '2026-12-02', 'iar-agosto-2026:61'],
+  ['iar-agosto-2026', 62, 'C', '2026-12-02', 'iar-agosto-2026:62'],
+  ['iar-agosto-2026', 63, 'B', '2026-12-02', 'iar-agosto-2026:63'],
+  ['iar-agosto-2026', 64, 'A', '2026-12-02', 'iar-agosto-2026:64'],
+  ['iar-agosto-2026', 65, 'D', '2026-12-02', 'iar-agosto-2026:65'],
+  ['iar-agosto-2026', 66, 'C', '2026-12-02', 'iar-agosto-2026:66'],
+  ['iar-agosto-2026', 67, 'B', '2026-12-02', 'iar-agosto-2026:67'],
+  ['iar-agosto-2026', 68, 'A', '2026-12-02', 'iar-agosto-2026:68'],
+  ['iar-agosto-2026', 69, 'D', '2026-12-02', 'iar-agosto-2026:69'],
+  ['iar-agosto-2026', 70, 'C', '2026-12-02', 'iar-agosto-2026:70'],
+  ['iar-agosto-2026', 71, 'B', '2026-12-02', 'iar-agosto-2026:71'],
+  ['iar-agosto-2026', 72, 'A', '2026-12-02', 'iar-agosto-2026:72'],
+  ['iar-agosto-2026', 73, 'D', '2026-12-02', 'iar-agosto-2026:73'],
+  ['iar-agosto-2026', 74, 'C', '2026-12-02', 'iar-agosto-2026:74'],
+  ['iar-agosto-2026', 75, 'B', '2026-12-02', 'iar-agosto-2026:75'],
+  ['iar-agosto-2026', 76, 'A', '2026-12-02', 'iar-agosto-2026:76']
 ];
-assert.equal(answerBlock.length, 1420);
+assert.equal(answerBlock.length, 1440);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
