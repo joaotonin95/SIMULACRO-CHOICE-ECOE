@@ -161,3 +161,16 @@ console.log('LUTIPS copias exactas adicionales: '+exactCopies.length+'; total='+
 // Lote 17.
 for (const [page,n,answer] of [[76,329,"D"],[77,336,"B"],[77,338,"A"],[78,339,"B"],[78,341,"A"],[78,343,"D"],[79,344,"A"],[79,345,"A"],[79,346,"C"],[79,347,"B"],[80,349,"A"],[80,350,"A"],[81,355,"C"]]) { const review=reviews.find(r=>r.page===page&&r.n===n); assert.ok(review && review.status==='validado' && review.referenceChecked); assert.equal(review.answer,answer); }
 assert.ok(reviews.length >= 801);
+
+const batch18 = reviews.filter(r=>['clinica-dic-lote18','edicion-cotejada-18'].includes(r.variant));
+assert.equal(batch18.length,107);
+for(const r of batch18){
+ assert.equal(questionAt(r.page,r.n).length,1);
+ if(!r.matchedSource) continue;
+ const [page,n]=r.matchedSource.split(':').map(Number);
+ const source=reviews.find(s=>s.page===page&&s.n===n);
+ assert.equal(r.answer,source.answer);
+ assert.deepEqual(r.options,source.options);
+ assert.deepEqual(r.wrong,source.wrong);
+ assert.equal(r.url,source.url);
+}
