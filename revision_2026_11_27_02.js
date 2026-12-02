@@ -24575,6 +24575,301 @@
       "SIADH; carcinoma microcítico pulmonar",
       "Diabetes insípida; adenoma hipofisario"
     ]
+  },
+  {
+    "originalId": "iar-agosto-2026:35",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "Con 14,5 mg/dL y síntomas digestivos hay hipercalcemia grave. La solución salina isotónica repone el volumen y mejora la eliminación renal de calcio. La calcitonina actúa rápido y se limita a 48–72 horas por taquifilaxia. Se asocia un antirresortivo de efecto más sostenido, considerando la función renal al elegirlo.",
+    "o": {
+      "A": "Calcio EV empeora hipercalcemia.",
+      "C": "Restricción agrava depleción de volumen.",
+      "D": "Furosemida inicial aislada agrava hipovolemia; reservar para sobrecarga."
+    },
+    "src": "Endocrine Society, Treatment of Hypercalcemia of Malignancy in Adults, recomendación 3",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia"
+  },
+  {
+    "originalId": "iar-agosto-2026:36",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La tiazida favorece pérdidas renales de potasio. Las ondas U prominentes, la fusión T-U y la debilidad intensa orientan a hipopotasemia sintomática. Se mide el potasio de urgencia y corresponde reposición controlada de KCl IV con monitorización cardíaca y controles seriados, además de revisar la tiazida y el magnesio.",
+    "o": {
+      "B": "Hiperpotasemia suele producir T picudas.",
+      "C": "Hipernatremia no explica ondas U.",
+      "D": "Vitamina D puede aumentar calcio y no corrige K."
+    },
+    "src": "American Family Physician, Potassium Disorders: Hypokalemia and Hyperkalemia, figura 1",
+    "src_url": "https://www.aafp.org/afp/2023/0100/potassium-disorders-hypokalemia-hyperkalemia.pdf#page=4"
+  },
+  {
+    "originalId": "iar-agosto-2026:37",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "Una adenopatía supraclavicular persistente con síntomas constitucionales y esplenomegalia obliga a investigar un linfoma. Si el ganglio es accesible, la biopsia por escisión conserva su arquitectura y aporta material para histología e inmunofenotipo.",
+    "o": {
+      "A": "Demorar seis meses es inadecuado ante signos de alarma.",
+      "B": "Corticoides pueden alterar histología antes de biopsia.",
+      "C": "Antibióticos indefinidos retrasan diagnóstico."
+    },
+    "src": "Sociedad Argentina de Hematología, Guías de diagnóstico y tratamiento, Linfomas, diagnóstico histológico",
+    "src_url": "https://sah.org.ar/docs/guias/2021/Linfomas-Guia-2021-Libro.pdf#page=108",
+    "stem": "Adulto de 35 años con fiebre prolongada, sudoración nocturna, pérdida de peso, esplenomegalia y un ganglio supraclavicular indoloro de 3 cm accesible para cirugía. Se sospecha linfoma. ¿Qué procedimiento se prefiere para establecer el diagnóstico histológico? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Observación durante seis meses",
+      "Corticoides antes de biopsia sin indicación urgente",
+      "Antibióticos indefinidos",
+      "Biopsia ganglionar excisional"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:38",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "Ante un primer episodio no fulminante, IDSA/SHEA prefiere fidaxomicina oral cuando está disponible por su mayor probabilidad de respuesta sostenida. Vancomicina oral sigue siendo una alternativa aceptada.",
+    "o": {
+      "A": "Ciprofloxacina no es tratamiento dirigido recomendado para infección por C. difficile y puede favorecer su aparición.",
+      "B": "La vancomicina intravenosa no alcanza concentraciones luminales colónicas adecuadas para tratar por sí sola la infección por C. difficile.",
+      "D": "Los antiperistálticos aislados no erradican la infección y pueden ser peligrosos en cuadros graves."
+    },
+    "src": "IDSA/SHEA, Clinical Practice Guideline on Management of Clostridioides difficile Infection in Adults, actualización 2021, recomendación inicial",
+    "src_url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/cdi-2021-focused-update.pdf",
+    "stem": "Adulta con primer episodio confirmado de infección por Clostridioides difficile, sin íleo, shock ni megacolon. Según IDSA/SHEA, ¿cuál es el tratamiento si se dispone de ambas opciones?",
+    "options": [
+      "Ciprofloxacina",
+      "Vancomicina IV como monoterapia",
+      "Fidaxomicina oral preferida, con vancomicina oral como alternativa aceptada",
+      "Solo antiperistálticos"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:39",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La fiebre, el soplo regurgitante nuevo y las lesiones de Osler y Janeway justifican sospechar endocarditis infecciosa. Se obtienen tres juegos de hemocultivos periféricos antes de los antibióticos y se realiza ecocardiograma transtorácico. El transesofágico amplía la evaluación según la sospecha y los hallazgos. La clasificación integra microbiología, imágenes y manifestaciones clínicas.",
+    "o": {
+      "A": "Troponina no confirma endocarditis.",
+      "C": "Un cultivo tras antibióticos reduce rendimiento.",
+      "D": "Radiografía no demuestra vegetaciones."
+    },
+    "src": "ESC, Guidelines for the management of endocarditis 2023, sección 5, diagnóstico microbiológico, imágenes y criterios",
+    "src_url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107",
+    "stem": "Adulto con fiebre, soplo mitral regurgitante nuevo, nódulos de Osler y lesiones de Janeway. Ante la sospecha de endocarditis infecciosa, ¿qué estrategia diagnóstica inicial corresponde según la guía ESC? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Troponina como único criterio",
+      "Obtener tres juegos de hemocultivos antes del antibiótico y realizar ecocardiografía; integrar los resultados con los criterios diagnósticos ESC",
+      "Un hemocultivo después de antibióticos",
+      "Radiografía como confirmación"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:40",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "El cociente LDH pleural/sérica es 1200/300 = 4, superior a 0,6, lo que basta para clasificar el derrame como exudado. El pH de 7,05 y la glucosa baja indican un derrame paraneumónico complicado. Se requieren antibióticos y drenaje con tubo si la ecografía muestra una colección accesible.",
+    "o": {
+      "B": "La LDH pleural cuadruplica la sérica. Un cociente mayor de 0,6 cumple un criterio de Light para exudado y los diuréticos no tratan la infección pleural.",
+      "C": "El pH por debajo de 7,2 y la hipoglucopleuria revelan complicación. Dar el alta dejaría el foco pleural sin control.",
+      "D": "La fiebre persistente y las características del líquido indican que la observación aislada demoraría el drenaje y el tratamiento antimicrobiano."
+    },
+    "src": "British Thoracic Society, Guideline for pleural disease, algoritmo de infección pleural",
+    "src_url": "https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease-summary-of-guideline/#page=12"
+  },
+  {
+    "originalId": "iar-agosto-2026:41",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La pausa respiratoria acompañada de cianosis tiene relevancia clínica aunque dure menos de veinte segundos. Con hipoxemia y tiraje en un lactante pequeño, corresponde internar, iniciar oxígeno y monitorizar respiración y frecuencia cardíaca. Si las apneas se repiten o falla la ventilación se escala el soporte.",
+    "o": {
+      "A": "Salbutamol no es rutinario en bronquiolitis y alta insegura.",
+      "B": "Antibióticos no tratan bronquiolitis viral sin coinfección.",
+      "C": "Corticoides inhalados no resuelven apnea ni hipoxemia."
+    },
+    "src": "Sociedad Argentina de Pediatría, Infecciones respiratorias agudas bajas en menores de 2 años, bronquiolitis y criterios de internación",
+    "src_url": "https://www.sap.org.ar/storage/app/media/pdf/consensos_consenso-irab-2021-121.pdf#page=9"
+  },
+  {
+    "originalId": "iar-agosto-2026:42",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La tos perruna y la disfonía localizan la obstrucción en la vía aérea superior. El estridor en reposo con tiraje justifica adrenalina nebulizada para alivio rápido y dexametasona para reducir el edema. Se reevalúa y observa al niño después de la adrenalina por posible recurrencia.",
+    "o": {
+      "A": "El salbutamol actúa sobre el músculo liso bronquial. El estridor del crup se debe al edema subglótico.",
+      "B": "Un antitusivo no reduce el edema laríngeo ni mejora la obstrucción que produce el estridor en reposo.",
+      "D": "La amoxicilina carece de indicación en el crup viral típico y no produce alivio de la obstrucción."
+    },
+    "src": "Canadian Paediatric Society, Acute management of croup in the emergency department, tratamiento del crup moderado a grave",
+    "src_url": "https://cps.ca/en/documents/position/acute-management-of-croup"
+  },
+  {
+    "originalId": "iar-agosto-2026:43",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "A los 18 días, una temperatura rectal documentada de 38,2 °C en el domicilio exige evaluación aunque el recién nacido tenga buen aspecto. Se obtienen hemocultivo, estudio de orina por técnica estéril y LCR para análisis y cultivo. Se inicia tratamiento antimicrobiano parenteral y se interna mientras se evalúan los resultados.",
+    "o": {
+      "A": "Urocultivo aislado omite bacteriemia y meningitis.",
+      "C": "Buen aspecto no excluye bacteriemia o meningitis.",
+      "D": "Antitérmico no trata infección invasiva."
+    },
+    "src": "American Academy of Pediatrics, Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old, recomendaciones para 8–21 días",
+    "src_url": "https://publications.aap.org/pediatrics/article-pdf/148/2/e2021052228/1510532/peds_2021052228.pdf#page=12",
+    "stem": "Recién nacido de término de 18 días con temperatura rectal de 38,2 °C documentada en su domicilio. Tiene buen aspecto y no se identifica un foco. Según el algoritmo de la AAP para 8 a 21 días, ¿qué conducta corresponde? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Urocultivo solamente",
+      "Internar, obtener hemocultivo, orina por catéter para análisis y cultivo si el análisis es positivo, y LCR para análisis y cultivo; iniciar antibióticos parenterales",
+      "Alta sin estudios",
+      "Antitérmico exclusivamente"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:44",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "Los nitritos, la esterasa y la leucocituria en orina por catéter apoyan infección urinaria febril. Se envía urocultivo antes de tratar y se obtienen hemocultivo y marcadores inflamatorios para evaluar riesgo invasivo. La indicación de punción lumbar, la vía del antibiótico y la internación dependen de la estratificación y la evolución.",
+    "o": {
+      "B": "Esperar cultivo retrasa tratamiento de ITU febril.",
+      "C": "Un cultivo positivo obtenido por bolsa puede reflejar contaminación perineal. La muestra por catéter ya disponible permite un cultivo interpretable.",
+      "D": "Alta sin seguimiento es insegura."
+    },
+    "src": "Canadian Paediatric Society, Management of well-appearing febrile young infants, algoritmo para 29–60 días",
+    "src_url": "https://cps.ca/uploads/documents/29-60_days-ENG.pdf#page=1",
+    "stem": "Lactante de término de 52 días, previamente sana, con fiebre de 39 °C, buen aspecto y perfusión conservada. En la orina obtenida por cateterismo hay leucocituria, esterasa leucocitaria y nitritos positivos. ¿Qué evaluación y tratamiento iniciales corresponden? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Urocultivo, hemocultivo y marcadores; antibióticos según riesgo y estado clínico",
+      "No tratar hasta cultivo",
+      "Diagnóstico por bolsa colectora exclusivamente",
+      "Alta sin seguimiento"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:46",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La fiebre prolongada con conjuntivitis, cambios orales y de extremidades, exantema y adenopatía configura Kawasaki completo. Al séptimo día corresponde inmunoglobulina IV 2 g/kg en una infusión y aspirina. La dilatación coronaria requiere seguimiento cardiológico y estratificación del riesgo.",
+    "o": {
+      "A": "AAS solo no reduce riesgo coronario como IGIV.",
+      "B": "No tratar aumenta riesgo de aneurismas.",
+      "D": "Amoxicilina no trata vasculitis."
+    },
+    "src": "Sociedad Argentina de Pediatría, Enfermedad de Kawasaki: consenso interdisciplinario e intersociedades, tratamiento inicial",
+    "src_url": "https://www.sap.org.ar/uploads/consensos/enfermedad-de-kawasaki-consenso-interdisciplinario-e-intersociedades-gu-iacutea-pr-aacutectica-cl-iacutenica.pdf#page=12"
+  },
+  {
+    "originalId": "iar-agosto-2026:47",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La púrpura palpable con recuento plaquetario normal, artralgias y dolor abdominal orienta a vasculitis por IgA. La evolución renal determina el pronóstico a largo plazo. Se controlan presión arterial, orina y función renal; la proteinuria persistente indica nefritis que requiere evaluación y seguimiento.",
+    "o": {
+      "A": "Edad aislada no sustituye seguimiento renal.",
+      "C": "Extensión cutánea no predice por sí sola evolución renal.",
+      "D": "Artralgia suele ser autolimitada."
+    },
+    "src": "International Pediatric Nephrology Association, recomendaciones para niños con nefropatía y vasculitis por IgA, seguimiento de la nefritis",
+    "src_url": "https://link.springer.com/article/10.1007/s00467-024-06502-6"
+  },
+  {
+    "originalId": "iar-agosto-2026:48",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La cefalea nueva seguida de deterioro del sensorio, bradicardia e hipertensión durante el tratamiento de la cetoacidosis sugiere lesión cerebral aguda. Se inicia de inmediato terapia hiperosmolar con manitol o solución salina al 3 %, se asegura el soporte vital y se solicita asistencia intensiva.",
+    "o": {
+      "B": "La TC puede demorar tratamiento vital.",
+      "C": "Bolo de insulina no trata lesión cerebral.",
+      "D": "Agua libre puede agravar edema."
+    },
+    "src": "ISPAD, Clinical Practice Consensus Guidelines 2022, Diabetic ketoacidosis and hyperglycemic hyperosmolar state, lesión cerebral",
+    "src_url": "https://ima-contentfiles.s3.amazonaws.com/DKA_2022_ISPAD.pdf"
+  },
+  {
+    "originalId": "iar-agosto-2026:49",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La instalación inmediata de síntomas cutáneos, respiratorios y circulatorios tras comer maní indica anafilaxia con shock. Se administra adrenalina IM a 0,01 mg/kg de la solución de 1 mg/mL en la cara anterolateral del muslo, con reevaluación inmediata y repetición si persiste el compromiso.",
+    "o": {
+      "A": "Antihistamínico solo no revierte shock ni edema laríngeo.",
+      "B": "Corticoides tienen efecto tardío y no sustituyen adrenalina.",
+      "C": "Salbutamol solo mejora broncoespasmo, no shock."
+    },
+    "src": "Ministerio de Salud de la Nación, lineamientos técnicos, tratamiento de la anafilaxia, adrenalina intramuscular",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/bancos/2022-10/lineamientos-tecnicos-cns-srpp-2022-09-msal-ops_17-10-2022.pdf#page=38"
+  },
+  {
+    "originalId": "iar-agosto-2026:50",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "El pródromo con tos, coriza y conjuntivitis, seguido del exantema descendente y las manchas de Koplik, obliga a actuar ante la sospecha. Se aplican precauciones aéreas, se avisa inmediatamente a epidemiología y se obtienen las muestras para confirmación y estudio de contactos.",
+    "o": {
+      "A": "Antibióticos no tratan sarampión sin coinfección.",
+      "B": "Vacuna es prevención, no tratamiento del caso.",
+      "D": "Esperar serología permite transmisión."
+    },
+    "src": "Ministerio de Salud de la Nación, comunicación epidemiológica sobre sarampión, acciones ante un caso sospechoso",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/actualizacion_casos_de_sarampion_20250223.pdf#page=4"
+  },
+  {
+    "originalId": "iar-agosto-2026:51",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La tos paroxística, la linfocitosis, el contacto domiciliario sintomático y las apneas sugieren coqueluche. Por la edad y la cianosis requiere internación y vigilancia respiratoria. Se inicia azitromicina sin esperar la PCR, con precauciones por gotas, notificación y evaluación de convivientes y contactos de riesgo para profilaxis.",
+    "o": {
+      "A": "Antitusivos no erradican Bordetella ni previenen apnea.",
+      "C": "No esperar PCR ante alto riesgo.",
+      "D": "Amoxicilina no es tratamiento recomendado y alta insegura."
+    },
+    "src": "Ministerio de Salud de la Nación, Coqueluche: guía de vigilancia, prevención y control, diciembre de 2025",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/20251215-guiacoqueluche_23122025.pdf#page=17"
+  },
+  {
+    "originalId": "iar-agosto-2026:52",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "Una crisis convulsiva continua que ya supera los cinco minutos requiere una benzodiacepina de rescate. Con acceso venoso, se administra lorazepam IV a 0,1 mg/kg (máximo 4 mg por dosis) o diazepam IV según protocolo, con atención simultánea a la vía aérea y la ventilación.",
+    "o": {
+      "B": "Fenitoína oral es demasiado lenta y no es primera línea.",
+      "C": "Esperar aumenta refractariedad y daño.",
+      "D": "Haloperidol no es anticonvulsivante."
+    },
+    "src": "Ministerio de Salud de la Nación, Guía para el uso de psicofármacos en el primer nivel de atención, manejo del estado epiléptico",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/guia-uso-psicofarmacos-pna_2018.pdf#page=157"
+  },
+  {
+    "originalId": "iar-agosto-2026:53",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "Hablar en palabras aisladas, la escasa entrada de aire y la saturación del 89 % señalan una exacerbación grave. Se administra oxígeno, salbutamol inhalado repetido, ipratropio y corticoide sistémico precoz, con atención de urgencia y reevaluación estrecha de la respuesta.",
+    "o": {
+      "A": "Antibióticos no revierten broncoespasmo.",
+      "B": "Sedación puede deprimir ventilación.",
+      "C": "Alta es insegura con hipoxemia y gravedad."
+    },
+    "src": "GINA, Summary Guide 2026, manejo de exacerbaciones en niños de 6 a 11 años",
+    "src_url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+  },
+  {
+    "originalId": "iar-agosto-2026:54",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La letargia con pulsos débiles, extremidades frías y relleno capilar prolongado indica shock. La prioridad es un bolo IV de solución fisiológica al 0,9 % con reevaluación de la perfusión. Una vez estabilizado, se repone el déficit lentamente y se controla la natremia para evitar una caída rápida.",
+    "o": {
+      "A": "Restricción agrava shock.",
+      "B": "Insulina no corrige déficit de volumen.",
+      "D": "Solución hipotónica rápida aumenta riesgo de edema cerebral."
+    },
+    "src": "NICE CG84, Diarrhoea and vomiting caused by gastroenteritis in under 5s, fluidoterapia intravenosa",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK608567/pdf/Bookshelf_NBK608567.pdf#page=16"
+  },
+  {
+    "originalId": "iar-agosto-2026:56",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La hipotensión, la taquicardia, la defensa abdominal y el líquido intraperitoneal abundante en una paciente con embarazo temprano sugieren ectópico roto con hemorragia interna. La reanimación y la preparación para control quirúrgico inmediato deben avanzar en paralelo.",
+    "o": {
+      "B": "Metotrexato contraindicado en inestabilidad o rotura.",
+      "C": "Expectante solo en casos seleccionados estables.",
+      "D": "Esperar una semana ante shock y hemoperitoneo permite que continúe el sangrado. La cirugía urgente no depende de repetir la ecografía."
+    },
+    "src": "FASGO, Consenso de embarazo ectópico 2025, indicaciones de tratamiento quirúrgico",
+    "src_url": "https://www.fasgo.org.ar/images/Consenso_Embarazo_ectopico_FASGO_2025.pdf#page=33"
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
