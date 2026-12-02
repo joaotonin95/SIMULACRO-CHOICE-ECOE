@@ -157,3 +157,7 @@ assert.ok(reviews.length >= 788);
 const exactCopies=reviews.filter(r=>r.exactDuplicate===true);
 for(const r of exactCopies){const [p,n]=r.sourceQuestion.split(':').map(Number);const s=reviews.find(x=>x.page===p&&x.n===n);assert.ok(s&&s.referenceChecked&&!s.variant&&!s.adapted&&!s.incomplete);assert.equal(r.answer,s.answer);assert.deepEqual(r.wrong,s.wrong);assert.equal(r.url,s.url);}
 console.log('LUTIPS copias exactas adicionales: '+exactCopies.length+'; total='+reviews.length);
+
+// Lote 17.
+for (const [page,n,answer] of [[76,329,"D"],[77,336,"B"],[77,338,"A"],[78,339,"B"],[78,341,"A"],[78,343,"D"],[79,344,"A"],[79,345,"A"],[79,346,"C"],[79,347,"B"],[80,349,"A"],[80,350,"A"],[81,355,"C"]]) { const review=reviews.find(r=>r.page===page&&r.n===n); assert.ok(review && review.status==='validado' && review.referenceChecked); assert.equal(review.answer,answer); }
+assert.ok(reviews.length >= 801);
