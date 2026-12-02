@@ -84,16 +84,24 @@ function renderSumario(){
  let h='';
  $('qsection').innerHTML='<option value="all">Todos los exámenes</option>'+groups.map(g=>'<optgroup label="'+escapeText(g)+'">'+sections.filter(s=>s.group===g).map(s=>'<option value="'+s.id+'">'+escapeText(s.title)+' · pág. '+s.startPage+'</option>').join('')+'</optgroup>').join('')+'<option value="boundary-unknown">Límites pendientes de identificación</option>';
  for(const g of groups){
- h+='<article class="review"><h2>'+escapeText(g)+'</h2>'+sections.filter(s=>s.group===g).map(s=>'<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #dce8f0"><div style="flex:1;min-width:180px"><b>'+escapeText(s.title)+'</b><br><span class="note">Pág. '+s.startPage+'–'+s.endPage+' · '+questions.filter(q=>sectionMap.get(q.id)===s.id).length+' registros</span></div><button class="pagepick" data-open-section="'+s.id+'">Preguntas</button><button class="pagepick" data-read-section="'+s.startPage+'">Texto original</button></div>').join('')+'</article>';
+ h+='<article class="review"><h2>'+escapeText(g)+'</h2>'+sections.filter(s=>s.group===g).map(s=>'<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #dce8f0"><div style="flex:1;min-width:180px"><b>'+escapeText(s.title)+'</b><br><span class="note">Pág. '+s.startPage+'–'+s.endPage+' · '+questions.filter(q=>sectionMap.get(q.id)===s.id).length+' registros</span></div><button class="pagepick" data-open-section="'+s.id+'">Preguntas</button><button type="button" class="pagepick" data-reset-section="'+s.id+'">Reiniciar simulacro</button><button class="pagepick" data-read-section="'+s.startPage+'">Texto original</button></div>').join('')+'</article>';
  }
  $('sumariolist').innerHTML=h;
  $('sumariolist').querySelectorAll('[data-open-section]').forEach(b=>b.onclick=()=>{qsection=b.dataset.openSection;$('qsection').value=qsection;qquery='';$('qsearch').value='';qfilter='all';$('qstatus').value='all';qpage=0;tab('questions');renderQuestions()});
+ $('sumariolist').querySelectorAll('[data-reset-section]').forEach(b=>b.onclick=()=>resetSection(b.dataset.resetSection));
  $('sumariolist').querySelectorAll('[data-read-section]').forEach(b=>b.onclick=()=>{tab('reader');showPage(Number(b.dataset.readSection))});
 }
-const savedAnswers=(()=>{
+function readAnswers(){
  try{return JSON.parse(localStorage.getItem('lutips:answers')||'{}')||{}}
  catch{return {}}
-})();
+}
+let savedAnswers=readAnswers();
+function saveAnswers(){
+ try{localStorage.setItem('lutips:answers',JSON.stringify(savedAnswers))}catch{}
+}
+window.addEventListener('storage',event=>{
+ if(event.key==='lutips:answers'||event.key===null){savedAnswers=readAnswers();renderQuestions()}
+});
 function selectedReview(q){return reviewMap.get(q.page+':'+q.number)}
 function filteredQuestions(){
  const term=lc(qquery);
@@ -105,7 +113,21 @@ function filteredQuestions(){
   return !term||lc(q.number+' '+q.stem+' '+q.original).includes(term);
  });
 }
+function resetSection(id){
+ const section=sections.find(s=>s.id===id);
+ if(!section||!window.confirm('¿Reiniciar «'+section.title+'» y borrar sus respuestas guardadas?'))return;
+ const ids=new Set(questions.filter(q=>sectionMap.get(q.id)===id).map(q=>q.id));
+ for(const key of Object.keys(savedAnswers)){
+  // El identificador de la pregunta tiene tres campos. Las versiones agregan un sufijo.
+  if(ids.has(key.split(':').slice(0,3).join(':')))delete savedAnswers[key];
+ }
+ saveAnswers();
+ if(qsection===id)qpage=0;
+ renderQuestions();
+}
+$('qreset').onclick=()=>resetSection(qsection);
 function renderQuestions(){
+ $('qreset').hidden=!sections.some(section=>section.id===qsection);
  const filtered=filteredQuestions();
  const maxPage=Math.max(0,Math.ceil(filtered.length/QPAGE)-1);
  qpage=Math.min(qpage,maxPage);
@@ -126,7 +148,8 @@ function renderQuestions(){
    h+='<div class="answers">';
    opts.forEach((option,i)=>{
     const letter=letters[i],selected=chosen===letter;
-    h+='<button class="answer choice-btn'+(selected?' selected':'')+'" type="button" data-question="'+escapeText(answerId)+'" data-answer="'+letter+'"><b>'+letter+'</b><span>'+escapeText(option)+'</span></button>';
+    const correct=selected&&valid&&letter===review.answer;
+    h+='<button class="answer choice-btn'+(selected?' selected':'')+(correct?' correct':'')+'" aria-pressed="'+selected+'" type="button" data-question="'+escapeText(answerId)+'" data-answer="'+letter+'"><b>'+letter+'</b><span>'+escapeText(option)+(correct?' ✓':'')+'</span></button>';
    });
    h+='</div>';
   }else{
@@ -150,7 +173,7 @@ function renderQuestions(){
  $('qlist').innerHTML=h||'<div class="empty">No hay preguntas que coincidan con la búsqueda.</div>';
  $('qlist').querySelectorAll('[data-question]').forEach(b=>b.onclick=()=>{
   savedAnswers[b.dataset.question]=b.dataset.answer;
-  try{localStorage.setItem('lutips:answers',JSON.stringify(savedAnswers))}catch{}
+  saveAnswers();
   renderQuestions();
  });
  $('qlist').querySelectorAll('[data-qpage]').forEach(b=>b.onclick=()=>{tab('reader');showPage(Number(b.dataset.qpage));window.scrollTo({top:0,behavior:'smooth'});});

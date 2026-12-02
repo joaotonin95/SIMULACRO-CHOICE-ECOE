@@ -57,9 +57,75 @@ for(const r of reviews){
   if(!r.originalAnswer&&!r.transcriptionReviewed)assert.equal(q.options.length,r.options.length,'Option parsing mismatch on reviewed question '+r.n);
   else assert.ok(r.options.length>=(r.incomplete?1:2)&&r.options.length<=5,'Reviewed transcription missing alternatives');
 }
+// Las copias deben corresponder al mismo enunciado y a las mismas opciones, en orden.
+const normalized = value => value.normalize('NFC').toLowerCase().trim()
+  .replace(/\s+/gu, ' ').replace(/^[ .]+|[ .]+$/gu, '');
+const questionAt = (page, n) => indexed.filter(q => q.page === page && q.number === n);
+for (const r of reviews) {
+  const letters = Array.from(r.options, (_, i) => 'ABCDE'[i]);
+  if (r.status === 'validado') {
+    assert.ok(letters.includes(r.answer));
+    assert.deepEqual(Object.keys(r.wrong).sort(), letters.filter(letter => letter !== r.answer));
+    assert.ok(Object.values(r.wrong).every(reason => reason.trim()));
+  }
+  if (!/^\d+:\d+$/.test(r.sourceQuestion || '')) continue;
+  const [page, n] = r.sourceQuestion.split(':').map(Number);
+  const [source] = questionAt(page, n);
+  const [copy] = questionAt(r.page, r.n);
+  assert.equal(normalized(source.stem), normalized(copy.stem));
+  assert.deepEqual(source.letters, copy.letters);
+  assert.deepEqual(source.options.map(normalized), copy.options.map(normalized));
+}
+assert.ok(reviews.length >= 413);
+for (const [page, n, answer] of [[19,78,'C'],[19,81,'B'],[25,108,'A'],[57,251,'B'],[59,256,'C'],[872,23,'B']]) {
+  const review = reviews.find(r => r.page === page && r.n === n);
+  assert.equal(review.answer, answer);
+  assert.ok(review.variant && review.originalReview);
+}
+
 assert.match(html,/id="sumario"/);assert.match(html,/id="qsection"/);assert.match(html,/lutips\/sumario\.js/);assert.match(html,/id="questions"/,'Missing questions tab');
 assert.match(html,/id="qsearch"/,'Missing question search');
 assert.match(html,/lutips\/questoes\.js/,'Question index script not loaded');
 
 assert.doesNotMatch(fs.readFileSync(path.join(root,'lutips/viewer.js'),'utf8'),/setInterval|countdown|timer-toggle/);
 console.log('PASS LUTIPS: 1004 páginas, '+indexed.length+' registros de questões, '+reviews.length+' revisiones, sin temporizador');
+
+// Ejercicio del visor con dos simulacros y sus respuestas persistidas.
+const dom = new Map();
+function element(id) {
+ if (!dom.has(id)) dom.set(id, {
+  innerHTML: '',
+  addEventListener(event, cb) { this[event] = cb; },
+  querySelectorAll(selector) {
+   if (selector !== '[data-question]') return [];
+   this.buttons = Array.from(this.innerHTML.matchAll(/data-question="([^"]+)" data-answer="(.)"/g),
+    m => ({dataset:{question:m[1],answer:m[2]}}));
+   return this.buttons;
+  },
+  insertAdjacentHTML(_, value) { this.innerHTML += value; }
+ });
+ return dom.get(id);
+}
+ctx.document = {getElementById:element, querySelectorAll:()=>[]};
+const first = indexed.find(q=>q.page===3 && q.number===1);
+const other = indexed.find(q=>q.page===30);
+let storage = JSON.stringify({[other.id]:'B',[first.id+':anterior']:'A'});
+ctx.localStorage = {getItem:()=>storage,setItem:(_,value)=>{storage=value}};
+ctx.window.addEventListener = ()=>{};
+ctx.window.confirm = ()=>false;
+vm.runInContext(fs.readFileSync(path.join(root,'lutips/viewer.js'),'utf8'),ctx);
+assert.equal((element('sumariolist').innerHTML.match(/data-reset-section=/g)||[]).length, sections.length);
+element('qsection').change({target:{value:sections[0].id}});
+const list = element('qlist');
+function select(letter) { list.buttons.find(b=>b.dataset.question===first.id && b.dataset.answer===letter).onclick(); }
+select('C');
+assert.match(list.innerHTML,/choice-btn selected correct/);
+select('A');
+assert.doesNotMatch(list.innerHTML,/choice-btn selected correct/);
+select('C');
+element('qreset').onclick();
+assert.equal(JSON.parse(storage)[first.id],'C');
+ctx.window.confirm = ()=>true;
+element('qreset').onclick();
+assert.deepEqual(JSON.parse(storage),{[other.id]:'B'});
+assert.doesNotMatch(list.innerHTML,/choice-btn selected/);
