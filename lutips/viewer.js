@@ -55,7 +55,7 @@ function renderReviews(){
 
 /* Lectura individual de preguntas. Las no revisadas quedan SIN calificar. */
 const questions=(window.LUTIPS_QUESTIONS||[]);
-const reviewMap=new Map(reviews.map(r=>[r.page+':'+r.n,r]));
+const reviewMap=new Map(reviews.map(r=>[r.questionId || r.page+':'+r.n,r]));
 let qquery='',qfilter='all',qpage=0,qsection='all';
 const QPAGE=15;
 const sections=(window.LUTIPS_SECTIONS||[]);
@@ -102,7 +102,7 @@ function saveAnswers(){
 window.addEventListener('storage',event=>{
  if(event.key==='lutips:answers'||event.key===null){savedAnswers=readAnswers();renderQuestions()}
 });
-function selectedReview(q){return reviewMap.get(q.page+':'+q.number)}
+function selectedReview(q){return reviewMap.get(q.id) || reviewMap.get(q.page+':'+q.number)}
 function filteredQuestions(){
  const term=lc(qquery);
  return questions.filter(q=>{

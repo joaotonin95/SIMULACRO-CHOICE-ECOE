@@ -524,6 +524,8 @@ window.LUTIPS_REVIEWS.push(...[
 // Correspondencias cotejadas entre ediciones del mismo examen.
 {
  const links = [
+  ["995:281:3723",64,280],
+  ["995:281:3724",64,281],
   ["944:34:3476", 9, 34],
   ["948:54:3496", 13, 54],
   ["950:61:3503", 15, 61],
@@ -624,7 +626,7 @@ window.LUTIPS_REVIEWS.push(...[
   const source=validated.get(page+':'+n);
   const {stem,options,answer,why,wrong,url,verified}=source;
   window.LUTIPS_REVIEWS.push({
-   page:q.page,n:q.number,stem,options,answer,why,wrong,url,verified,
+   questionId:id,page:q.page,n:q.number,stem,options,answer,why,wrong,url,verified,
    source:source.source,status:'validado',transcriptionReviewed:true,referenceChecked:true,
    variant:'edicion-cotejada-18',matchedSource:page+':'+n,
    originalReview:{stem:q.stem,options:q.options.length?q.options:[q.original],

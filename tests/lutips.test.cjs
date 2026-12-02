@@ -35,7 +35,7 @@ const sections=ctx.window.LUTIPS_SECTIONS;assert.equal(sections.length,43);asser
 for(const s of sections)assert.ok(s.startPage<=s.endPage&&s.endPage<=1004);
 const seen=new Set();
 for(const r of reviews){
- const id=r.page+':'+r.n;
+ const id=r.questionId || r.page+':'+r.n;
  assert.ok(!seen.has(id),'Revisão duplicada: '+id);seen.add(id);
  assert.ok(r.page>=1&&r.page<=1004);
  assert.ok(r.stem&&r.why&&r.source&&/^https:\/\//.test(r.url));
@@ -50,7 +50,9 @@ for(const r of reviews){
 const indexed=ctx.window.LUTIPS_QUESTIONS;
 assert.ok(indexed.length>1000,'Question index is incomplete');
 for(const r of reviews){
-  const q=indexed.find(q=>q.page===r.page&&q.number===r.n);
+  const candidates=indexed.filter(q=>q.page===r.page&&q.number===r.n&&(!r.questionId||q.id===r.questionId));
+  assert.equal(candidates.length,1,'Ambiguous review: '+r.page+':'+r.n);
+  const [q]=candidates;
   assert.ok(q,'Scientifically reviewed question missing from question index: '+r.page+':'+r.n);
   if(!r.originalAnswer&&!r.transcriptionReviewed)assert.equal(q.options.length,r.options.length,'Option parsing mismatch on reviewed question '+r.n);
   else assert.ok(r.options.length>=(r.incomplete?1:2)&&r.options.length<=5,'Reviewed transcription missing alternatives');
@@ -163,9 +165,9 @@ for (const [page,n,answer] of [[76,329,"D"],[77,336,"B"],[77,338,"A"],[78,339,"B
 assert.ok(reviews.length >= 801);
 
 const batch18 = reviews.filter(r=>['clinica-dic-lote18','edicion-cotejada-18'].includes(r.variant));
-assert.equal(batch18.length,107);
+assert.equal(batch18.length,109);
 for(const r of batch18){
- assert.equal(questionAt(r.page,r.n).length,1);
+ assert.equal(questionAt(r.page,r.n).filter(q=>!r.questionId || q.id===r.questionId).length,1);
  if(!r.matchedSource) continue;
  const [page,n]=r.matchedSource.split(':').map(Number);
  const source=reviews.find(s=>s.page===page&&s.n===n);
@@ -174,3 +176,6 @@ for(const r of batch18){
  assert.deepEqual(r.wrong,source.wrong);
  assert.equal(r.url,source.url);
 }
+
+const double281=reviews.filter(r=>r.page===995 && r.n===281);
+assert.deepEqual(Array.from(double281,r=>[r.questionId,r.answer]),[['995:281:3723','B'],['995:281:3724','D']]);
