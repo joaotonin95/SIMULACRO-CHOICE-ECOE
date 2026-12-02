@@ -129,3 +129,10 @@ ctx.window.confirm = ()=>true;
 element('qreset').onclick();
 assert.deepEqual(JSON.parse(storage),{[other.id]:'B'});
 assert.doesNotMatch(list.innerHTML,/choice-btn selected/);
+
+assert.ok(reviews.length >= 548);
+for (const [page, n, answer] of [[58,252,'C'],[58,253,'C'],[58,254,'A'],[58,255,'B'],[59,257,'A'],[59,258,'A'],[59,259,'C'],[60,260,'D'],[60,261,'C'],[60,262,'B']]) {
+ const review = reviews.find(r=>r.page===page && r.n===n);
+ assert.equal(review.answer,answer);
+ assert.ok(review.referenceChecked && review.originalReview);
+}
