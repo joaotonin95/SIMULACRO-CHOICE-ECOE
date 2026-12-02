@@ -38,7 +38,7 @@ function renderReviews(){
  let h='';
  for(const r of reviews){
   const valid=r.status==='validado';
-  h+='<article class="review"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Clave revisada':'Clave discutible · sin puntuación')+'</span> <span class="note">Página '+r.page+' · pregunta '+r.n+' · revisión '+escapeText(r.verified)+'</span>';
+  h+='<article class="review"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Clave revisada':'Sin puntuación definitiva')+'</span> <span class="note">Página '+r.page+' · pregunta '+r.n+' · revisión '+escapeText(r.verified)+'</span>';
   h+='<h3>'+escapeText(r.n+'. '+r.stem)+'</h3><div class="answers">';
   r.options.forEach((opt,i)=>{
    const letter='ABCDE'[i],best=valid&&letter===r.answer;
@@ -131,18 +131,18 @@ function renderQuestions(){
   }else{
    h+='<p class="note">No se recuperaron todas las alternativas en la extracción automática. Consultá el texto completo de la página original.</p>';
   }
-  if(chosen){
+  if(chosen||review?.incomplete){
    if(valid){
     h+='<div class="review-body"><strong>'+(chosen===review.answer?'✓ Respuesta correcta.':'Respuesta incorrecta. Clave revisada: '+escapeText(review.answer)+'.')+'</strong><p>'+escapeText(review.why)+'</p>';
     for(const [letter,reason] of Object.entries(review.wrong||{}))h+='<p><b>'+letter+'.</b> '+escapeText(reason)+'</p>';
     h+='<a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Consultar fuente científica</a></div>';
    }else if(review){
-    h+='<div class="review-body"><b>Pregunta original discutible · sin puntaje.</b><p>'+escapeText(review.why)+'</p>'+Object.entries(review.wrong||{}).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'<a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Fuente científica</a></div>';
+    h+='<div class="review-body"><b>Pregunta sin puntaje definitivo.</b><p>'+escapeText(review.why)+'</p>'+Object.entries(review.wrong||{}).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'<a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Fuente científica</a></div>';
    }else{
     h+='<div class="review-body">Tu respuesta ('+escapeText(chosen)+') quedó guardada en este dispositivo. <b>Sin puntuación:</b> todavía no existe revisión individual de la clave con evidencia actual.</div>';
    }
   }
-  if(review?.adapted){const a=review.adapted;h+='<details class="review-body"><summary>Versión adaptada para estudio (no es el enunciado original)</summary><h3>'+escapeText(a.stem)+'</h3>'+a.options.map((o,i)=>'<p><b>'+('ABCDE'[i])+'.</b> '+escapeText(o)+'</p>').join('')+'<p><b>Clave: '+escapeText(a.answer)+'</b> '+escapeText(a.why)+'</p>'+Object.entries(a.wrong).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'</details>';}
+  if(review?.adapted&&review.referenceChecked!==false){const a=review.adapted;h+='<details class="review-body"><summary>Versión adaptada para estudio (no es el enunciado original)</summary><h3>'+escapeText(a.stem)+'</h3>'+a.options.map((o,i)=>'<p><b>'+('ABCDE'[i])+'.</b> '+escapeText(o)+'</p>').join('')+'<p><b>Clave: '+escapeText(a.answer)+'</b> '+escapeText(a.why)+'</p>'+Object.entries(a.wrong).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'</details>';}
   h+='<div class="choice-footer"><button class="pagepick" type="button" data-qpage="'+q.page+'">Consultar transcripción original · pág. '+q.page+'</button> '+(q.options.length<2?' <span>Enunciado incompleto o mal extraído.</span>':'')+'</div></article>';
  }
  $('qlist').innerHTML=h||'<div class="empty">No hay preguntas que coincidan con la búsqueda.</div>';
