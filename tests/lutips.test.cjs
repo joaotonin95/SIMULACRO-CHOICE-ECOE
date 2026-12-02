@@ -40,6 +40,7 @@ for(const r of reviews){
  else assert.equal(r.answer,null,'Pregunta discutible no debe ser calificada');
  assert.ok(Array.isArray(r.options)&&r.options.length>=(r.incomplete?1:2));
  assert.equal(Object.keys(r.wrong).length,r.options.length-(r.status==='validado'?1:0),'Faltan explicaciones de alternativas');
+ if(r.variant){assert.equal(r.status,'validado');assert.ok(r.originalReview?.stem&&r.originalReview?.options?.length);assert.ok(r.referenceChecked);}
  if(r.adapted){assert.ok('ABCDE'.includes(r.adapted.answer));assert.equal(Object.keys(r.adapted.wrong).length,r.adapted.options.length-1);assert.ok(r.adapted.why);}
 }
 const questionScript=fs.readFileSync(path.join(root,'lutips/questoes.js'),'utf8');

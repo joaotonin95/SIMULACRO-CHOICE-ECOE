@@ -116,16 +116,17 @@ function renderQuestions(){
  let h='';
  for(const q of subset){
   const review=selectedReview(q),valid=review?.status==='validado';
-  const chosen=savedAnswers[q.id],opts=review?review.options:q.options;
+  const answerId=q.id+(review?.variant?':'+review.variant:'');
+  const chosen=savedAnswers[answerId],opts=review?review.options:q.options;
   const letters=review?opts.map((_,i)=>'ABCDE'[i]):q.letters;
   h+='<article class="question-card"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Revisión científica registrada':'Pendiente de validación')+'</span> <span class="note">Página '+q.page+' · Nº '+q.number+'</span>';
   h+='<h3>'+escapeText(q.number+'. '+(review?review.stem:q.stem))+'</h3>';
-  if(review)h+='<p class="note">Versión de revisión (texto resumido); consultar la transcripción original abajo.'+(review.originalAnswer?' Clave marcada en PDF: '+escapeText(review.originalAnswer):'')+'</p>';
+  if(review)h+='<p class="note">'+(review.variant?'Versión adaptada y calificable; original conservado abajo.':'Versión revisada; consultar la transcripción original abajo.')+'</p>';
   if(opts.length>=2){
    h+='<div class="answers">';
    opts.forEach((option,i)=>{
     const letter=letters[i],selected=chosen===letter;
-    h+='<button class="answer choice-btn'+(selected?' selected':'')+'" type="button" data-question="'+escapeText(q.id)+'" data-answer="'+letter+'"><b>'+letter+'</b><span>'+escapeText(option)+'</span></button>';
+    h+='<button class="answer choice-btn'+(selected?' selected':'')+'" type="button" data-question="'+escapeText(answerId)+'" data-answer="'+letter+'"><b>'+letter+'</b><span>'+escapeText(option)+'</span></button>';
    });
    h+='</div>';
   }else{
@@ -143,6 +144,7 @@ function renderQuestions(){
    }
   }
   if(review?.adapted&&review.referenceChecked!==false){const a=review.adapted;h+='<details class="review-body"><summary>Versión adaptada para estudio (no es el enunciado original)</summary><h3>'+escapeText(a.stem)+'</h3>'+a.options.map((o,i)=>'<p><b>'+('ABCDE'[i])+'.</b> '+escapeText(o)+'</p>').join('')+'<p><b>Clave: '+escapeText(a.answer)+'</b> '+escapeText(a.why)+'</p>'+Object.entries(a.wrong).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'</details>';}
+  if(review?.originalReview){const o=review.originalReview;h+='<details class="review-body"><summary>Pregunta original y explicación de sus limitaciones</summary><h3>'+escapeText(o.stem)+'</h3>'+o.options.map((opt,i)=>'<p><b>'+('ABCDE'[i])+'.</b> '+escapeText(opt)+'</p>').join('')+'<p>Clave histórica: '+escapeText(o.answer??'No recuperada')+'</p><p>'+escapeText(o.why)+'</p>'+Object.entries(o.wrong||{}).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'</details>';}
   h+='<div class="choice-footer"><button class="pagepick" type="button" data-qpage="'+q.page+'">Consultar transcripción original · pág. '+q.page+'</button> '+(q.options.length<2?' <span>Enunciado incompleto o mal extraído.</span>':'')+'</div></article>';
  }
  $('qlist').innerHTML=h||'<div class="empty">No hay preguntas que coincidan con la búsqueda.</div>';
