@@ -179,3 +179,13 @@ for(const r of batch18){
 
 const double281=reviews.filter(r=>r.page===995 && r.n===281);
 assert.deepEqual(Array.from(double281,r=>[r.questionId,r.answer]),[['995:281:3723','B'],['995:281:3724','D']]);
+
+const batch19 = reviews.filter(r=>r.variant==='estudio-lote19');
+assert.equal(batch19.length,146);
+assert.equal(batch19.filter(r=>r.reviewOrigin.startsWith('feb15-')).length,45);
+for(const r of batch19){
+ const original=indexed.find(q=>q.id===r.questionId);
+ assert.equal(r.originalReview.stem,original.stem);
+ assert.equal(r.page,original.page);
+ assert.equal(r.n,original.number);
+}
