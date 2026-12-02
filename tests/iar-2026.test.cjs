@@ -501,9 +501,29 @@ const answerBlock = [
   ['iar-2026-completo', 73, 'D', '2026-12-01', 'iar-2026-completo:73'],
   ['iar-2026-completo', 74, 'C', '2026-12-01', 'iar-2026-completo:74'],
   ['iar-2026-completo', 75, 'D', '2026-12-01', 'iar-2026-completo:75'],
-  ['iar-2026-completo', 76, 'A', '2026-12-01', 'iar-2026-completo:76']
+  ['iar-2026-completo', 76, 'A', '2026-12-01', 'iar-2026-completo:76'],
+  ['iar-2026-completo', 77, 'B', '2026-12-01', 'iar-2026-completo:77'],
+  ['iar-2026-completo', 78, 'D', '2026-12-01', 'iar-2026-completo:78'],
+  ['iar-2026-completo', 79, 'B', '2026-12-01', 'iar-2026-completo:79'],
+  ['iar-2026-completo', 80, 'B', '2026-12-01', 'iar-2026-completo:80'],
+  ['iar-2026-completo', 81, 'A', '2026-12-01', 'iar-2026-completo:81'],
+  ['iar-2026-completo', 82, 'C', '2026-12-01', 'iar-2026-completo:82'],
+  ['iar-2026-completo', 83, 'D', '2026-12-01', 'iar-2026-completo:83'],
+  ['iar-2026-completo', 84, 'C', '2026-12-01', 'iar-2026-completo:84'],
+  ['iar-2026-completo', 85, 'D', '2026-12-01', 'iar-2026-completo:85'],
+  ['iar-2026-completo', 86, 'C', '2026-12-01', 'iar-2026-completo:86'],
+  ['iar-2026-completo', 87, 'C', '2026-12-01', 'iar-2026-completo:87'],
+  ['iar-2026-completo', 88, 'B', '2026-12-01', 'iar-2026-completo:88'],
+  ['iar-agosto-2026', 1, 'D', '2026-12-01', 'iar-agosto-2026:1'],
+  ['iar-agosto-2026', 2, 'C', '2026-12-01', 'iar-agosto-2026:2'],
+  ['iar-agosto-2026', 3, 'B', '2026-12-01', 'iar-agosto-2026:3'],
+  ['iar-agosto-2026', 9, 'D', '2026-12-01', 'iar-agosto-2026:9'],
+  ['iar-agosto-2026', 10, 'C', '2026-12-01', 'iar-agosto-2026:10'],
+  ['iar-agosto-2026', 11, 'B', '2026-12-01', 'iar-agosto-2026:11'],
+  ['iar-agosto-2026', 12, 'A', '2026-12-01', 'iar-agosto-2026:12'],
+  ['iar-agosto-2026', 13, 'D', '2026-12-01', 'iar-agosto-2026:13']
 ];
-assert.equal(answerBlock.length, 1360);
+assert.equal(answerBlock.length, 1380);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);

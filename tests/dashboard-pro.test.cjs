@@ -66,7 +66,7 @@ for(const token of ['dash-shell','quiz-layout','quiz-side','data-o="A"','id="pre
  assert.ok(app.innerHTML.includes(token),'Quiz missing '+token);
 }
 assert.ok(!app.innerHTML.includes('timer-toggle'),'Timer UI returned');
-vm.runInContext('S.st={80:{a:"B",c:1,ok:true}};S.i=79;save();quiz()',ctx);
+vm.runInContext('S.i=79;S.st={80:{a:"B",c:1,ok:true,revision:S.ex.qs[S.i].reviewVersion}};save();quiz()',ctx);
 assert.equal(JSON.parse(storage.get('sim:iar-2026-completo'))[80].a,'B','Answer not saved');
 assert.ok(app.innerHTML.includes('assets/ecg-iar-2026-80.png'),'ECG missing');
 assert.ok(app.innerHTML.includes('1 correctas'),'Scoring missing');

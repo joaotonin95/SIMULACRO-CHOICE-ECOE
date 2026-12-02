@@ -23908,6 +23908,364 @@
       "ECG",
       "Prueba de esfuerzo"
     ]
+  },
+  {
+    "originalId": "iar-2026-completo:77",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "La T describe el tamaño o la extensión local del tumor primario, la N el compromiso de ganglios regionales y la M la presencia de metástasis a distancia. Los criterios de cada categoría dependen del sitio primario.",
+    "o": {
+      "A": "Marcadores tumorales no sustituyen extensión anatómica TNM.",
+      "C": "Histología define tipo tumoral, no por sí sola extensión regional/distante.",
+      "D": "Grado histológico mide diferenciación/agresividad, distinto de estadio TNM."
+    },
+    "src": "National Cancer Institute, diccionario de oncología, sistema de estadificación TNM",
+    "src_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/tnm-staging-system"
+  },
+  {
+    "originalId": "iar-2026-completo:78",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "Con Glasgow 15, conducta habitual, mecanismo leve y examen normal salvo el hematoma frontal pequeño, el riesgo de lesión intracraneal clínicamente importante es muy bajo. Puede continuar la vigilancia con un adulto confiable e indicaciones de volver ante vómitos repetidos, somnolencia progresiva, convulsión o cambios de conducta.",
+    "o": {
+      "A": "TC inmediata no se justifica rutinariamente en niña de bajo riesgo con Glasgow 15 y sin signos de alarma.",
+      "B": "Radiografía de cráneo no descarta lesión intracraneal ni se recomienda de rutina.",
+      "C": "Neurocirugía urgente no se requiere sin déficit, lesión estructural o signos de alto riesgo."
+    },
+    "src": "Academia Nacional de Medicina, Traumatismo de cráneo leve en pediatría, estratificación de riesgo y manejo ambulatorio",
+    "src_url": "https://www.anm.edu.ar/pdf/consultas/TraumatismoCraneoLevePediatria.pdf#page=5",
+    "stem": "Niña de 3 años que se golpeó la frente al caer desde su propia altura. Tiene Glasgow 15, conducta habitual y un hematoma frontal pequeño. No hubo pérdida de conciencia, vómitos, cefalea intensa ni signos de fractura. Un adulto puede vigilarla y volver a la guardia. ¿Qué conducta corresponde?",
+    "options": [
+      "TC inmediata",
+      "Radiografía cráneo",
+      "Neurocirugía urgente",
+      "Vigilancia clínica sin imágenes de rutina y pautas de alarma para el domicilio"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:79",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Se divide el número de muertes maternas por los nacidos vivos de la misma población y período. El factor multiplicador utilizado para presentar el resultado no modifica ese denominador.",
+    "o": {
+      "A": "Número de embarazadas no es el denominador estándar de la razón de mortalidad materna.",
+      "C": "Sumar las muertes fetales a los nacidos vivos daría nacimientos totales y modificaría el indicador.",
+      "D": "Mujeres en edad reproductiva se utiliza en la tasa de mortalidad materna estricta, no en la razón por nacidos vivos que se pregunta habitualmente."
+    },
+    "src": "Ministerio de Salud de la Nación, Lineamientos básicos para el análisis de la mortalidad, razón de mortalidad materna",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/lineamientos_esp-web.pdf#page=86"
+  },
+  {
+    "originalId": "iar-2026-completo:80",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "En el ECG reproducido se distingue actividad auricular repetitiva y organizada, especialmente en las derivaciones inferiores, con aspecto de dientes de sierra entre los QRS. El hallazgo orienta a aleteo auricular.",
+    "o": {
+      "A": "En la reentrada nodal típica la actividad auricular suele quedar oculta en el QRS o aparecer inmediatamente después. No produce el tren continuo de ondas auriculares de este ECG.",
+      "C": "Taquicardia ventricular suele presentar complejos QRS anchos y no la actividad auricular típica de este trazado.",
+      "D": "Fibrilación auricular muestra actividad auricular desorganizada y frecuentemente RR irregular, a diferencia de las ondas F organizadas del flutter."
+    },
+    "src": "Manual MSD profesional, Atrial Flutter, diagnóstico electrocardiográfico",
+    "src_url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-flutter",
+    "stem": "Mujer de 32 años con palpitaciones de aparición reciente. Observá el ECG reproducido debajo. ¿Qué arritmia específica muestra?",
+    "options": [
+      "Taquicardia por reentrada nodal auriculoventricular",
+      "Aleteo auricular",
+      "Taquicardia ventricular",
+      "Fibrilación auricular"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:81",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "En un prematuro, la falta de surfactante favorece el colapso alveolar y el aumento del trabajo respiratorio desde las primeras horas. La progresión del requerimiento de oxígeno y el patrón reticulogranular bilateral con bajo volumen pulmonar apoyan el diagnóstico.",
+    "o": {
+      "B": "La insuficiencia cardíaca puede causar taquipnea, pero explica peor el comienzo neonatal inmediato con bajo volumen pulmonar y patrón reticulogranular difuso.",
+      "C": "Hernia diafragmática suele acompañarse de signos anatómicos/auscultatorios y alteración radiológica característica.",
+      "D": "Hipoglucemia puede causar apnea/letargo, no explica tan bien quejido, retracciones y taquipnea típicos."
+    },
+    "src": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome, actualización 2025, diagnóstico clínico",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/",
+    "stem": "Recién nacido de 30 semanas y 1350 g con quejido y tiraje desde el nacimiento. En las primeras seis horas aumenta el requerimiento de oxígeno y la radiografía muestra bajo volumen pulmonar, patrón reticulogranular bilateral y broncograma aéreo. ¿Cuál es el diagnóstico más probable?",
+    "options": [
+      "Enfermedad de membrana hialina",
+      "Insuficiencia cardíaca",
+      "Hernia diafragmática",
+      "Hipoglucemia"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:82",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Una lesión en la cabeza del páncreas puede comprimir el colédoco distal y producir ictericia progresiva, coluria y distensión indolora de la vesícula. El adelgazamiento refuerza la sospecha de malignidad. El signo orienta, aunque por sí solo no identifica el origen del tumor.",
+    "o": {
+      "A": "Colecistitis crónica calculosa no suele causar ictericia obstructiva progresiva indolora con vesícula distendida.",
+      "B": "Coledocolitiasis puede causar obstrucción, pero pérdida de peso, curso indoloro y signo de Courvoisier sugieren malignidad.",
+      "D": "Cáncer de vesícula puede obstruir, pero tumor de cabeza pancreática es causa clásica de este patrón."
+    },
+    "src": "Chinese guidelines for diagnosis and treatment of pancreatic cancer, manifestaciones clínicas, ictericia y signo de Courvoisier",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6513738/"
+  },
+  {
+    "originalId": "iar-2026-completo:83",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "La hemorragia externa exanguinante y la obstrucción de la vía aérea pueden causar la muerte en minutos. Con varios reanimadores se asigna uno a la hemostasia inmediata y otro a aspirar y asegurar la vía aérea con protección cervical.",
+    "o": {
+      "A": "Trasladar al paciente a tomografía antes de controlar el sangrado y la vía aérea prolonga la hipoperfusión y la hipoxia.",
+      "B": "La inmovilización de fracturas puede esperar mientras se resuelven las amenazas inmediatas.",
+      "C": "La compresión directa debe comenzar apenas se reconoce el sangrado masivo, sin esperar el examen completo."
+    },
+    "src": "NICE NG39, Major trauma, evaluación inicial, hemorragia externa y vía aérea",
+    "src_url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285#page=15",
+    "stem": "En trauma facial con vía aérea amenazada y hemorragia externa exanguinante, un equipo dispone de varios reanimadores. ¿Cómo organizar las intervenciones iniciales?",
+    "options": [
+      "Esperar la TC",
+      "Inmovilizar todas las fracturas primero",
+      "Completar el examen antes de comprimir",
+      "Asignar control inmediato de hemorragia y manejo simultáneo de vía aérea"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:84",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "El estanozolol es un anabólico oral alquilado que puede producir colestasis intrahepática con prurito e ictericia marcada, pese a un ascenso modesto de las transaminasas. La cronología y la ausencia de obstrucción apoyan esa exposición.",
+    "o": {
+      "A": "La hepatitis viral aguda suele producir una elevación hepatocelular más marcada. No constituye la exposición farmacológica descrita.",
+      "B": "La sobredosis de paracetamol suele causar necrosis hepatocelular con transaminasas muy elevadas. El paciente tampoco refiere haberlo tomado.",
+      "D": "La amoxicilina con clavulanato puede causar hepatitis colestásica, pero no hubo exposición a ese antibiótico."
+    },
+    "src": "LiverTox, Bland Cholestasis, patrón de lesión y fármacos causales",
+    "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK548511/",
+    "stem": "Un fisicoculturista comenzó estanozolol oral y no toma otros fármacos. Presenta ictericia intensa, prurito, transaminasas modestamente elevadas y ecografía sin obstrucción. ¿Qué exposición explica el patrón?",
+    "options": [
+      "Hepatitis viral aguda",
+      "Paracetamol",
+      "Anabólicos orales",
+      "Amoxicilina-clavulánico"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:85",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "En un traumatizado hipotenso, la ausencia unilateral de murmullo vesicular y la desviación traqueal sugieren neumotórax a tensión con shock obstructivo. La descompresión debe hacerse de inmediato, antes de trasladarlo para imágenes.",
+    "o": {
+      "A": "Radiografía retrasa descompresión de neumotórax a tensión inestable.",
+      "B": "TC no precede intervención salvadora en neumotórax a tensión.",
+      "C": "Traslado a UCI sin descompresión puede causar paro obstructivo."
+    },
+    "src": "NICE NG39, Major trauma, manejo del neumotórax a tensión",
+    "src_url": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285#page=7"
+  },
+  {
+    "originalId": "iar-2026-completo:86",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "ASA V describe a un paciente moribundo en quien no se espera la supervivencia sin la operación. La clasificación expresa el estado físico preanestésico y por sí sola no cuantifica el riesgo quirúrgico.",
+    "o": {
+      "A": "El paciente sano corresponde a ASA I.",
+      "B": "Una enfermedad sistémica grave sin amenaza constante para la vida corresponde a ASA III.",
+      "D": "La amenaza constante para la vida caracteriza ASA IV. Para ASA V se agrega la condición de moribundo con supervivencia improbable sin cirugía."
+    },
+    "src": "American Society of Anesthesiologists, ASA Physical Status Classification System, tabla de categorías",
+    "src_url": "https://dam.assets.ohio.gov/image/upload/med.ohio.gov/portals/0/resources/asa%20physical%20status%20classification%20system.pdf#page=3",
+    "stem": "En la clasificación de estado físico preanestésico de la American Society of Anesthesiologists, ¿qué describe la categoría ASA V?",
+    "options": [
+      "Paciente sano sin enfermedad sistémica",
+      "Enfermedad sistémica grave sin amenaza constante para la vida",
+      "Paciente moribundo que no se espera que sobreviva sin la operación",
+      "Enfermedad sistémica grave que amenaza constantemente la vida"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:87",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "En este paciente estable, la TC con contraste IV permite localizar la obstrucción, evaluar su extensión y distinguir compresión tumoral de trombosis. Es uno de los estudios iniciales apropiados y el mejor entre las opciones ofrecidas.",
+    "o": {
+      "A": "Una RM venosa puede ser apropiada en determinados pacientes. Exigir una biopsia antes de cualquier medida no es la estrategia de evaluación inicial.",
+      "B": "La radioterapia depende de la etiología y de la gravedad. No se indica de manera automática antes de caracterizar la obstrucción en un paciente estable.",
+      "D": "Una radiografía puede mostrar una masa mediastínica, pero no define con precisión la luz venosa, la extensión ni el mecanismo de la obstrucción."
+    },
+    "src": "ACR Appropriateness Criteria, Thoracic Venous Occlusions–Suspected Superior Vena Cava Syndrome, variante 1",
+    "src_url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=356#page=1",
+    "stem": "Paciente con cáncer pulmonar, edema facial y cervical, disnea, sin estridor ni compromiso neurológico o hemodinámico. ¿Cuál es el estudio inicial de elección ante sospecha de síndrome de vena cava superior?",
+    "options": [
+      "RM y biopsia antes de cualquier medida",
+      "RM y radioterapia urgente",
+      "TC de tórax con contraste intravenoso.",
+      "Radiografía simple como único estudio"
+    ]
+  },
+  {
+    "originalId": "iar-2026-completo:88",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Los cálculos vesiculares incidentales en una vesícula sin inflamación y con vía biliar normal permiten conducta expectante. Se explican los síntomas que requieren consulta, como dolor biliar persistente, fiebre o ictericia.",
+    "o": {
+      "A": "Sin dolor biliar, fiebre, inflamación ni obstrucción, no hay indicación de cirugía urgente.",
+      "C": "Colecistectomía abierta no se indica para prevención universal de cáncer de vesícula.",
+      "D": "Ser mujer no justifica colecistectomía profiláctica en litiasis asintomática."
+    },
+    "src": "NICE CG188, Gallstone disease, recomendación 1.2.1",
+    "src_url": "https://www.nice.org.uk/guidance/cg188/resources/gallstone-disease-diagnosis-and-management-pdf-35109819418309#page=7",
+    "stem": "Una ecografía solicitada por otro motivo muestra cálculos en la vesícula, sin inflamación y con vía biliar normal. La paciente nunca tuvo cólicos biliares ni complicaciones. ¿Qué conducta corresponde?",
+    "options": [
+      "Colecistectomía urgente",
+      "No operar por colelitiasis asintomática",
+      "Colecistectomía abierta preventiva",
+      "Colecistectomía profiláctica por ser mujer"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:1",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "El cuadro y el supradesnivel anterior indican infarto con elevación del ST. Si la angioplastia primaria no puede realizarse dentro de los 120 minutos y el paciente está en ventana sin contraindicaciones, corresponde fibrinólisis inmediata y traslado a un centro con hemodinamia.",
+    "o": {
+      "A": "Retrasa la reperfusión y aumenta necrosis.",
+      "B": "No corresponde en un infarto agudo con ST elevado.",
+      "C": "El alta deja sin reperfusión ni vigilancia."
+    },
+    "src": "Sociedad Argentina de Cardiología, Consenso de emergencias cardiovasculares 2026, algoritmo de reperfusión del IAM con elevación del ST",
+    "src_url": "https://www.sac.org.ar/wp-content/uploads/2026/05/Consenso-emergencias-cardiovasculares-8.pdf#page=12"
+  },
+  {
+    "originalId": "iar-agosto-2026:2",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Con estabilidad hemodinámica y función sistólica conservada, un betabloqueante o diltiazem disminuyen la conducción por el nodo AV. Se elige según presión arterial, comorbilidades y contraindicaciones. El diltiazem requiere FEVI mayor del 40 %.",
+    "o": {
+      "A": "La adenosina no controla sostenidamente la conducción en FA.",
+      "B": "La atropina aumenta la frecuencia ventricular.",
+      "D": "La cardioversión inmediata se reserva para inestabilidad; no es obligatoria en FA permanente."
+    },
+    "src": "ESC, Guía 2024 sobre fibrilación auricular, control agudo de la frecuencia",
+    "src_url": "https://secardiologia.es/images/2024/Gu%C3%ADas/GPC-ESC-2024-fibrilacion-auricular.pdf#page=26",
+    "stem": "Un paciente de 68 años con fibrilación auricular permanente tiene palpitaciones, frecuencia ventricular de 130 lpm, presión arterial conservada y FEVI de 55 %. No tiene preexcitación ni insuficiencia cardíaca descompensada. ¿Qué estrategia inicial permite controlar la frecuencia? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Adenosina",
+      "Atropina",
+      "Betabloqueante o diltiazem si FEVI >40%",
+      "Cardioversión eléctrica obligatoria"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:3",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Las apneas repetidas provocan hipoxemia intermitente y microdespertares que aumentan el tono simpático y favorecen hipertensión nocturna. El patrón sin descenso nocturno orienta junto con los ronquidos y las pausas observadas. La polisomnografía nocturna es el estudio de referencia.",
+    "o": {
+      "A": "El hipotiroidismo no es la explicación más directa del patrón clínico.",
+      "C": "El hiperaldosteronismo no explica las apneas y se estudia con relación aldosterona/renina.",
+      "D": "La hipovolemia no explica HTA resistente ni apneas."
+    },
+    "src": "Consenso Argentino de Hipertensión Arterial 2025, apnea obstructiva del sueño",
+    "src_url": "https://www.saha.org.ar/uploads/pdf/1760367723.pdf#page=26"
+  },
+  {
+    "originalId": "iar-agosto-2026:9",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "La estimulación del receptor de TSH aumenta la producción de hormonas tiroideas y suprime la TSH hipofisaria por retroalimentación. Los anticuerpos contra el receptor de TSH positivos, junto con el bocio difuso y la orbitopatía, respaldan la etiología de Graves.",
+    "o": {
+      "A": "Corresponde a hipotiroidismo primario.",
+      "B": "TSH alta no es el patrón esperado en Graves.",
+      "C": "T4L baja contradice la tirotoxicosis."
+    },
+    "src": "European Thyroid Association, Guideline for the Management of Graves’ Hyperthyroidism, diagnóstico bioquímico e inmunológico",
+    "src_url": "https://www.thermofisher.com/diagnostic-education/dam/clinical/documents/2018-ETA-Guideline-Management-Graves-Hyperthyroidism.pdf#page=3",
+    "stem": "Mujer de 26 años con palpitaciones, pérdida de peso pese al aumento del apetito, bocio difuso, orbitopatía y dermopatía pretibial. ¿Qué combinación de resultados es la más compatible con hipertiroidismo por enfermedad de Graves? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "TSH alta y T4L baja",
+      "TSH alta y TRAb negativos",
+      "T4L baja y anti-TPO negativos",
+      "TSH baja, T4L/T3 altas y TRAb positivos"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:10",
+    "verifiedOn": "2026-12-01",
+    "a": "C",
+    "why": "Si el paciente está estable, se evalúa la respuesta del cortisol a la corticotropina y se mide ACTH basal para localizar el defecto. En la insuficiencia primaria se repone glucocorticoide y, si existe déficit de aldosterona, fludrocortisona. Ante una crisis se administra hidrocortisona urgente sin esperar la confirmación.",
+    "o": {
+      "A": "La levotiroxina no reemplaza cortisol ni aldosterona.",
+      "B": "Ketoconazol inhibe síntesis de cortisol.",
+      "D": "La supresión con dexametasona estudia hipercortisolismo; espironolactona agrava pérdida salina."
+    },
+    "src": "Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency, diagnóstico y reemplazo hormonal",
+    "src_url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+    "stem": "Hombre de 35 años con astenia, hiperpigmentación de mucosas y pliegues, hiponatremia e hiperpotasemia. Está hemodinámicamente estable y se sospecha insuficiencia suprarrenal primaria con déficit mineralocorticoideo. ¿Qué prueba funcional y qué reemplazo de mantenimiento corresponden? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "TSH; levotiroxina",
+      "Cortisol urinario; ketoconazol",
+      "Estimulación con ACTH; hidrocortisona y fludrocortisona",
+      "Supresión con dexametasona; espironolactona"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:11",
+    "verifiedOn": "2026-12-01",
+    "a": "B",
+    "why": "Una PTH elevada en presencia de hipercalcemia persistente es inapropiada y orienta a hiperparatiroidismo primario. La evaluación incluye densitometría ósea, función renal, calciuria e imágenes renales para detectar cálculos o nefrocalcinosis.",
+    "o": {
+      "A": "La hipercalcemia hipocalciúrica familiar suele acompañarse de excreción urinaria de calcio baja. No se confirma con estos datos.",
+      "C": "En el hipoparatiroidismo se esperan PTH baja e hipocalcemia, que pueden producir tetania.",
+      "D": "En el hiperparatiroidismo secundario por hipocalcemia, la elevación de PTH responde a calcio bajo. Aquí el calcio está elevado."
+    },
+    "src": "Quinto Taller Internacional, Evaluation and Management of Primary Hyperparathyroidism, evaluación bioquímica, ósea y renal",
+    "src_url": "https://jsbmr.umin.jp/guide/pdf/Bilezikian-2022-Evaluation-and-management-of-primar.pdf#page=2",
+    "stem": "Mujer con hipercalcemia repetida, PTH elevada y fósforo bajo, función renal conservada, sin litio ni hipocalciuria. ¿Qué diagnóstico y evaluación son más apropiados?",
+    "options": [
+      "Hipercalcemia hipocalciúrica familiar confirmada",
+      "Hiperparatiroidismo primario; buscar nefrolitiasis y afectación ósea",
+      "Hipoparatiroidismo; tetania",
+      "Hiperparatiroidismo secundario por hipocalcemia"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:12",
+    "verifiedOn": "2026-12-01",
+    "a": "A",
+    "why": "La desorientación y la asterixis en una paciente con cirrosis sugieren encefalopatía hepática manifiesta. Se buscan y tratan precipitantes, incluida una infección aun sin fiebre, y se inicia lactulosa ajustada para lograr dos a tres deposiciones blandas al día.",
+    "o": {
+      "B": "La restricción proteica prolongada empeora sarcopenia.",
+      "C": "Las benzodiacepinas pueden agravar encefalopatía.",
+      "D": "La diuresis excesiva puede precipitarla."
+    },
+    "src": "American College of Gastroenterology, Clinical Guideline: Hepatic Encephalopathy (2026), precipitantes y tratamiento del episodio manifiesto",
+    "src_url": "https://www.giboardreview.com/wp-content/uploads/2026/03/ACG-Guideline-hepatic-enceph-Mch-2026.pdf#page=11",
+    "stem": "Mujer de 68 años con cirrosis, desorientación, inversión del sueño y asterixis de 48 horas de evolución. Está afebril, sin déficit focal, sin hipoglucemia ni alteración hidroelectrolítica. ¿Qué conducta inicial corresponde ante la sospecha de encefalopatía hepática manifiesta? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Buscar infección e iniciar lactulosa",
+      "Restringir proteínas indefinidamente",
+      "Administrar benzodiacepinas",
+      "Iniciar diuréticos a dosis altas"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:13",
+    "verifiedOn": "2026-12-01",
+    "a": "D",
+    "why": "Un recuento de al menos 250 neutrófilos/mm³ en ascitis, sin foco intraabdominal secundario, justifica tratar una PBE sin esperar el cultivo. En el cuadro comunitario sin riesgo de resistencia son opciones cefotaxima o ceftriaxona IV, según sensibilidad local. Se evalúa albúmina IV según el riesgo renal.",
+    "o": {
+      "A": "La neutrofilia ascítica por encima del umbral exige tratar aun si el cultivo resulta negativo. Los diuréticos no controlan la infección.",
+      "B": "La evacuación no trata infección.",
+      "C": "Los hongos no son la etiología habitual."
+    },
+    "src": "BSG/BASL, Guidelines on the management of ascites in cirrhosis, diagnóstico y tratamiento de peritonitis bacteriana espontánea",
+    "src_url": "https://smiba.org.ar/curso_medico_especialista/lecturas_2021/Directrices%20sobre%20el%20tratamiento%20de%20la%20ascitis%20en%20la%20cirrosis.pdf#page=2",
+    "stem": "Varón con cirrosis y ascitis que consulta desde su casa por fiebre y dolor abdominal difuso. El líquido ascítico tiene 360 neutrófilos/mm³. No presenta signos de foco abdominal secundario, exposición reciente a antibióticos ni factores de riesgo de bacterias multirresistentes. ¿Cuál es el diagnóstico probable y la conducta inicial? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Ascitis estéril; solo diuréticos",
+      "Paracentesis evacuadora sin antibióticos",
+      "Antifúngicos exclusivamente",
+      "PBE; cefotaxima o ceftriaxona EV y valorar albúmina"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
