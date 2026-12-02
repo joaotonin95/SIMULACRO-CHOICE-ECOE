@@ -144,3 +144,7 @@ for (const [page,n,answer] of [[60,263,"A"],[60,265,"C"],[61,267,"B"],[61,268,"D
  assert.equal(review.answer,answer);
 }
 assert.ok(reviews.length>=754);
+
+// Lote 15: cobertura de claves y fuentes.
+for (const [page,n,answer] of [[65,288,"A"],[66,289,"A"],[66,290,"C"],[66,291,"B"],[66,292,"B"],[66,293,"C"],[68,296,"D"],[68,297,"B"],[68,298,"A"],[69,300,"D"],[69,301,"D"],[69,302,"D"],[69,303,"A"],[71,310,"B"],[72,312,"D"],[73,316,"B"],[73,317,"D"],[74,319,"C"],[74,320,"C"],[75,328,"D"]]) { const review=reviews.find(r=>r.page===page&&r.n===n); assert.ok(review && review.status==='validado' && review.referenceChecked); assert.equal(review.answer,answer); }
+assert.ok(reviews.length >= 774);
