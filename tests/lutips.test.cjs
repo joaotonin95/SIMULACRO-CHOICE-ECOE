@@ -152,3 +152,8 @@ assert.ok(reviews.length >= 774);
 // Lote 16.
 for (const [page,n,answer] of [[61,266,"D"],[61,269,"D"],[62,274,"D"],[65,287,"C"],[67,294,"C"],[68,299,"C"],[70,307,"C"],[70,308,"D"],[72,315,"C"],[73,318,"B"],[74,322,"A"],[74,323,"B"],[75,325,"B"],[75,326,"D"]]) { const review=reviews.find(r=>r.page===page&&r.n===n); assert.ok(review && review.status==='validado' && review.referenceChecked); assert.equal(review.answer,answer); }
 assert.ok(reviews.length >= 788);
+
+// Reutilización estricta: la prueba anterior verifica igualdad de enunciado y todas las opciones.
+const exactCopies=reviews.filter(r=>r.exactDuplicate===true);
+for(const r of exactCopies){const [p,n]=r.sourceQuestion.split(':').map(Number);const s=reviews.find(x=>x.page===p&&x.n===n);assert.ok(s&&s.referenceChecked&&!s.variant&&!s.adapted&&!s.incomplete);assert.equal(r.answer,s.answer);assert.deepEqual(r.wrong,s.wrong);assert.equal(r.url,s.url);}
+console.log('LUTIPS copias exactas adicionales: '+exactCopies.length+'; total='+reviews.length);
