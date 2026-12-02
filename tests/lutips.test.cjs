@@ -13,7 +13,7 @@ const paths=Array.from(html.matchAll(/<script defer src="([^"]+)"/g),m=>m[1].spl
 const dataPaths=paths.filter(p=>/^lutips\/pages-\d{4}-\d{4}\.js$/.test(p));
 assert.equal(dataPaths.length,21,'Fragmentos de acervo ausentes');
 const ctx=vm.createContext({window:{}});
-for(const file of [...dataPaths,...paths.filter(p=>/^lutips\/revisiones(?:-lote\d+)?\.js$/.test(p)),'lutips/sumario.js']){
+for(const file of paths.filter(p=>p.startsWith('lutips/') && p!=='lutips/viewer.js')){
   const content=fs.readFileSync(path.join(root,file),'utf8');
   new vm.Script(content,{filename:file}).runInContext(ctx,{timeout:20000});
 }
@@ -47,8 +47,6 @@ for(const r of reviews){
  if(r.variant){assert.equal(r.status,'validado');assert.ok(r.originalReview?.stem&&r.originalReview?.options?.length);assert.ok(r.referenceChecked);}
  if(r.adapted){assert.ok('ABCDE'.includes(r.adapted.answer));assert.equal(Object.keys(r.adapted.wrong).length,r.adapted.options.length-1);assert.ok(r.adapted.why);}
 }
-const questionScript=fs.readFileSync(path.join(root,'lutips/questoes.js'),'utf8');
-new vm.Script(questionScript,{filename:'lutips/questoes.js'}).runInContext(ctx,{timeout:20000});
 const indexed=ctx.window.LUTIPS_QUESTIONS;
 assert.ok(indexed.length>1000,'Question index is incomplete');
 for(const r of reviews){
@@ -136,3 +134,5 @@ for (const [page, n, answer] of [[58,252,'C'],[58,253,'C'],[58,254,'A'],[58,255,
  assert.equal(review.answer,answer);
  assert.ok(review.referenceChecked && review.originalReview);
 }
+
+assert.equal(reviews.filter(r=>r.matchedSource && r.variant==="version-cotejada-dic-2026").length,188);
