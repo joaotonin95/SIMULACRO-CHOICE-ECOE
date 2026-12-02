@@ -198,7 +198,7 @@ assert.equal(batch20.filter(r=>r.reviewOrigin.startsWith('feb15-')).length,18);
  // Lote 21: cobertura de los casos revisados y preservación de sus originales.
 const batch21 = reviews.filter(r=>r.variant==='estudio-lote21');
 assert.ok(batch21.length>0,'Lote 21 no cargado');
-for(const [page,n] of [[82,357],[82,359],[82,360],[82,361],[83,362],[83,363],[83,366],[84,367],[84,369],[84,370],[85,372],[85,376],[87,381],[88,387],[88,388],[89,393],[89,394],[90,395],[90,396],[90,397],[90,398]]){
+for(const [page,n] of [[82,357],[82,359],[82,360],[82,361],[83,362],[83,363],[83,366],[84,367],[84,369],[84,370],[85,372],[85,376],[87,381],[88,387],[88,388],[89,393],[89,394],[90,395],[90,396],[90,397],[90,398],[90,399],[91,400],[92,401],[92,402],[92,405],[93,407],[93,409],[93,410],[94,411],[94,412],[94,414],[94,416],[96,423],[97,427],[99,438],[99,442],[100,444],[100,446]]){
  const q=indexed.find(q=>q.page===page&&q.number===n);
  assert.ok(q&&reviews.some(r=>r.page===page&&r.n===n&&r.status==='validado'&&(!r.questionId||r.questionId===q.id)),'Falta revisión de '+page+':'+n);
 }
