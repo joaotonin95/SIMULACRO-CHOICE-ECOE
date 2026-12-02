@@ -13,7 +13,7 @@ const paths=Array.from(html.matchAll(/<script defer src="([^"]+)"/g),m=>m[1].spl
 const dataPaths=paths.filter(p=>/^lutips\/pages-\d{4}-\d{4}\.js$/.test(p));
 assert.equal(dataPaths.length,21,'Fragmentos de acervo ausentes');
 const ctx=vm.createContext({window:{}});
-for(const file of [...dataPaths,'lutips/revisiones.js','lutips/revisiones-lote2.js','lutips/revisiones-lote3.js','lutips/sumario.js']){
+for(const file of [...dataPaths,...paths.filter(p=>/^lutips\/revisiones(?:-lote\d+)?\.js$/.test(p)),'lutips/sumario.js']){
   const content=fs.readFileSync(path.join(root,file),'utf8');
   new vm.Script(content,{filename:file}).runInContext(ctx,{timeout:20000});
 }
@@ -26,7 +26,7 @@ for(let i=0;i<1004;i++){
 }
 assert.ok(pages[2][1].includes('EXAMEN 1'),'Primeira seção não corresponde ao PDF');
 const reviews=ctx.window.LUTIPS_REVIEWS;
-assert.ok(reviews.length>=29);
+assert.ok(reviews.length>=39);
 const sections=ctx.window.LUTIPS_SECTIONS;assert.equal(sections.length,43);assert.equal(new Set(sections.map(s=>s.id)).size,43);assert.equal(sections[0].startPage,3);assert.equal(sections.at(-1).endPage,1004);assert.ok(sections.some(s=>s.year===2013));
 for(const s of sections)assert.ok(s.startPage<=s.endPage&&s.endPage<=1004);
 const seen=new Set();
