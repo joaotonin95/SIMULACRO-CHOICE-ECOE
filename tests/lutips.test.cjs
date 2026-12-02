@@ -189,3 +189,7 @@ for(const r of batch19){
  assert.equal(r.page,original.page);
  assert.equal(r.n,original.number);
 }
+
+const batch20 = reviews.filter(r=>r.variant==='estudio-lote20');
+assert.equal(batch20.length,183);
+assert.equal(batch20.filter(r=>r.reviewOrigin.startsWith('feb15-')).length,18);
