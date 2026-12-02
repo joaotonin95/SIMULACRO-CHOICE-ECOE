@@ -27,6 +27,7 @@ for(let i=0;i<1004;i++){
 assert.ok(pages[2][1].includes('EXAMEN 1'),'Primeira seção não corresponde ao PDF');
 const reviews=ctx.window.LUTIPS_REVIEWS;
 assert.ok(reviews.length>=139);
+for(const r of reviews.filter(r=>r.page<=31&&r.n<=142))assert.equal(r.status,'validado','Previously reviewed item is not gradeable: '+r.n);
 const sections=ctx.window.LUTIPS_SECTIONS;assert.equal(sections.length,43);assert.equal(new Set(sections.map(s=>s.id)).size,43);assert.equal(sections[0].startPage,3);assert.equal(sections.at(-1).endPage,1004);assert.ok(sections.some(s=>s.year===2013));
 for(const s of sections)assert.ok(s.startPage<=s.endPage&&s.endPage<=1004);
 const seen=new Set();
