@@ -136,3 +136,11 @@ for (const [page, n, answer] of [[58,252,'C'],[58,253,'C'],[58,254,'A'],[58,255,
 }
 
 assert.equal(reviews.filter(r=>r.matchedSource && r.variant==="version-cotejada-dic-2026").length,188);
+
+// Lote 14: claves revisadas y versiones adaptadas.
+for (const [page,n,answer] of [[60,263,"A"],[60,265,"C"],[61,267,"B"],[61,268,"D"],[62,270,"A"],[62,271,"C"],[62,272,"D"],[62,273,"A"],[63,275,"B"],[63,276,"D"],[63,277,"A"],[63,278,"A"],[64,280,"B"],[64,282,"A"],[64,283,"B"],[64,284,"D"],[65,285,"B"],[65,286,"B"]]) {
+ const review = reviews.find(r=>r.page===page && r.n===n);
+ assert.ok(review && review.status==='validado' && review.referenceChecked);
+ assert.equal(review.answer,answer);
+}
+assert.ok(reviews.length>=754);
