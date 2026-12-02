@@ -24266,6 +24266,315 @@
       "Antifúngicos exclusivamente",
       "PBE; cefotaxima o ceftriaxona EV y valorar albúmina"
     ]
+  },
+  {
+    "originalId": "iar-agosto-2026:14",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La esteatorrea y la ferropenia refractaria sugieren malabsorción. Mientras la paciente consume gluten, se solicitan antitransglutaminasa tisular IgA e IgA total. Si hay déficit de IgA se emplean pruebas de clase IgG. Las biopsias del bulbo y del duodeno distal permiten documentar la enteropatía.",
+    "o": {
+      "A": "Coprocultivo y biopsia gástrica no evalúan atrofia vellositaria duodenal.",
+      "B": "Retirar gluten reduce sensibilidad diagnóstica.",
+      "D": "ANA y colonoscopia no identifican enteropatía celíaca."
+    },
+    "src": "Ministerio de Salud de la Nación, manual de cuidado de enfermedades no transmisibles, apartado de enfermedad celíaca",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/manualcuidadoent4_-1-.pdf#page=141",
+    "stem": "Mujer de 34 años, con consumo habitual de gluten, diarrea esteatorreica crónica y ferropenia refractaria. ¿Qué estudios corresponden para la evaluación serológica inicial y la confirmación histológica de una posible enfermedad celíaca? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Coprocultivo; biopsia gástrica",
+      "Retirar gluten antes de estudiar",
+      "Antitransglutaminasa IgA e IgA total; biopsias duodenales",
+      "Anticuerpos antinucleares; colonoscopia"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:15",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "Las células caliciformes en el segmento de epitelio columnar esofágico de 4 cm confirman Barrett. Con endoscopia basal y muestreo adecuados, sin displasia y con longitud de al menos 3 cm, corresponde vigilancia cada tres años e IBP diario si se tolera.",
+    "o": {
+      "A": "La esofagectomía no está indicada sin neoplasia avanzada.",
+      "C": "La ablación no se recomienda rutinariamente sin displasia.",
+      "D": "Existe riesgo de progresión neoplásica."
+    },
+    "src": "ACG, Diagnosis and Management of Barrett’s Esophagus, tabla 5 y recomendación sobre IBP",
+    "src_url": "https://escholarship.org/content/qt0nd2650w/qt0nd2650w.pdf#page=61"
+  },
+  {
+    "originalId": "iar-agosto-2026:16",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La creatinina aumentó de 1,1 a 2,8 mg/dL en cinco días: 2,55 veces el valor basal, compatible con lesión renal aguda estadio 2 por creatinina. El ketorolac puede reducir la vasodilatación aferente dependiente de prostaglandinas. Se suspende, se buscan otras causas concurrentes y se evalúa de inmediato la hiperpotasemia con ECG y control del potasio.",
+    "o": {
+      "B": "No se demuestra cronicidad de tres meses.",
+      "C": "Continuar AINE perpetúa daño hemodinámico.",
+      "D": "Diabetes insípida causa poliuria, no este patrón."
+    },
+    "src": "KDIGO, Clinical Practice Guideline for Acute Kidney Injury, sección 2.1, tabla 2",
+    "src_url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11"
+  },
+  {
+    "originalId": "iar-agosto-2026:17",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "El aplastamiento y la CK de 45.000 U/L indican rabdomiólisis. El potasio de 6,5 mEq/L con ondas T picudas amenaza la conducción cardíaca. Se administra calcio IV bajo monitorización para estabilizar el miocardio y se inicia en paralelo tratamiento para desplazar y eliminar potasio. El calcio por sí solo no reduce la potasemia.",
+    "o": {
+      "A": "El potasio ya está elevado; administrarlo es peligroso.",
+      "B": "Diuréticos solos no estabilizan miocardio.",
+      "C": "Esperar expone a arritmia fatal."
+    },
+    "src": "UK Kidney Association, Management of Hyperkalaemia in Adults, sección II, tratamiento hospitalario",
+    "src_url": "https://guidelines.ukkidney.org/hyperkalaemia/6-summary-of-clinical-practice-guideline-for-hyperkalaemia/6-2-section-ii-hospital/"
+  },
+  {
+    "originalId": "iar-agosto-2026:18",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La desnutrición y el consumo crónico de alcohol elevan el riesgo de desmielinización osmótica. El ascenso de 18 mEq/L en 24 horas supera ampliamente el límite de 8 en pacientes de alto riesgo. La aparición diferida de disartria, disfagia y tetraparesia concuerda con compromiso pontino.",
+    "o": {
+      "A": "Miastenia no causa alteración de conciencia típica.",
+      "B": "No hay datos de hipocalcemia.",
+      "D": "Meningitis no explica la relación con corrección de sodio."
+    },
+    "src": "Sterns y cols., Treatment Guidelines for Hyponatremia: Stay the Course, CJASN 2024",
+    "src_url": "https://pure.eur.nl/ws/files/128279642/treatment_guidelines_for_hyponatremia_stay_the.21.pdf#page=4"
+  },
+  {
+    "originalId": "iar-agosto-2026:19",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La hematuria glomerular con cilindros hemáticos, edema, hipertensión y C3 bajo define un patrón nefrítico. El intervalo de dos semanas tras la faringitis y la elevación de antiestreptolisina O orientan a glomerulonefritis posestreptocócica.",
+    "o": {
+      "A": "Litiasis causa hematuria no glomerular y cólico.",
+      "C": "Cambios mínimos produce proteinuria nefrótica y no típicamente cilindros hemáticos.",
+      "D": "Cistitis no explica hipocomplementemia ni cilindros."
+    },
+    "src": "CDC, Clinical Guidelines for Post-Streptococcal Glomerulonephritis, presentación y laboratorio",
+    "src_url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html"
+  },
+  {
+    "originalId": "iar-agosto-2026:20",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La dieta vegana sin suplementación, las parestesias y la macrocitosis con neutrófilos hipersegmentados orientan a déficit de cobalamina. La destrucción de precursores en la médula eleva la LDH, mientras el recuento reticulocitario resulta insuficiente para el grado de anemia.",
+    "o": {
+      "B": "La ferropenia aislada suele producir microcitosis y no explica la hipersegmentación neutrofílica ni la alteración de la marcha.",
+      "C": "Vitamina C baja causa escorbuto, no megaloblastosis típica.",
+      "D": "Hemólisis periférica suele aumentar reticulocitos si médula competente."
+    },
+    "src": "Hunt y cols., Vitamin B12 deficiency, BMJ, manifestaciones y hallazgos hematológicos",
+    "src_url": "https://www.bmj.com/content/bmj/349/bmj.g5226.full.pdf#page=7",
+    "stem": "Mujer vegana de 29 años sin suplementación, con parestesias, glositis, anemia macrocítica, citopenias y neutrófilos hipersegmentados. ¿Qué déficit es más probable y qué hallazgos apoyan la eritropoyesis ineficaz? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Déficit de B12; respuesta reticulocitaria insuficiente con LDH elevada",
+      "Déficit de hierro; microcitosis",
+      "Déficit de vitamina C",
+      "Hemólisis periférica con reticulocitosis marcada"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:21",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La banda monoclonal junto con anemia, hipercalcemia y lesiones líticas sugiere mieloma activo. El aspirado y la biopsia de médula ósea permiten cuantificar las células plasmáticas y demostrar su clonalidad. El diagnóstico integra ese hallazgo con los eventos definitorios atribuibles al trastorno.",
+    "o": {
+      "A": "Hodgkin requiere biopsia ganglionar y no explica típicamente el patrón.",
+      "B": "Osteoporosis no produce lesiones en sacabocado ni pico M.",
+      "C": "Ferropenia no explica hipercalcemia y lesiones líticas."
+    },
+    "src": "Sociedad Argentina de Hematología, Guías de diagnóstico y tratamiento, Gammapatías monoclonales 2023, diagnóstico del mieloma",
+    "src_url": "https://www.sah.org.ar/docs/guias/2023/Gammapatias_monoclonales-Guia_2023.pdf"
+  },
+  {
+    "originalId": "iar-agosto-2026:22",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La trombocitopenia aislada con sangrado mucocutáneo, sin esquistocitos ni visceromegalias, orienta a PTI tras excluir causas secundarias. Con 14.000 plaquetas/mm³ y epistaxis se requiere evaluación hematológica urgente. Para adultos que precisan tratamiento inicial, ASH sugiere condicionalmente asociar corticoides con rituximab o un agente trombopoyético si es apropiado y accesible. La inmunoglobulina IV puede añadirse si se necesita una respuesta rápida.",
+    "o": {
+      "A": "Hemofilia afecta factores de coagulación, no plaquetas; vitamina K no la corrige.",
+      "B": "Hiperesplenismo suele acompañarse de esplenomegalia y otras citopenias.",
+      "D": "PTT suele presentar hemólisis microangiopática y requiere recambio plasmático urgente."
+    },
+    "src": "ASH, guía 2026 para adultos con trombocitopenia inmune primaria, recomendación 1",
+    "src_url": "https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/ash-cpg-itp-guidelines-visual-summary-0824.pdf#page=1",
+    "stem": "Adulta de 22 años con petequias y epistaxis tras un cuadro viral. Tiene 14.000 plaquetas/mm³, hemoglobina y leucocitos normales, sin esquistocitos ni esplenomegalia. La evaluación inicial no encuentra causas secundarias ni hemorragia crítica. ¿Qué diagnóstico y estrategia inicial son compatibles con la guía ASH 2026? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Hemofilia; vitamina K",
+      "Trombocitopenia por hiperesplenismo",
+      "Trombocitopenia inmune primaria; corticoides y, si es apropiado, rituximab o un agente trombopoyético, con o sin inmunoglobulina IV",
+      "PTT; hierro oral"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:23",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "El edema de cara y cuello con circulación colateral torácica indica obstrucción del retorno por la vena cava superior. En este paciente, el tabaquismo, la hemoptisis y el adelgazamiento orientan a cáncer de pulmón como causa de la obstrucción.",
+    "o": {
+      "A": "Insuficiencia venosa de piernas no produce edema cervicofacial.",
+      "C": "Síndrome nefrótico produce edema generalizado por proteinuria.",
+      "D": "Taponamiento puede distender yugulares pero no explica colaterales típicas."
+    },
+    "src": "Chow y cols., Management of malignant superior vena cava syndrome, evaluación de la obstrucción maligna",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/38600814/"
+  },
+  {
+    "originalId": "iar-agosto-2026:24",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La meningitis subaguda con levaduras encapsuladas y presión de apertura de 32 cm de agua orienta a criptococosis, habitualmente por C. neoformans. En un centro con los fármacos y monitoreo disponibles, se indica inducción con anfotericina B liposomal diaria más flucitosina durante dos semanas. La hipertensión intracraneal sintomática requiere además drenaje mediante punciones lumbares terapéuticas.",
+    "o": {
+      "B": "La amoxicilina carece de actividad antifúngica y Candida no presenta la cápsula característica observada en tinta china.",
+      "C": "Una meningitis neumocócica suele ser más aguda y muestra diplococos, no levaduras. Aciclovir actúa contra virus herpes.",
+      "D": "La toxoplasmosis cerebral suele producir lesiones focales en las imágenes. No explica la levadura encapsulada en LCR y el metronidazol no es su tratamiento."
+    },
+    "src": "NIH, Cryptococcosis, guía de infecciones oportunistas en adultos con VIH, inducción y manejo de la presión intracraneal",
+    "src_url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis",
+    "stem": "Adulta con VIH sin tratamiento, cefalea y fiebre de diez días, parálisis del VI par y levaduras encapsuladas en el LCR. La presión de apertura es de 32 cm de agua. En un hospital con acceso a flucitosina, anfotericina liposomal y monitoreo diario, ¿cuál es el agente más probable y qué inducción se prefiere? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Cryptococcus neoformans; anfotericina B liposomal más flucitosina",
+      "Candida; amoxicilina",
+      "Neumococo; aciclovir",
+      "Toxoplasma; metronidazol"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:25",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La evolución subaguda, los infiltrados bilaterales y la hipoxemia en una persona con probable VIH avanzado sugieren neumonía por P. jirovecii. Se inicia trimetoprima-sulfametoxazol a dosis de tratamiento durante 21 días y luego profilaxis secundaria a menor dosis. Con saturación del 88 % corresponde oxígeno y gasometría: PaO₂ menor de 70 mmHg en aire ambiente o gradiente alveoloarterial de al menos 35 mmHg indican corticoides adyuvantes.",
+    "o": {
+      "A": "La aspergilosis invasiva puede producir nódulos o lesiones angioinvasivas; la amoxicilina no tiene actividad antifúngica.",
+      "B": "La detección de CMV en un paciente con VIH no demuestra neumonitis por CMV. La ceftriaxona no trata esa infección viral.",
+      "C": "La neumonía neumocócica suele evolucionar más rápidamente y puede producir consolidación lobar. El fluconazol carece de actividad antibacteriana."
+    },
+    "src": "NIH, Pneumocystis Pneumonia, guía de infecciones oportunistas en adultos con VIH, tratamiento y profilaxis secundaria",
+    "src_url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis"
+  },
+  {
+    "originalId": "iar-agosto-2026:26",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La hipotensión persistente, la oliguria, la alteración del sensorio y el lactato elevado indican hipoperfusión en un contexto infeccioso. Se obtienen cultivos sin demorar antibióticos IV inmediatos, se reevalúa la respuesta a cristaloides y se inicia noradrenalina para una presión arterial media inicial cercana a 65 mmHg. El foco urinario debe corroborarse.",
+    "o": {
+      "A": "Puede coexistir hipovolemia, pero la persistencia de hipoperfusión con sospecha de infección y necesidad de vasopresor exige reanimación y antibióticos, no el alta.",
+      "B": "No hay lesión medular y atropina sola es insuficiente.",
+      "D": "No hay exposición ni manifestaciones típicas de anafilaxia; antihistamínicos no tratan shock."
+    },
+    "src": "Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock 2026, antimicrobianos y soporte hemodinámico",
+    "src_url": "https://achpccg.com/wp-content/uploads/2026/04/surviving_sepsis_campaign__international.5.pdf#page=22",
+    "stem": "Adulta de 78 años con fiebre y disuria recientes, ahora hipotérmica, confusa y oligúrica. Pese a reposición inicial adecuada con cristaloides, requiere vasopresor para mantener una presión arterial media de 65 mmHg. El lactato sigue en 3,8 mmol/L y hay piuria y bacteriuria. ¿Qué síndrome presenta y qué medidas corresponden de inmediato? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Shock hipovolémico puro; alta",
+      "Shock neurogénico; atropina sola",
+      "Shock séptico probable urinario; antibióticos EV, fluidos reevaluados y noradrenalina",
+      "Shock anafiláctico; antihistamínicos"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:27",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "El antecedente epidemiológico, la fiebre con dolor retroocular, el exantema, la leucopenia y la trombocitopenia orientan a dengue. Se evalúan tolerancia oral y signos de alarma, en especial al ceder la fiebre. Si tolera líquidos y permanece estable, corresponden hidratación oral, paracetamol y seguimiento. Se evitan aspirina y otros AINE por riesgo de sangrado.",
+    "o": {
+      "A": "No se indican antibióticos rutinarios en dengue.",
+      "C": "Ibuprofeno aumenta riesgo hemorrágico.",
+      "D": "Aspirina aumenta sangrado y malaria requiere confirmación específica."
+    },
+    "src": "Ministerio de Salud de la Nación, Guía de práctica clínica sobre diagnóstico y tratamiento de dengue, recomendaciones de hidratación y analgesia",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/09/gpc_dengue_vb_1012025.pdf#page=6"
+  },
+  {
+    "originalId": "iar-agosto-2026:28",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "La sinovitis simétrica de muñecas, metacarpofalángicas e interfalángicas proximales, con rigidez matinal prolongada, orienta a artritis reumatoidea. Con actividad moderada y sin contraindicaciones, se inicia precozmente un fármaco modificador de la enfermedad como metotrexato semanal, acompañado de ácido fólico y monitoreo.",
+    "o": {
+      "B": "Artrosis suele empeorar con uso y no requiere antibióticos.",
+      "C": "Gota suele ser episódica; alopurinol no controla por sí solo inflamación aguda.",
+      "D": "Artritis séptica exige tratamiento urgente, no observación."
+    },
+    "src": "Sociedad Argentina de Reumatología, Recomendaciones para el tratamiento de la artritis reumatoidea, 2025",
+    "src_url": "https://www.ojs.reumatologia.org.ar/index.php/revistaSAR/article/download/927/659#page=1",
+    "stem": "Mujer de 31 años con sinovitis simétrica de muñecas, metacarpofalángicas e interfalángicas proximales de seis meses y rigidez matinal mayor de una hora. Tiene actividad inflamatoria moderada, no está embarazada, usa anticoncepción eficaz y no tiene contraindicaciones para metotrexato. ¿Qué diagnóstico y tratamiento modificador inicial corresponden? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Artritis reumatoidea; metotrexato con ácido fólico si procede",
+      "Artrosis; antibióticos",
+      "Gota; alopurinol como único tratamiento",
+      "Artritis séptica; observación"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:29",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "El exantema malar fotosensible, las úlceras orales, la artritis y la leucopenia, junto con ANA positivos, orientan a lupus. La hidroxicloroquina se recomienda salvo contraindicación porque reduce recaídas. Se individualiza la dosis según peso y riesgo de toxicidad retiniana y se programa control oftalmológico.",
+    "o": {
+      "A": "Esclerosis sistémica suele dar Raynaud y esclerodactilia; penicilina no es pilar.",
+      "B": "Gota no explica manifestaciones mucocutáneas.",
+      "C": "Artrosis no explica citopenias ni ANA; MTX no es obligatorio."
+    },
+    "src": "EULAR, Recommendations for the management of systemic lupus erythematosus, actualización 2023, recomendación sobre hidroxicloroquina",
+    "src_url": "https://ard.bmj.com/content/early/2023/10/11/ard-2023-224762.long"
+  },
+  {
+    "originalId": "iar-agosto-2026:30",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La amaurosis fugaz en un paciente mayor con cefalea nueva, claudicación mandibular y VSG elevada es una urgencia por amenaza visual. Se inician glucocorticoides inmediatamente y se coordina evaluación oftalmológica y especializada. Ante compromiso visual se prefieren condicionalmente los pulsos IV. La confirmación diagnóstica no debe demorar el tratamiento.",
+    "o": {
+      "A": "AINE no previene isquemia ocular.",
+      "B": "Antibióticos no tratan vasculitis.",
+      "D": "Demorar hasta biopsia arriesga pérdida visual."
+    },
+    "src": "ACR/Vasculitis Foundation, guía de arteritis de células gigantes, recomendación 9",
+    "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12344528/"
+  },
+  {
+    "originalId": "iar-agosto-2026:31",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La podagra es sugestiva, pero la confirmación proviene del líquido sinovial: se identifican cristales aciculares de urato monosódico con birrefringencia negativa bajo luz polarizada compensada. Si hay sospecha concomitante de infección también se solicita cultivo.",
+    "o": {
+      "A": "Ausencia de cristales no confirma gota.",
+      "C": "Cristales romboidales positivos sugieren CPPD.",
+      "D": "Colesterol no es el cristal diagnóstico de gota."
+    },
+    "src": "Ministerio de Salud de Malasia, Management of Gout, segunda edición, sección 7.1",
+    "src_url": "https://www.moh.gov.my/moh/resources/Penerbitan/CPG/Rheumatology/e-CPG_Management_of_Gout_%28Second_Edition%29.pdf#page=31"
+  },
+  {
+    "originalId": "iar-agosto-2026:33",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La ptosis y la diplopía fatigables, con debilidad proximal que aumenta con el uso y sensibilidad conservada, sugieren miastenia gravis. Los autoanticuerpos alteran la transmisión neuromuscular postsináptica, con mayor frecuencia al dirigirse contra el receptor de acetilcolina.",
+    "o": {
+      "A": "Guillain-Barré suele producir debilidad ascendente y arreflexia.",
+      "B": "ELA afecta motoneuronas, no típicamente fluctuación ocular; no es lesión sensitiva.",
+      "C": "Botulismo bloquea liberación presináptica de acetilcolina."
+    },
+    "src": "Muscular Dystrophy Association, Myasthenia Gravis: Clinical Overview and Management Approaches, presentación y autoanticuerpos",
+    "src_url": "https://www.mda.org/sites/default/files/2024/08/Myasthenia-Gravis-MG-Clinical-Overview-Management-Approaches.pdf#page=3"
+  },
+  {
+    "originalId": "iar-agosto-2026:34",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La orina sigue concentrada pese a la marcada hipotonía plasmática. La euvolemia y el sodio urinario mayor de 30 mEq/L apoyan antidiuresis inapropiada una vez excluidas otras causas. En un gran fumador corresponde investigar carcinoma microcítico de pulmón por su asociación con secreción ectópica de vasopresina. La hiponatremia con síntomas neurológicos requiere tratamiento urgente.",
+    "o": {
+      "A": "Una pérdida de agua libre que produzca hipernatremia elevaría la osmolalidad plasmática. Aquí hay hiponatremia hipotónica con euvolemia.",
+      "B": "Síndrome nefrótico suele presentar edema e hipoalbuminemia.",
+      "D": "Diabetes insípida produce orina diluida y tendencia a hipernatremia."
+    },
+    "src": "Endotext, Endocrine Testing for the Syndrome of Inappropriate Antidiuretic Hormone Secretion, diagnóstico diferencial y etiología",
+    "src_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279055/",
+    "stem": "Varón de 60 años, gran fumador, con desorientación y letargia. Está euvolémico, sin diuréticos. Na sérico 118 mEq/L, osmolalidad plasmática 245 mOsm/kg, sodio urinario 45 mEq/L y osmolalidad urinaria 420 mOsm/kg. Las funciones renal, tiroidea y suprarrenal son normales. Mientras tratás la hiponatremia sintomática, ¿qué síndrome sospechás y qué neoplasia pulmonar corresponde investigar? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Hipernatremia por deshidratación",
+      "Síndrome nefrótico",
+      "SIADH; carcinoma microcítico pulmonar",
+      "Diabetes insípida; adenoma hipofisario"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {
