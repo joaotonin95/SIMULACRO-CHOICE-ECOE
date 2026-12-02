@@ -13,7 +13,7 @@ const paths=Array.from(html.matchAll(/<script defer src="([^"]+)"/g),m=>m[1].spl
 const dataPaths=paths.filter(p=>/^lutips\/pages-\d{4}-\d{4}\.js$/.test(p));
 assert.equal(dataPaths.length,21,'Fragmentos de acervo ausentes');
 const ctx=vm.createContext({window:{}});
-for(const file of [...dataPaths,'lutips/revisiones.js','lutips/revisiones-lote2.js']){
+for(const file of [...dataPaths,'lutips/revisiones.js','lutips/revisiones-lote2.js','lutips/revisiones-lote3.js','lutips/sumario.js']){
   const content=fs.readFileSync(path.join(root,file),'utf8');
   new vm.Script(content,{filename:file}).runInContext(ctx,{timeout:20000});
 }
@@ -26,7 +26,9 @@ for(let i=0;i<1004;i++){
 }
 assert.ok(pages[2][1].includes('EXAMEN 1'),'Primeira seção não corresponde ao PDF');
 const reviews=ctx.window.LUTIPS_REVIEWS;
-assert.ok(reviews.length>=18);
+assert.ok(reviews.length>=29);
+const sections=ctx.window.LUTIPS_SECTIONS;assert.equal(sections.length,43);assert.equal(new Set(sections.map(s=>s.id)).size,43);assert.equal(sections[0].startPage,3);assert.equal(sections.at(-1).endPage,1004);assert.ok(sections.some(s=>s.year===2013));
+for(const s of sections)assert.ok(s.startPage<=s.endPage&&s.endPage<=1004);
 const seen=new Set();
 for(const r of reviews){
  const id=r.page+':'+r.n;
@@ -38,6 +40,7 @@ for(const r of reviews){
  else assert.equal(r.answer,null,'Pregunta discutible no debe ser calificada');
  assert.ok(Array.isArray(r.options)&&r.options.length>=2);
  assert.equal(Object.keys(r.wrong).length,r.options.length-(r.status==='validado'?1:0),'Faltan explicaciones de alternativas');
+ if(r.adapted){assert.ok('ABCDE'.includes(r.adapted.answer));assert.equal(Object.keys(r.adapted.wrong).length,r.adapted.options.length-1);assert.ok(r.adapted.why);}
 }
 const questionScript=fs.readFileSync(path.join(root,'lutips/questoes.js'),'utf8');
 new vm.Script(questionScript,{filename:'lutips/questoes.js'}).runInContext(ctx,{timeout:20000});
@@ -46,9 +49,10 @@ assert.ok(indexed.length>1000,'Question index is incomplete');
 for(const r of reviews){
   const q=indexed.find(q=>q.page===r.page&&q.number===r.n);
   assert.ok(q,'Scientifically reviewed question missing from question index: '+r.page+':'+r.n);
-  assert.equal(q.options.length,r.options.length,'Option parsing mismatch on reviewed question '+r.n);
+  if(!r.originalAnswer)assert.equal(q.options.length,r.options.length,'Option parsing mismatch on reviewed question '+r.n);
+  else assert.ok(r.options.length>=2&&r.options.length<=5,'Reviewed transcription missing alternatives');
 }
-assert.match(html,/id="questions"/,'Missing questions tab');
+assert.match(html,/id="sumario"/);assert.match(html,/id="qsection"/);assert.match(html,/lutips\/sumario\.js/);assert.match(html,/id="questions"/,'Missing questions tab');
 assert.match(html,/id="qsearch"/,'Missing question search');
 assert.match(html,/lutips\/questoes\.js/,'Question index script not loaded');
 

@@ -56,8 +56,40 @@ function renderReviews(){
 /* Lectura individual de preguntas. Las no revisadas quedan SIN calificar. */
 const questions=(window.LUTIPS_QUESTIONS||[]);
 const reviewMap=new Map(reviews.map(r=>[r.page+':'+r.n,r]));
-let qquery='',qfilter='all',qpage=0;
+let qquery='',qfilter='all',qpage=0,qsection='all';
 const QPAGE=15;
+const sections=(window.LUTIPS_SECTIONS||[]);
+const norm=s=>lc(s).replace(/[^a-z0-9]+/g,' ').trim();
+const boundaries=sections.map(s=>{
+ const lines=(byPage.get(s.startPage)||'').split(/\r?\n/);
+ const target=norm(s.heading);
+ const matches=lines.map((l,i)=>({l:norm(l),i})).filter(x=>x.l===target||target.length>12&&(x.l.startsWith(target)||target.startsWith(x.l)&&x.l.length>15));
+ return {...s,line:matches.length===1?matches[0].i:null};
+});
+function sectionFor(q){
+ let found=null;
+ for(const s of boundaries){
+  if(q.page<s.startPage)break;
+  if(q.page===s.startPage){
+   if(s.line===null)return 'boundary-unknown';
+   if(q.line<s.line)break;
+  }
+  found=s.id;
+ }
+ return found||'boundary-unknown';
+}
+const sectionMap=new Map(questions.map(q=>[q.id,sectionFor(q)]));
+const groups=[...new Set(sections.map(s=>s.group))].sort((a,b)=>a==='Exámenes prevalentes UAI'?-1:b==='Exámenes prevalentes UAI'?1:(Number(b)||0)-(Number(a)||0));
+function renderSumario(){
+ let h='';
+ $('qsection').innerHTML='<option value="all">Todos los exámenes</option>'+groups.map(g=>'<optgroup label="'+escapeText(g)+'">'+sections.filter(s=>s.group===g).map(s=>'<option value="'+s.id+'">'+escapeText(s.title)+' · pág. '+s.startPage+'</option>').join('')+'</optgroup>').join('')+'<option value="boundary-unknown">Límites pendientes de identificación</option>';
+ for(const g of groups){
+ h+='<article class="review"><h2>'+escapeText(g)+'</h2>'+sections.filter(s=>s.group===g).map(s=>'<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #dce8f0"><div style="flex:1;min-width:180px"><b>'+escapeText(s.title)+'</b><br><span class="note">Pág. '+s.startPage+'–'+s.endPage+' · '+questions.filter(q=>sectionMap.get(q.id)===s.id).length+' registros</span></div><button class="pagepick" data-open-section="'+s.id+'">Preguntas</button><button class="pagepick" data-read-section="'+s.startPage+'">Texto original</button></div>').join('')+'</article>';
+ }
+ $('sumariolist').innerHTML=h;
+ $('sumariolist').querySelectorAll('[data-open-section]').forEach(b=>b.onclick=()=>{qsection=b.dataset.openSection;$('qsection').value=qsection;qquery='';$('qsearch').value='';qfilter='all';$('qstatus').value='all';qpage=0;tab('questions');renderQuestions()});
+ $('sumariolist').querySelectorAll('[data-read-section]').forEach(b=>b.onclick=()=>{tab('reader');showPage(Number(b.dataset.readSection))});
+}
 const savedAnswers=(()=>{
  try{return JSON.parse(localStorage.getItem('lutips:answers')||'{}')||{}}
  catch{return {}}
@@ -66,6 +98,7 @@ function selectedReview(q){return reviewMap.get(q.page+':'+q.number)}
 function filteredQuestions(){
  const term=lc(qquery);
  return questions.filter(q=>{
+  if(qsection!=='all'&&sectionMap.get(q.id)!==qsection)return false;
   const r=selectedReview(q);
   if(qfilter==='validated'&&r?.status!=='validado')return false;
   if(qfilter==='pending'&&r?.status==='validado')return false;
@@ -83,13 +116,15 @@ function renderQuestions(){
  let h='';
  for(const q of subset){
   const review=selectedReview(q),valid=review?.status==='validado';
-  const chosen=savedAnswers[q.id],opts=q.options;
+  const chosen=savedAnswers[q.id],opts=review?review.options:q.options;
+  const letters=review?opts.map((_,i)=>'ABCDE'[i]):q.letters;
   h+='<article class="question-card"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Revisión científica registrada':'Pendiente de validación')+'</span> <span class="note">Página '+q.page+' · Nº '+q.number+'</span>';
-  h+='<h3>'+escapeText(q.number+'. '+q.stem)+'</h3>';
+  h+='<h3>'+escapeText(q.number+'. '+(review?review.stem:q.stem))+'</h3>';
+  if(review)h+='<p class="note">Versión de revisión (texto resumido); consultar la transcripción original abajo.'+(review.originalAnswer?' Clave marcada en PDF: '+escapeText(review.originalAnswer):'')+'</p>';
   if(opts.length>=2){
    h+='<div class="answers">';
    opts.forEach((option,i)=>{
-    const letter=q.letters[i],selected=chosen===letter;
+    const letter=letters[i],selected=chosen===letter;
     h+='<button class="answer choice-btn'+(selected?' selected':'')+'" type="button" data-question="'+escapeText(q.id)+'" data-answer="'+letter+'"><b>'+letter+'</b><span>'+escapeText(option)+'</span></button>';
    });
    h+='</div>';
@@ -102,11 +137,12 @@ function renderQuestions(){
     for(const [letter,reason] of Object.entries(review.wrong||{}))h+='<p><b>'+letter+'.</b> '+escapeText(reason)+'</p>';
     h+='<a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Consultar fuente científica</a></div>';
    }else if(review){
-    h+='<div class="review-body"><b>Pregunta discutible · sin puntaje.</b><p>'+escapeText(review.why)+'</p><a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Fuente científica</a></div>';
+    h+='<div class="review-body"><b>Pregunta original discutible · sin puntaje.</b><p>'+escapeText(review.why)+'</p>'+Object.entries(review.wrong||{}).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'<a href="'+escapeText(review.url)+'" target="_blank" rel="noopener noreferrer">Fuente científica</a></div>';
    }else{
     h+='<div class="review-body">Tu respuesta ('+escapeText(chosen)+') quedó guardada en este dispositivo. <b>Sin puntuación:</b> todavía no existe revisión individual de la clave con evidencia actual.</div>';
    }
   }
+  if(review?.adapted){const a=review.adapted;h+='<details class="review-body"><summary>Versión adaptada para estudio (no es el enunciado original)</summary><h3>'+escapeText(a.stem)+'</h3>'+a.options.map((o,i)=>'<p><b>'+('ABCDE'[i])+'.</b> '+escapeText(o)+'</p>').join('')+'<p><b>Clave: '+escapeText(a.answer)+'</b> '+escapeText(a.why)+'</p>'+Object.entries(a.wrong).map(([l,r])=>'<p><b>'+escapeText(l)+'.</b> '+escapeText(r)+'</p>').join('')+'</details>';}
   h+='<div class="choice-footer"><button class="pagepick" type="button" data-qpage="'+q.page+'">Consultar transcripción original · pág. '+q.page+'</button> '+(q.options.length<2?' <span>Enunciado incompleto o mal extraído.</span>':'')+'</div></article>';
  }
  $('qlist').innerHTML=h||'<div class="empty">No hay preguntas que coincidan con la búsqueda.</div>';
@@ -118,6 +154,7 @@ function renderQuestions(){
  $('qlist').querySelectorAll('[data-qpage]').forEach(b=>b.onclick=()=>{tab('reader');showPage(Number(b.dataset.qpage));window.scrollTo({top:0,behavior:'smooth'});});
 }
 $('qsearch').addEventListener('input',e=>{qquery=e.target.value.trim();qpage=0;renderQuestions()});
+$('qsection').addEventListener('change',e=>{qsection=e.target.value;qpage=0;renderQuestions()});
 $('qstatus').addEventListener('change',e=>{qfilter=e.target.value;qpage=0;renderQuestions()});
 $('qprev').onclick=()=>{qpage=Math.max(0,qpage-1);renderQuestions()};
 $('qnext').onclick=()=>{qpage++;renderQuestions()};
@@ -125,5 +162,5 @@ $('qnext').onclick=()=>{qpage++;renderQuestions()};
 $('prev').onclick=()=>showPage(page-1);$('next').onclick=()=>showPage(page+1);
 $('pageno').addEventListener('change',e=>showPage(e.target.value));
 $('search').addEventListener('input',e=>{search=e.target.value.trim();listPages()});
-showPage(page);listPages();renderReviews();renderQuestions();
+renderSumario();showPage(page);listPages();renderReviews();renderQuestions();
 })();

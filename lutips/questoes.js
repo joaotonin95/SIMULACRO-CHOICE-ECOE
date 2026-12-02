@@ -9,13 +9,13 @@ const results=[];
 let current=null;
 const heading=/^\s*(\d{1,4})\s*[.)]\s*(.*)$/;
 for(const [page,text] of pages){
- for(const line of text.split(/\r?\n/)){
+ for(const [lineIndex,line] of text.split(/\r?\n/).entries()){
   const m=line.match(heading);
   // Some numbered lines are incidental references; requiring a plausible
   // question number avoids treating years and numbered paragraphs as exams.
   if(m&&Number(m[1])>0&&Number(m[1])<=500&&(m[2].trim().length>=9||!m[2].trim())){
    if(current)results.push(current);
-   current={page,number:Number(m[1]),raw:(m[2]||'')+'\n'};
+   current={page,line:lineIndex,number:Number(m[1]),raw:(m[2]||'')+'\n'};
   }else if(current){
    current.raw+=line+'\n';
   }
@@ -43,6 +43,7 @@ const cleaned=results.map((r,i)=>{
  return {
   id:r.page+':'+r.number+':'+i,
   page:r.page,
+  line:r.line,
   number:r.number,
   stem:(parsed?stem.join(' '):raw).replace(/\s+/g,' ').trim(),
   options:parsed?opts.map(o=>o.text.trim()):[],
