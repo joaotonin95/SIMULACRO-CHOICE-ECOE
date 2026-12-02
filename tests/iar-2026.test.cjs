@@ -581,9 +581,20 @@ const answerBlock = [
   ['iar-agosto-2026', 73, 'D', '2026-12-02', 'iar-agosto-2026:73'],
   ['iar-agosto-2026', 74, 'C', '2026-12-02', 'iar-agosto-2026:74'],
   ['iar-agosto-2026', 75, 'B', '2026-12-02', 'iar-agosto-2026:75'],
-  ['iar-agosto-2026', 76, 'A', '2026-12-02', 'iar-agosto-2026:76']
+  ['iar-agosto-2026', 76, 'A', '2026-12-02', 'iar-agosto-2026:76'],
+  ['iar-agosto-2026', 77, 'D', '2026-12-02', 'iar-agosto-2026:77'],
+  ['iar-agosto-2026', 78, 'C', '2026-12-02', 'iar-agosto-2026:78'],
+  ['iar-agosto-2026', 86, 'C', '2026-12-02', 'iar-agosto-2026:86'],
+  ['iar-agosto-2026', 87, 'B', '2026-12-02', 'iar-agosto-2026:87'],
+  ['iar-agosto-2026', 88, 'A', '2026-12-02', 'iar-agosto-2026:88'],
+  ['iar-agosto-2026', 89, 'D', '2026-12-02', 'iar-agosto-2026:89'],
+  ['iar-agosto-2026', 90, 'C', '2026-12-02', 'iar-agosto-2026:90'],
+  ['iar-agosto-2026', 91, 'B', '2026-12-02', 'iar-agosto-2026:91'],
+  ['iar-agosto-2026', 92, 'A', '2026-12-02', 'iar-agosto-2026:92'],
+  ['iar-agosto-2026', 99, 'B', '2026-12-02', 'iar-agosto-2026:99'],
+  ['iar-agosto-2026', 100, 'A', '2026-12-02', 'iar-agosto-2026:100']
 ];
-assert.equal(answerBlock.length, 1440);
+assert.equal(answerBlock.length, 1451);
 for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
@@ -603,3 +614,35 @@ for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + 
     assert.equal((appElement.innerHTML.match(/class="opt(?: sel)? ok"/g) || []).length, 1);
   }
 }
+
+// The sorted ID set is taken from the active exams at the start of the review series.
+const sortedIds = [...publishedBySource.keys()].sort().join('\n');
+const idDigest = require('node:crypto').createHash('sha256').update(sortedIds).digest('hex');
+assert.equal(idDigest, 'd345a7c7812a3e37c866a11b311b18cd0f851cb0f3d923566f4848dc2a142022');
+for (const [id, {item, key}] of publishedBySource) {
+  assert.equal(key.originalId, id);
+  assert.match(key.verifiedOn, /^2026-(11|12)-\d{2}$/, id);
+  assert.equal(new URL(key.src_url).protocol, 'https:', id);
+  assert.ok(key.src.trim() && key.why.trim(), id);
+  const letters = Array.from(item.o, (_, i) => 'ABCDE'[i]);
+  assert.ok(letters.includes(key.a), id);
+  assert.deepEqual(Object.keys(key.o).sort(), letters.filter(letter => letter !== key.a), id);
+  assert.ok(Object.values(key.o).every(reason => reason.trim()), id);
+}
+// These 35 stems/options were modified by app.js in a052031, the parent of 84c98db.
+const legacyAdaptations = [
+  'febrero-2024:53', 'febrero-2024:92', 'julio-2024:17', 'diciembre-2024:60',
+  'area-1:4', 'area-1:9', 'area-1:14', 'area-1:22',
+  'area-2:4', 'area-2:5', 'area-2:9', 'area-3:12',
+  'area-3:13', 'area-4:12', 'area-5:17', 'area-5:20',
+  'area-7:9', 'area-7:17', 'area-7:24', 'area-8:17',
+  'area-8:18', 'area-8:22', 'area-8:38', 'area-8:44',
+  'pdf-novas-2:1', 'pdf-novas-4:26', 'pdf-novas-4:29', 'pdf-novas-7:7',
+  'pdf-novas-9:4', 'pdf-novas-11:8', 'pdf-novas-11:15', 'pdf-novas-12:2',
+  'iar-2026-completo:3', 'iar-2026-completo:6', 'iar-2026-completo:87',
+];
+assert.equal(new Set(legacyAdaptations).size, 35);
+for (const id of legacyAdaptations) {
+  assert.match(publishedBySource.get(id).item.q, /adaptad[ao]|reformulad[ao]|reconstruid[ao]/i, id);
+}
+console.log('PASS: cobertura exacta de 1532 IDs originales, incluidas 35 adaptaciones legadas.');

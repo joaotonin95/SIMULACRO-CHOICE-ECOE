@@ -25165,6 +25165,177 @@
       "Alta sin oxígeno",
       "Omitir antiviral por haber pasado 48 horas"
     ]
+  },
+  {
+    "originalId": "iar-agosto-2026:77",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La recaída febril con hipotensión, secreciones purulentas y nuevas consolidaciones tras una mejoría inicial orienta a sobreinfección bacteriana. S. aureus es una causa reconocida de neumonía grave posinfluenza. La internación y la gravedad obligan a considerar SAMR, otros patógenos hospitalarios y el patrón local de resistencia mientras se obtienen cultivos.",
+    "o": {
+      "A": "P. jirovecii produce típicamente una neumonía subaguda en pacientes inmunocomprometidos. No explica bien la recaída purulenta posinfluenza.",
+      "B": "Cryptococcus no es una causa habitual de esta evolución bifásica aguda.",
+      "C": "Mycoplasma no es la única posibilidad. La rápida descompensación exige buscar bacterias asociadas a neumonía grave posinfluenza."
+    },
+    "src": "IDSA, guía de influenza estacional, recomendaciones 24–26 sobre coinfección bacteriana",
+    "src_url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2018-seasonal-influenza.pdf#page=6",
+    "stem": "Mujer hospitalizada por neumonía grave por influenza A. Tras una mejoría inicial reaparecen fiebre, hipotensión y secreciones purulentas, con nuevas consolidaciones. Además de evaluar los patógenos hospitalarios según la epidemiología local, ¿qué bacteria asociada a sobreinfección grave posinfluenza requiere especial consideración? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Pneumocystis jirovecii",
+      "Cryptococcus",
+      "Mycoplasma pneumoniae como única posibilidad",
+      "Staphylococcus aureus, considerar SAMR"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:78",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La tos prolongada, la pérdida de peso y la cavidad apical justifican estudiar el esputo con una prueba molecular rápida recomendada. Xpert MTB/RIF Ultra detecta material genético del complejo M. tuberculosis y evalúa resistencia a rifampicina. El cultivo y las pruebas de sensibilidad completan la evaluación de acuerdo con el algoritmo.",
+    "o": {
+      "A": "Una cavidad apical aumenta la sospecha, pero las imágenes no identifican el microorganismo.",
+      "B": "Las pruebas serológicas de anticuerpos no tienen rendimiento adecuado para confirmar tuberculosis pulmonar activa.",
+      "D": "La tuberculina indica sensibilización inmunológica. No diferencia infección sin enfermedad de tuberculosis activa."
+    },
+    "src": "Ministerio de Salud de la Nación, Guía técnica para laboratorios de diagnóstico de tuberculosis en Argentina, 2025, algoritmo de diagnóstico inicial",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/guia_tecnica_para_laboratorios_de_diagnostico_de_tb_en_argentina_2025.pdf#page=10"
+  },
+  {
+    "originalId": "iar-agosto-2026:86",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "En la pared abdominal anterior se traza por el ombligo una vertical media y una horizontal. La zona coledocopancreática de Chauffard-Rivet ocupa el sector a la derecha de la línea media supraumbilical comprendido entre esta y la bisectriz del cuadrante superior derecho del paciente. Es una referencia de superficie y la sensibilidad local no confirma pancreatitis.",
+    "o": {
+      "A": "El hipocondrio izquierdo queda del lado opuesto y no delimita el ángulo descrito.",
+      "B": "La región suprapúbica está por debajo del ombligo y no corresponde a la proyección coledocopancreática.",
+      "D": "La fosa ilíaca izquierda queda caudal y contralateral al sector preguntado."
+    },
+    "src": "Universidad Nacional de La Plata, semiología abdominal, figura de la zona de Chauffard en la superficie abdominal",
+    "src_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/168280/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1#page=35"
+  },
+  {
+    "originalId": "iar-agosto-2026:87",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "El dolor posterior, la hipoestesia del borde lateral del pie, la flexión plantar débil y la abolición del aquíleo localizan el déficit en S1 izquierda. El Lasègue reproduce el dolor radicular y el reflejo rotuliano conservado concuerda con esa localización.",
+    "o": {
+      "A": "Una neuropatía mediana compromete el miembro superior y no explica la debilidad de la pantorrilla.",
+      "C": "La lesión peronea común afecta sobre todo la dorsiflexión y la eversión. La flexión plantar y el aquíleo suelen conservarse.",
+      "D": "Una radiculopatía L4 puede debilitar la extensión de la rodilla y reducir el rotuliano. Ese patrón no aparece en este caso."
+    },
+    "src": "Manual MSD profesional, Lumbosacral Radiculopathy, presentación clínica y examen neurológico",
+    "src_url": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy"
+  },
+  {
+    "originalId": "iar-agosto-2026:88",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "Con la cabeza quieta, que el nistagmo bata a la derecha al mirar a la derecha y a la izquierda al mirar a la izquierda es un signo de disfunción central. En un síndrome vestibular agudo con inestabilidad requiere evaluación urgente de la circulación posterior. El cambio por dirección de la mirada se distingue del provocado al girar la cabeza entre dos posiciones.",
+    "o": {
+      "B": "La latencia y la fatigabilidad después de una maniobra posicional favorecen una canalolitiasis periférica.",
+      "C": "Un episodio breve de nistagmo torsional y vertical superior con Dix-Hallpike es típico del VPPB del canal posterior.",
+      "D": "Las náuseas pueden estar presentes o ausentes en ambos grupos y no localizan la lesión."
+    },
+    "src": "SAEM, GRACE-3: Acute dizziness and vertigo in the emergency department, examen oculomotor en el síndrome vestibular agudo",
+    "src_url": "https://www.edguidelines.com/wp-content/uploads/2024/09/Edlow-GRACE-3-Guidelines-for-Acute-Dizzines-corrected.pdf#page=20",
+    "stem": "Mujer de 69 años con vértigo continuo de inicio súbito, náuseas e inestabilidad para caminar. La examinás con la cabeza quieta y con la mirada al frente y a ambos lados, sin llevar los ojos a posiciones extremas. ¿Qué hallazgo orienta con mayor fuerza a una causa central? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Nistagmo que cambia de dirección con la mirada",
+      "Latencia típica y fatigabilidad",
+      "Nistagmo breve torsional típico",
+      "Ausencia de náuseas"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:89",
+    "verifiedOn": "2026-12-02",
+    "a": "D",
+    "why": "La clínica y la inmunofluorescencia lineal de IgG y C3 en la unión dermoepidérmica apoyan penfigoide ampollar. Cuando el paciente puede aplicarlo correctamente, un corticoide tópico de muy alta potencia como clobetasol es una opción inicial recomendada.",
+    "o": {
+      "A": "La amoxicilina no trata la inflamación autoinmune del penfigoide. La doxiciclina sí puede considerarse en determinados pacientes por sus propiedades antiinflamatorias.",
+      "B": "Los antifúngicos actúan sobre hongos y no controlan el proceso ampollar autoinmune.",
+      "C": "Un antihistamínico puede aliviar el prurito, pero no controla por sí solo la aparición de ampollas."
+    },
+    "src": "EADV, Updated S2K guidelines for the management of bullous pemphigoid, tratamiento tópico inicial",
+    "src_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.18220",
+    "stem": "Adulto mayor con penfigoide ampollar confirmado y capacidad para aplicarse el tratamiento tópico correctamente. No hay signos de sobreinfección. ¿Qué opción inicial permite controlar la enfermedad?",
+    "options": [
+      "Amoxicilina como monoterapia",
+      "Antifúngico",
+      "Antihistamínico solo",
+      "Corticoide tópico de alta potencia como clobetasol"
+    ]
+  },
+  {
+    "originalId": "iar-agosto-2026:90",
+    "verifiedOn": "2026-12-02",
+    "a": "C",
+    "why": "La VDRL y la RPR se informan con títulos cuantitativos. Se compara el mismo tipo de prueba, idealmente del mismo laboratorio: una variación de dos diluciones, por ejemplo de 1:32 a 1:8, equivale a un cambio de cuatro veces y es clínicamente significativa.",
+    "o": {
+      "A": "Precisamente por variar con la actividad de la infección, los títulos sirven para evaluar la respuesta al tratamiento.",
+      "B": "Detectan anticuerpos reagínicos y pueden presentar falsos positivos. El diagnóstico integra una prueba treponémica y el contexto clínico.",
+      "D": "Los títulos suelen disminuir con el tratamiento, aunque pueden persistir bajos en algunas personas."
+    },
+    "src": "Ministerio de Salud de la Nación, Abordaje de la sífilis en personas adultas, seguimiento serológico",
+    "src_url": "https://www.argentina.gob.ar/sites/default/files/2024/04/abordaje_de_la_sifilis_en_personas_adultas_2662024_0.pdf#page=24"
+  },
+  {
+    "originalId": "iar-agosto-2026:91",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "La placa eccematosa limitada a la zona de la hebilla y su aparición a las 48 horas son compatibles con dermatitis alérgica de contacto por un metal como el níquel. Tras la sensibilización, linfocitos T específicos desencadenan la respuesta retardada de tipo IV.",
+    "o": {
+      "A": "La reacción tipo III se debe al depósito de inmunocomplejos y no explica el eccema localizado por contacto.",
+      "C": "La reacción mediada por IgE suele aparecer en minutos y manifestarse como urticaria o anafilaxia.",
+      "D": "La hipersensibilidad tipo II depende de anticuerpos dirigidos contra antígenos celulares o tisulares. El mecanismo del eccema de contacto es celular."
+    },
+    "src": "DermNet, Allergic contact dermatitis, mecanismo y distribución clínica",
+    "src_url": "https://dermnetnz.org/topics/allergic-contact-dermatitis"
+  },
+  {
+    "originalId": "iar-agosto-2026:92",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "Se mide la induración transversal entre las 48 y las 72 horas. Para un contacto reciente de tuberculosis contagiosa, 12 mm supera el umbral de positividad del CDC de 5 mm. Una vez excluida enfermedad activa, el resultado es compatible con infección tuberculosa y corresponde evaluar tratamiento preventivo.",
+    "o": {
+      "B": "La exposición estrecha reciente sitúa a la residente en un grupo para el cual 12 mm es positivo.",
+      "C": "La PPD no identifica bacilos ni establece enfermedad activa. Una prueba molecular negativa aislada tampoco la excluye si hay sospecha clínica.",
+      "D": "Se palpa y mide el diámetro de la induración, no el área de enrojecimiento."
+    },
+    "src": "CDC, Clinical Testing Guidance for Tuberculosis: Tuberculin Skin Test, lectura según riesgo de exposición",
+    "src_url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html"
+  },
+  {
+    "originalId": "iar-agosto-2026:99",
+    "verifiedOn": "2026-12-02",
+    "a": "B",
+    "why": "En esta división, los dos planos verticales medioclaviculares separan las columnas. Los planos horizontales subcostal y transtubercular las dividen en tres filas. Su intersección define nueve regiones de referencia.",
+    "o": {
+      "A": "Un plano transpilórico aislado solo divide el abdomen en dos sectores y no genera la cuadrícula de nueve regiones.",
+      "C": "La línea media y la transumbilical forman los cuatro cuadrantes, una división clínica diferente.",
+      "D": "Dos planos verticales sin cortes horizontales delimitan tres franjas, no nueve regiones."
+    },
+    "src": "Drake y cols., Gray’s Anatomy for Students, capítulo Abdomen, anatomía de superficie",
+    "src_url": "https://booksite.elsevier.com/samplechapters/9780443066122/9780443066122.pdf"
+  },
+  {
+    "originalId": "iar-agosto-2026:100",
+    "verifiedOn": "2026-12-02",
+    "a": "A",
+    "why": "Las células corticales de citoplasma rico en lípidos participan en la síntesis de esteroides. La zona glomerulosa produce aldosterona, la fasciculada cortisol y la reticular andrógenos. Las células cromafines de la médula secretan adrenalina y noradrenalina.",
+    "o": {
+      "B": "Invierte los compartimentos: el cortisol se sintetiza en la corteza y las catecolaminas en la médula.",
+      "C": "La insulina se origina en las células beta de los islotes pancreáticos.",
+      "D": "La aldosterona procede de la zona glomerulosa de la corteza, no de las células cromafines medulares."
+    },
+    "src": "OpenStax, Anatomy and Physiology 2e, sección 17.6, The Adrenal Glands",
+    "src_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+    "stem": "En un corte de glándula suprarrenal se distingue una corteza periférica con células de citoplasma rico en lípidos dispuestas en cordones y una médula con células cromafines alrededor de vasos. ¿Qué relación entre compartimento y secreción hormonal es correcta? [Alternativas reconstruidas para práctica; no originales del PDF.]",
+    "options": [
+      "Corteza produce esteroides; médula catecolaminas",
+      "Corteza catecolaminas; médula cortisol",
+      "Ambas producen insulina",
+      "Médula produce aldosterona"
+    ]
   }
 ];
   for (const {originalId, stem, options, ...key} of reviews) {

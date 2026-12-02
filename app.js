@@ -56,13 +56,8 @@ applyDatedReviews([
   {"ids": ["abril-2022:95"], "stem": "¿Qué condición corresponde a categoría 4 para iniciar un DIU de cobre según la OMS?", "a": "C", "options": ["Anemia ferropénica", "Hipertensión controlada", "Cervicitis purulenta actual", "Antecedente remoto de gonorrea tratada sin reinfección"], "why": "La cervicitis purulenta actual es categoría 4 para iniciar un DIU. Corresponde tratar la infección y diferir la inserción. La clasificación distingue inserción de continuación.", "src": "OMS · Criterios médicos de elegibilidad anticonceptiva, 6.ª edición, tabla de DIU", "src_url": "https://www.ncbi.nlm.nih.gov/books/NBK619474/table/ch5.tab4/", "originalId": "abril-2022:95", "verifiedOn": "2026-11-27", "o": {"A": "La anemia ferropénica es categoría 2 para DIU de cobre por la posibilidad de mayor sangrado menstrual.", "B": "La hipertensión controlada no contraindica el DIU de cobre.", "D": "Una infección tratada en el pasado sin reinfección no equivale a cervicitis actual."}},
 ]);
 
-applyDatedReviews([
-  {"ids":["iar-agosto-2026:89"],"stem":"Adulto mayor con ampollas tensas pruriginosas y depósitos lineales de IgG y C3 en membrana basal. Puede realizar tratamiento tópico correctamente. ¿Qué opción inicial es apropiada?","a":"D","options":["Antibiótico como monoterapia","Antifúngico","Antihistamínico solo","Corticoide tópico de alta potencia como clobetasol"],"why":"El cuadro corresponde a penfigoide ampollar. Los corticoides tópicos potentes son tratamiento principal cuando su aplicación es factible.","src":"Updated S2 K guidelines for the management of bullous pemphigoid initiated by the European Academy of Dermatology and Venereology (EADV)","src_url":"https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.18220"}
-]);
 
 
-// Completa el fundamento de cada distractor sin alterar letras ni respuestas almacenadas.
-Object.assign(KEY["iar-agosto-2026"]["89"], {"o":{"A":"Los antibióticos solo se utilizan si hay infección bacteriana secundaria; no controlan el proceso autoinmune del penfigoide ampollar.","B":"Los antifúngicos no tratan el depósito autoinmune de anticuerpos en la membrana basal.","C":"Un antihistamínico puede disminuir el prurito, pero no sustituye el tratamiento antiinflamatorio de las ampollas."}});
 
 // Reúne las importaciones sin cambiar la identidad de las respuestas guardadas.
 const pdfArea = [null, 1, 4, 11, 7, 14, 9, 10, 17, 8, 6, 3, 12, 11];
