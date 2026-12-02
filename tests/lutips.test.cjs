@@ -26,7 +26,8 @@ for(let i=0;i<1004;i++){
 }
 assert.ok(pages[2][1].includes('EXAMEN 1'),'Primeira seção não corresponde ao PDF');
 const reviews=ctx.window.LUTIPS_REVIEWS;
-assert.ok(reviews.length>=192);
+assert.ok(reviews.length>=242);
+for(let n=143;n<=242;n++)assert.ok(reviews.some(r=>r.n===n&&r.page>=32&&r.page<=55&&r.status==='validado'),'Missing gradeable question '+n);
 for(let n=143;n<=192;n++)assert.ok(reviews.some(r=>r.n===n&&r.page>=32&&r.page<=43),'Missing new review '+n);
 for(let n=1;n<=142;n++){const r=reviews.find(r=>r.n===n&&r.page<=31);assert.ok(r&&r.status==='validado','Missing gradeable question '+n);}
 for(const r of reviews.filter(r=>r.page<=31&&r.n<=142))assert.equal(r.status,'validado','Previously reviewed item is not gradeable: '+r.n);
