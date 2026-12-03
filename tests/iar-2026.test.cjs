@@ -84,13 +84,6 @@ const summary = vm.runInContext(`(() => {
         failures.push(exam.id + ':' + question.n + ' invalid options');
         continue;
       }
-      // New source import: verify explicit provisional status separately; legacy bank still requires scoring.
-      if (exam.id === 'osce-agosto-2025' && needsReview(key)) {
-        if (!['provisional','discutible'].includes(key.status) || key.calificable !== false ||
-            !key.why || !key.src || (key.a !== null && !question.o['ABCDE'.indexOf(key.a)]))
-          failures.push(exam.id + ':' + question.n + ' invalid pending correction');
-        continue;
-      }
       const answerIndex = 'ABCDE'.indexOf(key.a);
       if (answerIndex < 0 || answerIndex >= question.o.length) {
         failures.push(exam.id + ':' + question.n + ' key outside options');
@@ -139,7 +132,7 @@ assert.ok(appElement.innerHTML.includes('assets/ecg-iar-2026-80.png'));
 vm.runInContext('S.st={3:{a:"C",c:1,ok:true}}; S.i=2; quiz()', context);
 assert.ok(appElement.innerHTML.includes('assets/ecg-iar-2026-03.webp'));
 
-console.log('PASS: 1632 questions; 22 specialties; legacy scoring and explicitly pending OSCE 2025 items; IAR 2026 source URLs; UI scoring.');
+console.log('PASS: 1632 questions; 22 specialties; all items scorable; IAR 2026 source URLs; UI scoring.');
 
 // Check the active April questions after app.js has applied its later overrides.
 const april = vm.runInContext('EX.find(e => e.id === "abril-2022")', context);
@@ -656,17 +649,27 @@ for (const id of legacyAdaptations) {
 }
 console.log('PASS: cobertura exacta de 1532 IDs originales, incluidas 35 adaptaciones legadas.');
 
-// New independent 2025 exam, without altering any previously reviewed items.
+// OSCE 2025: verify every alternative, full scoring, and original-question preservation.
 const osce = vm.runInContext('EX.find(e=>e.id==="osce-agosto-2025")',context);
 assert.equal(osce.year,2025);assert.equal(osce.qs.length,100);
 assert.deepEqual(Array.from(osce.qs,q=>q.n),Array.from({length:100},(_,i)=>i+1));
-assert.equal(osce.qs[1].o.length,4);assert.equal(osce.qs[10].o.length,5);
+assert.equal(osce.qs.reduce((n,q)=>n+q.o.length,0),401);
 const osceKeys=finalKeys[osce.id];
 assert.equal(Object.keys(osceKeys).length,100);
-for(const q of osce.qs){const k=osceKeys[q.n];assert.ok(q.q.trim()&&q.o.every(o=>o.trim()));assert.ok(k.why&&k.src);if(k.calificable===false){assert.ok(['provisional','discutible'].includes(k.status));if(k.a!==null)assert.ok(q.o['ABCDE'.indexOf(k.a)]);}}
+for(const [i,q] of osce.qs.entries()){
+ const k=osceKeys[q.n];assert.ok(q.q.trim()&&q.o.every(o=>o.trim()));
+ assert.ok(q.originalQuestion.q&&q.originalQuestion.o.length>=4);
+ assert.equal(k.originalId,osce.id+':'+q.n);assert.equal(k.status,'fundamentada');assert.equal(k.calificable,true);
+ assert.ok(k.why.trim()&&k.src.trim());assert.equal(new URL(k.src_url).protocol,'https:');
+ const letters=Array.from(q.o,(_,j)=>'ABCDE'[j]);assert.ok(letters.includes(k.a));
+ assert.deepEqual(Object.keys(k.o).sort(),letters.filter(l=>l!==k.a));assert.ok(Object.values(k.o).every(v=>v.trim()));
+ for(const l of letters){
+  vm.runInContext('S.ex=EX.find(e=>e.id==="osce-agosto-2025");S.year=2025;S.i='+i+';S.st={'+q.n+':{a:"'+l+'",c:1}};quiz()',context);
+  assert.ok(appElement.innerHTML.includes(l===k.a?'>Correcto.':'>Incorrecto.'),k.originalId+' '+l);
+  assert.equal((appElement.innerHTML.match(/class="opt(?: sel)? ok"/g)||[]).length,1);
+ }
+}
 vm.runInContext('S.year=2025;home()',context);
 assert.match(appElement.innerHTML,/data-e="osce-agosto-2025"/);
-vm.runInContext('openExam("osce-agosto-2025");S.st={1:{a:"A",c:1}};quiz()',context);
-assert.match(appElement.innerHTML,/sin puntuación definitiva/);
-assert.doesNotMatch(appElement.innerHTML,/class="opt(?: sel)? ok"/);
-console.log('PASS: OSCE Agosto 2025, 100 preguntas, categoría 2025, respuestas provisionales sin puntuación.');
+assert.match(appElement.innerHTML,/100 preguntas · 0 respondidas/);
+console.log('PASS: OSCE Agosto 2025, 100 preguntas calificables, 401 alternativas explicadas, originales conservados.');
