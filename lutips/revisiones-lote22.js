@@ -568,6 +568,46 @@ const rows=[
     ],
     "Merck Manual · Acute kidney injury",
     "https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki"
+  ],
+  [
+    134,
+    635,
+    "En adultos con diabetes tipo 2, ¿cuál de estas situaciones es un criterio para considerar iniciar insulina según ADA 2026, aun si ya reciben otros hipoglucemiantes?",
+    [
+      "HbA1c superior a 10%",
+      "Baja adherencia aislada",
+      "Glucemia al azar de 201 mg/dL sin síntomas ni otros datos",
+      "Glucosuria aislada"
+    ],
+    "A",
+    "ADA recomienda considerar insulina ante hiperglucemia sintomática, HbA1c >10% o glucemia ≥300 mg/dL. No es un criterio absoluto aislado: la presencia de catabolismo, crisis hiperglucémica o sospecha de diabetes tipo 1 modifica la urgencia y estrategia. Se corrige la palabra «absoluto» del original.",
+    [
+      "Es necesario investigar barreras de adherencia; no obliga por sí sola a insulinizar.",
+      "No alcanza el umbral de hiperglucemia muy marcada citado por ADA y no se describen síntomas.",
+      "La glucosuria depende del umbral renal y algunos fármacos; no determina indicación de insulina."
+    ],
+    "ADA Standards of Care 2026 · Pharmacologic Approaches, recomendación 9.20",
+    "https://doi.org/10.2337/dc26-s009"
+  ],
+  [
+    157,
+    761,
+    "Paciente de 30 años con exantema eritematoso asintomático en tronco y miembros y antecedente de lesión genital un mes antes. ¿Qué sospecha y estudio inicial son más adecuados?",
+    [
+      "Sífilis secundaria; prueba no treponémica cuantitativa y prueba treponémica, más evaluación de otras ITS",
+      "Sífilis primaria como explicación del exantema generalizado; ambas pruebas",
+      "Sífilis terciaria como primera sospecha; ambas pruebas",
+      "Urticaria sin relación con el antecedente genital"
+    ],
+    "A",
+    "La diseminación de Treponema pallidum puede causar exantema semanas después de una lesión primaria. La sospecha se investiga con pruebas treponémicas y no treponémicas; ofrecer evaluación de VIH y otras ITS. La clínica sola no confirma el diagnóstico.",
+    [
+      "La etapa primaria se caracteriza por lesión de inoculación, no por el exantema sistémico típico.",
+      "La etapa terciaria suele ocurrir años después de infección no tratada, con otros patrones de afectación.",
+      "La urticaria suele producir habones transitorios y pruriginosos; no justifica ignorar el antecedente genital."
+    ],
+    "CDC · STI Treatment Guidelines: Syphilis",
+    "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
   ]
 ];
 const qs=window.LUTIPS_QUESTIONS, reviews=window.LUTIPS_REVIEWS;
