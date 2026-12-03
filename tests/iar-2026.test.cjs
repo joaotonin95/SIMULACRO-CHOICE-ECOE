@@ -62,7 +62,7 @@ function restoredPending(id,item,key) {
   const original = item.sourceFidelity ? item.originalQuestion : originalsById.get(id);
   assert.ok(original,id+' missing original');
   assert.equal(item.q,original.q,id);
-  assert.deepEqual(Array.from(item.o),original.o,id);
+  assert.deepEqual(Array.from(item.o),Array.from(original.o),id);
   assert.equal(key.a,null,id);assert.equal(key.calificable,false,id);
   assert.ok(Object.hasOwn(key,'previousAdaptedReview') && key.why,id);
   return true;
@@ -71,7 +71,7 @@ for (const [examId, n, stem, options, key] of beforeOverrides) {
   const {item: actual, key: finalKey} = publishedBySource.get(examId + ':' + n);
   if(restoredPending(examId+':'+n,actual,finalKey)) continue;
   if(examId==='diciembre-2024'&&n===1){assert.equal(actual.q,actual.originalQuestion.q);assert.deepEqual(Array.from(actual.o),Array.from(actual.originalQuestion.o));assert.equal(finalKey.a,'A');continue;}
-  if(actual.reviewVersion==='original-restored-2026-12-03'){const original=actual.sourceFidelity?actual.originalQuestion:originalsById.get(examId+':'+n);assert.equal(actual.q,original.q);assert.deepEqual(Array.from(actual.o),original.o);}
+  if(actual.reviewVersion==='original-restored-2026-12-03'){const original=actual.sourceFidelity?actual.originalQuestion:originalsById.get(examId+':'+n);assert.equal(actual.q,original.q);assert.deepEqual(Array.from(actual.o),Array.from(original.o));}
   else assert.equal(actual.q, stem, key.originalId);
   if(actual.reviewVersion!=='original-restored-2026-12-03') assert.deepEqual(Array.from(actual.o), options, key.originalId);
   for (const field of ['originalId', 'verifiedOn', 'a', 'why', 'o', 'src', 'src_url']) {
