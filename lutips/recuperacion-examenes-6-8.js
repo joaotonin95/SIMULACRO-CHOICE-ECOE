@@ -16,7 +16,8 @@ function parse(raw){
 }
 function flush(){if(!cur)return;const p=parse(cur.raw);if(p.stem.length>12&&!qs.some(q=>q.page===cur.page&&q.number===cur.number)){const q={id:cur.page+':'+cur.number+':recovered-v2',page:cur.page,number:cur.number,line:cur.line,...p};recovered.push(q);}cur=null;}
 for(const [page,text] of selected){
- for(const [line,l] of text.split(/\r?\n/).entries()){
+ const repaired=page===134?text.replace(/(primario)\s+(635\.)/i,'$1\n$2'):page===157?text.replace(/(\(igg-iga\))\s+(761-)/i,'$1\n$2'):text;
+ for(const [line,l] of repaired.split(/\r?\n/).entries()){
   const m=l.match(/^\s*(\d{3})\s*[.)-]\s*(.*)$/);
   const n=m?Number(m[1]):0;
   const expected=(page>=103&&page<=145&&n>=501&&n<=690)||(page>=146&&page<=164&&n>=701&&n<=800);
