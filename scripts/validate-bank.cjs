@@ -40,6 +40,10 @@ for (const exam of EX) {
     if (seen.has(q.n)) problems.push('Número duplicado: ' + id);
     seen.add(q.n);
     const k = KEY[exam.id]?.[q.n];
+    if(id==='iar-2026-completo:6' && q.sourceFidelity){
+      if(q.o.length!==0||k?.a!==null||k?.calificable!==false||k?.status!=='discutible'||!k?.why||!k?.src_url) problems.push('Fuente incompleta inválida: '+id);
+      continue;
+    }
     if (!Array.isArray(q.o) || q.o.length < 2 || q.o.length > 5)
       problems.push('Alternativas inválidas: ' + id);
     if (!k || !'ABCDE'.includes(k.a || '-') || !(q.o || []).some((_, i) => 'ABCDE'[i] === k.a))
