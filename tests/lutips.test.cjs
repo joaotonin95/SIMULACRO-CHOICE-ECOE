@@ -228,3 +228,15 @@ for(const r of batch22){
  assert.ok(r.referenceChecked);
 }
 console.log('LUTIPS lote 22: '+batch22.length+' revisiones; recuperados='+ctx.window.LUTIPS_RECOVERED_V2.length+'; total='+indexed.length+'; pendientes='+(indexed.length-reviews.length));
+
+const batch24=reviews.filter(r=>r.variant==='estudio-lote24');
+assert.ok(batch24.length>0,'Lote 24 no cargado');
+for(const r of batch24){
+ const q=indexed.find(q=>q.id===r.questionId);
+ assert.ok(q&&q.stem===r.originalReview.stem);
+ assert.equal(r.status,'validado');
+ assert.equal(Object.keys(r.wrong).length,r.options.length-1);
+ assert.ok(Object.values(r.wrong).every(v=>typeof v==='string'&&v.trim()));
+ assert.ok(r.referenceChecked);
+}
+console.log('LUTIPS lote 24: '+batch24.length+' revisiones; total='+indexed.length+'; pendientes='+(indexed.length-reviews.length));
