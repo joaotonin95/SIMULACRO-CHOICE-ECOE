@@ -306,3 +306,8 @@ for(const r of reused){
 }
 const covered=indexed.filter(q=>reviews.some(r=>r.status==='validado'&&(r.questionId?r.questionId===q.id:r.page===q.page&&r.n===q.number))).length;
 console.log('LUTIPS lote 29: '+batch29.length+' revisiones; duplicados adicionales V2='+reused.length+'; validados='+covered+'; pendientes='+(indexed.length-covered));
+
+const batch30=reviews.filter(r=>r.variant==='estudio-lote30');
+assert.equal(batch30.length,19,'Cobertura del lote 30');
+for(const r of batch30){const q=indexed.find(q=>q.id===r.questionId);assert.ok(q&&q.stem===r.originalReview.stem);assert.equal(r.status,'validado');assert.ok(r.referenceChecked);assert.equal(Object.keys(r.wrong).length,r.options.length-1);}
+console.log('LUTIPS lote 30: '+batch30.length+' revisiones; total='+indexed.length+'; validados='+covered+'; pendientes='+(indexed.length-covered));
