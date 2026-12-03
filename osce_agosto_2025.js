@@ -573,10 +573,10 @@ EX.push({
     },
     {
       "n": 30,
-      "q": "Una mujer de 32 años con asma persistente moderada acude a la guardia por disnea, tos seca y opresión torácica. En la evaluación se encuentra dificultad para el habla. FR 28/min, SatO2 91% aire ambiente y uso de músculos accesorios. ¿Cuál es la conducta inicial más adecuada? [Adaptada para estudio; original conservado.]",
+      "q": "Una mujer de 32 años con asma persistente moderada acude a la guardia por disnea, tos seca y opresión torácica. En la evaluación se encuentra dificultad para el habla. FR 28/min, SatO2 91% aire ambiente y uso de músculos accesorios. ¿Cuál es la conducta inicial más adecuada?",
       "o": [
         "Administrar budesonida-formoterol por inhalador presurizado con aerocámara",
-        "Salbutamol inhalado repetido (aerocámara o nebulización según gravedad), oxígeno titulado, ipratropio y corticoide sistémico temprano",
+        "Administrar salbutamol por nebulización",
         "Iniciar corticoides sistémicos",
         "Administrar adrenalina subcutánea"
       ],
@@ -589,7 +589,7 @@ EX.push({
           "Administrar adrenalina subcutánea"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-q30-v2"
     },
     {
       "n": 31,
@@ -2415,13 +2415,13 @@ KEY["osce-agosto-2025"]={
   },
   "30": {
     "a": "B",
-    "why": "En exacerbación aguda moderada-grave administrar SABA repetido, añadir ipratropio y corticoide sistémico temprano y oxígeno titulado (adultos 93–95%). Evaluar gravedad y respuesta; no limitarse a un solo fármaco.",
+    "why": "Entre las opciones originales, B es la mejor respuesta: el salbutamol inhalado es el broncodilatador de acción rápida habitual en la guardia. GINA 2026 prefiere el inhalador presurizado con aerocámara cuando es factible, pero permite nebulización según gravedad y capacidad de utilizar el dispositivo. Con SpO2 de 91%, administrar oxígeno titulado a 92–95%, asociar ipratropio en exacerbación moderada-grave y corticoide sistémico temprano; reevaluar respuesta. La opción B no representa por sí sola el tratamiento completo.",
     "o": {
-      "A": "ICS-formoterol es importante como estrategia de mantenimiento/rescate, pero no sustituye protocolo de urgencia en cuadro grave.",
-      "C": "Es coadyuvante temprano, no broncodilata de inmediato.",
-      "D": "Adrenalina se reserva principalmente a anafilaxia concomitante."
+      "A": "Budesonida-formoterol es una estrategia de rescate y mantenimiento en el plan habitual de asma, pero no es la opción preferente de broncodilatación inicial en guardia para este cuadro según GINA 2026.",
+      "C": "Los corticoides sistémicos deben iniciarse temprano, en paralelo al broncodilatador; no sustituyen el alivio inmediato del broncoespasmo.",
+      "D": "La adrenalina no se indica de rutina en exacerbación asmática aislada; si existe anafilaxia, se administra por vía intramuscular."
     },
-    "src": "GINA 2026 executive summary",
+    "src": "GINA 2026, executive summary: management of acute asthma exacerbations",
     "src_url": "https://academic.oup.com/ajrccm/article/212/12/2919/8885525",
     "status": "fundamentada",
     "calificable": true,
