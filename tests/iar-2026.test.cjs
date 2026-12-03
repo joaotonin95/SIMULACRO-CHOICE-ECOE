@@ -67,6 +67,19 @@ for(const [id,{item,key}] of publishedBySource){
 }
 const originalsById = new Map(JSON.parse(match[1]).flatMap(e => e.qs.map(q => [e.id+':'+q.n,q])));
 function restoredPending(id,item,key) {
+  if(key?.independentOriginalReview){
+    const original=item.originalQuestion||preAdaptationImports.get(key.originalId)||originalsById.get(id);
+    assert.ok(original,id+' missing source');
+    assert.equal(item.q,original.q,id);assert.deepEqual(Array.from(item.o),Array.from(original.o),id);
+    assert.equal(key.calificable,true,id);assert.equal(key.status,'fundamentada',id);
+    assert.match(key.src_url,/^https:\/\//);assert.ok(key.why.trim(),id);
+    const letters=Array.from(item.o,(_,i)=>'ABCDE'[i]);
+    assert.ok(letters.includes(key.a),id);
+    assert.deepEqual(Object.keys(key.o).sort(),letters.filter(l=>l!==key.a),id);
+    assert.ok(Object.values(key.o).every(v=>v.trim()),id);
+    if(key.acceptedAnswers){assert.ok(key.acceptedAnswers.includes(key.a));assert.ok(key.acceptedAnswers.every(l=>letters.includes(l)));}
+    return true;
+  }
   if(item.restoredFromBank){
     const base=vm.runInContext('importedOriginals',context).get(key.originalId||id);
     assert.ok(base,id+' original import missing');
@@ -776,3 +789,14 @@ assert.equal(iarOriginal.qs.filter(q=>finalKeys[iarOriginal.id][q.n].calificable
 assert.equal(iarOriginal.qs.find(q=>q.n===8).o[1],'Pirimetamina + sulfadiazina + ácido fólico');
 assert.equal(iarOriginal.qs.find(q=>q.n===64).o[3],'Dehiscencia laparotómica incompleta');
 console.log('PASS IAR: 88 originales, 81 calificables y 7 excepciones explícitas; no se inventan alternativas de la pregunta 6.');
+
+// Exercise every independently reviewed original choice through the actual quiz UI.
+let independentCount=0;
+for(const exam of vm.runInContext('EX',context))for(const [i,item] of exam.qs.entries()){
+ const key=finalKeys[exam.id][item.n];if(!key.independentOriginalReview)continue;independentCount++;
+ for(const [j] of item.o.entries()){
+  const letter='ABCDE'[j];vm.runInContext('S.ex=EX.find(e=>e.id==='+JSON.stringify(exam.id)+');S.year=S.ex.year;S.i='+i+';S.st={'+item.n+':{a:'+JSON.stringify(letter)+',c:1}};quiz()',context);
+  assert.ok(appElement.innerHTML.includes((key.acceptedAnswers||[key.a]).includes(letter)?'>Correcto.':'>Incorrecto.'),key.originalId+':'+letter);
+ }
+}
+assert.ok(independentCount>=74);console.log('PASS: '+independentCount+' independent original-question reviews and UI scoring.');
