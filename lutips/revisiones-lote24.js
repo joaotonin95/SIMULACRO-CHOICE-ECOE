@@ -462,6 +462,160 @@ const rows=[
     ],
     "CDC · Symptoms of Giardia infection",
     "https://www.cdc.gov/giardia/signs-symptoms/"
+  ],
+  [
+    104,
+    506,
+    "Paciente con síntomas de hipotiroidismo, TSH elevada y T4 libre disminuida. ¿Interpretación?",
+    [
+      "Función tiroidea normal",
+      "Hipotiroidismo central secundario",
+      "Hipotiroidismo primario manifiesto",
+      "Hipertiroidismo terciario",
+      "Hipertiroidismo primario"
+    ],
+    "C",
+    "La disminución de producción tiroidea de T4 reduce retroalimentación negativa y eleva TSH. El diagnóstico de hipotiroidismo primario manifiesto se basa en TSH elevada y T4 libre baja.",
+    [
+      "La T4 libre baja con TSH elevada es anormal.",
+      "En el hipotiroidismo central la TSH es baja o inapropiadamente normal, aunque ocasionalmente puede estar levemente elevada.",
+      "La T4 libre baja no caracteriza hipertiroidismo.",
+      "Habitualmente presenta TSH suprimida y hormonas tiroideas elevadas."
+    ],
+    "American Thyroid Association · Thyroid Function Tests",
+    "https://www.thyroid.org/thyroid-function-tests/"
+  ],
+  [
+    111,
+    533,
+    "Paciente con estenosis mitral reumática que desarrolla fibrilación auricular. ¿Qué signo desaparece específicamente por pérdida de contracción auricular organizada?",
+    [
+      "Primer ruido intenso",
+      "Desdoblamiento del segundo ruido",
+      "Soplo diastólico de llenado",
+      "Chasquido de apertura mitral",
+      "Onda a del pulso venoso yugular"
+    ],
+    "E",
+    "La onda a refleja contracción auricular derecha. En FA se pierde la contracción organizada y desaparece esa onda; también se pierde el refuerzo presistólico del soplo mitral cuando no hay contracción auricular efectiva.",
+    [
+      "Puede persistir según movilidad valvular; su intensidad varía.",
+      "Depende de fenómenos ventriculares y respiratorios; no desaparece específicamente por FA.",
+      "El gradiente de llenado diastólico puede persistir.",
+      "Depende de la apertura de la válvula estenótica y no de contracción auricular."
+    ],
+    "Merck Manual Professional · Atrial fibrillation",
+    "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation?autoredirectid=20568"
+  ],
+  [
+    112,
+    539,
+    "Paciente de 70 años con dolor súbito basal torácico que aumenta con inspiración profunda y tos, disminuye al contener la respiración y se acompaña de frote pleural. ¿Cómo se clasifica el dolor?",
+    [
+      "Precordialgia anginosa típica",
+      "Precordialgia atípica sin caracterización",
+      "Dolor visceral torácico como clasificación específica",
+      "Dolor pleurítico",
+      "Dolor esplénico"
+    ],
+    "D",
+    "El dolor de pleura parietal se exacerba con los movimientos respiratorios y puede acompañarse de frote por inflamación pleural. Identificar el síndrome no excluye TEP, neumonía, neumotórax u otras urgencias; evaluar etiología.",
+    [
+      "La angina típicamente no varía con inspiración o tos.",
+      "Es una descripción inespecífica frente al patrón respiratorio y frote.",
+      "No identifica el origen pleural parietal sugerido.",
+      "El dolor esplénico puede irradiar al hombro pero no explica adecuadamente el frote pleural."
+    ],
+    "StatPearls · Pleurisy",
+    "https://www.ncbi.nlm.nih.gov/books/NBK558958/"
+  ],
+  [
+    113,
+    543,
+    "Mujer de 42 años con dolor irradiado por cara posterior del miembro inferior izquierdo y abolición del reflejo aquíleo ipsilateral. ¿Diagnóstico más probable entre estas opciones?",
+    [
+      "Escoliosis idiopática toracolumbar",
+      "Enfermedad de Pott en L1",
+      "Hernia discal posterolateral L5–S1 con radiculopatía S1",
+      "Espondilitis infecciosa",
+      "Enfermedad de Scheuermann"
+    ],
+    "C",
+    "El reflejo aquíleo depende principalmente de S1; la irradiación posterior del miembro inferior y su abolición orientan a radiculopatía S1, frecuentemente por hernia L5–S1. Evaluar déficit motor, sensibilidad y signos de alarma.",
+    [
+      "No explica tan específicamente la radiculopatía S1 aguda.",
+      "Una lesión infecciosa en L1 no es la localización típica de compresión radicular S1 aislada.",
+      "Puede causar dolor y compromiso neurológico, pero el caso no aporta fiebre ni otros indicios de infección.",
+      "Es una alteración estructural juvenil de la columna, generalmente cifótica, no este patrón radicular."
+    ],
+    "Merck Manual Professional · Lumbosacral radiculopathy",
+    "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy"
+  ],
+  [
+    114,
+    546,
+    "Motociclista de 32 años inconsciente después de colisión, PA 80/60, FC 120, FR 34, sin hemorragia externa visible. Sin signos clínicos que indiquen específicamente una causa obstructiva, ¿qué causa de shock debe buscarse prioritariamente?",
+    [
+      "Hematoma epidural aislado",
+      "Lesión medular con shock neurogénico como primera hipótesis",
+      "Hemorragia interna torácica o abdominal, sin excluir pelvis y retroperitoneo",
+      "Dolor aislado",
+      "Hemorragia externa demostrada"
+    ],
+    "C",
+    "La hipotensión y taquicardia postraumáticas obligan a sospechar hemorragia oculta y evaluar simultáneamente otras causas letales, con enfoque ABCDE y control urgente del sangrado. La ausencia de heridas externas no excluye hipovolemia.",
+    [
+      "El traumatismo craneal aislado raramente explica shock hemorrágico en adultos; no debe ignorarse sangrado extracraneal.",
+      "El shock neurogénico clásico presenta vasodilatación y frecuencia cardíaca relativamente baja; es diferencial, no la hipótesis principal.",
+      "No explica adecuadamente la hipotensión marcada postraumática.",
+      "El enunciado niega evidencia de pérdida externa; buscar compartimentos ocultos."
+    ],
+    "Merck Manual Professional · Shock",
+    "https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+  ],
+  [
+    115,
+    548,
+    "Paciente de 45 años con antecedente familiar de poliquistosis renal, cefalea aguda, diplopía y ptosis derecha de inicio reciente. ¿Qué diagnóstico peligroso debe excluirse prioritariamente?",
+    [
+      "Neuropatía oftalmopléjica recurrente",
+      "Arteritis de células gigantes",
+      "Cefalea en racimos",
+      "Aneurisma de arteria comunicante posterior",
+      "Tumor pineal"
+    ],
+    "D",
+    "Una parálisis aguda dolorosa del III par puede deberse a compresión por aneurisma de comunicante posterior, aun sin midriasis. Requiere evaluación neurovascular urgente; la asociación con poliquistosis renal aumenta preocupación, pero el antecedente familiar no confirma enfermedad en el paciente.",
+    [
+      "Es diagnóstico de exclusión después de descartar aneurisma y otras lesiones.",
+      "Es menos habitual antes de 50 años y no explica mejor la parálisis del III.",
+      "Puede producir ptosis por síndrome de Horner, pero no explica una parálisis oculomotora típica.",
+      "Suele causar síndrome de mesencéfalo dorsal o hidrocefalia, no el cuadro vascular agudo típico."
+    ],
+    "Merck Manual Professional · Third cranial nerve disorders",
+    "https://www.merckmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/third-cranial-nerve-oculomotor-disorders"
+  ],
+  [
+    116,
+    555,
+    "Infarto inferior con hipotensión e hipoperfusión, sospecha de infarto de VD, presión de enclavamiento pulmonar de 4 mmHg, sin edema pulmonar y evaluación clínica/ecográfica que no sugiere sobrecarga derecha significativa. ¿Qué medida hemodinámica inicial puede considerarse mientras se organiza reperfusión urgente?",
+    [
+      "Pequeño bolo de cristaloide IV con reevaluación inmediata",
+      "Digoxina IV de rutina",
+      "Noradrenalina como única intervención sin valorar precarga",
+      "Dopamina de rutina",
+      "Balón intraaórtico rutinario"
+    ],
+    "A",
+    "En infarto de VD con precarga insuficiente puede considerarse una prueba cautelosa de volumen, con reevaluación inmediata de perfusión, presión y congestión. La presión auricular derecha original de 11 mmHg exige especial cautela; se explicita ausencia de sobrecarga para evitar recomendar líquidos indiscriminadamente. Si persiste shock, valorar vasopresor/inotrópico. La reperfusión es prioritaria.",
+    [
+      "No es tratamiento inicial habitual del shock por infarto de VD.",
+      "Puede ser necesaria en hipotensión persistente, pero no sustituye evaluación de precarga ni reperfusión.",
+      "No se prefiere rutinariamente por riesgo arrítmico.",
+      "No se recomienda como soporte rutinario sin indicación seleccionada."
+    ],
+    "Acute right ventricular failure: pathophysiology, aetiology, assessment, and management (2025)",
+    "https://doi.org/10.1093/eurheartj/ehaf215"
   ]
 ];
 const qs=window.LUTIPS_QUESTIONS,rs=window.LUTIPS_REVIEWS;
