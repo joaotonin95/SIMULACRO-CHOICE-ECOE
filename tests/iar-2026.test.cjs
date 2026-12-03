@@ -56,8 +56,33 @@ for (const exam of vm.runInContext('EX', context)) {
     publishedBySource.set(id, {item, key: finalKeys[exam.id][item.n]});
   }
 }
+// Check all recovered imports, including those that were previously altered outside app.js.
+const preAdaptationImports = vm.runInContext('importedOriginals',context);
+for(const [id,{item,key}] of publishedBySource){
+  if(id.startsWith('area-')||id.startsWith('pdf-')||id.startsWith('iar-agosto-2026:')){
+    const base=preAdaptationImports.get(id);assert.ok(base,id);
+    if(id.startsWith('iar-agosto-2026:')){assert.equal(item.o.length,0,id);assert.equal(key.calificable,false,id);}
+    else{assert.equal(item.q,base.q,id);assert.deepEqual(Array.from(item.o),Array.from(base.o),id);}
+  }
+}
 const originalsById = new Map(JSON.parse(match[1]).flatMap(e => e.qs.map(q => [e.id+':'+q.n,q])));
 function restoredPending(id,item,key) {
+  if(item.restoredFromBank){
+    const base=vm.runInContext('importedOriginals',context).get(id);
+    assert.ok(base,id+' original import missing');
+    assert.equal(item.q,item.originalQuestion.q,id);
+    assert.deepEqual(Array.from(item.o),Array.from(item.originalQuestion.o),id);
+    if(id.startsWith('iar-agosto-2026:')){
+      assert.equal(item.q,base.q.replace(/\s*\[Alternativas reconstruidas para práctica; no originales del PDF\.\]\s*$/,''),id);
+      assert.equal(item.o.length,0,id);
+      assert.equal(key.a,null,id);assert.equal(key.calificable,false,id);
+    }else{
+      assert.equal(item.q,base.q,id);assert.deepEqual(Array.from(item.o),Array.from(base.o),id);
+      if(key.calificable){assert.equal(key.a,base.key.a,id);assert.equal(key.why,base.key.why,id);assert.equal(JSON.stringify(key.o),JSON.stringify(base.key.o),id);assert.match(key.src_url,/^https:\/\//);}
+      else{assert.equal(key.a,null,id);assert.equal(key.status,'provisional',id);}
+    }
+    return true;
+  }
   if (item.reviewVersion !== 'original-restored-2026-12-03' || key?.status !== 'provisional') return false;
   const original = item.sourceFidelity ? item.originalQuestion : originalsById.get(id);
   assert.ok(original,id+' missing original');
