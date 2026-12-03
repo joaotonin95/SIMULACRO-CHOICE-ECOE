@@ -56,10 +56,24 @@ for (const exam of vm.runInContext('EX', context)) {
     publishedBySource.set(id, {item, key: finalKeys[exam.id][item.n]});
   }
 }
+const originalsById = new Map(JSON.parse(match[1]).flatMap(e => e.qs.map(q => [e.id+':'+q.n,q])));
+function restoredPending(id,item,key) {
+  if (item.reviewVersion !== 'original-restored-2026-12-03' || key?.status !== 'provisional') return false;
+  const original = originalsById.get(id);
+  assert.ok(original,id+' missing original');
+  assert.equal(item.q,original.q,id);
+  assert.deepEqual(Array.from(item.o),original.o,id);
+  assert.equal(key.a,null,id);assert.equal(key.calificable,false,id);
+  assert.ok(key.previousAdaptedReview && key.why,id);
+  return true;
+}
 for (const [examId, n, stem, options, key] of beforeOverrides) {
   const {item: actual, key: finalKey} = publishedBySource.get(examId + ':' + n);
-  assert.equal(actual.q, stem, key.originalId);
-  assert.deepEqual(Array.from(actual.o), options, key.originalId);
+  if(restoredPending(examId+':'+n,actual,finalKey)) continue;
+  if(examId==='diciembre-2024'&&n===1){assert.equal(actual.q,actual.originalQuestion.q);assert.deepEqual(Array.from(actual.o),Array.from(actual.originalQuestion.o));assert.equal(finalKey.a,'A');continue;}
+  if(actual.reviewVersion==='original-restored-2026-12-03'){const original=originalsById.get(examId+':'+n);assert.equal(actual.q,original.q);assert.deepEqual(Array.from(actual.o),original.o);}
+  else assert.equal(actual.q, stem, key.originalId);
+  if(actual.reviewVersion!=='original-restored-2026-12-03') assert.deepEqual(Array.from(actual.o), options, key.originalId);
   for (const field of ['originalId', 'verifiedOn', 'a', 'why', 'o', 'src', 'src_url']) {
     assert.equal(JSON.stringify(finalKey[field]), JSON.stringify(key[field]), key.originalId + ' ' + field);
   }
@@ -89,6 +103,7 @@ const summary = vm.runInContext(`(() => {
         failures.push(exam.id + ':' + question.n + ' invalid options');
         continue;
       }
+      if(question.reviewVersion==='original-restored-2026-12-03'&&key.status==='provisional'&&key.a===null&&key.calificable===false&&key.previousAdaptedReview)continue;
       const answerIndex = 'ABCDE'.indexOf(key.a);
       if (answerIndex < 0 || answerIndex >= question.o.length) {
         failures.push(exam.id + ':' + question.n + ' key outside options');
@@ -150,6 +165,7 @@ const verifiedAnswers = {
 for (const [n, answer] of Object.entries(verifiedAnswers)) {
   const item = april.qs.find(q => q.n === Number(n));
   const key = aprilKeys[n];
+  if(restoredPending('abril-2022:'+n,item,key))continue;
   assert.equal(key.originalId, 'abril-2022:' + n);
   assert.equal(key.a, answer, key.originalId);
   assert.match(key.src_url, /^https:\/\//);
@@ -160,7 +176,7 @@ for (const [n, answer] of Object.entries(verifiedAnswers)) {
   }
 }
 assert.equal(aprilKeys[67].verifiedOn, '2026-11-26');
-assert.match(april.qs.find(q => q.n === 63).o[3], /500 mg IM.*100 mg VO.*7 días/);
+if(!restoredPending('abril-2022:63',april.qs.find(q=>q.n===63),aprilKeys[63])) assert.match(april.qs.find(q => q.n === 63).o[3], /500 mg IM.*100 mg VO.*7 días/);
 
 const answerBlock = [
   ...Array.from('DBDDDBADADABCCBCBCB', (answer, i) =>
@@ -605,6 +621,7 @@ for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + 
   const index = selected.qs.findIndex(item => item.n === n);
   const item = selected.qs[index];
   const correction = vm.runInContext('KEY["' + examId + '"][' + n + ']', context);
+  if(restoredPending(examId+':'+n,item,correction))continue;
   assert.equal(correction.originalId, originalId);
   if(examId==='iar-2026-completo'){
     assert.ok(item.sourceFidelity&&correction.sourceFidelity);
@@ -631,7 +648,7 @@ for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + 
     }
     continue;
   }
-  assert.equal(correction.verifiedOn, verifiedOn);
+  assert.equal(correction.verifiedOn, examId==='diciembre-2024'&&n===1?'2026-12-03':verifiedOn);
   assert.equal(correction.a, answer, correction.originalId);
   assert.match(correction.src_url, /^https:\/\//);
   assert.equal(Object.keys(correction.o).length, item.o.length - 1);
@@ -652,6 +669,7 @@ const sortedIds = legacyPublished.map(([id])=>id).sort().join('\n');
 const idDigest = require('node:crypto').createHash('sha256').update(sortedIds).digest('hex');
 assert.equal(idDigest, 'd345a7c7812a3e37c866a11b311b18cd0f851cb0f3d923566f4848dc2a142022');
 for (const [id, {item, key}] of legacyPublished) {
+  if(restoredPending(id,item,key))continue;
   assert.equal(key.originalId, id);
   assert.match(key.verifiedOn, /^2026-(11|12)-\d{2}$/, id);
   assert.equal(new URL(key.src_url).protocol, 'https:', id);
@@ -677,7 +695,7 @@ const legacyAdaptations = [
 assert.equal(new Set(legacyAdaptations).size, 35);
 for (const id of legacyAdaptations) {
   if(id.startsWith('iar-2026-completo:'))assert.ok(publishedBySource.get(id).item.sourceFidelity,id);
-  else assert.match(publishedBySource.get(id).item.q, /adaptad[ao]|reformulad[ao]|reconstruid[ao]/i, id);
+  else if(!restoredPending(id,publishedBySource.get(id).item,publishedBySource.get(id).key)) assert.match(publishedBySource.get(id).item.q, /adaptad[ao]|reformulad[ao]|reconstruid[ao]/i, id);
 }
 console.log('PASS: cobertura exacta de 1532 IDs originales, incluidas 35 adaptaciones legadas.');
 
