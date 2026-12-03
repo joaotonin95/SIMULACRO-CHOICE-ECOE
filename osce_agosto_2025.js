@@ -360,7 +360,7 @@ EX.push({
     },
     {
       "n": 19,
-      "q": "Paciente con antecedentes de alcoholismo severo consulta por disnea y edemas. Laboratorio: Na 122, K 3, Cl 90, HCO3- 34, osmolaridad urinaria 650 mOsm/kg. No toma diuréticos. ¿Cuál es la causa más probable de la hiponatremia? Para distinguir causas se agregan ingurgitación yugular, ortopnea, BNP elevado y FEVI de 30%, sin signos de cirrosis descompensada. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente con antecedentes de alcoholismo severo consulta por disnea y edemas. Laboratorio: Na 122, K 3, Cl 90, HCO3- 34, osmolaridad urinaria 650 mOsm/kg. No toma diuréticos. ¿Cuál es la causa más probable de la hiponatremia?",
       "o": [
         "Insuficiencia suprarrenal",
         "Síndrome de secreción inadecuada de ADH",
@@ -376,7 +376,7 @@ EX.push({
           "Cirrosis hepática"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 20,
@@ -2250,18 +2250,19 @@ KEY["osce-agosto-2025"]={
   },
   "19": {
     "a": "C",
-    "why": "En insuficiencia cardíaca descompensada disminuye el volumen arterial efectivo pese a edema; ADH no osmótica retiene agua y concentra orina. La cirrosis también puede causar este patrón sin los datos adicionales.",
+    "why": "La disnea asociada a edemas orienta a insuficiencia cardíaca congestiva como mejor respuesta clínica tentativa (C). La reducción del volumen arterial efectivo estimula la vasopresina y retiene agua, con orina concentrada (650 mOsm/kg). Sin embargo, la cirrosis descompensada (D) puede producir el mismo patrón, especialmente con antecedente de alcoholismo severo; la pregunta original no permite distinguirlas con certeza. Confirmar hipotonicidad, valorar sodio urinario, examen cardiovascular y hepático, BNP, ecocardiograma y función hepática. Na 122, hipopotasemia y alcoholismo implican riesgo elevado de desmielinización osmótica si se corrige rápidamente.",
     "o": {
-      "A": "No explica los hallazgos cardíacos añadidos y típicamente puede acompañarse de hiperpotasemia en insuficiencia primaria.",
-      "B": "Habitualmente es euvolémico, sin congestión manifiesta.",
-      "D": "También causa hiponatremia hipervolémica, pero no explica la evidencia añadida de congestión cardíaca predominante."
+      "A": "La insuficiencia suprarrenal primaria suele producir hiperpotasemia y puede cursar con hipovolemia; la hipopotasemia y los edemas no son típicos. La secundaria puede producir hiponatremia sin hiperpotasemia, pero no explica bien la congestión.",
+      "B": "El SIAD suele ser euvolémico, sin edema clínicamente manifiesto; una osmolaridad urinaria alta sola no lo diagnostica. Se requiere excluir otras causas, incluidas insuficiencia suprarrenal y bajo volumen arterial efectivo.",
+      "D": "Es un diagnóstico diferencial real, no una alternativa descartada por los datos originales. El alcoholismo es factor de riesgo y la cirrosis avanzada también produce hiponatremia dilucional con orina concentrada. La disnea con edemas favorece C, pero faltan datos para establecer una causa única."
     },
-    "src": "AHA/ACC/HFSA heart failure 2022",
-    "src_url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2021.12.012",
+    "src": "AASLD 2026: Low Sodium High Stakes; Hyponatraemia—treatment standard 2024 (doi:10.1093/ndt/gfae162)",
+    "src_url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-low-sodium-high-stakes-back-basics",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:19",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "ambiguity": "C es la mejor opción tentativa; D no puede excluirse con el enunciado original."
   },
   "20": {
     "a": "A",
