@@ -209,3 +209,22 @@ for(const r of batch21){
  assert.ok(r.referenceChecked);
 }
 console.log('LUTIPS lote 21: '+batch21.length+' registros nuevos; total='+reviews.length+'; pendientes='+ (indexed.length-reviews.length));
+
+// Recuperación conservadora: los identificadores históricos no se renumeran.
+assert.equal(ctx.window.LUTIPS_RECOVERED_V2.length,288);
+assert.equal(new Set(indexed.map(q=>q.id)).size,indexed.length);
+assert.ok(indexed.some(q=>q.number===501&&q.page===103&&q.id.endsWith(':recovered-v2')));
+assert.ok(indexed.some(q=>q.number===800&&q.page===164&&q.id.endsWith(':recovered-v2')));
+const q454=indexed.find(q=>q.page===102&&q.number===454);
+assert.equal(q454.options.length,4);
+assert.ok(q454.original.length<500);
+const batch22=reviews.filter(r=>r.variant==='estudio-lote22');
+assert.equal(batch22.length,26);
+for(const r of batch22){
+ const q=indexed.find(q=>q.id===r.questionId);
+ assert.ok(q&&q.stem===r.originalReview.stem);
+ assert.equal(r.status,'validado');
+ assert.equal(Object.keys(r.wrong).length,r.options.length-1);
+ assert.ok(r.referenceChecked);
+}
+console.log('LUTIPS lote 22: '+batch22.length+' revisiones; recuperados='+ctx.window.LUTIPS_RECOVERED_V2.length+'; total='+indexed.length+'; pendientes='+(indexed.length-reviews.length));
