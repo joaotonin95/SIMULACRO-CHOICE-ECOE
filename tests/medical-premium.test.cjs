@@ -33,7 +33,7 @@ for(const script of scripts){
   new vm.Script(fs.readFileSync(path.join(root,script),'utf8'),{filename:script})
     .runInContext(ctx,{timeout:15000});
 }
-assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1632);
+assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1633);
 assert.ok(app.innerHTML.includes('hero-copy'), 'New home header not rendered');
 assert.ok(app.innerHTML.includes('hero-tags'), 'Home benefits not rendered');
 assert.ok(app.innerHTML.includes('search-exams'), 'Search removed');
@@ -48,4 +48,4 @@ assert.ok(!app.innerHTML.includes('timer-toggle'), 'Timer controls shown');
 vm.runInContext('S.st={80:{a:"B",c:1,ok:true}};S.i=79;quiz()',ctx);
 assert.ok(app.innerHTML.includes('assets/ecg-iar-2026-80.png'), 'ECG image removed');
 assert.ok(app.innerHTML.includes('1 correctas'), 'Correct answer score broken');
-console.log('PASS Medical Premium: 1632 questions, home, mobile CSS, exam navigation, scoring, ECG and no timer');
+console.log('PASS Medical Premium: 1633 questions, home, mobile CSS, exam navigation, scoring, ECG and no timer');
