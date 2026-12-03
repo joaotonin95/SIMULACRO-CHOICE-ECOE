@@ -156,7 +156,7 @@ for (const [page,n,answer] of [[61,266,"D"],[61,269,"D"],[62,274,"D"],[65,287,"C
 assert.ok(reviews.length >= 788);
 
 // Reutilización estricta: la prueba anterior verifica igualdad de enunciado y todas las opciones.
-const exactCopies=reviews.filter(r=>r.exactDuplicate===true);
+const exactCopies=reviews.filter(r=>r.exactDuplicate===true&&!r.reusedReview);
 for(const r of exactCopies){const [p,n]=r.sourceQuestion.split(':').map(Number);const s=reviews.find(x=>x.page===p&&x.n===n);assert.ok(s&&s.referenceChecked&&!s.variant&&!s.adapted&&!s.incomplete);assert.equal(r.answer,s.answer);assert.deepEqual(r.wrong,s.wrong);assert.equal(r.url,s.url);}
 console.log('LUTIPS copias exactas adicionales: '+exactCopies.length+'; total='+reviews.length);
 
@@ -288,3 +288,21 @@ for(const r of batch28){
  assert.ok(r.referenceChecked);
 }
 console.log('LUTIPS lote 28: '+batch28.length+' revisiones; total='+indexed.length+'; pendientes='+(indexed.length-reviews.length));
+
+// Lote 29 y reutilización exacta V2: equivalencia textual, trazabilidad y cobertura.
+const batch29=reviews.filter(r=>r.variant==='estudio-lote29');
+assert.equal(batch29.length,13);
+for(const r of batch29){const q=indexed.find(q=>q.id===r.questionId);assert.ok(q&&q.stem===r.originalReview.stem);assert.equal(r.status,'validado');assert.ok(r.referenceChecked);assert.equal(Object.keys(r.wrong).length,r.options.length-1);}
+const reused=reviews.filter(r=>r.reusedReview===true);
+assert.equal(ctx.window.LUTIPS_EXACT_REUSE_V2.length,reused.length);
+for(const r of reused){
+ const [p,n]=r.sourceQuestion.split(':').map(Number);
+ const source=reviews.find(x=>x.page===p&&x.n===n);
+ const q=indexed.find(q=>q.id===r.questionId);
+ assert.ok(source&&q&&source.referenceChecked&&!source.reusedReview&&!source.exactDuplicate&&!source.adapted&&!source.incomplete);
+ assert.equal(r.answer,source.answer);assert.equal(r.stem,source.stem);assert.equal(r.why,source.why);assert.equal(r.url,source.url);assert.equal(r.verified,source.verified);
+ assert.deepEqual(r.options,source.options);assert.deepEqual(r.wrong,source.wrong);
+ if(source.variant){assert.equal(r.variant,'version-estudio-duplicado-exacto');assert.equal(r.originalReview.stem,q.stem);assert.deepEqual(r.originalReview.options,q.options);}
+}
+const covered=indexed.filter(q=>reviews.some(r=>r.status==='validado'&&(r.questionId?r.questionId===q.id:r.page===q.page&&r.n===q.number))).length;
+console.log('LUTIPS lote 29: '+batch29.length+' revisiones; duplicados adicionales V2='+reused.length+'; validados='+covered+'; pendientes='+(indexed.length-covered));
