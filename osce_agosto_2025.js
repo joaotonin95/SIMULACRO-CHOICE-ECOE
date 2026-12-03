@@ -437,12 +437,12 @@ EX.push({
     },
     {
       "n": 23,
-      "q": "Un paciente de 55 años con diagnóstico reciente de tuberculosis pulmonar comienza tratamiento con rifampicina, isoniazida, pirazinamida y etambutol. A las 3 semanas presenta ictericia, náuseas y elevación marcada de las transaminasas. Se suspende drogas hepatotóxicas y se confirma hepatitis medicamentosa. Tras la normalización de la función hepática, se decide reintroducir el tratamiento en forma escalonada, vigilando la hepatotoxicidad. Si la hepatitis fue grave y el equipo decide no reintroducir pirazinamida, ¿qué estrategia secuencial es apropiada? [Adaptada para estudio; original conservado.]",
+      "q": "Un paciente de 55 años con diagnóstico reciente de tuberculosis pulmonar comienza tratamiento con rifampicina, isoniazida, pirazinamida y etambutol. A las 3 semanas presenta ictericia, náuseas y elevación marcada de las transaminasas. Se suspende drogas hepatotóxicas y se confirma hepatitis medicamentosa. Tras la normalización de la función hepática, se decide reintroducir el tratamiento en forma escalonada, vigilando la hepatotoxicidad. ¿Cuál es la secuencia correcta para reintroducir los fármacos hepatotóxicos en este paciente?",
       "o": [
         "Rifampicina, isoniazida, pirazinamida",
         "Isoniazida, rifampicina, pirazinamida",
         "Pirazinamida, rifampicina, isoniazida",
-        "Etambutol y rifampicina, luego isoniazida si se tolera; ajustar duración según programa TB"
+        "Etambutol, rifampicina, isoniazida"
       ],
       "originalQuestion": {
         "q": "Un paciente de 55 años con diagnóstico reciente de tuberculosis pulmonar comienza tratamiento con rifampicina, isoniazida, pirazinamida y etambutol. A las 3 semanas presenta ictericia, náuseas y elevación marcada de las transaminasas. Se suspende drogas hepatotóxicas y se confirma hepatitis medicamentosa. Tras la normalización de la función hepática, se decide reintroducir el tratamiento en forma escalonada, vigilando la hepatotoxicidad. ¿Cuál es la secuencia correcta para reintroducir los fármacos hepatotóxicos en este paciente?",
@@ -453,7 +453,7 @@ EX.push({
           "Etambutol, rifampicina, isoniazida"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-q23-v2"
     },
     {
       "n": 24,
@@ -2309,15 +2309,15 @@ KEY["osce-agosto-2025"]={
     "verifiedOn": "2026-12-03"
   },
   "23": {
-    "a": "D",
-    "why": "Tras resolución de hepatitis, reintroducir bajo supervisión los fármacos de forma secuencial según protocolo, habitualmente rifampicina con etambutol y luego isoniazida. En hepatitis grave puede omitirse pirazinamida; no hay una secuencia universal de los tres hepatotóxicos.",
+    "a": "A",
+    "why": "La mejor respuesta del choice original, siguiendo la secuencia clásica ATS/CDC/IDSA, es rifampicina, luego isoniazida y, si está indicada y es segura, pirazinamida al final. Se controla el hepatograma antes de agregar cada fármaco. Importante: las Pautas técnicas de tuberculosis en la Argentina (2026, p. 138) distinguen el patrón hepatocelular (rifampicina primero) del colestásico (isoniazida primero), con controles cada 5–7 días. Si la hepatotoxicidad fue moderada o grave y se toleran rifampicina e isoniazida, no se reintroduce pirazinamida y se recomienda un esquema de 9 meses. El enunciado original no especifica patrón ni magnitud exacta de la lesión, por lo que A es la mejor clave clásica, no una regla universal ni una orden de reintroducir pirazinamida en este paciente.",
     "o": {
-      "A": "No contempla la decisión de omitir pirazinamida tras lesión grave.",
-      "B": "No representa el esquema secuencial propuesto con rifampicina inicial y etambutol.",
-      "C": "No se prioriza pirazinamida tras hepatitis grave."
+      "B": "Isoniazida primero no corresponde a la secuencia clásica de ATS/CDC/IDSA ante injuria hepatocelular, aunque sí puede corresponder al patrón colestásico según la guía argentina de 2026; el original no aclara ese patrón.",
+      "C": "Pirazinamida es la más hepatotóxica de las tres y no se prioriza su reintroducción.",
+      "D": "Etambutol tiene escasa hepatotoxicidad y puede integrar un esquema alternativo, pero no es uno de los tres fármacos hepatotóxicos cuya secuencia pregunta el enunciado. Omitir pirazinamida puede ser apropiado según gravedad."
     },
-    "src": "WHO TB Knowledge Sharing: drug safety",
-    "src_url": "https://tbksp.who.int/en/node/1272",
+    "src": "ATS/CDC/IDSA, Treatment of Drug-Susceptible Tuberculosis (2016), Hepatotoxicity; Pautas técnicas de tuberculosis en la Argentina (2026), p. 138: https://panel.aam.org.ar/img_up/24042026.0.pdf#page=138",
+    "src_url": "https://www.idsociety.org/practice-guideline/treatment-of-drug-susceptible-tb/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:23",
