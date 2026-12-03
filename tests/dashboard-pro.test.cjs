@@ -49,8 +49,8 @@ const ctx=vm.createContext({
 for(const m of html.matchAll(/<script\s+src=["']([^"']+)["'][^>]*><\/script>/gi)){
  new vm.Script(fs.readFileSync(path.join(root,m[1]),'utf8'),{filename:m[1]}).runInContext(ctx,{timeout:15000});
 }
-assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1532);
-assert.equal(vm.runInContext('EX.length',ctx),32);
+assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1632);
+assert.equal(vm.runInContext('EX.length',ctx),33);
 for(const token of ['dash-shell','dash-sidebar','dash-nav','search-exams','data-e=','data-y=']){
  assert.ok(app.innerHTML.includes(token),'Home missing '+token);
 }
@@ -74,5 +74,8 @@ vm.runInContext('home()',ctx);
 assert.ok(app.innerHTML.includes('88 preguntas · 1 respondidas'),'Saved progress missing from exam library');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume/,'Removed resume card returned');
 assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
-assert.ok(app.innerHTML.includes('1.532')===false || app.innerHTML.includes('1532'),'Unexpected question count format');
-console.log('PASS Dashboard Pro 2.0: 1532 questions, 32 exams, sidebar, library link, scoring, ECG, persistence and no timer');
+assert.ok(app.innerHTML.includes('1.632')===false || app.innerHTML.includes('1632'),'Unexpected question count format');
+console.log('PASS Dashboard Pro 2.0: 1632 questions, 33 exams, sidebar, library link, scoring, ECG, persistence and no timer');
+
+vm.runInContext('S.year=2025;home()',ctx);assert.match(app.innerHTML,/data-e="osce-agosto-2025"/);
+vm.runInContext('openExam("osce-agosto-2025");S.st={1:{a:"A",c:1}};save();quiz()',ctx);assert.equal(JSON.parse(storage.get('sim:osce-agosto-2025'))[1].a,'A');
