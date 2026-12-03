@@ -6,7 +6,7 @@ EX.push({
   "qs": [
     {
       "n": 1,
-      "q": "Un paciente de 28 años es traído a la guardia tras ser hallado inconsciente en su domicilio. Pupilas mióticas, bradicardia, y respuesta parcial al estímulo doloroso. Se administró naloxona IV con recuperación inmediata. A los 25 minutos vuelve a deprimirse el sensorio. ¿Cuál es la conducta más adecuada?",
+      "q": "Un paciente de 28 años es traído a la guardia tras ser hallado inconsciente en su domicilio. Pupilas mióticas, bradicardia, y respuesta parcial al estímulo doloroso. Se administró naloxona IV con recuperación inmediata. A los 25 minutos vuelve a deprimirse el sensorio. ¿Cuál es la conducta más adecuada? Tras un nuevo bolo IV recupera ventilación espontánea adecuada y protege la vía aérea. [Adaptada para estudio; original conservado.]",
       "o": [
         "Iniciar infusión continua de naloxona",
         "Intubación y UTI",
@@ -21,11 +21,12 @@ EX.push({
           "Administrar una nueva dosis de naloxona por vía intramuscular",
           "Observación en la guardia por 1 hora"
         ]
-      }
+      },
+      "reviewVersion": "osce25-dic26"
     },
     {
       "n": 2,
-      "q": "Una paciente de 32 años ingresa por vómitos, tinnitus y taquipnea. Refiere haber ingerido múltiples comprimidos de aspirina en un intento autolítico. GSA: pH 7.5, HCO3- 14, PCO2 22 mmHg. ¿Cuál es la interpretación ácido básica? [Adaptada para estudio; original conservado.]",
+      "q": "Una paciente de 32 años ingresa por vómitos, tinnitus y taquipnea. Refiere haber ingerido múltiples comprimidos de aspirina en un intento autolítico. GSA: pH 7,43, HCO3- 14, PCO2 22 mmHg. ¿Cuál es la interpretación ácido básica? [Adaptada para estudio; original conservado.]",
       "o": [
         "Acidosis metabólica con compensación respiratoria",
         "Trastorno mixto: alcalosis respiratoria + acidosis metabólica.",
@@ -475,7 +476,7 @@ EX.push({
     },
     {
       "n": 25,
-      "q": "Paciente inmunocomprometido con tuberculosis extrapulmonar confirmada en biopsia de una adenopatía cervical. ¿Cómo se denomina esta localización? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente con VIH e inmunosupresión que presenta adenopatías cervicales crónicas, indoloras, con necrosis central, sin derrame pleural ni síntomas neurológicos u óseos. Se identifica M. tuberculosis en la muestra obtenida. ¿Qué forma extrapulmonar presenta? [Adaptada para estudio; original conservado.]",
       "o": [
         "Tuberculosis ganglionar",
         "Tuberculosis pleural",
@@ -1984,8 +1985,8 @@ KEY["osce-agosto-2025"]={
       "C": "Una dosis IM aislada no asegura control sostenido en recaídas.",
       "D": "Una hora de observación es insuficiente con recurrencia."
     },
-    "src": "Merck Manual Professional: Opioid toxicity and withdrawal",
-    "src_url": "https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/opioid-toxicity-and-withdrawal",
+    "src": "Merck Manual Professional: opioid toxicity and withdrawal",
+    "src_url": "https://www.merckmanuals.com/professional/psychiatric-disorders/opioid-use-disorder/opioid-toxicity-and-withdrawal",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:1",
@@ -1993,7 +1994,7 @@ KEY["osce-agosto-2025"]={
   },
   "2": {
     "a": "B",
-    "why": "Con bicarbonato 14, la fórmula de Winter predice PCO2 29±2 mmHg. La PCO2 de 22 es inferior: alcalosis respiratoria adicional a acidosis metabólica, típica de salicilatos.",
+    "why": "Con bicarbonato 14, la fórmula de Winter predice PCO2 29±2 mmHg. La PCO2 de 22 es inferior: alcalosis respiratoria adicional a acidosis metabólica, típica de salicilatos. Se ajusta el pH original para que sea congruente con la ecuación de Henderson-Hasselbalch.",
     "o": {
       "A": "La PCO2 es menor que la compensación esperada.",
       "C": "No hay acidosis respiratoria: el CO2 está bajo.",
@@ -2014,8 +2015,8 @@ KEY["osce-agosto-2025"]={
       "C": "Sepsis es diferencial urgente, pero no se documenta shock y el patrón orienta a HLH.",
       "D": "No explica adecuadamente pancitopenia y marcada hiperferritinemia."
     },
-    "src": "Recommendations for management of HLH in adults, Blood 2019",
-    "src_url": "https://doi.org/10.1182/blood.2018894618",
+    "src": "HiHASC consensus guideline, diagnosis of adult HLH 2023",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/38258680/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:3",
@@ -2030,7 +2031,7 @@ KEY["osce-agosto-2025"]={
       "D": "La pérdida cerebral de sal suele causar hipovolemia y contexto neurológico."
     },
     "src": "Merck Manual Professional: SIADH",
-    "src_url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/syndrome-of-inappropriate-adh-secretion-siadh",
+    "src_url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/syndrome-of-inappropriate-adh-secretion-siadh",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:4",
@@ -2300,8 +2301,8 @@ KEY["osce-agosto-2025"]={
       "C": "Inhibe ARN polimerasa dependiente de ADN.",
       "D": "Inhibe arabinosiltransferasas de pared celular."
     },
-    "src": "WHO consolidated guidelines tuberculosis treatment",
-    "src_url": "https://www.who.int/teams/global-tuberculosis-programme/tb-reports",
+    "src": "Sirturo prescribing information: mechanism of action",
+    "src_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:22",
@@ -2339,14 +2340,14 @@ KEY["osce-agosto-2025"]={
   },
   "25": {
     "a": "A",
-    "why": "La TB ganglionar es una presentación extrapulmonar frecuente; adenopatía cervical crónica obliga a considerar TB y obtener muestra para microbiología e histología. La frecuencia relativa varía según población.",
+    "why": "La tuberculosis ganglionar es una forma extrapulmonar frecuente en personas con VIH. Adenopatías cervicales crónicas con necrosis y confirmación microbiológica en la muestra apoyan el diagnóstico. La frecuencia relativa de localizaciones varía según población y grado de inmunosupresión.",
     "o": {
       "B": "Afecta pleura y suele producir derrame.",
       "C": "Afecta SNC, con cefalea y signos meníngeos.",
       "D": "Afecta huesos/articulaciones; no explica el síndrome ganglionar aislado."
     },
-    "src": "WHO consolidated guidelines tuberculosis treatment",
-    "src_url": "https://www.who.int/teams/global-tuberculosis-programme/tb-reports",
+    "src": "CDC clinical overview of tuberculosis disease",
+    "src_url": "https://www.cdc.gov/tb/hcp/clinical-overview/tuberculosis-disease.html",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:25",
@@ -2510,8 +2511,8 @@ KEY["osce-agosto-2025"]={
       "C": "No explica el descenso amigdalino con siringe como hallazgo principal.",
       "D": "No explica los hallazgos estructurales y cerebelosos."
     },
-    "src": "Congress of Neurological Surgeons Chiari guideline: diagnosis 2023",
-    "src_url": "https://www.cns.org/guidelines/browse-guidelines-detail/1-diagnosis",
+    "src": "CNS Chiari malformation guideline 2023, diagnosis",
+    "src_url": "https://www.cns.org/guidelines/browse-guidelines-detail/1-imaging",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:36",
@@ -2795,8 +2796,8 @@ KEY["osce-agosto-2025"]={
       "C": "Oxígeno crónico requiere hipoxemia grave documentada.",
       "D": "Antibióticos no son rutinarios en EPOC estable."
     },
-    "src": "GOLD COPD strategy",
-    "src_url": "https://goldcopd.org/",
+    "src": "GOLD 2027 report (published November 2026)",
+    "src_url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:55",
