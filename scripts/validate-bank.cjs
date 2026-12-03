@@ -40,6 +40,11 @@ for (const exam of EX) {
     if (seen.has(q.n)) problems.push('Número duplicado: ' + id);
     seen.add(q.n);
     const k = KEY[exam.id]?.[q.n];
+    if(q.reviewVersion==='original-restored-2026-12-03' && k?.status==='provisional'){
+      if(k.a!==null||k.calificable!==false||!k.why||!Array.isArray(q.o))problems.push('Restauración pendiente inválida: '+id);
+      if(q.sourceFidelity&&(!q.originalQuestion||q.q!==q.originalQuestion.q||JSON.stringify(q.o)!==JSON.stringify(q.originalQuestion.o)))problems.push('Texto original alterado: '+id);
+      continue;
+    }
     if(id==='iar-2026-completo:6' && q.sourceFidelity){
       if(q.o.length!==0||k?.a!==null||k?.calificable!==false||k?.status!=='discutible'||!k?.why||!k?.src_url) problems.push('Fuente incompleta inválida: '+id);
       continue;
