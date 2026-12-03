@@ -67,10 +67,23 @@ function restoredPending(id,item,key) {
   assert.ok(Object.hasOwn(key,'previousAdaptedReview') && key.why,id);
   return true;
 }
+// Explicit expected keys for independent reviews of restored original questions.
+const originalRevalidated={"diciembre-2024:1":"A","diciembre-2024:4":"C","diciembre-2024:10":"A","diciembre-2024:9":"A","diciembre-2024:11":"A","diciembre-2024:14":"B","diciembre-2024:16":"A","diciembre-2024:19":"C","febrero-2024:1":"C","diciembre-2024:7":"D","diciembre-2024:8":"D","diciembre-2024:12":"A","diciembre-2024:13":"B","febrero-2024:5":"A","febrero-2024:6":"C","diciembre-2024:31":"B","diciembre-2024:39":"A","febrero-2024:20":"C","febrero-2024:21":"C","febrero-2024:23":"D","diciembre-2024:33":"A","diciembre-2024:36":"A","febrero-2024:15":"B","febrero-2024:16":"A","febrero-2024:18":"B","febrero-2024:2":"B","febrero-2024:3":"A","febrero-2024:4":"D","febrero-2024:17":"C","febrero-2024:19":"C","febrero-2024:22":"D","febrero-2024:24":"C","diciembre-2024:32":"C","diciembre-2024:40":"B","diciembre-2024:42":"A"};
+for(const [id,answer] of Object.entries(originalRevalidated)){
+ const {item,key}=publishedBySource.get(id);
+ assert.equal(item.q,item.originalQuestion.q,id);
+ assert.deepEqual(Array.from(item.o),Array.from(item.originalQuestion.o),id);
+ assert.equal(key.a,answer,id);
+ assert.equal(key.originalId,id);assert.equal(key.verifiedOn,'2026-12-03',id);
+ assert.equal(key.calificable,true,id);assert.equal(key.status,'fundamentada',id);
+ assert.match(key.src_url,/^https:\/\//);assert.ok(key.why.trim()&&key.src.trim(),id);
+ assert.deepEqual(Object.keys(key.o).sort(),Array.from(item.o,(_,i)=>'ABCDE'[i]).filter(l=>l!==answer),id);
+ assert.ok(Object.values(key.o).every(v=>v.trim()),id);
+}
 for (const [examId, n, stem, options, key] of beforeOverrides) {
   const {item: actual, key: finalKey} = publishedBySource.get(examId + ':' + n);
   if(restoredPending(examId+':'+n,actual,finalKey)) continue;
-  if(examId==='diciembre-2024'&&n===1){assert.equal(actual.q,actual.originalQuestion.q);assert.deepEqual(Array.from(actual.o),Array.from(actual.originalQuestion.o));assert.equal(finalKey.a,'A');continue;}
+  if(Object.hasOwn(originalRevalidated,examId+':'+n))continue;
   if(actual.reviewVersion==='original-restored-2026-12-03'){const original=actual.sourceFidelity?actual.originalQuestion:originalsById.get(examId+':'+n);assert.equal(actual.q,original.q);assert.deepEqual(Array.from(actual.o),Array.from(original.o));}
   else assert.equal(actual.q, stem, key.originalId);
   if(actual.reviewVersion!=='original-restored-2026-12-03') assert.deepEqual(Array.from(actual.o), options, key.originalId);
@@ -617,7 +630,8 @@ const answerBlock = [
   ['iar-agosto-2026', 100, 'A', '2026-12-02', 'iar-agosto-2026:100']
 ];
 assert.equal(answerBlock.length, 1451);
-for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
+for (const [examId, n, originalAnswer, verifiedOn = '2026-11-27', originalId = examId + ':' + n] of answerBlock) {
+  const answer=originalRevalidated[examId+':'+n]||originalAnswer;
   const selected = vm.runInContext('EX.find(e => e.id === "' + examId + '")', context);
   const index = selected.qs.findIndex(item => item.n === n);
   const item = selected.qs[index];
@@ -649,7 +663,7 @@ for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + 
     }
     continue;
   }
-  assert.equal(correction.verifiedOn, examId==='diciembre-2024'&&n===1?'2026-12-03':verifiedOn);
+  assert.equal(correction.verifiedOn, Object.hasOwn(originalRevalidated,examId+':'+n)?'2026-12-03':verifiedOn);
   assert.equal(correction.a, answer, correction.originalId);
   assert.match(correction.src_url, /^https:\/\//);
   assert.equal(Object.keys(correction.o).length, item.o.length - 1);
