@@ -128,6 +128,19 @@ for(const item of officialFebruary){
 exam.qs.sort((a,b)=>a.n-b.n);
 }
 
+// Revalidaciones específicas sobre las alternativas originales.
+{
+const reviewed=[
+['diciembre-2024',4,'C','La disfagia, regurgitación y el estrechamiento distal en cola de ratón sugieren acalasia. La manometría confirma el diagnóstico y la endoscopia descarta pseudoacalasia.',{A:'El espasmo distal no explica típicamente la falta de apertura del esfínter inferior con cola de ratón.',B:'Un divertículo por tracción no explica el patrón radiológico distal.',D:'La hernia hiatal no explica la obstrucción funcional característica.'},'ACG Clinical Guidelines: Diagnosis and Management of Achalasia','https://doi.org/10.14309/AJG.0000000000000731'],
+['diciembre-2024',10,'A','La vigilancia ecográfica y el control de factores de riesgo son la mejor alternativa disponible para un aneurisma infrarrenal asintomático de 40 mm. La guía ACC/AHA indica generalmente vigilancia anual en varones de 4,0–4,9 cm, no necesariamente semestral como dice la opción.',{B:'No se indica cirugía urgente sin síntomas atribuibles al aneurisma o sospecha de rotura.',C:'No se requiere TC urgente sistemática en un aneurisma asintomático bien medido por ecografía.',D:'El diámetro aislado de 40 mm no alcanza el umbral habitual de reparación electiva en varones.'},'ACC/AHA 2022 Guideline for the Diagnosis and Management of Aortic Disease','https://pmc.ncbi.nlm.nih.gov/articles/PMC10784847/']
+];
+for(const [id,n,a,why,o,src,src_url] of reviewed){
+const q=EX.find(e=>e.id===id).qs.find(q=>q.n===n);
+const old=KEY[id][n];
+KEY[id][n]={...old,a,why,o,src,src_url,verifiedOn:'2026-12-03',originalId:id+':'+n,status:'fundamentada',calificable:true,sourceFidelity:true};
+}
+}
+
 // Reúne las importaciones sin cambiar la identidad de las respuestas guardadas.
 const pdfArea = [null, 1, 4, 11, 7, 14, 9, 10, 17, 8, 6, 3, 12, 11];
 const specialtySources = new Map();
