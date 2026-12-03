@@ -724,17 +724,20 @@ assert.equal(osce.qs.reduce((n,q)=>n+q.o.length,0),401);
 const osceKeys=finalKeys[osce.id];
 const osce19=osce.qs.find(q=>q.n===19);assert.equal(osce19.q,osce19.originalQuestion.q);assert.deepEqual(Array.from(osce19.o),Array.from(osce19.originalQuestion.o));assert.equal(osceKeys[19].a,'C');assert.match(osceKeys[19].why,/cirrosis/);
 assert.equal(Object.keys(osceKeys).length,100);
+assert.deepEqual(Array.from(osceKeys[2].acceptedAnswers),['B','C']);
+assert.equal(osceKeys[61].a,'C');assert.equal(osceKeys[67].a,'B');assert.equal(osceKeys[83].a,'A');
 for(const [i,q] of osce.qs.entries()){
  const k=osceKeys[q.n];assert.ok(q.q.trim()&&q.o.every(o=>o.trim()));
  assert.ok(q.originalQuestion.q&&q.originalQuestion.o.length>=4);
+ assert.equal(q.q,q.originalQuestion.q,'Original stem '+q.n);assert.deepEqual(Array.from(q.o),Array.from(q.originalQuestion.o),'Original alternatives '+q.n);
  assert.equal(k.originalId,osce.id+':'+q.n);assert.equal(k.status,'fundamentada');assert.equal(k.calificable,true);
  assert.ok(k.why.trim()&&k.src.trim());assert.equal(new URL(k.src_url).protocol,'https:');
  const letters=Array.from(q.o,(_,j)=>'ABCDE'[j]);assert.ok(letters.includes(k.a));
  assert.deepEqual(Object.keys(k.o).sort(),letters.filter(l=>l!==k.a));assert.ok(Object.values(k.o).every(v=>v.trim()));
  for(const l of letters){
   vm.runInContext('S.ex=EX.find(e=>e.id==="osce-agosto-2025");S.year=2025;S.i='+i+';S.st={'+q.n+':{a:"'+l+'",c:1}};quiz()',context);
-  assert.ok(appElement.innerHTML.includes(l===k.a?'>Correcto.':'>Incorrecto.'),k.originalId+' '+l);
-  assert.equal((appElement.innerHTML.match(/class="opt(?: sel)? ok"/g)||[]).length,1);
+  assert.ok(appElement.innerHTML.includes((k.acceptedAnswers||[k.a]).includes(l)?'>Correcto.':'>Incorrecto.'),k.originalId+' '+l);
+  assert.equal((appElement.innerHTML.match(/class="opt(?: sel)? ok"/g)||[]).length,(k.acceptedAnswers||[k.a]).length);
  }
 }
 vm.runInContext('S.year=2025;home()',context);
