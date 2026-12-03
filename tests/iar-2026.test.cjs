@@ -80,6 +80,11 @@ const summary = vm.runInContext(`(() => {
         failures.push(exam.id + ':' + question.n + ' missing key');
         continue;
       }
+      if (exam.id === 'iar-2026-completo' && [6,20,54,67,71,83,87].includes(question.n)) {
+        if (key.calificable!==false || key.status!=='discutible' || !key.sourceFidelity || !key.why || !key.src_url) failures.push(exam.id+':'+question.n+' invalid source exception');
+        if (question.n===6 && (question.o.length!==0 || key.a!==null)) failures.push('IAR 6 must preserve missing alternatives');
+        continue;
+      }
       if (!Array.isArray(question.o) || question.o.length < 2 || question.o.length > 5) {
         failures.push(exam.id + ':' + question.n + ' invalid options');
         continue;
@@ -117,7 +122,7 @@ for (const question of exam.qs) {
 }
 
 assert.equal(vm.runInContext('needsReview(KEY["iar-2026-completo"][3])', context), false);
-assert.equal(vm.runInContext('needsReview(KEY["iar-2026-completo"][6])', context), false);
+assert.equal(vm.runInContext('needsReview(KEY["iar-2026-completo"][6])', context), true);
 assert.equal(vm.runInContext('needsReview(KEY["iar-2026-completo"][80])', context), false);
 
 // Saved legacy flags must never override the current answer key.
@@ -132,7 +137,7 @@ assert.ok(appElement.innerHTML.includes('assets/ecg-iar-2026-80.png'));
 vm.runInContext('S.st={3:{a:"C",c:1,ok:true}}; S.i=2; quiz()', context);
 assert.ok(appElement.innerHTML.includes('assets/ecg-iar-2026-03.webp'));
 
-console.log('PASS: 1632 questions; 22 specialties; all items scorable; IAR 2026 source URLs; UI scoring.');
+console.log('PASS: 1632 questions; 22 specialties; IAR source exceptions explicitly excluded; IAR 2026 source URLs; UI scoring.');
 
 // Check the active April questions after app.js has applied its later overrides.
 const april = vm.runInContext('EX.find(e => e.id === "abril-2022")', context);
@@ -601,6 +606,31 @@ for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + 
   const item = selected.qs[index];
   const correction = vm.runInContext('KEY["' + examId + '"][' + n + ']', context);
   assert.equal(correction.originalId, originalId);
+  if(examId==='iar-2026-completo'){
+    assert.ok(item.sourceFidelity&&correction.sourceFidelity);
+    assert.equal(item.q,item.originalQuestion.q);
+    assert.deepEqual(Array.from(item.o),Array.from(item.originalQuestion.o));
+    assert.match(correction.src_url,/^https:\/\//);
+    const expected={8:'C',64:'D'};
+    if([6,20,54,67,71,83,87].includes(n)){
+      assert.equal(correction.calificable,false);assert.equal(correction.status,'discutible');
+      if(n===6){assert.equal(item.o.length,0);assert.equal(correction.a,null);}
+      else {assert.ok(item.o['ABCD'.indexOf(correction.a)]);assert.equal(Object.keys(correction.o).length,3);}
+      vm.runInContext('S.ex=EX.find(e=>e.id==="iar-2026-completo");S.i='+index+';S.st={'+n+':{a:"A",c:1}};quiz()',context);
+      assert.ok(appElement.innerHTML.includes('sin puntuación definitiva'));
+      assert.equal((appElement.innerHTML.match(/class="opt(?: sel)? ok"/g)||[]).length,0);
+      continue;
+    }
+    assert.equal(correction.a,expected[n]||answer,originalId);
+    assert.equal(correction.calificable,true);
+    assert.equal(Object.keys(correction.o).length,item.o.length-1);
+    for(const [i] of item.o.entries()){
+      const letter='ABCD'[i];assert.ok(letter===correction.a?correction.why:correction.o[letter]);
+      vm.runInContext('S.ex=EX.find(e=>e.id==="iar-2026-completo");S.i='+index+';S.st={'+n+':{a:"'+letter+'",c:1}};quiz()',context);
+      assert.ok(appElement.innerHTML.includes(letter===correction.a?'>Correcto.':'>Incorrecto.'),originalId);
+    }
+    continue;
+  }
   assert.equal(correction.verifiedOn, verifiedOn);
   assert.equal(correction.a, answer, correction.originalId);
   assert.match(correction.src_url, /^https:\/\//);
@@ -627,6 +657,7 @@ for (const [id, {item, key}] of legacyPublished) {
   assert.equal(new URL(key.src_url).protocol, 'https:', id);
   assert.ok(key.src.trim() && key.why.trim(), id);
   const letters = Array.from(item.o, (_, i) => 'ABCDE'[i]);
+  if(id==='iar-2026-completo:6'){assert.equal(letters.length,0);assert.equal(key.a,null);assert.equal(key.calificable,false);continue;}
   assert.ok(letters.includes(key.a), id);
   assert.deepEqual(Object.keys(key.o).sort(), letters.filter(letter => letter !== key.a), id);
   assert.ok(Object.values(key.o).every(reason => reason.trim()), id);
@@ -645,7 +676,8 @@ const legacyAdaptations = [
 ];
 assert.equal(new Set(legacyAdaptations).size, 35);
 for (const id of legacyAdaptations) {
-  assert.match(publishedBySource.get(id).item.q, /adaptad[ao]|reformulad[ao]|reconstruid[ao]/i, id);
+  if(id.startsWith('iar-2026-completo:'))assert.ok(publishedBySource.get(id).item.sourceFidelity,id);
+  else assert.match(publishedBySource.get(id).item.q, /adaptad[ao]|reformulad[ao]|reconstruid[ao]/i, id);
 }
 console.log('PASS: cobertura exacta de 1532 IDs originales, incluidas 35 adaptaciones legadas.');
 
@@ -673,3 +705,10 @@ vm.runInContext('S.year=2025;home()',context);
 assert.match(appElement.innerHTML,/data-e="osce-agosto-2025"/);
 assert.match(appElement.innerHTML,/100 preguntas · 0 respondidas/);
 console.log('PASS: OSCE Agosto 2025, 100 preguntas calificables, 401 alternativas explicadas, originales conservados.');
+
+const iarOriginal=vm.runInContext('EX.find(e=>e.id==="iar-2026-completo")',context);
+assert.equal(iarOriginal.qs.filter(q=>q.sourceFidelity).length,88);
+assert.equal(iarOriginal.qs.filter(q=>finalKeys[iarOriginal.id][q.n].calificable).length,81);
+assert.equal(iarOriginal.qs.find(q=>q.n===8).o[1],'Pirimetamina + sulfadiazina + ácido fólico');
+assert.equal(iarOriginal.qs.find(q=>q.n===64).o[3],'Dehiscencia laparotómica incompleta');
+console.log('PASS IAR: 88 originales, 81 calificables y 7 excepciones explícitas; no se inventan alternativas de la pregunta 6.');
