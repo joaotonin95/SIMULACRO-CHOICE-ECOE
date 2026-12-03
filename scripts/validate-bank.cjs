@@ -42,16 +42,9 @@ for (const exam of EX) {
     const k = KEY[exam.id]?.[q.n];
     if (!Array.isArray(q.o) || q.o.length < 2 || q.o.length > 5)
       problems.push('Alternativas inválidas: ' + id);
-    // Pending items are permitted only in this explicitly newly imported exam.
-    // Once graded, they must satisfy the same strict evidence requirements as all other items.
-    if (exam.id === 'osce-agosto-2025' && k?.calificable === false) {
-      if (!['provisional','discutible'].includes(k.status) || !k.why?.trim() || !k.src?.trim() ||
-          (k.a !== null && !(q.o || []).some((_,i)=>'ABCDE'[i]===k.a)))
-        problems.push('Importación provisional inválida: ' + id);
-      continue;
-    }
     if (!k || !'ABCDE'.includes(k.a || '-') || !(q.o || []).some((_, i) => 'ABCDE'[i] === k.a))
       problems.push('Clave inválida: ' + id);
+    if (exam.id === 'osce-agosto-2025' && (k?.calificable !== true || k?.status !== 'fundamentada')) problems.push('OSCE sin validación: ' + id);
     if (!k?.why?.trim()) problems.push('Sin explicación correcta: ' + id);
     if (!k?.src_url?.startsWith('https://')) problems.push('Sin URL bibliográfica: ' + id);
     for (let i = 0; i < (q.o || []).length; i++) {
