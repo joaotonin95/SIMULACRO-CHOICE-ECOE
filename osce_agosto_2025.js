@@ -6,7 +6,7 @@ EX.push({
   "qs": [
     {
       "n": 1,
-      "q": "Un paciente de 28 años es traído a la guardia tras ser hallado inconsciente en su domicilio. Pupilas mióticas, bradicardia, y respuesta parcial al estímulo doloroso. Se administró naloxona IV con recuperación inmediata. A los 25 minutos vuelve a deprimirse el sensorio. ¿Cuál es la conducta más adecuada? Tras un nuevo bolo IV recupera ventilación espontánea adecuada y protege la vía aérea. [Adaptada para estudio; original conservado.]",
+      "q": "Un paciente de 28 años es traído a la guardia tras ser hallado inconsciente en su domicilio. Pupilas mióticas, bradicardia, y respuesta parcial al estímulo doloroso. Se administró naloxona IV con recuperación inmediata. A los 25 minutos vuelve a deprimirse el sensorio. ¿Cuál es la conducta más adecuada?",
       "o": [
         "Iniciar infusión continua de naloxona",
         "Intubación y UTI",
@@ -22,15 +22,15 @@ EX.push({
           "Observación en la guardia por 1 hora"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 2,
-      "q": "Una paciente de 32 años ingresa por vómitos, tinnitus y taquipnea. Refiere haber ingerido múltiples comprimidos de aspirina en un intento autolítico. GSA: pH 7,43, HCO3- 14, PCO2 22 mmHg. ¿Cuál es la interpretación ácido básica? [Adaptada para estudio; original conservado.]",
+      "q": "Una paciente de 32 años ingresa por vómitos, tinnitus y taquipnea. Refiere haber ingerido múltiples comprimidos de aspirina en un intento autolítico. GSA: pH 7.5, HCO3- 14, PCO2 22 mmHg. ¿Cuál es la interpretación ácido básica?",
       "o": [
         "Acidosis metabólica con compensación respiratoria",
         "Trastorno mixto: alcalosis respiratoria + acidosis metabólica.",
-        "Acidosis respiratoria con acidosis metabólica",
+        "Trastorno mixto: alcalosis respiratoria + acidosis metabólica",
         "Acidosis respiratoria pura"
       ],
       "originalQuestion": {
@@ -42,7 +42,7 @@ EX.push({
           "Acidosis respiratoria pura"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 3,
@@ -84,7 +84,7 @@ EX.push({
     },
     {
       "n": 5,
-      "q": "Paciente de 22 años con antecedentes de fiebre reumática consulta por disnea progresiva. Al examen: soplo diastólico en foco mitral. Ecocardiograma: engrosamiento de valvas mitrales, área valvular de 0,9 cm². ¿Cuál es la complicación más probable a mediano plazo? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 22 años con antecedentes de fiebre reumática consulta por disnea progresiva. Al examen: soplo diastólico en foco mitral. Ecocardiograma: engrosamiento de valvas mitrales, área valvular de 0.9 cm3. ¿Cuál es la complicación más probable a mediano plazo?",
       "o": [
         "Endocarditis infecciosa",
         "Estenosis mitral",
@@ -100,7 +100,7 @@ EX.push({
           "Hipertensión pulmonar severa"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 6,
@@ -123,9 +123,9 @@ EX.push({
     },
     {
       "n": 7,
-      "q": "Paciente de 72 años con antecedentes de hipertensión, tabaquista e insuficiencia renal crónica presenta dolor abdominal intenso, súbito, desproporcionado al examen físico. ¿Cuál es el diagnóstico más probable? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 72 años con antecedentes de hipertensión, tabaquista e insuficiencia renal crónica presenta dolor abdominal intenso, súbito, desproporcionado al examen físico. ¿Cuál es el diagnóstico más probable?",
       "o": [
-        "Isquemia mesentérica aguda, con riesgo de infarto intestinal",
+        "Infarto intestinal por isquemia mesentérica aguda",
         "Pancreatitis aguda hemorrágica",
         "Colitis isquémica",
         "Úlcera péptica perforada"
@@ -139,7 +139,7 @@ EX.push({
           "Úlcera péptica perforada"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 8,
@@ -200,10 +200,10 @@ EX.push({
     },
     {
       "n": 11,
-      "q": "Paciente de 22 años llega a la guardia agitado, taquicárdico, midriático y con temperatura axilar de 40.5°C tras asistir a una fiesta electrónica. Creatinina 2.4, CPK 12.000. ¿Cuál es el diagnóstico más probable? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 22 años llega a la guardia agitado, taquicárdico, midriático y con temperatura axilar de 40.5°C tras asistir a una fiesta electrónica. Creatinina 2.4, CPK 12.000. ¿Cuál es el diagnóstico más probable?",
       "o": [
-        "Intoxicación por estimulantes simpaticomiméticos con rabdomiólisis",
-        "Intoxicación por anfetaminas adulteradas confirmada por clínica solamente",
+        "Intoxicación por metanfetamina con rabdomiólisis",
+        "Anfetaminas adulteradas",
         "Intoxicación por metadona",
         "Hipertermia maligna",
         "Síndrome serotoninérgico"
@@ -218,11 +218,11 @@ EX.push({
           "Síndrome serotoninérgico"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 12,
-      "q": "Una mujer de 55 años consulta por un cuadro compatible con migraña con aura. Tiene entre sus antecedentes IAM reciente. ¿Cuál de estos fármacos de rescate antimigrañoso es un triptán contraindicado por cardiopatía isquémica? [Adaptada para estudio; original conservado.]",
+      "q": "Una mujer de 55 años consulta por un cuadro compatible con migraña con aura. Tiene entre sus antecedentes IAM reciente. ¿Cuál de los siguientes fármacos antimigrañosos está contraindicado para esta paciente?",
       "o": [
         "Timolol",
         "Sumatriptán",
@@ -238,7 +238,7 @@ EX.push({
           "Propranolol"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 13,
@@ -261,7 +261,7 @@ EX.push({
     },
     {
       "n": 14,
-      "q": "Acude a la consulta una paciente de 70 años por caída de cabello de varias semanas de evolución. Al examen físico se observan pelos finos, largos en la zona frontal y coronilla, regiones temporales, parietales y occipitales alopécicas completamente. Niega otros síntomas. Al examen físico se constatan algunos ganglios aumentados de tamaño, no hepato ni esplenomegalia. Ud piensa en: Para esta versión de estudio, se precisa que hay placas pequeñas irregulares no cicatriciales de aspecto apolillado y adenopatías generalizadas. [Adaptada para estudio; original conservado.]",
+      "q": "Acude a la consulta una paciente de 70 años por caída de cabello de varias semanas de evolución. Al examen físico se observan pelos finos, largos en la zona frontal y coronilla, regiones temporales, parietales y occipitales alopécicas completamente. Niega otros síntomas. Al examen físico se constatan algunos ganglios aumentados de tamaño, no hepato ni esplenomegalia. Ud piensa en:",
       "o": [
         "Alopecia areata",
         "Hipotiroidismo",
@@ -277,11 +277,11 @@ EX.push({
           "Anemia por deficiencia de hierro"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 15,
-      "q": "Paciente con antecedentes de diabetes tipo 2 y enfermedad renal crónica estadio 4 presenta hemoglobina 8.1 g/dL, VCM normal, ferritina 350, saturación de transferrina 15%. ¿Cuál es el mecanismo hormonal característico de la anemia asociada a ERC avanzada? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente con antecedentes de diabetes tipo 2 y enfermedad renal crónica estadio 4 presenta hemoglobina 8.1 g/dL, VCM normal, ferritina 350, saturación de transferrina 15%. ¿Cuál es la causa más probable de la anemia?",
       "o": [
         "Anemia de enfermedad crónica",
         "Déficit de eritropoyetina",
@@ -297,11 +297,11 @@ EX.push({
           "Anemia megaloblástica"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 16,
-      "q": "Paciente de 70 años consulta por cuadro febril, tos productiva y dolor pleurítico. Rx de tórax: consolidación del lóbulo inferior derecho. Comorbilidades: EPOC, DM2. CURB-65: 2. ¿Cuál es la conducta más adecuada? Se decide internación en sala por riesgo clínico, sin criterios de UTI ni factores de riesgo de microorganismos resistentes. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 70 años consulta por cuadro febril, tos productiva y dolor pleurítico. Rx de tórax: consolidación del lóbulo inferior derecho. Comorbilidades: EPOC, DM2. CURB-65: 2. ¿Cuál es la conducta más adecuada?",
       "o": [
         "Internación en UTI + piperacilina-tazobactam",
         "Internación en sala general + ceftriaxona + claritromicina IV",
@@ -317,11 +317,11 @@ EX.push({
           "Tratamiento ambulatorio con levofloxacina"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 17,
-      "q": "Paciente masculino de 52 años con dolor torácico de 2 horas de evolución, en reposo, irradiado a brazo izquierdo. ECG: infradesnivel del ST en V1 a V4. Troponina ultrasensible elevada. ¿Cuál es la conducta más adecuada? Derivaciones posteriores sin supradesnivel; paciente estable, sin dolor refractario ni arritmias graves. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente masculino de 52 años con dolor torácico de 2 horas de evolución, en reposo, irradiado a brazo izquierdo. ECG: infradesnivel del ST en V1 a V4. Troponina ultrasensible elevada. ¿Cuál es la conducta más adecuada?",
       "o": [
         "Derivación inmediata a angioplastia coronaria",
         "Inicio de tratamiento médico agresivo y estratificación de riesgo",
@@ -337,7 +337,7 @@ EX.push({
           "Coronariografía urgente y cirugía de revascularización"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 18,
@@ -476,7 +476,7 @@ EX.push({
     },
     {
       "n": 25,
-      "q": "Paciente con VIH e inmunosupresión que presenta adenopatías cervicales crónicas, indoloras, con necrosis central, sin derrame pleural ni síntomas neurológicos u óseos. Se identifica M. tuberculosis en la muestra obtenida. ¿Qué forma extrapulmonar presenta? [Adaptada para estudio; original conservado.]",
+      "q": "¿Cuál de las siguientes manifestaciones extrapulmonares es más frecuente en pacientes inmunocomprometidos con tuberculosis?",
       "o": [
         "Tuberculosis ganglionar",
         "Tuberculosis pleural",
@@ -492,7 +492,7 @@ EX.push({
           "TBC ósea"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 26,
@@ -553,7 +553,7 @@ EX.push({
     },
     {
       "n": 29,
-      "q": "Ante un traumatismo, si la pupila está midriática, ¿qué características tiene? Considerar iluminación ambiental habitual. [Adaptada para estudio; original conservado.]",
+      "q": "Ante un traumatismo, si la pupila está midriática, ¿qué características tiene?",
       "o": [
         "Diámetro entre 2 y 5 mm",
         "Diámetro mayor a 5 mm",
@@ -569,7 +569,7 @@ EX.push({
           "Ausencia de reflejo pupilar"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 30,
@@ -593,7 +593,7 @@ EX.push({
     },
     {
       "n": 31,
-      "q": "Un varón de 45 años, diagnosticado con asma leve, refiere empeoramiento progresivo de la disnea en las últimas 12 h, sin respuesta al salbutamol, SatO2 94%, habla en frases cortas. ¿Cuál es el tratamiento de rescate recomendado para este paciente? En guardia se constata exacerbación moderada-grave con respuesta insuficiente al SABA inicial. ¿Qué combinación broncodilatadora corresponde? [Adaptada para estudio; original conservado.]",
+      "q": "Un varón de 45 años, diagnosticado con asma leve, refiere empeoramiento progresivo de la disnea en las últimas 12 h, sin respuesta al salbutamol, SatO2 94%, habla en frases cortas. ¿Cuál es el tratamiento de rescate recomendado para este paciente?",
       "o": [
         "Salbutamol inhalado cada 20 minutos por 1 hora",
         "Formoterol-budesonida inhalado a demanda",
@@ -609,7 +609,7 @@ EX.push({
           "Corticoides orales"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 32,
@@ -651,7 +651,7 @@ EX.push({
     },
     {
       "n": 34,
-      "q": "¿Cuál neumonía oportunista en VIH se asocia clásicamente a CD4 <200 células/mm³ y motiva valorar profilaxis con TMP-SMX según CD4 y carga viral? [Adaptada para estudio; original conservado.]",
+      "q": "¿Cuál de las siguientes infecciones oportunistas NO aparece en pacientes VIH positivos con más de 200 CD4?",
       "o": [
         "Tuberculosis",
         "Aspergilosis",
@@ -667,7 +667,7 @@ EX.push({
           "Neumonía por Pneumocystis jirovecii"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 35,
@@ -690,7 +690,7 @@ EX.push({
     },
     {
       "n": 36,
-      "q": "Paciente femenina de 29 años que concurre a la consulta por cefalea occipital recurrente desde hace 6 meses, que empeora al toser, reír o agacharse. Refiere mareos, sensación de inestabilidad al caminar y ocasional hormigueo en ambas manos. Niega pérdida de fuerza ni alteración visual. No fiebre, vómitos ni pérdida de peso. Sin antecedentes médicos relevantes. Pares craneales normales, marcha levemente atáxica, prueba índice nariz con leve dismetría bilateral; fuerza y reflejos normales. RMN de cráneo y columna cervical: descenso de las amígdalas cerebelosas de 5–6 mm por debajo del foramen magno, siringomielia cervical incipiente. ¿Cuál es el diagnóstico más probable? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente femenina de 29 años que concurre a la consulta por cefalea occipital recurrente desde hace 6 meses, que empeora al toser, reír o agacharse. Refiere mareos, sensación de inestabilidad al caminar y ocasional hormigueo en ambas manos. Niega pérdida de fuerza ni alteración visual. No fiebre, vómitos ni pérdida de peso. Sin antecedentes médicos relevantes. Pares craneales normales, marcha levemente atáxica, prueba índice nariz con leve dismetría bilateral; fuerza y reflejos normales. RMN de cráneo y columna cervical: descenso de las amígdalas cerebelosas menor a 6 mm por debajo del foramen magno, siringomielia cervical incipiente. ¿Cuál es el diagnóstico más probable?",
       "o": [
         "Tumor de fosa posterior",
         "Malformación de Chiari tipo I con siringomielia cervical incipiente",
@@ -706,7 +706,7 @@ EX.push({
           "Migraña con aura"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 37,
@@ -748,7 +748,7 @@ EX.push({
     },
     {
       "n": 39,
-      "q": "Paciente masculino de 15 años con antecedentes de diabetes mellitus que es traído a la guardia por sudoración, palidez y debilidad. Se realiza laboratorio que indica glucemia 55 mg/dL. Ud decide: Está alerta, coopera y puede deglutir; pesa 60 kg. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente masculino de 15 años con antecedentes de diabetes mellitus que es traído a la guardia por sudoración, palidez y debilidad. Se realiza laboratorio que indica glucemia 55 mg/dL. Ud decide:",
       "o": [
         "Administrar 15 g de carbohidratos rápidos vía oral, siguiendo la regla del 15",
         "Administrar glucosa IV",
@@ -764,7 +764,7 @@ EX.push({
           "Iniciar infusión de dextrosa al 50%"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 40,
@@ -787,7 +787,7 @@ EX.push({
     },
     {
       "n": 41,
-      "q": "Varón de 22 años con disnea, hipoxemia y opacidades bilaterales en vidrio esmerilado; refiere vapeo reciente. Se descartan infecciones y otras causas razonables. ¿Qué exposición define la sospecha de lesión pulmonar asociada al uso de cigarrillos electrónicos (EVALI)? [Adaptada para estudio; original conservado.]",
+      "q": "Varón de 22 años, previamente sano, consulta por disnea progresiva de esfuerzo, tos seca persistente y pérdida de peso no intencionada en los últimos 3 meses. Niega fiebre, fuma habitualmente cigarrillos electrónicos y marihuana. Al examen presenta hipocratismo digital y crepitantes secos bibasales, SatO2 92% en reposo. La espirometría muestra un patrón restrictivo, y la TC de tórax evidencia opacidades en vidrio esmerilado y reticulación subpleural compatible con fibrosis pulmonar incipiente. ¿Cuál de los siguientes factores es el más probable desencadenante de la enfermedad pulmonar?",
       "o": [
         "Vapes",
         "Cigarrillo convencional",
@@ -803,11 +803,11 @@ EX.push({
           "Genética"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 42,
-      "q": "Paciente masculino de 22 años consulta por dolor escrotal progresivo y aumento del tamaño de los testículos de 24 h de evolución. Al examen físico reflejo cremastérico intacto, signo de Prehn positivo. Ud decide indicar: Se agrega ecografía con hiperemia epididimaria, perfusión testicular conservada y evaluación urológica que descarta torsión; antecedente de relación sin preservativo. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente masculino de 22 años consulta por dolor escrotal progresivo y aumento del tamaño de los testículos de 24 h de evolución. Al examen físico reflejo cremastérico intacto, signo de Prehn positivo. Ud decide indicar:",
       "o": [
         "Cirugía de salvamento",
         "Analgésicos y soporte antibiótico por tratarse de una ITS",
@@ -823,11 +823,11 @@ EX.push({
           "Drenaje quirúrgico de absceso"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 43,
-      "q": "Una mujer de 68 años consulta por fiebre de 38,7°C, tos con expectoración amarilla y disnea progresiva desde hace tres días. Es hipertensa y diabética, controlada con metformina. Saturación de O2 al ingreso: 95% en aire ambiente. Al examen se auscultan crepitantes en base pulmonar derecha. Rx de tórax: consolidación en lóbulo inferior derecho. Se encuentra hemodinámicamente estable. ¿Cuál es el tratamiento antibiótico ambulatorio más apropiado? Según ATS/IDSA, ¿qué opción de monoterapia oral es aceptable si no hay contraindicación y se valoraron riesgos de fluoroquinolonas? [Adaptada para estudio; original conservado.]",
+      "q": "Una mujer de 68 años consulta por fiebre de 38,7°C, tos con expectoración amarilla y disnea progresiva desde hace tres días. Es hipertensa y diabética, controlada con metformina. Saturación de O2 al ingreso: 95% en aire ambiente. Al examen se auscultan crepitantes en base pulmonar derecha. Rx de tórax: consolidación en lóbulo inferior derecho. Se encuentra hemodinámicamente estable. ¿Cuál es el tratamiento antibiótico ambulatorio más apropiado?",
       "o": [
         "Claritromicina oral",
         "Levofloxacina oral",
@@ -843,11 +843,11 @@ EX.push({
           "Ceftriaxona IM"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 44,
-      "q": "Hombre de 64 años con antecedente de IAM y FEVI 35%, clínicamente estable, sin contraindicaciones. ¿Qué combinación de las propuestas tiene beneficio pronóstico en disfunción ventricular posinfarto? [Adaptada para estudio; original conservado.]",
+      "q": "Hombre de 64 años con antecedentes de infarto…",
       "o": [
         "Betabloqueantes e IECA",
         "Nitratos de acción corta",
@@ -863,11 +863,11 @@ EX.push({
           "Solo antiagregación plaquetaria"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 45,
-      "q": "Paciente de 51 años consulta por dolor y edema en la pierna desde hace dos días. Wells ≥2, eco-Doppler venoso disponible inmediatamente y paciente estable. ¿Qué estudio corresponde primero? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 51 años consulta por dolor y edema en la pierna desde hace dos días.",
       "o": [
         "Iniciar anticoagulación con heparina de bajo peso molecular",
         "Realizar eco-Doppler venoso y esperar resultado",
@@ -883,11 +883,11 @@ EX.push({
           "Indicar deambulación"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 46,
-      "q": "Paciente 35 años DBT tipo 1, es encontrado inconsciente, glicemia capilar de 32. Tiene acceso venoso permeable, sin antecedentes de desnutrición o alcoholismo. ¿Qué tratamiento inmediato corresponde? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente 35 años DBT tipo 1, es encontrado inconsciente, glicemia capilar de 32.",
       "o": [
         "Glucosa y tiamina EV",
         "Glucagón intramuscular",
@@ -903,11 +903,11 @@ EX.push({
           "Líquidos intravenosos"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 47,
-      "q": "Mujer de 38 años con Graves sin tratamiento, fiebre de 40 °C, FC 160, agitación, diarrea y T4 libre elevada. ¿Qué complicación aguda debe sospecharse? [Adaptada para estudio; original conservado.]",
+      "q": "Mujer de 38 con Graves.",
       "o": [
         "Crisis tirotóxica",
         "Hipotiroidismo subclínico",
@@ -923,11 +923,11 @@ EX.push({
           "Cáncer de tiroides"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 48,
-      "q": "Mujer de 38 consulta por fatiga progresiva y anemia ferropénica. Hb 10 g/dL, ferritina baja, hemodinámicamente estable, sin malabsorción ni intolerancia. ¿Qué reposición inicial corresponde? [Adaptada para estudio; original conservado.]",
+      "q": "Mujer de 38 consulta por fatiga progresiva y anemia ferropénica.",
       "o": [
         "Hierro vía oral",
         "Transfusión de glóbulos rojos",
@@ -943,11 +943,11 @@ EX.push({
           "Ácido fólico"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 49,
-      "q": "Mujer de 42 años acude por aumento de peso, cansancio, constipación. TSH elevada, T4 libre baja y anticuerpos anti-TPO positivos. ¿Diagnóstico más probable? [Adaptada para estudio; original conservado.]",
+      "q": "Mujer de 42 años acude por aumento de peso, cansancio, constipación.",
       "o": [
         "Síndrome de Hashimoto, hipotiroidismo primario",
         "Síndrome de Cushing",
@@ -963,13 +963,13 @@ EX.push({
           "Hipogonadismo"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 50,
-      "q": "Varón de 45 años con consumo excesivo de alcohol, consulta por dolor abdominal. Dolor epigástrico irradiado a dorso y lipasa >3 veces el límite superior, sin falla orgánica ni datos de obstrucción biliar. ¿Manejo inicial? [Adaptada para estudio; original conservado.]",
+      "q": "Varón de 45 años con consumo excesivo de alcohol, consulta por dolor abdominal.",
       "o": [
-        "Analgesia, hidratación moderada guiada por respuesta y alimentación oral temprana según tolerancia",
+        "Ayuno, analgésicos, hidratación",
         "CPRE de urgencia",
         "Colecistectomía laparoscópica",
         "Antibióticos de amplio espectro"
@@ -983,11 +983,11 @@ EX.push({
           "Antibióticos de amplio espectro"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 51,
-      "q": "Paciente de 71 años con diabetes, HTA, ERC estadio 4 y anemia normocítica. ¿Qué déficit hormonal renal contribuye a su anemia? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 71 con antecedentes de DBT e hipertensión.",
       "o": [
         "Deficiencia de eritropoyetina",
         "Deficiencia de vitamina B12",
@@ -1003,11 +1003,11 @@ EX.push({
           "Anemia de enfermedad crónica"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 52,
-      "q": "Paciente de 50 años con litiasis recurrente, debilidad y constipación, hipercalcemia confirmada y PTH inapropiadamente elevada, sin ERC avanzada. ¿Diagnóstico? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 50 años con enfermedad de litiasis renal recurrente, debilidad y constipación. ¿Cuál es el diagnóstico?",
       "o": [
         "Hiperparatiroidismo primario",
         "Hipercalcemia secundaria a metástasis óseas",
@@ -1023,11 +1023,11 @@ EX.push({
           "Nefropatía diabética"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 53,
-      "q": "Mujer de 48 años con artritis reumatoidea confirmada, sinovitis simétrica de manos, rigidez matinal prolongada, actividad moderada-alta y sin contraindicaciones. ¿Tratamiento modificador inicial? [Adaptada para estudio; original conservado.]",
+      "q": "Mujer de 48 refiere dolor y rigidez matinal en la articulación.",
       "o": [
         "Iniciar metotrexato y control estricto",
         "Indicar AINEs",
@@ -1043,11 +1043,11 @@ EX.push({
           "Fisioterapia y ejercicio"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 54,
-      "q": "Varón de 58 años con cirrosis alcohólica y ascitis moderada no tensa. Paracentesis diagnóstica descartó infección; función renal y electrolitos permiten diuréticos. ¿Manejo inicial de ascitis? [Adaptada para estudio; original conservado.]",
+      "q": "Varón de 58 con cirrosis alcohólica, ¿cuál es el primer paso?",
       "o": [
         "Diuréticos y restricción de sodio",
         "Paracentesis evacuadora de urgencia",
@@ -1063,13 +1063,13 @@ EX.push({
           "Anastomosis portosistémica intrahepática transyugular (TIPS)"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 55,
-      "q": "Exfumador de 56 años con EPOC confirmada por espirometría, grupo B, sin asma ni hipoxemia crónica grave. ¿Tratamiento inhalado inicial? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 56 años exfumador, ¿tratamiento?",
       "o": [
-        "Broncodilatación prolongada LABA + LAMA",
+        "Broncodilatador de acción prolongada",
         "Corticoides inhalados",
         "Oxígeno suplementario",
         "Antibióticos"
@@ -1083,11 +1083,11 @@ EX.push({
           "Antibióticos"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 56,
-      "q": "Paciente con FA no anticoagulada, hemiparesia súbita incapacitante de dos horas, TC sin hemorragia, PA dentro de rango y sin contraindicaciones a trombólisis IV. ¿Conducta? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente con FA no anticoagulado presenta súbita debilidad en el hemicuerpo, de dos horas de evolución. ¿Cuál es la conducta adecuada?",
       "o": [
         "Iniciar anticoagulación inmediata",
         "Iniciar trombólisis (ACV)",
@@ -1103,13 +1103,13 @@ EX.push({
           "Realizar resonancia magnética cerebral"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 57,
-      "q": "Mujer de 58 años con diarrea crónica y distensión abdominal, sospecha de celiaquía y consumo actual de gluten. ¿Estudio serológico inicial? [Adaptada para estudio; original conservado.]",
+      "q": "Una mujer de 58 años consulta por diarrea crónica, distensión abdominal…",
       "o": [
-        "IgA antitransglutaminasa tisular y dosaje de IgA total",
+        "Anticuerpo antitransglutaminasa IgA",
         "Biopsia de intestino delgado",
         "Test de hidrógeno en el aliento",
         "Endoscopia digestiva alta"
@@ -1123,7 +1123,7 @@ EX.push({
           "Endoscopia digestiva alta"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 58,
@@ -1146,7 +1146,7 @@ EX.push({
     },
     {
       "n": 59,
-      "q": "Varón de 50 años con obesidad central, TA 140/90, glucemia en ayunas 110 mg/dL, TG 210 y HDL 36. ¿Qué síndrome cumple según criterios armonizados? [Adaptada para estudio; original conservado.]",
+      "q": "Un hombre de 50 años con obesidad central, TA 140/90 mmHg, glucemia en ayunas 110, triglicéridos 210, HDL 36. ¿Qué diagnóstico puede hacerse según…?",
       "o": [
         "Diabetes mellitus tipo 2",
         "Síndrome metabólico",
@@ -1162,7 +1162,7 @@ EX.push({
           "Hiperlipoproteinemia familiar"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 60,
@@ -1185,10 +1185,10 @@ EX.push({
     },
     {
       "n": 61,
-      "q": "Javier, 62 años, DM2, PA confirmada 150/92 y cociente albúmina/creatinina urinaria 150 mg/g. ¿Qué clase debe integrar preferentemente el tratamiento por albuminuria? [Adaptada para estudio; original conservado.]",
+      "q": "Javier de 62 años concurre a la consulta con su familia para control de presión arterial.",
       "o": [
         "Iniciar betabloqueantes como primera línea, dado que tiene diabetes y dislipemia, lo que reduce el riesgo cardiovascular",
-        "IECA o ARA II, uno de los dos",
+        "Iniciar tratamiento con IECA y ARA 2 como primera línea debido a la presencia de DBT",
         "Iniciar diuréticos tiazídicos",
         "Modificaciones en el estilo de vida solamente"
       ],
@@ -1201,7 +1201,7 @@ EX.push({
           "Modificaciones en el estilo de vida solamente"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 62,
@@ -1224,9 +1224,9 @@ EX.push({
     },
     {
       "n": 63,
-      "q": "Mujer de 45 años con dolor en hipocondrio derecho, náuseas y vómitos desde hace 12 horas. Dolor tipo cólico irradiado a escápula derecha. Al examen Murphy positivo, fiebre de 38.3°C. Eco: vesícula distendida, pared engrosada, litiasis y líquidos perivesiculares. ¿Cuál opción quirúrgica es la más recomendable? [Adaptada para estudio; original conservado.]",
+      "q": "Mujer de 45 años con dolor en hipocondrio derecho, náuseas y vómitos desde hace 12 horas. Dolor tipo cólico irradiado a escápula derecha. Al examen Murphy positivo, fiebre de 38.3°C. Eco: vesícula distendida, pared engrosada, litiasis y líquidos perivesiculares. ¿Cuál opción quirúrgica es la más recomendable?",
       "o": [
-        "Colecistectomía laparoscópica temprana durante la internación",
+        "Colecistectomía laparoscópica dentro de las 12 horas",
         "Antibioticoterapia por 7 días y colecistectomía electiva",
         "Observación y analgesia",
         "Drenaje percutáneo de la vesícula biliar"
@@ -1240,11 +1240,11 @@ EX.push({
           "Drenaje percutáneo de la vesícula biliar"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 64,
-      "q": "Paciente masculino de 64 años, con historia de hernia inguinal derecha reducible, ahora con dolor intenso y masa irreductible en ingle derecha desde hace 6 horas. No presenta vómitos ni signos obstructivos. Dolor localizado, sin signos peritoneales. ¿Cuál es la conducta más indicada frente a esta presentación? Dolor continuo progresivo y sospecha clínica de estrangulación. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente masculino de 64 años, con historia de hernia inguinal derecha reducible, ahora con dolor intenso y masa irreductible en ingle derecha desde hace 6 horas. No presenta vómitos ni signos obstructivos. Dolor localizado, sin signos peritoneales. ¿Cuál es la conducta más indicada frente a esta presentación?",
       "o": [
         "Cirugía de urgencia para hernioplastia",
         "Maniobras de reducción e indicar control ambulatorio",
@@ -1260,14 +1260,14 @@ EX.push({
           "Iniciar antibioticoterapia"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 65,
-      "q": "Hombre de 50 años, alcohólico crónico, acude con dolor epigástrico irradiado a dorso, náuseas y vómitos. Amilasa y lipasa triplican el valor normal. TAC: necrosis pancreática >80%, colección líquida peripancreática. Ranson >3 al ingreso. ¿Qué medida inicial es prioritaria? [Adaptada para estudio; original conservado.]",
+      "q": "Hombre de 50 años, alcohólico crónico, acude con dolor epigástrico irradiado a dorso, náuseas y vómitos. Amilasa y lipasa triplican el valor normal. TAC: necrosis pancreática >80%, colección líquida peripancreática. Ranson >3 al ingreso. ¿Qué medida inicial es prioritaria?",
       "o": [
         "Colangiopancreatografía retrógrada endoscópica (CPRE) urgente",
-        "Hidratación moderada guiada por respuesta, analgesia, monitorización y soporte intensivo según gravedad",
+        "Hidratación intensiva, analgesia y soporte en UTI",
         "Antibióticos profilácticos",
         "Dieta absoluta y observación"
       ],
@@ -1280,14 +1280,14 @@ EX.push({
           "Dieta absoluta y observación"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 66,
-      "q": "En un paciente de 70 años se ha detectado por colonoscopia una tumoración en colon descendente, estenosante y con resultado histológico de adenocarcinoma moderadamente diferenciado. Las pruebas complementarias no demuestran diseminación del proceso neoplásico. ¿Cuál debería ser el tratamiento a plantear? [Adaptada para estudio; original conservado.]",
+      "q": "En un paciente de 70 años se ha detectado por colonoscopia una tumoración en colon descendente, estenosante y con resultado histológico de adenocarcinoma moderadamente diferenciado. Las pruebas complementarias no demuestran diseminación del proceso neoplásico. ¿Cuál debería ser el tratamiento a plantear?",
       "o": [
         "Practicar resección quirúrgica solo en caso de existir signos clínicos de oclusión intestinal",
-        "Resección quirúrgica oncológica y quimioterapia adyuvante según anatomía patológica",
+        "Resección quirúrgica y quimioterapia/rayos según el resultado",
         "Quimioterapia neoadyuvante",
         "Colocación de stent endoscópico"
       ],
@@ -1300,13 +1300,13 @@ EX.push({
           "Colocación de stent endoscópico"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 67,
-      "q": "Paciente de 63 años que está en tratamiento con heparina IV desarrolla un cuadro compatible con apendicitis que requiere intervención en las próximas 6 horas. ¿Qué actitud plantearía? Está estable y el cirujano considera seguro esperar 4–6 horas. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 63 años que está en tratamiento con heparina IV desarrolla un cuadro compatible con apendicitis que requiere intervención en las próximas 6 horas. ¿Qué actitud plantearía?",
       "o": [
-        "Suspender heparina IV 4–6 horas antes y verificar recuperación de coagulación",
+        "Suspender la heparina y operar pasadas las 6 horas",
         "Administrar sulfato de protamina",
         "Continuar con heparina y operar de inmediato",
         "Convertir a heparina de bajo peso molecular"
@@ -1320,7 +1320,7 @@ EX.push({
           "Convertir a heparina de bajo peso molecular"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 68,
@@ -1343,7 +1343,7 @@ EX.push({
     },
     {
       "n": 69,
-      "q": "Paciente de 63 años con antecedentes de EPOC y asma crónico es intervenido por colecistectomía laparoscópica. En el postoperatorio presenta ictericia, dolor en hipocondrio derecho y bilirrubina directa elevada. ¿Cuál es la causa más probable? Colangio-RM muestra interrupción focal de continuidad del colédoco a nivel quirúrgico. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 63 años con antecedentes de EPOC y asma crónico es intervenido por colecistectomía laparoscópica. En el postoperatorio presenta ictericia, dolor en hipocondrio derecho y bilirrubina directa elevada. ¿Cuál es la causa más probable?",
       "o": [
         "Hematoma subcapsular hepático",
         "Lesión de colédoco",
@@ -1359,14 +1359,14 @@ EX.push({
           "Síndrome post-colecistectomía"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 70,
-      "q": "Varón de 55 años, fumador, consulta por disfagia progresiva a sólidos. Endoscopía: lesión ulcerada a 32 cm de arcada dental. Biopsia: carcinoma epidermoide. ¿Qué estrategia de estadificación es más completa entre las opciones? [Adaptada para estudio; original conservado.]",
+      "q": "Varón de 55 años, fumador, consulta por disfagia progresiva a sólidos. Endoscopía: lesión ulcerada a 32 cm de arcada dental. Biopsia: carcinoma epidermoide. ¿Cuál es el siguiente paso diagnóstico para estadificar?",
       "o": [
         "Broncoscopia y PET-CT",
-        "TC de tórax y abdomen, PET-TC según indicación y ecoendoscopia para T/N si corresponde",
+        "Ecoendoscopia esofágica y TAC de tórax",
         "Endoscopia de control",
         "Cirugía exploratoria"
       ],
@@ -1379,11 +1379,11 @@ EX.push({
           "Cirugía exploratoria"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 71,
-      "q": "Paciente de 28 años con dolor abdominal agudo en FID, TAC: apéndice con diámetro de 8 mm, líquido libre pericecal, burbujas de gas periapendiculares. ¿Cuál es la conducta más adecuada? No se identifica absceso organizado ni plastrón. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 28 años con dolor abdominal agudo en FID, TAC: apéndice con diámetro de 8 mm, líquido libre pericecal, burbujas de gas periapendiculares. ¿Cuál es la conducta más adecuada?",
       "o": [
         "Apendicectomía laparoscópica urgente",
         "Tratamiento antibiótico ambulatorio",
@@ -1399,11 +1399,11 @@ EX.push({
           "Drenaje percutáneo del absceso"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 72,
-      "q": "Hombre de 72 años con dolor testicular súbito, fiebre y disuria. Al examen físico: testículo derecho aumentado de tamaño con signo de Prehn negativo y reflejo cremastérico ausente. ¿Cuál es la conducta inicial más adecuada? Alta sospecha clínica de torsión; el Doppler retrasaría la intervención. [Adaptada para estudio; original conservado.]",
+      "q": "Hombre de 72 años con dolor testicular súbito, fiebre y disuria. Al examen físico: testículo derecho aumentado de tamaño con signo de Prehn negativo y reflejo cremastérico ausente. ¿Cuál es la conducta inicial más adecuada?",
       "o": [
         "Exploración quirúrgica urgente",
         "Analgésicos y antibióticos",
@@ -1419,7 +1419,7 @@ EX.push({
           "Reposo y elevación testicular"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 73,
@@ -1442,7 +1442,7 @@ EX.push({
     },
     {
       "n": 74,
-      "q": "Paciente femenina de 20 años consulta a la guardia por dolor abdominal en fosa ilíaca derecha de 48 horas de evolución, fiebre y náuseas. Blumberg negativo, dolor a la palpación en fosa ilíaca y flanco derechos, sin defensa. Laboratorio GB 11.500/mm3, PCR 35 mg/L, SU normal, BhCG negativa. TAC de abdomen sin contraste: engrosamiento de colon ascendente y transverso, ganglios mesentéricos aumentados de tamaño y número. ¿Cuál es el diagnóstico más probable? Apéndice normal y coprocultivo positivo para Yersinia enterocolitica. [Adaptada para estudio; original conservado.]",
+      "q": "Paciente femenina de 20 años consulta a la guardia por dolor abdominal en fosa ilíaca derecha de 48 horas de evolución, fiebre y náuseas. Blumberg negativo, dolor a la palpación en fosa ilíaca y flanco derechos, sin defensa. Laboratorio GB 11.500/mm3, PCR 35 mg/L, SU normal, BhCG negativa. TAC de abdomen sin contraste: engrosamiento de colon ascendente y transverso, ganglios mesentéricos aumentados de tamaño y número. ¿Cuál es el diagnóstico más probable?",
       "o": [
         "Enfermedad de Crohn",
         "Adenitis mesentérica",
@@ -1458,11 +1458,11 @@ EX.push({
           "Linfoma abdominal"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 75,
-      "q": "Se aprobó en el país un nuevo tipo de inmunoterapia contra el melanoma, este tratamiento demostró prolongar la sobrevida en estos pacientes. ¿Qué pasará con la incidencia y la prevalencia del melanoma en el país? Suponga incidencia, población y otros determinantes constantes. [Adaptada para estudio; original conservado.]",
+      "q": "Se aprobó en el país un nuevo tipo de inmunoterapia contra el melanoma, este tratamiento demostró prolongar la sobrevida en estos pacientes. ¿Qué pasará con la incidencia y la prevalencia del melanoma en el país?",
       "o": [
         "Disminuirá la prevalencia y aumentará la incidencia",
         "Aumentará la prevalencia y la incidencia permanecerá igual",
@@ -1478,11 +1478,11 @@ EX.push({
           "La incidencia y la prevalencia se mantendrán sin cambios"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 76,
-      "q": "¿Cuál es la primera línea de tratamiento antirretroviral recomendada en adultos con infección por VIH según IAS-USA 2026 para la mayoría de adultos sin indicación de esquema alternativo? [Adaptada para estudio; original conservado.]",
+      "q": "¿Cuál es la primera línea de tratamiento antirretroviral recomendada en adultos con infección por VIH según la «Guía para el manejo de pacientes adultos con infección por VIH»?",
       "o": [
         "Inhibidores de la transcriptasa reversa análogos de nucleósidos en combinación con un inhibidor de la proteasa",
         "Inhibidores de la transcriptasa reversa no nucleósidos en monoterapia",
@@ -1498,14 +1498,14 @@ EX.push({
           "Inhibidores de la proteasa con inhibidores de entrada"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 77,
-      "q": "¿Qué característica corresponde a la definición de una «razón» como indicador de salud? [Adaptada para estudio; original conservado.]",
+      "q": "¿Qué característica corresponde a la definición de una «razón» como indicador de salud?",
       "o": [
         "Se utiliza como un indicador cualitativo",
-        "Cociente de dos cantidades; el numerador no necesariamente forma parte del denominador",
+        "Resulta de la división de dos números que forman parte de universos diferentes",
         "Mide la frecuencia de una enfermedad en un período de tiempo",
         "Es una medida de riesgo absoluto"
       ],
@@ -1518,11 +1518,11 @@ EX.push({
           "Es una medida de riesgo absoluto"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 78,
-      "q": "¿Cuál es el incremento de peso esperado diario adecuado según la edad en el primer mes de vida? Considere lactante sano a término tras recuperar peso de nacimiento. [Adaptada para estudio; original conservado.]",
+      "q": "¿Cuál es el incremento de peso esperado diario adecuado según la edad en el primer mes de vida?",
       "o": [
         "Niña 12 g/día, niño 15 g/día",
         "20–30 g/día",
@@ -1538,7 +1538,7 @@ EX.push({
           "El peso se mantiene constante"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 79,
@@ -1561,11 +1561,11 @@ EX.push({
     },
     {
       "n": 80,
-      "q": "Niño de 7 meses es traído a la consulta por su madre ya que presenta fotofobia de 1 mes de evolución. La madre refiere que el niño se encuentra constantemente lagrimeando y que le molesta la luz. A la exploración física se aprecia buftalmia y en la exploración con oftalmoscopio se produce molestia y lagrimeo. ¿Qué valor de PIO claramente elevada apoya esta sospecha? [Adaptada para estudio; original conservado.]",
+      "q": "Niño de 7 meses es traído a la consulta por su madre ya que presenta fotofobia de 1 mes de evolución. La madre refiere que el niño se encuentra constantemente lagrimeando y que le molesta la luz. A la exploración física se aprecia buftalmia y en la exploración con oftalmoscopio se produce molestia y lagrimeo. ¿Cuál es la PIO que sugiere este diagnóstico?",
       "o": [
-        "15 mmHg",
+        "Mayor a 17 mmHg",
         "Mayor a 21 mmHg",
-        "12 mmHg",
+        "Presión intraocular normal",
         "Ausencia de reflejo rojo"
       ],
       "originalQuestion": {
@@ -1577,11 +1577,11 @@ EX.push({
           "Ausencia de reflejo rojo"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 81,
-      "q": "¿Cuál es el agente viral frecuente en la neumonía aguda de la comunidad (NAC) en menores de 3 meses? [Adaptada para estudio; original conservado.]",
+      "q": "¿Cuál es el agente etiológico más frecuente en la neumonía aguda de la comunidad (NAC) en menores de 3 meses?",
       "o": [
         "Virus sincicial respiratorio",
         "Streptococcus pneumoniae",
@@ -1597,7 +1597,7 @@ EX.push({
           "Mycoplasma pneumoniae"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 82,
@@ -1620,7 +1620,7 @@ EX.push({
     },
     {
       "n": 83,
-      "q": "Niño de 7 años consulta por edemas palpebrales matinales y en miembros inferiores. Examen de orina: proteinuria masiva. Albúmina plasmática: 1,9 g/dL. Colesterol total: 310 mg/dL. Presión arterial normal. ¿Qué complicación se relaciona específicamente con la hipercoagulabilidad del síndrome nefrótico? [Adaptada para estudio; original conservado.]",
+      "q": "Niño de 7 años consulta por edemas palpebrales matinales y en miembros inferiores. Examen de orina: proteinuria masiva. Albúmina plasmática: 1,9 g/dL. Colesterol total: 310 mg/dL. Presión arterial normal. ¿Cuál es la complicación más frecuente del cuadro?",
       "o": [
         "Infección urinaria",
         "Trombosis venosa",
@@ -1636,11 +1636,11 @@ EX.push({
           "HTA"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 84,
-      "q": "Lactante de 8 meses con fiebre, rechazo del alimento y tiraje subcostal. Rx tórax: consolidación en lóbulo superior derecho. ¿Cuál es el agente bacteriano típico más probable entre las opciones? [Adaptada para estudio; original conservado.]",
+      "q": "Lactante de 8 meses con fiebre, rechazo del alimento y tiraje subcostal. Rx tórax: consolidación en lóbulo superior derecho. ¿Cuál es el agente etiológico más probable?",
       "o": [
         "Virus sincicial respiratorio",
         "Streptococcus pneumoniae",
@@ -1656,7 +1656,7 @@ EX.push({
           "Chlamydia trachomatis"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 85,
@@ -1679,7 +1679,7 @@ EX.push({
     },
     {
       "n": 86,
-      "q": "Niño de 7 años con antecedentes de dermatitis atópica y asma, presenta edema facial, proteinuria en rango nefrótico y presión arterial normal. ¿Cuál es el tratamiento inicial más adecuado? Primer episodio típico, sin deterioro renal, hematuria macroscópica ni causa secundaria. [Adaptada para estudio; original conservado.]",
+      "q": "Niño de 7 años con antecedentes de dermatitis atópica y asma, presenta edema facial, proteinuria en rango nefrótico y presión arterial normal. ¿Cuál es el tratamiento inicial más adecuado?",
       "o": [
         "Prednisona oral",
         "Furosemida IV",
@@ -1695,7 +1695,7 @@ EX.push({
           "Iniciar terapia antihipertensiva"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 87,
@@ -1718,10 +1718,10 @@ EX.push({
     },
     {
       "n": 88,
-      "q": "¿A qué edad debe realizarse el rastreo de cáncer de cuello uterino con PAP y test de HPV respectivamente? Según programa nacional argentino de riesgo promedio. [Adaptada para estudio; original conservado.]",
+      "q": "¿A qué edad debe realizarse el rastreo de cáncer de cuello uterino con PAP y test de HPV respectivamente?",
       "o": [
         "Mayor de 21 años y mayor de 30 años",
-        "A partir de 25 años y a partir de 30 años",
+        "Mayor de 25 y mayor de 30 años",
         "Mayor de 30 años para ambos",
         "A partir del inicio de relaciones sexuales"
       ],
@@ -1734,13 +1734,13 @@ EX.push({
           "A partir del inicio de relaciones sexuales"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 89,
-      "q": "¿Ante qué patología está contraindicada la lactancia materna? [Adaptada para estudio; original conservado.]",
+      "q": "¿Ante qué patología está contraindicada la lactancia materna?",
       "o": [
-        "Galactosemia clásica",
+        "Galactosemia",
         "Fenilcetonuria",
         "Ictericia fisiológica",
         "Prematurez"
@@ -1754,7 +1754,7 @@ EX.push({
           "Prematurez"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 90,
@@ -1777,7 +1777,7 @@ EX.push({
     },
     {
       "n": 91,
-      "q": "Paciente de 22 años, estudiante universitaria, acude a un médico generalista por irregularidades menstruales de 3 años de evolución. Refiere ciclos cada 45–60 días, con escaso sangrado. IMC 29, acné moderado en cara y espalda. Se excluyeron embarazo, alteraciones tiroideas, hiperprolactinemia e hiperplasia suprarrenal no clásica y no se demuestra hiperandrogenismo. ¿Qué estudio aporta el criterio de morfología ovárica poliquística? [Adaptada para estudio; original conservado.]",
+      "q": "Paciente de 22 años, estudiante universitaria, acude a un médico generalista por irregularidades menstruales de 3 años de evolución. Refiere ciclos cada 45–60 días, con escaso sangrado. IMC 29, acné moderado en cara y espalda. ¿Cuál de los siguientes estudios complementarios considera que tendrá mayor valor diagnóstico?",
       "o": [
         "Ecografía de tiroides",
         "Ecografía transvaginal",
@@ -1793,13 +1793,13 @@ EX.push({
           "TAC de abdomen"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 92,
-      "q": "Una mujer de 29 años, G2P1, consulta por dolor abdominal intenso en fosa ilíaca derecha, con sangrado vaginal escaso. Refiere amenorrea de 2 semanas. TA 90/60 mmHg, FC 112. Al tacto vaginal: útero de tamaño normal, dolor a la movilización cervical. Eco transvaginal: útero vacío, líquido libre en fondo de saco de Douglas. ¿Cuál es la conducta más adecuada? Prueba de embarazo positiva y sospecha de hemoperitoneo. [Adaptada para estudio; original conservado.]",
+      "q": "Una mujer de 29 años, G2P1, consulta por dolor abdominal intenso en fosa ilíaca derecha, con sangrado vaginal escaso. Refiere amenorrea de 2 semanas. TA 90/60 mmHg, FC 112. Al tacto vaginal: útero de tamaño normal, dolor a la movilización cervical. Eco transvaginal: útero vacío, líquido libre en fondo de saco de Douglas. ¿Cuál es la conducta más adecuada?",
       "o": [
-        "Reanimación simultánea y cirugía diagnóstica/terapéutica urgente según estabilidad",
+        "Laparoscopia diagnóstica y terapéutica inmediata",
         "Observación en la guardia",
         "Aspiración manual endouterina",
         "Transfusión sanguínea"
@@ -1813,14 +1813,14 @@ EX.push({
           "Transfusión sanguínea"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 93,
-      "q": "Gestante de 36 semanas, nulípara, acude por cefalea intensa, fosfenos y epigastralgia. TA 160/110, proteinuria de 3+. Transaminasas: GOT 180, GPT 210, plaquetas 95.000. ¿Cuál es la mejor conducta inicial? [Adaptada para estudio; original conservado.]",
+      "q": "Gestante de 36 semanas, nulípara, acude por cefalea intensa, fosfenos y epigastralgia. TA 160/110, proteinuria de 3+. Transaminasas: GOT 180, GPT 210, plaquetas 95.000. ¿Cuál es la mejor conducta inicial?",
       "o": [
         "Administrar metildopa y continuar embarazo hasta semana 40",
-        "Sulfato de magnesio, control urgente de TA severa y finalización tras estabilización",
+        "Iniciar sulfato de magnesio e interrumpir el embarazo",
         "Administrar hidralazina y hospitalizar",
         "Solo reposo y control de la presión arterial"
       ],
@@ -1833,11 +1833,11 @@ EX.push({
           "Solo reposo y control de la presión arterial"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 94,
-      "q": "Gestante de 34 semanas con rotura de membrana de 16 horas de evolución. Presenta fiebre 38.5, taquicardia materna, dolor uterino y mal olor en el flujo vaginal. ¿Cuál es la conducta indicada? [Adaptada para estudio; original conservado.]",
+      "q": "Gestante de 34 semanas con rotura de membrana de 16 horas de evolución. Presenta fiebre 38.5, taquicardia materna, dolor ¿intestinal? y mal olor en el flujo vaginal. ¿Cuál es la conducta indicada?",
       "o": [
         "Iniciar antibióticos de amplio espectro e interrumpir embarazo",
         "Solo iniciar antibióticos",
@@ -1853,7 +1853,7 @@ EX.push({
           "Indicar cesárea urgente"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 95,
@@ -1876,7 +1876,7 @@ EX.push({
     },
     {
       "n": 96,
-      "q": "Mujer de 38 años, nulípara, consulta por sangrado uterino abundante e irregular. Ecografía: útero aumentado de tamaño con múltiples miomas intramurales. El mayor de 5 cm. Desea conservar fertilidad. ¿Cuál es el tratamiento más adecuado? Se indica cirugía por síntomas persistentes y distorsión de cavidad uterina. [Adaptada para estudio; original conservado.]",
+      "q": "Mujer de 38 años, nulípara, consulta por sangrado uterino abundante e irregular. Ecografía: útero aumentado de tamaño con múltiples miomas intramurales. El mayor de 5 cm. Desea conservar fertilidad. ¿Cuál es el tratamiento más adecuado?",
       "o": [
         "Miomectomía conservadora",
         "Histerectomía",
@@ -1892,11 +1892,11 @@ EX.push({
           "Agonistas de la GnRH"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 97,
-      "q": "Llega a la guardia Andrés de 65 años consultando por dolor precordial opresivo de 4 horas de evolución que se irradia a la espalda, acompañado de mareos y sudoración. No hace referencia a ningún episodio similar a este, aunque refiere hipertensión arterial sin control. No presentó disnea, ortopnea y disnea paroxística nocturna. Al momento de la consulta se encuentra ansioso e inquieto, TA 100/60 mmHg, FC 60 latidos/min y saturación de oxígeno 96%. Auscultación pulmonar normal. ECG: ritmo sinusal a 100/min, PR 188 mseg, supradesnivel ST en DI, aVL y V1 a V6 de hasta 5 mm. ¿Cuál es el tratamiento de inicio más adecuado? Sin sospecha clínica de disección aórtica y con PCI disponible dentro del tiempo recomendado. [Adaptada para estudio; original conservado.]",
+      "q": "Llega a la guardia Andrés de 65 años consultando por dolor precordial opresivo de 4 horas de evolución que se irradia a la espalda, acompañado de mareos y sudoración. No hace referencia a ningún episodio similar a este, aunque refiere hipertensión arterial sin control. No presentó disnea, ortopnea y disnea paroxística nocturna. Al momento de la consulta se encuentra ansioso e inquieto, TA 100/60 mmHg, FC 60 latidos/min y saturación de oxígeno 96%. Auscultación pulmonar normal. ECG: ritmo sinusal a 100/min, PR 188 mseg, supradesnivel ST en DI, aVL y V1 a V6 de hasta 5 mm. ¿Cuál es el tratamiento de inicio más adecuado?",
       "o": [
         "Angioplastia coronaria percutánea primaria",
         "Trombólisis",
@@ -1912,13 +1912,13 @@ EX.push({
           "Cirugía de revascularización miocárdica"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 98,
-      "q": "Un paciente de 45 años, varón con dolor en FII, agudo, 8/10, no irradia, sin síntomas acompañantes. Al examen físico estable hemodinámicamente, subfebril, presenta a la palpación profunda dolor en FII sin defensa, laboratorio GB 18000 con predominio de PMN y VES 36. Diagnóstico presuntivo y conducta a seguir. TC confirma diverticulitis sigmoidea con absceso pericólico de 3 cm y dolor persistente. [Adaptada para estudio; original conservado.]",
+      "q": "Un paciente de 45 años, varón con dolor en FII, agudo, 8/10, no irradia, sin síntomas acompañantes. Al examen físico estable hemodinámicamente, subfebril, presenta a la palpación profunda dolor en FII sin defensa, laboratorio GB 18000 con predominio de PMN y VES 36. Diagnóstico presuntivo y conducta a seguir.",
       "o": [
-        "Diverticulitis complicada: internación, antibióticos y valoración de control de foco",
+        "Diverticulitis e internación",
         "Apendicitis aguda y cirugía",
         "Colitis isquémica y observación",
         "Cólico renal y egreso"
@@ -1932,11 +1932,11 @@ EX.push({
           "Cólico renal y egreso"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 99,
-      "q": "¿Cuál de estos efectos sobre conducción cardíaca es adverso y no un objetivo terapéutico del propranolol? [Adaptada para estudio; original conservado.]",
+      "q": "¿Cuál de las siguientes NO es terapéutica del propranolol?",
       "o": [
         "Bloqueo auriculoventricular parcial",
         "Control de la frecuencia cardíaca",
@@ -1952,13 +1952,13 @@ EX.push({
           "Reducción de la mortalidad postinfarto"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     },
     {
       "n": 100,
-      "q": "Paciente de 70 años con obstrucción de colon de origen tumoral. ¿Qué segmento colónico izquierdo es una localización clásica de cáncer obstructivo? [Adaptada para estudio; original conservado.]",
+      "q": "Un paciente de 70 años con obstrucción intestinal de origen tumoral. ¿En qué lugar del tracto digestivo se localizaría la mayoría?",
       "o": [
-        "Colon sigmoide",
+        "Colon descendente",
         "Colon ascendente",
         "Colon transverso",
         "Recto"
@@ -1972,14 +1972,14 @@ EX.push({
           "Recto"
         ]
       },
-      "reviewVersion": "osce25-dic26"
+      "reviewVersion": "osce25-original-dic26"
     }
   ]
 });
 KEY["osce-agosto-2025"]={
   "1": {
     "a": "A",
-    "why": "La recurrencia tras respuesta a naloxona indica que el opioide puede durar más que el antagonista. Repetir bolo titulado a ventilación y considerar infusión IV con vigilancia estrecha y soporte ventilatorio.",
+    "why": "La recaída tras naloxona sugiere duración del opioide superior a la del antagonista. Repetir bolos titulados y considerar infusión continua con monitorización. Si no protege la vía aérea o no ventila pese al tratamiento, intubar.",
     "o": {
       "B": "La intubación es necesaria si no se protege vía aérea o no se logra ventilación, no obligatoria si responde.",
       "C": "Una dosis IM aislada no asegura control sostenido en recaídas.",
@@ -1990,22 +1990,29 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:1",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "2": {
     "a": "B",
-    "why": "Con bicarbonato 14, la fórmula de Winter predice PCO2 29±2 mmHg. La PCO2 de 22 es inferior: alcalosis respiratoria adicional a acidosis metabólica, típica de salicilatos. Se ajusta el pH original para que sea congruente con la ecuación de Henderson-Hasselbalch.",
+    "why": "B y C son literalmente equivalentes en el documento original. El trastorno mixto es acidosis metabólica más alcalosis respiratoria: Winter predice PCO2 de 29±2 y la medida es 22. Los tres valores originales de gasometría son internamente discordantes (pH calculado cercano a 7,43); no se modifica el enunciado.",
     "o": {
-      "A": "La PCO2 es menor que la compensación esperada.",
-      "C": "No hay acidosis respiratoria: el CO2 está bajo.",
-      "D": "El bicarbonato bajo demuestra un componente metabólico."
+      "A": "PCO2 menor que la compensación esperada.",
+      "C": "También correcta: repite el mismo trastorno mixto que B; no existe distinción científica entre ambas.",
+      "D": "El CO2 bajo y bicarbonato bajo no son acidosis respiratoria pura."
     },
     "src": "Merck Manual Professional: Aspirin and other salicylate poisoning",
     "src_url": "https://www.merckmanuals.com/professional/injuries-poisoning/poisoning/aspirin-and-other-salicylate-poisoning",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:2",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true,
+    "acceptedAnswers": [
+      "B",
+      "C"
+    ],
+    "ambiguity": "Dos alternativas equivalentes en el documento original."
   },
   "3": {
     "a": "B",
@@ -2039,7 +2046,7 @@ KEY["osce-agosto-2025"]={
   },
   "5": {
     "a": "D",
-    "why": "Un área mitral de 0,9 cm² indica estenosis grave; la presión auricular izquierda elevada se transmite a circulación pulmonar y puede causar hipertensión pulmonar.",
+    "why": "El área mitral de 0,9 sugiere estenosis grave si la unidad pretendida es cm²; el original dice cm3, error de unidad. La elevación de presión auricular izquierda predispone a hipertensión pulmonar.",
     "o": {
       "A": "Es posible pero no es la consecuencia hemodinámica más directa.",
       "B": "Es el diagnóstico ya presente, no una complicación futura.",
@@ -2050,7 +2057,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:5",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "6": {
     "a": "B",
@@ -2069,7 +2077,7 @@ KEY["osce-agosto-2025"]={
   },
   "7": {
     "a": "A",
-    "why": "Dolor súbito desproporcionado a la exploración en paciente vascular obliga a sospechar isquemia mesentérica aguda y solicitar angio-TC urgente; la necrosis no se confirma solo por clínica.",
+    "why": "El dolor súbito desproporcionado en paciente vascular sugiere isquemia mesentérica aguda. A es la mejor opción aunque el infarto intestinal no puede confirmarse solo por clínica; angio-TC urgente.",
     "o": {
       "B": "Suele predominar dolor epigástrico irradiado y elevación de lipasa.",
       "C": "Suele manifestarse con dolor y hematoquecia.",
@@ -2080,7 +2088,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:7",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "8": {
     "a": "B",
@@ -2129,7 +2138,7 @@ KEY["osce-agosto-2025"]={
   },
   "11": {
     "a": "A",
-    "why": "Hipertermia, agitación, taquicardia, midriasis y CK muy elevada orientan a toxíndrome simpaticomimético complicado con rabdomiólisis. No se puede identificar la sustancia exacta solo por clínica; requiere enfriamiento, sedación y soporte urgente.",
+    "why": "El toxíndrome simpaticomimético con hipertermia y rabdomiólisis favorece A. No se puede identificar metanfetamina ni excluir otros estimulantes solo por clínica.",
     "o": {
       "B": "No puede afirmarse adulteración sin análisis toxicológico.",
       "C": "Opioides suelen causar miosis y depresión ventilatoria.",
@@ -2141,11 +2150,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:11",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "12": {
     "a": "B",
-    "why": "Sumatriptán causa vasoconstricción mediada por 5-HT1B/1D y está contraindicado en cardiopatía isquémica e IAM previo. Se pregunta específicamente por triptanes para tratamiento agudo.",
+    "why": "Sumatriptán está contraindicado en cardiopatía isquémica e IAM previo. Amitriptilina también requiere precaución y está desaconsejada durante recuperación aguda posinfarto; B es la respuesta clásica para migraña.",
     "o": {
       "A": "Es betabloqueante preventivo; valorar bradicardia y otras contraindicaciones.",
       "C": "Es preventivo, no triptán; además debe evitarse en recuperación inmediata pos-IAM.",
@@ -2156,7 +2166,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:12",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "13": {
     "a": "B",
@@ -2175,33 +2186,35 @@ KEY["osce-agosto-2025"]={
   },
   "14": {
     "a": "C",
-    "why": "Alopecia no cicatricial irregular tipo apolillada y adenopatías generalizadas orientan a sífilis secundaria. Confirmar con prueba treponémica y no treponémica; no diagnosticar por patrón aislado.",
+    "why": "La alopecia con adenopatías hace considerar sífilis secundaria; el patrón original no es inequívoco y también puede corresponder a alopecia areata. Confirmar con serología y examen.",
     "o": {
-      "A": "Puede causar placas alopécicas, pero no explica bien las adenopatías y el patrón añadido.",
-      "B": "Puede causar caída difusa, no típica alopecia apolillada con adenopatías.",
-      "D": "Suele producir efluvio difuso y no adenopatías."
+      "A": "Diferencial real por alopecia en placas; adenopatías favorecen investigar infección.",
+      "B": "Hipotiroidismo suele producir caída difusa.",
+      "D": "Ferropenia suele provocar efluvio difuso."
     },
     "src": "CDC laboratory recommendations for syphilis 2024",
     "src_url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:14",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "15": {
     "a": "B",
-    "why": "En ERC avanzada disminuye producción renal de eritropoyetina. La anemia suele ser normocítica y multifactorial; TSAT 15% con ferritina 350 sugiere además restricción de hierro. Evaluar y corregir causas antes de decidir ESA.",
+    "why": "La ERC estadio 4 favorece déficit relativo de eritropoyetina; anemia normocítica compatible. La TSAT baja con ferritina elevada también indica restricción de hierro/inflamación. No hay un mecanismo único demostrable.",
     "o": {
-      "A": "La inflamación puede contribuir, pero no identifica el déficit hormonal preguntado.",
-      "C": "La restricción de hierro puede coexistir; no es el mecanismo hormonal específico.",
-      "D": "Suele causar macrocitosis y requiere evaluar B12/folato."
+      "A": "Inflamación y anemia de enfermedad crónica pueden coexistir; no son excluyentes de B.",
+      "C": "TSAT 15% indica hierro poco disponible; ferritina 350 no confirma déficit absoluto.",
+      "D": "Macrocitosis suele orientar a déficit de B12/folato."
     },
     "src": "KDIGO anemia in CKD 2026",
     "src_url": "https://kdigo.org/guidelines/anemia-in-ckd/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:15",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "16": {
     "a": "B",
@@ -2216,11 +2229,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:16",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "17": {
     "a": "B",
-    "why": "Con IAM sin elevación persistente del ST y sin criterios de muy alto riesgo, iniciar terapia antitrombótica y estratificación para estrategia invasiva durante internación. Obtener V7–V9 si se sospecha infarto posterior.",
+    "why": "Si se trata de IAMSEST estable, B es apropiada. Infradesnivel V1–V4 también puede indicar oclusión posterior: obtener V7–V9 y valorar angiografía inmediata si hay oclusión o muy alto riesgo. No se describen esos datos en el original.",
     "o": {
       "A": "PCI inmediata se reserva a oclusión aguda o criterios de muy alto riesgo.",
       "C": "Fibrinólisis no corresponde a IAMSEST.",
@@ -2231,7 +2245,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:17",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "18": {
     "a": "A",
@@ -2341,7 +2356,7 @@ KEY["osce-agosto-2025"]={
   },
   "25": {
     "a": "A",
-    "why": "La tuberculosis ganglionar es una forma extrapulmonar frecuente en personas con VIH. Adenopatías cervicales crónicas con necrosis y confirmación microbiológica en la muestra apoyan el diagnóstico. La frecuencia relativa de localizaciones varía según población y grado de inmunosupresión.",
+    "why": "Tuberculosis ganglionar es una forma extrapulmonar frecuente en inmunocomprometidos. La frecuencia depende de población y grado de inmunosupresión; no existe localización universal.",
     "o": {
       "B": "Afecta pleura y suele producir derrame.",
       "C": "Afecta SNC, con cefalea y signos meníngeos.",
@@ -2352,7 +2367,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:25",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "26": {
     "a": "B",
@@ -2412,7 +2428,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:29",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "30": {
     "a": "B",
@@ -2431,7 +2448,7 @@ KEY["osce-agosto-2025"]={
   },
   "31": {
     "a": "C",
-    "why": "GINA 2026 recomienda SABA e ipratropio en exacerbaciones moderadas/graves y corticoides sistémicos tempranos. Mala respuesta inicial requiere reevaluación y escalamiento; no depender solo de medicación domiciliaria.",
+    "why": "La mala respuesta al salbutamol y dificultad para hablar orientan a exacerbación relevante. SABA más ipratropio es la mejor opción si moderada-grave; añadir corticoides sistémicos tempranos según gravedad.",
     "o": {
       "A": "SABA repetido es útil, pero la combinación es preferible en el escenario de mala respuesta y gravedad especificado.",
       "B": "MART es estrategia de control y rescate, no única medida ante exacerbación de esta intensidad.",
@@ -2442,7 +2459,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:31",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "32": {
     "a": "A",
@@ -2476,7 +2494,7 @@ KEY["osce-agosto-2025"]={
   },
   "34": {
     "a": "D",
-    "why": "La neumocistosis se asocia fuertemente a CD4 <200, aunque puede aparecer por encima. La profilaxis depende de CD4 y carga viral según NIH; no existe un umbral que excluya absolutamente todas las infecciones.",
+    "why": "Pneumocystis se asocia clásicamente a CD4 por debajo de 200, pero puede aparecer por encima. Ninguna infección se excluye de modo absoluto por ese umbral; D es la respuesta convencional.",
     "o": {
       "A": "TB puede ocurrir con cualquier CD4.",
       "B": "Aspergilosis se vincula a inmunosupresión avanzada y otros factores, no al criterio clásico preguntado.",
@@ -2487,7 +2505,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:34",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "35": {
     "a": "A",
@@ -2506,7 +2525,7 @@ KEY["osce-agosto-2025"]={
   },
   "36": {
     "a": "B",
-    "why": "Cefalea occipital precipitada por Valsalva, ataxia y siringomielia con descenso tonsilar compatible sugieren Chiari I; la evaluación no depende exclusivamente de un umbral milimétrico y debe correlacionarse con RM.",
+    "why": "Cefalea por Valsalva, ataxia y siringomielia orientan a Chiari I. El descenso menor a 6 mm original no define por sí solo el diagnóstico.",
     "o": {
       "A": "No se describe una masa en RM.",
       "C": "No explica el descenso amigdalino con siringe como hallazgo principal.",
@@ -2517,7 +2536,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:36",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "37": {
     "a": "B",
@@ -2551,7 +2571,7 @@ KEY["osce-agosto-2025"]={
   },
   "39": {
     "a": "A",
-    "why": "Si está consciente y deglute, administrar carbohidrato de absorción rápida, reevaluar glucemia a los 15 minutos y repetir si persiste baja. En pediatría ajustar cantidad a peso y plan individual.",
+    "why": "Si está consciente y deglute con seguridad, carbohidrato rápido y reevaluación a los 15 minutos. El original no explicita sensorio; si no puede deglutir, glucagón o glucosa IV según acceso.",
     "o": {
       "B": "Reservada si no puede deglutir o hipoglucemia grave con acceso IV.",
       "C": "Útil si no puede ingerir y no hay acceso IV; no es primera opción en consciente.",
@@ -2562,7 +2582,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:39",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "40": {
     "a": "B",
@@ -2581,7 +2602,7 @@ KEY["osce-agosto-2025"]={
   },
   "41": {
     "a": "A",
-    "why": "EVALI es lesión pulmonar asociada a uso reciente de productos de vapeo; se diagnostica tras excluir causas alternativas. No se atribuye fibrosis a un agente con certeza solo por exposición.",
+    "why": "El vapeo puede producir lesión pulmonar; el cuadro original crónico no demuestra EVALI ni permite separar causalidad por vapeo y marihuana. A es una hipótesis, no diagnóstico confirmado.",
     "o": {
       "B": "Es factor de otras enfermedades pulmonares, pero no define EVALI.",
       "C": "Puede causar daño pulmonar y puede estar presente en productos vapeados; no es el nombre de la exposición definitoria.",
@@ -2592,11 +2613,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:41",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "42": {
     "a": "B",
-    "why": "Con epididimitis y sospecha de ITS, tras excluir torsión, indicar antibióticos dirigidos al riesgo de gonococo/clamidia, analgesia y soporte escrotal; realizar NAAT y evaluar parejas. Prehn no excluye torsión.",
+    "why": "La evolución y signos descritos orientan a epididimitis, pero Prehn y reflejo cremastérico no excluyen torsión. Evaluación urgente y Doppler si no retrasa manejo; antibióticos según etiología si se descarta torsión.",
     "o": {
       "A": "Corresponde a torsión testicular sospechada/confirmada, no al cuadro precisado.",
       "C": "No se indica orquiectomía en epididimitis no complicada.",
@@ -2607,7 +2629,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:42",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "43": {
     "a": "B",
@@ -2622,11 +2645,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:43",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "44": {
     "a": "A",
-    "why": "En disfunción sistólica posinfarto, betabloqueante con evidencia e IECA (o alternativa indicada) mejoran pronóstico si se toleran. Integrar tratamiento moderno de IC y prevención secundaria.",
+    "why": "El enunciado original está truncado y no incluye una pregunta específica ni FEVI. A es una elección tentativa si se pregunta por fármacos pronósticos posinfarto con disfunción ventricular.",
     "o": {
       "B": "Alivian angina pero no sustituyen tratamiento pronóstico.",
       "C": "No son equivalentes; verapamilo/diltiazem pueden empeorar IC sistólica.",
@@ -2637,11 +2661,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:44",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "45": {
     "a": "B",
-    "why": "En sospecha de TVP con alta probabilidad clínica, realizar ecografía venosa de compresión urgente. Si resultado no disponible en 4 horas, valorar anticoagulación terapéutica interina y eco en 24 horas, según riesgo hemorrágico.",
+    "why": "Dolor y edema unilateral sugieren TVP. Evaluar probabilidad clínica y solicitar ecografía cuando corresponda. Si se demora y la sospecha es suficiente, anticoagulación interina según riesgo.",
     "o": {
       "A": "Puede estar indicada si el estudio se demora; no sustituye confirmación inmediata disponible.",
       "C": "No trata trombosis y retrasa diagnóstico.",
@@ -2652,11 +2677,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:45",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "46": {
     "a": "C",
-    "why": "Hipoglucemia grave con inconsciencia y acceso IV requiere glucosa IV titulada, monitorización y prevención de recurrencia. Tiamina si riesgo de déficit, sin retrasar glucosa.",
+    "why": "Hipoglucemia grave inconsciente: glucosa IV si acceso disponible; glucagón si no. Tiamina si riesgo de déficit sin retrasar la glucosa. El original no especifica acceso.",
     "o": {
       "A": "Tiamina no es obligatoria sin riesgo nutricional específico.",
       "B": "Es alternativa si no se dispone de acceso IV inmediato.",
@@ -2667,26 +2693,28 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:46",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "47": {
     "a": "A",
-    "why": "Tirotoxicosis con fiebre, taquicardia extrema, alteración del sensorio y descompensación sistémica sugiere tormenta tiroidea. Es emergencia clínica; tratar factores precipitantes y bloquear síntesis/liberación y efectos hormonales.",
+    "why": "Enunciado incompleto: Graves predispone a tormenta tiroidea, pero no basta para diagnosticarla. A es la opción tentativa si se pregunta por complicación aguda.",
     "o": {
-      "B": "Hipotiroidismo subclínico se define por TSH elevada y T4 libre normal.",
-      "C": "Hashimoto suele asociarse a hipotiroidismo; no explica mejor el cuadro de Graves descompensado.",
-      "D": "No explica el síndrome hipermetabólico agudo."
+      "B": "TSH elevada con T4 normal define hipotiroidismo subclínico.",
+      "C": "Hashimoto es una etiología distinta de disfunción tiroidea.",
+      "D": "Graves por sí solo no establece diagnóstico de cáncer."
     },
     "src": "American Thyroid Association hyperthyroidism 2016",
     "src_url": "https://doi.org/10.1089/thy.2016.0229",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:47",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "48": {
     "a": "A",
-    "why": "En anemia ferropénica estable, hierro oral es tratamiento inicial habitual si se tolera. Investigar pérdidas y causa; IV si intolerancia, malabsorción o necesidad específica.",
+    "why": "Hierro oral es primera opción habitual en anemia ferropénica estable. Faltan gravedad, estabilidad y tolerancia; valorar causa y necesidad de hierro IV o transfusión según clínica.",
     "o": {
       "B": "Se reserva a anemia grave sintomática o inestabilidad según contexto, no de rutina.",
       "C": "Trata déficit de B12, no de hierro.",
@@ -2697,11 +2725,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:48",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "49": {
     "a": "A",
-    "why": "TSH elevada y T4 libre baja confirman hipotiroidismo primario manifiesto; anti-TPO positivos apoyan tiroiditis autoinmune. Los síntomas aislados no bastan.",
+    "why": "Aumento de peso, astenia y constipación sugieren hipotiroidismo; A es la mejor opción tentativa. Confirmar TSH/T4 libre y etiología autoinmune según contexto.",
     "o": {
       "B": "Puede causar aumento de peso, pero no explica el perfil tiroideo añadido.",
       "C": "Puede causar cansancio, no el patrón hormonal tiroideo.",
@@ -2712,11 +2741,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:49",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "50": {
     "a": "A",
-    "why": "En pancreatitis aguda alcohólica no complicada, analgesia, hidratación moderada y reevaluada, y alimentación oral precoz según tolerancia son pilares. No se mantiene ayuno prolongado sistemático.",
+    "why": "Si el cuadro pretende pancreatitis alcohólica, A es la más cercana por analgesia e hidratación. El original no demuestra pancreatitis y no se recomienda ayuno prolongado sistemático: alimentación precoz según tolerancia.",
     "o": {
       "B": "Se reserva a indicaciones biliares como colangitis/obstrucción relevante, no etiología alcohólica aislada.",
       "C": "Corresponde a pancreatitis biliar según contexto.",
@@ -2727,26 +2757,28 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:50",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "51": {
     "a": "A",
-    "why": "En ERC avanzada disminuye producción renal de eritropoyetina; también pueden coexistir inflamación y restricción de hierro. Investigar causas corregibles antes de ESA.",
+    "why": "El original no menciona anemia ni enfermedad renal; A es una hipótesis si se pretendía preguntar por anemia de ERC. No puede inferirse déficit de eritropoyetina por diabetes e HTA solas.",
     "o": {
-      "B": "B12 suele producir macrocitosis.",
-      "C": "Hemólisis requiere evidencia de destrucción eritrocitaria.",
-      "D": "Inflamación puede contribuir, pero no identifica el déficit hormonal solicitado."
+      "B": "Déficit B12 necesita datos clínicos/laboratorio.",
+      "C": "Hemólisis requiere pruebas de destrucción eritrocitaria.",
+      "D": "Anemia inflamatoria también es posible si existe enfermedad crónica; el enunciado no permite distinguir."
     },
     "src": "KDIGO anemia ERC 2026",
     "src_url": "https://kdigo.org/guidelines/anemia-in-ckd/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:51",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "52": {
     "a": "A",
-    "why": "Hipercalcemia confirmada con PTH elevada o inapropiadamente normal y litiasis recurrente sugiere hiperparatiroidismo primario.",
+    "why": "Litiasis recurrente, debilidad y constipación sugieren hipercalcemia por hiperparatiroidismo primario. Confirmar calcio y PTH; no están en el original.",
     "o": {
       "B": "La hipercalcemia tumoral suele suprimir PTH.",
       "C": "Hipoparatiroidismo causa hipocalcemia.",
@@ -2757,11 +2789,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:52",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "53": {
     "a": "A",
-    "why": "Metotrexato es DMARD inicial preferente en AR activa moderada-alta si se tolera; asociar ácido fólico y monitorizar con estrategia treat-to-target.",
+    "why": "Si se trata de AR confirmada y activa, metotrexato es opción inicial habitual. Dolor y rigidez aislados no establecen AR ni autorizan iniciar metotrexato sin evaluación.",
     "o": {
       "B": "AINEs alivian síntomas sin prevenir daño articular.",
       "C": "Corticoides prolongados tienen toxicidad y no sustituyen DMARD.",
@@ -2772,11 +2805,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:53",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "54": {
     "a": "A",
-    "why": "Ascitis moderada no complicada: restricción moderada de sodio y diuréticos, habitualmente espironolactona con o sin furosemida. La ascitis nueva requiere paracentesis diagnóstica.",
+    "why": "Si se pretende ascitis moderada no complicada, restricción moderada de sodio y diuréticos son apropiados. El original solo menciona cirrosis; valorar descompensación y paracentesis diagnóstica si ascitis de aparición reciente.",
     "o": {
       "B": "Evacuadora se indica especialmente en ascitis tensa/refractaria.",
       "C": "Evaluar trasplante en descompensación, no como primer control inmediato.",
@@ -2787,11 +2821,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:54",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "55": {
     "a": "A",
-    "why": "En EPOC estable sintomática grupo B se prefiere LABA+LAMA, más medidas no farmacológicas.",
+    "why": "Si se pretende EPOC estable, broncodilatador de acción prolongada es la opción más razonable. El antecedente de tabaquismo no confirma EPOC; espirometría y estratificación clínica necesarias.",
     "o": {
       "B": "ICS no se indica en monoterapia; depende de exacerbaciones, eosinófilos y asma.",
       "C": "Oxígeno crónico requiere hipoxemia grave documentada.",
@@ -2802,11 +2837,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:55",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "56": {
     "a": "B",
-    "why": "ACV isquémico incapacitante de dos horas, TC sin hemorragia y elegibilidad: trombólisis IV sin demora con alteplasa o tenecteplasa según protocolo. Evaluar trombectomía en paralelo.",
+    "why": "Déficit focal de dos horas sugiere ACV agudo: activar código ACV, neuroimagen urgente para excluir hemorragia y valorar trombólisis si elegible. B es la mejor opción condicionada a esas comprobaciones.",
     "o": {
       "A": "Anticoagulación inmediata no es reperfusión estándar y aumenta sangrado.",
       "C": "Antiagregación no sustituye trombólisis indicada; diferirla tras trombólisis según protocolo.",
@@ -2817,11 +2853,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:56",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "57": {
     "a": "A",
-    "why": "IgA antitransglutaminasa tisular e IgA total son estudios iniciales mientras consume gluten. Confirmar según resultado y criterios de biopsia o estrategia sin biopsia seleccionada.",
+    "why": "Si se sospecha celiaquía, IgA antitransglutaminasa con IgA total mientras consume gluten es prueba inicial. El original es incompleto y no precisa qué estudio pide; biopsia puede ser confirmatoria.",
     "o": {
       "B": "La biopsia puede confirmar, pero no es la serología inicial.",
       "C": "Investiga malabsorción de carbohidratos o sobrecrecimiento según sustrato.",
@@ -2832,7 +2869,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:57",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "58": {
     "a": "A",
@@ -2862,7 +2900,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:59",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "60": {
     "a": "A",
@@ -2880,19 +2919,20 @@ KEY["osce-agosto-2025"]={
     "verifiedOn": "2026-12-03"
   },
   "61": {
-    "a": "B",
-    "why": "HTA con diabetes y albuminuria: IECA o ARA II como parte del tratamiento, titular según tolerancia y controlar creatinina/potasio. No combinar ambos.",
+    "a": "C",
+    "why": "Entre las alternativas originales, tiazidas son una clase válida de primera línea para HTA en diabetes. La opción B combina IECA y ARA II, asociación contraindicada por riesgo de hiperpotasemia y lesión renal. El enunciado no aporta cifras de PA ni albuminuria, por lo que C es tentativa, no una indicación automática.",
     "o": {
-      "A": "Betabloqueantes no son primera elección universal sin indicación cardíaca específica.",
-      "C": "Tiazidas pueden añadirse, pero no sustituyen la indicación de bloqueo renina-angiotensina por albuminuria.",
-      "D": "Estilo de vida complementa; no basta con esa HTA."
+      "A": "Betabloqueantes no son primera línea universal sin cardiopatía u otra indicación.",
+      "B": "No combinar IECA y ARA II; se utiliza uno u otro si está indicado, especialmente con albuminuria.",
+      "D": "Cambios de estilo de vida son esenciales, pero solos pueden ser insuficientes en HTA confirmada."
     },
-    "src": "ADA cardiovascular risk 2026",
+    "src": "ADA Standards of Care 2026: Cardiovascular Disease and Risk Management",
     "src_url": "https://diabetesjournals.org/care/article/49/Supplement_1/S216/163933/10-Cardiovascular-Disease-and-Risk-Management",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:61",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "62": {
     "a": "B",
@@ -2911,7 +2951,7 @@ KEY["osce-agosto-2025"]={
   },
   "63": {
     "a": "A",
-    "why": "Colecistitis litiásica en candidata quirúrgica: colecistectomía laparoscópica temprana durante internación, tan pronto como factible; no existe umbral universal de 12 horas.",
+    "why": "Colecistitis aguda: colecistectomía laparoscópica temprana durante internación cuando sea factible. El plazo de 12 horas original no es un requisito universal; A es la opción más próxima.",
     "o": {
       "B": "Diferir cirugía no es preferente si puede realizarse tempranamente.",
       "C": "Analgesia sola no resuelve la enfermedad.",
@@ -2922,11 +2962,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:63",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "64": {
     "a": "A",
-    "why": "Hernia agudamente irreductible con dolor progresivo y sospecha de estrangulación requiere cirugía urgente; ausencia de obstrucción no excluye isquemia.",
+    "why": "Hernia dolorosa irreductible requiere valoración quirúrgica urgente. Si no hay sospecha de isquemia puede intentarse reducción por personal capacitado y observar; no corresponde reducción y alta automática.",
     "o": {
       "B": "Reducción manual solo si no hay sospecha de isquemia, con vigilancia, no alta directa.",
       "C": "Imagen no debe demorar cirugía si se sospecha estrangulación.",
@@ -2937,11 +2978,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:64",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "65": {
     "a": "B",
-    "why": "Pancreatitis necrotizante requiere analgesia, cristaloides con hidratación moderada y reevaluación, evaluación de falla orgánica, soporte intensivo según gravedad y nutrición enteral precoz si no tolera oral.",
+    "why": "Pancreatitis necrotizante: analgesia, cristaloides con hidratación moderada guiada por respuesta y soporte intensivo según gravedad. La palabra intensiva no implica sobrecarga de fluidos; evitar hidratación agresiva indiscriminada.",
     "o": {
       "A": "CPRE se reserva para indicaciones biliares específicas.",
       "C": "No se indican antibióticos profilácticos en necrosis estéril.",
@@ -2952,11 +2994,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:65",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "66": {
     "a": "B",
-    "why": "Cáncer de colon localizado resecable: resección oncológica con linfadenectomía y considerar quimioterapia adyuvante según estadio y riesgo. Radioterapia no es rutinaria en colon.",
+    "why": "Resección oncológica para cáncer de colon localizado; adyuvancia según anatomía patológica. La radioterapia incluida en B no es rutinaria en colon; B es la alternativa más cercana.",
     "o": {
       "A": "No se espera obstrucción para indicar resección curativa.",
       "C": "Neoadyuvancia se reserva a casos seleccionados.",
@@ -2967,22 +3010,24 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:66",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "67": {
-    "a": "A",
-    "why": "Heparina no fraccionada IV tiene vida media corta: si es seguro esperar, suspender 4–6 h y verificar coagulación según protocolo; protamina si reversión inmediata necesaria.",
+    "a": "B",
+    "why": "Si la operación debe realizarse dentro de las próximas 6 horas y no puede esperar, suspender heparina IV y considerar protamina según dosis/tiempo y urgencia. Si se puede esperar 4–6 h con coagulación recuperada, A es razonable; el original dice operar pasadas las 6 h, por lo que B es la opción más ajustada a la urgencia.",
     "o": {
-      "B": "Protamina es reversor específico, pero no es obligatoria si se puede esperar.",
-      "C": "Continuar aumenta riesgo hemorrágico.",
-      "D": "HBPM prolonga efecto residual y no es reversión."
+      "A": "Suspender 4–6 h puede ser suficiente si la cirugía tolera demora; operar después de 6 h excede el plazo indicado.",
+      "C": "Mantener heparina aumenta riesgo hemorrágico.",
+      "D": "HBPM no revierte heparina y prolonga efecto anticoagulante."
     },
     "src": "CHEST perioperative antithrombotic management",
     "src_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278059/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:67",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "68": {
     "a": "A",
@@ -3001,7 +3046,7 @@ KEY["osce-agosto-2025"]={
   },
   "69": {
     "a": "B",
-    "why": "Dolor e hiperbilirrubinemia directa poscolecistectomía requieren investigar lesión u obstrucción biliar. Discontinuidad del colédoco en colangio-RM favorece lesión quirúrgica.",
+    "why": "Ictericia directa y dolor después de colecistectomía orientan a lesión u obstrucción biliar. B es plausible; confirmar mediante imagen, sin asumir hallazgos de colangio-RM ausentes.",
     "o": {
       "A": "Hematoma causa dolor/anemia, no discontinuidad ductal.",
       "C": "Pancreatitis no explica la lesión anatómica.",
@@ -3012,11 +3057,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:69",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "70": {
     "a": "B",
-    "why": "Estadificación con TC de tórax/abdomen, PET-TC según indicación y ecoendoscopia para T/N cuando no hay metástasis que impidan tratamiento curativo.",
+    "why": "Ecoendoscopia y TC torácica son componentes de estadificación; B es la mejor opción ofrecida, aunque la evaluación completa incluye abdomen y PET-TC cuando corresponde.",
     "o": {
       "A": "Broncoscopia se reserva para sospecha de invasión de vía aérea; no completa estadificación.",
       "C": "Endoscopia aislada no establece extensión.",
@@ -3027,11 +3073,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:70",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "71": {
     "a": "A",
-    "why": "Gas extraluminal periapendicular sugiere apendicitis complicada/perforada. Sin absceso localizado ni plastrón, cirugía oportuna y antibióticos.",
+    "why": "Gas periapendicular sugiere apendicitis complicada; cirugía y antibióticos si no hay absceso localizado que modifique manejo.",
     "o": {
       "B": "Antibiótico ambulatorio no es adecuado ante perforación sospechada.",
       "C": "Observación retrasa control de foco.",
@@ -3042,11 +3089,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:71",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "72": {
     "a": "A",
-    "why": "Dolor súbito y reflejo cremastérico ausente obligan a sospechar torsión a cualquier edad. Alta sospecha: exploración urgente; Doppler si duda y no retrasa.",
+    "why": "Dolor súbito, Prehn negativo y reflejo ausente obligan a sospechar torsión, incluso en mayores. Exploración urgente si alta sospecha; Doppler inmediato si no demora y existe duda.",
     "o": {
       "B": "Antibióticos no deben demorar destorsión.",
       "C": "Doppler puede ayudar sin retrasar, pero no es requisito cuando sospecha alta.",
@@ -3057,7 +3105,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:72",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "73": {
     "a": "B",
@@ -3076,22 +3125,23 @@ KEY["osce-agosto-2025"]={
   },
   "74": {
     "a": "B",
-    "why": "Cuadro agudo, apéndice normal y adenopatías mesentéricas con Yersinia positiva orientan a adenitis mesentérica asociada a infección. El original no distingue etiologías de ileocolitis.",
+    "why": "Adenopatías mesentéricas y cuadro agudo favorecen adenitis mesentérica/infección entérica. Engrosamiento colónico obliga a considerar ileocolitis; no se describe apéndice normal ni microbiología.",
     "o": {
-      "A": "Crohn puede dar ileocolitis, pero microbiología y evolución aguda favorecen infección.",
-      "C": "Apéndice normal reduce probabilidad.",
-      "D": "Linfoma no explica mejor el cuadro infeccioso agudo."
+      "A": "Crohn es diferencial ante engrosamiento colónico, pero curso agudo con fiebre favorece infección.",
+      "C": "La TC no describe signos apendiculares específicos; no excluye por completo apendicitis.",
+      "D": "Linfoma puede causar adenopatías, pero cuadro agudo es menos típico."
     },
     "src": "IDSA infectious diarrhea",
     "src_url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:74",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "75": {
     "a": "B",
-    "why": "En equilibrio aproximado prevalencia depende de incidencia y duración. Mayor supervivencia aumenta duración y prevalencia si incidencia y demás factores no cambian.",
+    "why": "Mayor supervivencia prolonga duración de la enfermedad y aumenta prevalencia si la incidencia y otros factores permanecen estables.",
     "o": {
       "A": "No se deduce aumento de casos nuevos.",
       "C": "No hay intervención preventiva de aparición de casos.",
@@ -3102,7 +3152,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:75",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "76": {
     "a": "C",
@@ -3117,11 +3168,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:76",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "77": {
     "a": "B",
-    "why": "Razón es un cociente entre cantidades; el numerador no necesariamente pertenece al denominador. Una proporción sí incluye numerador en denominador.",
+    "why": "Una razón es un cociente cuyo numerador no necesariamente pertenece al denominador. B expresa la distinción clásica respecto de proporción, aunque no es necesario que los universos sean diferentes en toda razón.",
     "o": {
       "A": "Es cuantitativa.",
       "C": "Describe una medida de frecuencia/incidencia según construcción.",
@@ -3132,7 +3184,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:77",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "78": {
     "a": "B",
@@ -3147,7 +3200,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:78",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "79": {
     "a": "A",
@@ -3166,22 +3220,23 @@ KEY["osce-agosto-2025"]={
   },
   "80": {
     "a": "B",
-    "why": "Fotofobia, epífora y buftalmia sugieren glaucoma congénito. PIO >21 mmHg apoya la sospecha, considerando técnica y anestesia. Evaluación oftalmológica urgente.",
+    "why": "Fotofobia, epífora y buftalmia sugieren glaucoma congénito; PIO >21 mmHg es umbral convencional de elevación, con evaluación pediátrica especializada.",
     "o": {
-      "A": "15 no es claramente elevada.",
-      "C": "12 no es hipertensión ocular, aunque PIO aislada no excluye glaucoma.",
-      "D": "Reflejo rojo ausente es otro hallazgo ocular."
+      "A": "Valores mayores a 17 pueden ser sospechosos según edad/técnica, pero 21 es el umbral convencional entre las opciones; ambos intervalos se superponen.",
+      "C": "PIO normal no excluye por sí sola glaucoma, pero no es el valor de elevación solicitado.",
+      "D": "Ausencia de reflejo rojo no mide PIO."
     },
     "src": "AAPOS glaucoma in children",
     "src_url": "https://aapos.org/glossary/glaucoma-in-children",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:80",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "81": {
     "a": "A",
-    "why": "VSR es causa importante de neumonía/bronquiolitis viral en lactantes pequeños. En neonatos febriles deben evaluarse también causas bacterianas según edad.",
+    "why": "VSR es una causa frecuente de infección respiratoria baja viral en lactantes pequeños; la etiología de NAC varía con edad, población y definición. Neonato febril requiere descartar infección bacteriana.",
     "o": {
       "B": "Neumococo es bacteria.",
       "C": "H. influenzae es bacteria.",
@@ -3192,7 +3247,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:81",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "82": {
     "a": "A",
@@ -3210,19 +3266,20 @@ KEY["osce-agosto-2025"]={
     "verifiedOn": "2026-12-03"
   },
   "83": {
-    "a": "B",
-    "why": "Síndrome nefrótico produce hipercoagulabilidad por pérdida de proteínas anticoagulantes y otros mecanismos; trombosis venosa es complicación reconocida, no necesariamente la más frecuente.",
+    "a": "A",
+    "why": "Las infecciones son complicaciones frecuentes del síndrome nefrótico infantil; entre las opciones, infección urinaria es una elección razonable, sin que exista una clasificación universal de frecuencia. La trombosis venosa es importante pero relativamente infrecuente en niños.",
     "o": {
-      "A": "Infecciones son posibles pero no se deben específicamente a hipercoagulabilidad.",
-      "C": "IRA puede deberse a hipovolemia, infección u otros factores.",
-      "D": "HTA puede coexistir, no es evento trombótico."
+      "B": "Complicación clásica de hipercoagulabilidad, pero no suele ser la más frecuente.",
+      "C": "IRA puede ocurrir por hipovolemia, infección u otros factores.",
+      "D": "HTA puede coexistir; en síndrome nefrótico típico puede ser normal."
     },
-    "src": "KDIGO pediatric nephrotic syndrome 2025",
-    "src_url": "https://kdigo.org/guidelines/nephrotic-syndrome-in-children/",
+    "src": "IPNA 2022; UTI in children with nephrotic syndrome, systematic review",
+    "src_url": "https://pubmed.ncbi.nlm.nih.gov/31494299/",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:83",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "84": {
     "a": "B",
@@ -3237,7 +3294,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:84",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "85": {
     "a": "B",
@@ -3267,7 +3325,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:86",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "87": {
     "a": "A",
@@ -3297,7 +3356,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:88",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "89": {
     "a": "A",
@@ -3312,7 +3372,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:89",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "90": {
     "a": "A",
@@ -3331,7 +3392,7 @@ KEY["osce-agosto-2025"]={
   },
   "91": {
     "a": "B",
-    "why": "En adulta con disfunción ovulatoria sin hiperandrogenismo demostrado, ecografía puede aportar criterio de morfología poliquística tras excluir otras causas. Con hiperandrogenismo y disfunción ovulatoria demostrados, no se necesita ecografía.",
+    "why": "Oligomenorrea y acné sugieren SOP; ecografía puede aportar criterio morfológico. TSH y otras pruebas sirven para descartar causas alternativas; si se confirma hiperandrogenismo con disfunción ovulatoria, la ecografía no es indispensable.",
     "o": {
       "A": "Eco tiroidea no aporta criterio de SOP.",
       "C": "TSH descarta otra causa, no documenta morfología ovárica.",
@@ -3342,11 +3403,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:91",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "92": {
     "a": "A",
-    "why": "Embarazo positivo, inestabilidad y líquido libre sugieren ectópico roto. Reanimación y cirugía urgente simultáneas; vía depende de estabilidad y recursos.",
+    "why": "Inestabilidad, útero vacío y líquido libre sugieren ectópico roto si embarazo confirmado. Reanimación simultánea y cirugía urgente; vía según estabilidad. El original no documenta prueba de embarazo.",
     "o": {
       "B": "Observar no es seguro con probable hemorragia activa.",
       "C": "AMEU no controla sangrado tubario.",
@@ -3357,11 +3419,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:92",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "93": {
     "a": "B",
-    "why": "Preeclampsia con signos graves a 36 semanas: sulfato de magnesio, tratamiento urgente de PA severa y finalización tras estabilización. Investigar HELLP; no esperar madurez fetal.",
+    "why": "Preeclampsia grave a 36 semanas: sulfato de magnesio, control urgente de PA y finalización tras estabilización. B es la mejor opción, aunque omite antihipertensivo urgente.",
     "o": {
       "A": "Metildopa no es rescate rápido y prolongar gestación es inseguro.",
       "C": "Hidralazina puede tratar HTA, pero sola no previene eclampsia ni completa conducta.",
@@ -3372,11 +3435,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:93",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "94": {
     "a": "A",
-    "why": "Sospecha de infección intraamniótica con membranas rotas requiere antibióticos IV y finalizar embarazo sin retraso innecesario. Vía según indicación obstétrica; infección no obliga cesárea.",
+    "why": "Fiebre, taquicardia y flujo maloliente tras rotura de membranas orientan a infección intraamniótica, aun con la expresión dudosa del original. Antibióticos IV y finalizar según indicación obstétrica.",
     "o": {
       "B": "Antibióticos solos no completan conducta.",
       "C": "Observación retrasa tratamiento y expone a sepsis.",
@@ -3387,7 +3451,8 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:94",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "95": {
     "a": "A",
@@ -3406,7 +3471,7 @@ KEY["osce-agosto-2025"]={
   },
   "96": {
     "a": "A",
-    "why": "Miomectomía permite retirar miomas sintomáticos preservando útero. Selección por localización, síntomas, distorsión de cavidad y objetivos reproductivos.",
+    "why": "Miomectomía es opción de preservación uterina ante miomas sintomáticos y deseo reproductivo. Individualizar según síntomas, localización y cavidad.",
     "o": {
       "B": "Histerectomía elimina posibilidad de gestación uterina.",
       "C": "Embolización no es preferida cuando se prioriza fertilidad y cirugía conservadora es viable.",
@@ -3417,11 +3482,12 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:96",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "97": {
     "a": "A",
-    "why": "IAM con supra anterolateral y PCI oportuna: angioplastia primaria urgente. Si no se logra tiempo recomendado (≤120 min con traslado), fibrinólisis en elegibles. Valorar disección si hay sospecha.",
+    "why": "IAM con supra anterolateral: PCI primaria si disponible a tiempo; si no, fibrinólisis en elegibles. El dolor irradiado a espalda obliga a valorar disección si hay sospecha; el original tiene FC discordante.",
     "o": {
       "B": "Fibrinólisis es alternativa cuando PCI oportuna no es posible.",
       "C": "No sustituye reperfusión; nitratos y betabloqueantes requieren valorar TA y estabilidad.",
@@ -3432,22 +3498,24 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:97",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "98": {
     "a": "A",
-    "why": "Dolor FII, fiebre y leucocitosis sugieren diverticulitis; TC confirma complicación. Absceso y dolor persistente justifican internación, antibióticos y valoración de drenaje según tamaño y evolución.",
+    "why": "Dolor FII y leucocitosis sugieren diverticulitis. A es la mejor opción; TC para confirmar y estratificar, ingreso según intensidad, tolerancia y complicaciones. No se documenta absceso.",
     "o": {
-      "B": "Apendicitis suele dar FID y no explica TC añadida.",
-      "C": "Colitis isquémica suele asociar hematoquecia; no explica colección pericólica.",
-      "D": "Cólico renal no explica absceso pericólico."
+      "B": "Apendicitis típicamente FID, aunque puede ser atípica.",
+      "C": "Colitis isquémica suele acompañarse de hematoquecia y factores vasculares.",
+      "D": "Cólico renal suele irradiar a ingle y asociar síntomas urinarios; no explica bien el cuadro inflamatorio."
     },
     "src": "WSES diverticulitis 2020",
     "src_url": "https://doi.org/10.1186/s13017-020-00313-4",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:98",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "99": {
     "a": "A",
@@ -3462,21 +3530,23 @@ KEY["osce-agosto-2025"]={
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:99",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   },
   "100": {
     "a": "A",
-    "why": "Cáncer colorrectal obstructivo es frecuente en colon izquierdo, especialmente sigma. El original omitía sigma; se reconstruye para preguntar localización clásica, no frecuencia universal.",
+    "why": "Los cánceres obstructivos son frecuentes en colon izquierdo, especialmente sigmoides, que no aparece en el original. Descendente es la opción más próxima; no equivale a sigmoides ni demuestra mayoría universal.",
     "o": {
-      "B": "Colon derecho también puede obstruirse, pero tiene mayor calibre.",
-      "C": "Transverso puede obstruirse, pero no corresponde al segmento izquierdo típico.",
-      "D": "Recto puede causar obstrucción distal, pero no es segmento colónico sigmoideo."
+      "B": "El colon derecho también puede obstruirse, pero mayor calibre y contenido líquido hacen menos clásica la obstrucción.",
+      "C": "Transverso puede obstruirse; no es el segmento distal típico.",
+      "D": "Recto puede causar obstrucción distal; no equivale a colon sigmoide."
     },
     "src": "WSES colorectal cancer emergencies",
     "src_url": "https://doi.org/10.1186/s13017-018-0192-3",
     "status": "fundamentada",
     "calificable": true,
     "originalId": "osce-agosto-2025:100",
-    "verifiedOn": "2026-12-03"
+    "verifiedOn": "2026-12-03",
+    "sourceFidelity": true
   }
 };
