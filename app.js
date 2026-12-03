@@ -59,6 +59,38 @@ applyDatedReviews([
 
 
 
+// Conserva el banco original de simulacros. Una clave de una pregunta adaptada
+// no se aplica automáticamente a una pregunta original diferente.
+{
+  const originals=JSON.parse(document.getElementById('data').textContent);
+  const normalize=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  for(const base of originals){
+    if(!/^\w+-20\d\d$/.test(base.id))continue;
+    const exam=EX.find(e=>e.id===base.id);
+    if(!exam)continue;
+    for(const item of base.qs){
+      const q=exam.qs.find(x=>x.n===item.n);
+      if(!q||q.sourceFidelity)continue;
+      const sameStem=normalize(q.q.replace(/\s*\[Adaptada para estudio\.\]/g,''))===normalize(item.q);
+      const sameOptions=q.o.length===item.o.length&&q.o.every((v,i)=>normalize(v)===normalize(item.o[i]));
+      if(q.q===item.q&&JSON.stringify(q.o)===JSON.stringify(item.o))continue;
+      q.q=item.q;q.o=item.o.slice();
+      if(!sameStem||!sameOptions){
+        const prior=KEY[exam.id]?.[q.n];
+        if(prior) KEY[exam.id][q.n]={...prior,previousAdaptedReview:{...prior},a:null,o:{},why:'El enunciado y las alternativas originales fueron restaurados. La clave de la versión adaptada requiere comprobación independiente antes de calificar.',status:'provisional',calificable:false};
+        q.reviewVersion='original-restored-2026-12-03';
+      }
+    }
+  }
+  const q=EX.find(e=>e.id==='diciembre-2024')?.qs.find(x=>x.n===1);
+  if(q){
+    q.q='La anatomia patológica de un varón de 45 años, apendicectomizado, es informada como. Tumor carcinoide apendicular de 1 cm de diámetro, que llega hasta la submucosa, localizado a a nivel de la punta del apéndice. ¿Cuál es la actitud a seguir ante este enfermo?';
+    q.o=['CONTROLES CLINICOS PERIÓDICOS','TRATAMIENTO RADIOTERAPICO','REOPERARLE Y REALIZARLE UNA HEMICOLECTOMIA DERECHA','LINFADENECTOMÍA DEL TERRITORIO DE DRENAJE LINFÁTICO'];
+    q.reviewVersion='original-restored-2026-12-03';
+    KEY['diciembre-2024'][1]={a:'A',why:'Entre las opciones, los controles clínicos son la conducta más apropiada después de la apendicectomía de un tumor neuroendocrino apendicular pequeño, distal y limitado a submucosa. Deben comprobarse los márgenes y los factores histológicos de riesgo; si la resección es completa y de bajo riesgo, suele ser suficiente.',o:{B:'La radioterapia no es tratamiento habitual de un tumor neuroendocrino apendicular pequeño localizado.',C:'La hemicolectomía derecha no está indicada sistemáticamente para una lesión de 1 cm de bajo riesgo.',D:'La linfadenectomía aislada no es el tratamiento habitual de este escenario.'},src:'ENETS 2023 guidance paper for appendiceal neuroendocrine tumours',status:'fundamentada',calificable:true};
+  }
+}
+
 // Reúne las importaciones sin cambiar la identidad de las respuestas guardadas.
 const pdfArea = [null, 1, 4, 11, 7, 14, 9, 10, 17, 8, 6, 3, 12, 11];
 const specialtySources = new Map();
