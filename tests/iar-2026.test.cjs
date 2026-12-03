@@ -84,6 +84,13 @@ const summary = vm.runInContext(`(() => {
         failures.push(exam.id + ':' + question.n + ' invalid options');
         continue;
       }
+      // New source import: verify explicit provisional status separately; legacy bank still requires scoring.
+      if (exam.id === 'osce-agosto-2025' && needsReview(key)) {
+        if (!['provisional','discutible'].includes(key.status) || key.calificable !== false ||
+            !key.why || !key.src || (key.a !== null && !question.o['ABCDE'.indexOf(key.a)]))
+          failures.push(exam.id + ':' + question.n + ' invalid pending correction');
+        continue;
+      }
       const answerIndex = 'ABCDE'.indexOf(key.a);
       if (answerIndex < 0 || answerIndex >= question.o.length) {
         failures.push(exam.id + ':' + question.n + ' key outside options');
@@ -100,7 +107,7 @@ const summary = vm.runInContext(`(() => {
   };
 })()`, context);
 
-assert.equal(summary.questions, 1532, 'Question count changed unexpectedly');
+assert.equal(summary.questions, 1632, 'Question count changed unexpectedly');
 assert.equal(summary.specialties, 22, 'The 22 specialties must remain unified');
 assert.deepEqual(Array.from(summary.failures), [], summary.failures.join('\n'));
 
@@ -132,7 +139,7 @@ assert.ok(appElement.innerHTML.includes('assets/ecg-iar-2026-80.png'));
 vm.runInContext('S.st={3:{a:"C",c:1,ok:true}}; S.i=2; quiz()', context);
 assert.ok(appElement.innerHTML.includes('assets/ecg-iar-2026-03.webp'));
 
-console.log('PASS: 1532 questions; 22 specialties; one scorable key per item; IAR 2026 source URLs; UI scoring.');
+console.log('PASS: 1632 questions; 22 specialties; legacy scoring and explicitly pending OSCE 2025 items; IAR 2026 source URLs; UI scoring.');
 
 // Check the active April questions after app.js has applied its later overrides.
 const april = vm.runInContext('EX.find(e => e.id === "abril-2022")', context);
@@ -616,10 +623,12 @@ for (const [examId, n, answer, verifiedOn = '2026-11-27', originalId = examId + 
 }
 
 // The sorted ID set is taken from the active exams at the start of the review series.
-const sortedIds = [...publishedBySource.keys()].sort().join('\n');
+const legacyPublished = [...publishedBySource].filter(([id]) => !id.startsWith('osce-agosto-2025:'));
+assert.equal(legacyPublished.length,1532);
+const sortedIds = legacyPublished.map(([id])=>id).sort().join('\n');
 const idDigest = require('node:crypto').createHash('sha256').update(sortedIds).digest('hex');
 assert.equal(idDigest, 'd345a7c7812a3e37c866a11b311b18cd0f851cb0f3d923566f4848dc2a142022');
-for (const [id, {item, key}] of publishedBySource) {
+for (const [id, {item, key}] of legacyPublished) {
   assert.equal(key.originalId, id);
   assert.match(key.verifiedOn, /^2026-(11|12)-\d{2}$/, id);
   assert.equal(new URL(key.src_url).protocol, 'https:', id);
@@ -646,3 +655,18 @@ for (const id of legacyAdaptations) {
   assert.match(publishedBySource.get(id).item.q, /adaptad[ao]|reformulad[ao]|reconstruid[ao]/i, id);
 }
 console.log('PASS: cobertura exacta de 1532 IDs originales, incluidas 35 adaptaciones legadas.');
+
+// New independent 2025 exam, without altering any previously reviewed items.
+const osce = vm.runInContext('EX.find(e=>e.id==="osce-agosto-2025")',context);
+assert.equal(osce.year,2025);assert.equal(osce.qs.length,100);
+assert.deepEqual(Array.from(osce.qs,q=>q.n),Array.from({length:100},(_,i)=>i+1));
+assert.equal(osce.qs[1].o.length,4);assert.equal(osce.qs[10].o.length,5);
+const osceKeys=finalKeys[osce.id];
+assert.equal(Object.keys(osceKeys).length,100);
+for(const q of osce.qs){const k=osceKeys[q.n];assert.ok(q.q.trim()&&q.o.every(o=>o.trim()));assert.ok(k.why&&k.src);if(k.calificable===false){assert.ok(['provisional','discutible'].includes(k.status));if(k.a!==null)assert.ok(q.o['ABCDE'.indexOf(k.a)]);}}
+vm.runInContext('S.year=2025;home()',context);
+assert.match(appElement.innerHTML,/data-e="osce-agosto-2025"/);
+vm.runInContext('openExam("osce-agosto-2025");S.st={1:{a:"A",c:1}};quiz()',context);
+assert.match(appElement.innerHTML,/sin puntuación definitiva/);
+assert.doesNotMatch(appElement.innerHTML,/class="opt(?: sel)? ok"/);
+console.log('PASS: OSCE Agosto 2025, 100 preguntas, categoría 2025, respuestas provisionales sin puntuación.');
