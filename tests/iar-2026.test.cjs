@@ -68,7 +68,7 @@ for(const [id,{item,key}] of publishedBySource){
 const originalsById = new Map(JSON.parse(match[1]).flatMap(e => e.qs.map(q => [e.id+':'+q.n,q])));
 function restoredPending(id,item,key) {
   if(item.restoredFromBank){
-    const base=vm.runInContext('importedOriginals',context).get(id);
+    const base=vm.runInContext('importedOriginals',context).get(key.originalId||id);
     assert.ok(base,id+' original import missing');
     assert.equal(item.q,item.originalQuestion.q,id);
     assert.deepEqual(Array.from(item.o),Array.from(item.originalQuestion.o),id);
