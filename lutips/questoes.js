@@ -224,3 +224,13 @@ qs.sort((a,b)=>a.page-b.page||a.line-b.line);
  }
  qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
+
+/* 2008: split unnumbered peritonitis question and join esophageal rupture case split by page break. */
+(function(){
+const qs=window.LUTIPS_QUESTIONS;
+const a=qs.find(q=>q.id==='797:37:2917');
+if(a){const m=a.original.match(/cual de los siguientes\s+esquemas antibióticos/i);if(m){const raw=a.original.slice(m.index).trim(),head=a.original.slice(0,m.index).trim();const re=/\b([a-e])-\s*/gi,ms=[...raw.matchAll(re)];if(ms.map(m=>m[1].toUpperCase()).join('')==='ABCDE'){const clean=t=>t.replace(/\s+/g,' ').trim();const id='798:37:recovered-2008-peritonitis';if(!qs.some(q=>q.id===id))qs.push({id,page:798,number:37,line:5,stem:clean(raw.slice(0,ms[0].index)),options:ms.map((m,i)=>clean(raw.slice(m.index+m[0].length,ms[i+1]?.index??raw.length))),letters:['A','B','C','D','E'],original:raw});a.original=head;a.options=['tumor hepático','colecistitis aguda','pancreatitis','vólvulo de colonizquierdo','dilatación gástrica aguda'];a.letters=['A','B','C','D','E'];}}}
+const b=qs.find(q=>q.id==='806:68:2952'),c=qs.find(q=>q.id==='807:69:2953');
+if(b&&c&&b.options.length===0&&c.options.length===4){b.stem=b.stem.replace(/\s*\.\s*$/,'')+' '+c.stem;b.original=b.original+'\n'+c.original;b.options=c.options.slice();b.letters=c.letters.slice();qs.splice(qs.indexOf(c),1);}
+qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
