@@ -1,0 +1,50 @@
+name: Audit LUTIPS by section
+on:
+  push:
+    branches:
+      - audit/lutips-sumario-2026-12-05
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Count indexed questions and validated keys using viewer classification
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs'),vm=require('node:vm');
+          const html=fs.readFileSync('lutips.html','utf8');
+          const ctx=vm.createContext({window:{}});
+          for(const [,file] of html.matchAll(/<script defer src="([^"]+)"/g)){
+            const p=file.split('?')[0];
+            if(p.startsWith('lutips/')&&p!=='lutips/viewer.js')vm.runInContext(fs.readFileSync(p,'utf8'),ctx,{timeout:30000});
+          }
+          const viewer=fs.readFileSync('lutips/viewer.js','utf8');
+          const a=viewer.indexOf('const questions='),b=viewer.indexOf('function renderSumario()');
+          const pre="const pages=window.LUTIPS_PAGES;const reviews=window.LUTIPS_REVIEWS.slice().sort((a,b)=>a.page-b.page||a.n-b.n);const byPage=new Map(pages);const lc=s=>String(s??'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();";
+          const suffix=`
+          const rows=sections.map(s=>({id:s.id,title:s.title,group:s.group,startPage:s.startPage,endPage:s.endPage,total:0,valid:0,disputed:0,unreviewed:0}));
+          rows.push({id:'boundary-unknown',title:'Límites pendientes de identificación',group:'Sin sección asignada',total:0,valid:0,disputed:0,unreviewed:0});
+          const index=new Map(rows.map(r=>[r.id,r]));
+          let checked=0,complete=0;
+          for(const q of questions){
+            const row=index.get(sectionMap.get(q.id)),r=reviewMap.get(q.id)||reviewMap.get(q.page+':'+q.number);
+            row.total++;
+            if(r?.status==='validado'){
+              row.valid++;
+              if(r.referenceChecked===true)checked++;
+              if(r.answer&&r.why&&r.url&&Object.keys(r.wrong||{}).length===r.options.length-1)complete++;
+            }else if(r)row.disputed++;else row.unreviewed++;
+          }
+          for(const r of rows){r.pending=r.total-r.valid;}
+          const totals=rows.reduce((t,r)=>{for(const k of ['total','valid','disputed','unreviewed','pending'])t[k]+=r[k];return t;},{total:0,valid:0,disputed:0,unreviewed:0,pending:0});
+          JSON.stringify({rows,totals,reviewRecords:reviews.length,referenceChecked:checked,complete});
+          `;
+          if(a<0||b<a)throw Error('Viewer classification not found');
+          const result=vm.runInContext(pre+'\n'+viewer.slice(a,b)+'\n'+suffix,ctx);
+          console.log('LUTIPS_SECTION_AUDIT '+result);
+          NODE
