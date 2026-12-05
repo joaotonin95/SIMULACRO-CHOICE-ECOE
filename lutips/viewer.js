@@ -1,3 +1,25 @@
+/* UAI-only study view. Archive files and saved answers are retained. */
+(function(){
+'use strict';
+const all=window.LUTIPS_SECTIONS||[],pages=window.LUTIPS_PAGES||[],qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];
+const byPage=new Map(pages),norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const excluded=new Set(['lutips-p0739','lutips-p0835','lutips-p0887','lutips-p0915']);
+const keep=s=>!/(\bunico\b|\bresidencia\b)/.test(norm(s.title))&&!excluded.has(s.id);
+const allowed=new Set(all.filter(keep).map(s=>s.id));
+const boundaries=all.map(s=>{const lines=(byPage.get(s.startPage)||'').split(/\r?\n/),target=norm(s.heading);const m=lines.map((l,i)=>({l:norm(l),i})).filter(x=>x.l===target||target.length>12&&(x.l.startsWith(target)||target.startsWith(x.l)&&x.l.length>15));return {...s,line:m.length===1?m[0].i:null};});
+function sectionAt(page,line){let found=null;for(const s of boundaries){if(page<s.startPage)break;if(page===s.startPage){if(s.line===null)return null;if(line<s.line)break;}found=s.id;}return found;}
+const retained=qs.filter(q=>allowed.has(sectionAt(q.page,q.line)));
+const ids=new Set(retained.map(q=>q.id)),keys=new Set(retained.map(q=>q.page+':'+q.number));
+window.LUTIPS_QUESTIONS=retained;
+window.LUTIPS_REVIEWS=rs.filter(r=>r.questionId?ids.has(r.questionId):keys.has(r.page+':'+r.n));
+window.LUTIPS_SECTIONS=all.filter(keep);
+window.LUTIPS_PAGES=pages.map(([p,t])=>[p,t.split(/\r?\n/).map((l,i)=>allowed.has(sectionAt(p,i))?l:'').join('\n')]).filter(([p,t])=>t.trim());
+window.LUTIPS_UAI_SCOPE={excludedSections:all.filter(s=>!keep(s)).map(s=>s.title),excludedQuestions:qs.length-retained.length,retainedQuestions:retained.length};
+const other=document.getElementById('othergroup');if(other){other.querySelector('option[value="boundary-unknown"]')?.remove();}
+const notice=document.querySelector('.notice');if(notice)notice.textContent='Biblioteca de estudio UAI. Se excluyen los exámenes de residencia, Examen Único, CABA y los bloques de procedencia no identificada. Las preguntas sin revisión científica completa permanecen sin puntaje. El archivo original se conserva fuera de esta vista de estudio.';
+const hint=document.getElementById('matchcount');if(hint)hint.textContent='Buscá entre las páginas disponibles de UAI.';
+})();
+
 (function(){
 'use strict';
 const pages=(window.LUTIPS_PAGES||[]).slice().sort((a,b)=>a[0]-b[0]);
@@ -18,7 +40,7 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()
 function showPage(n){
  n=Math.min(1004,Math.max(1,Number(n)||1));page=n;
  $('pageno').value=n;$('pagetitle').textContent='Página '+n+' / 1004';
- const t=byPage.get(n)||'No se ha podido extraer texto de esta página.';
+ const t=byPage.get(n)||'Página no disponible en la biblioteca UAI.';
  $('pagetext').textContent=t;
  const related=reviews.filter(r=>r.page===n);
  $('reviewhint').textContent=related.length?'Revisiones disponibles en esta página: '+related.map(x=>'pregunta '+x.n).join(', ')+'. Abrí «Respuestas revisadas» para consultar fuentes y alternativas.':'Transcripción del texto original. La respuesta marcada en el PDF no equivale a una clave validada.';
@@ -82,7 +104,7 @@ const sectionMap=new Map(questions.map(q=>[q.id,sectionFor(q)]));
 const groups=[...new Set(sections.map(s=>s.group))].sort((a,b)=>a==='Exámenes prevalentes UAI'?-1:b==='Exámenes prevalentes UAI'?1:(Number(b)||0)-(Number(a)||0));
 function renderSumario(){
  let h='';
- $('qsection').innerHTML='<option value="all">Todos los exámenes</option>'+groups.map(g=>'<optgroup label="'+escapeText(g)+'">'+sections.filter(s=>s.group===g).map(s=>'<option value="'+s.id+'">'+escapeText(s.title)+' · pág. '+s.startPage+'</option>').join('')+'</optgroup>').join('')+'<option value="boundary-unknown">Límites pendientes de identificación</option>';
+ $('qsection').innerHTML='<option value="all">Todos los exámenes</option>'+groups.map(g=>'<optgroup label="'+escapeText(g)+'">'+sections.filter(s=>s.group===g).map(s=>'<option value="'+s.id+'">'+escapeText(s.title)+' · pág. '+s.startPage+'</option>').join('')+'</optgroup>').join('');
  for(const g of groups){
  h+='<article class="review"><h2>'+escapeText(g)+'</h2>'+sections.filter(s=>s.group===g).map(s=>'<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #dce8f0"><div style="flex:1;min-width:180px"><b>'+escapeText(s.title)+'</b><br><span class="note">Pág. '+s.startPage+'–'+s.endPage+' · '+questions.filter(q=>sectionMap.get(q.id)===s.id).length+' registros</span></div><button class="pagepick" data-open-section="'+s.id+'">Preguntas</button><button type="button" class="pagepick" data-reset-section="'+s.id+'">Reiniciar simulacro</button><button class="pagepick" data-read-section="'+s.startPage+'">Texto original</button></div>').join('')+'</article>';
  }
