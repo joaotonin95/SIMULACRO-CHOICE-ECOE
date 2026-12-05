@@ -244,3 +244,6 @@ const starts=[{n:35,i:0,len:0},...marks.map(m=>({n:+m[1],i:m.index,len:m[0].leng
 const records=starts.map((m,i)=>{let original=raw.slice(m.i,starts[i+1]?.i??raw.length).trim(),body=raw.slice(m.i+m.len,starts[i+1]?.i??raw.length).trim(),opts=[...body.matchAll(/^\s*([A-E])\)\s+/gm)];if(opts.map(x=>x[1]).join('')!=='ABCDE')return null;return {id:m.n===35?q.id:'633:'+m.n+':recovered-2013-line'+loc[m.n],page:633,number:m.n,line:m.n===35?q.line:loc[m.n],stem:clean(body.slice(0,opts[0].index)),options:opts.map((o,j)=>clean(body.slice(o.index+o[0].length,opts[j+1]?.index??body.length))),letters:['A','B','C','D','E'],original};});
 if(records.every(Boolean)){Object.assign(q,records[0]);for(let x of records.slice(1))if(!qs.some(y=>y.id===x.id))qs.push(x);qs.sort((a,b)=>a.page-b.page||a.line-b.line);}
 })();
+
+/* 2013: join the original septic arthritis question split at a laboratory reference value. */
+(function(){const qs=window.LUTIPS_QUESTIONS,a=qs.find(q=>q.id==='642:80:2360'),b=qs.find(q=>q.id==='643:11:2361');if(a&&b&&!a.options.length&&b.options.length===5){a.stem=a.stem.trim()+' '+b.stem.trim();a.original=a.original.trim()+'\n'+b.original.trim();a.options=b.options.slice();a.letters=b.letters.slice();qs.splice(qs.indexOf(b),1);}})();
