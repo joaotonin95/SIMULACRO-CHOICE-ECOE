@@ -1643,3 +1643,275 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
   ]
 ];for(const [id,options,correct,why,ex,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();const raw=clean(q.original);const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:raw.slice(0,first).trim(),options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source:'Guía clínica identificada en referencia',url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:'recuperacion-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Alternativas recuperadas de la transcripción original sin cambiar su contenido.'}});}})();
+
+// Octavo bloque: revisión manual de alternativas recuperadas de la transcripción.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "574:34:1997",
+    [
+      "Detección de antígeno circulante y TC de tórax.",
+      "Resonancia magnética del abdomen y cultivo de orina.",
+      "Fondo de ojo.",
+      "Cultivo de esputo espontáneo."
+    ],
+    0,
+    "La TC torácica y el galactomanano sérico o en lavado broncoalveolar son útiles en pacientes hematológicos de alto riesgo; interpretar según profilaxis antifúngica y contexto.",
+    [
+      "",
+      "No son pruebas iniciales dirigidas a aspergilosis pulmonar.",
+      "Puede indicarse según síntomas, pero no es la prueba de mayor rendimiento para infección pulmonar.",
+      "Tiene menor sensibilidad y no excluye infección invasiva."
+    ],
+    "https://www.idsociety.org/practice-guideline/aspergillosis/"
+  ],
+  [
+    "583:72:2035",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    0,
+    "En el contexto de Aedes aegypti, suele permanecer cerca de los sitios de cría y viviendas; existen excepciones según especie y condiciones ambientales.",
+    [
+      "",
+      "No es correcta como generalización sobre Aedes doméstico."
+    ],
+    "https://www.cdc.gov/dengue/es/prevention/como-prevenir-el-dengue.html"
+  ],
+  [
+    "583:73:2036",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    1,
+    "Existen repelentes que pueden aplicarse sobre piel expuesta y ropa según etiqueta; la permetrina se utiliza en ropa o equipos, no directamente en la piel.",
+    [
+      "Limitar todos los productos a la piel es incorrecto.",
+      ""
+    ],
+    "https://www.cdc.gov/dengue/es/prevention/como-prevenir-el-dengue.html"
+  ],
+  [
+    "584:78:2041",
+    [
+      "Faringoamigdalitis por EBHGA",
+      "Faringitis Viral",
+      "Bronquitis Aguda",
+      "Herpangina"
+    ],
+    1,
+    "Rinorrea y tos junto con odinofagia y febrícula favorecen etiología viral. No se dispone de la foto mencionada, por lo que el diagnóstico se basa en la clínica transcrita.",
+    [
+      "Tos y rinorrea favorecen etiología viral, no estreptocócica.",
+      "",
+      "El cuadro predominante es faríngeo.",
+      "Faltan vesículas o úlceras posteriores características."
+    ],
+    "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+  ],
+  [
+    "584:79:2042",
+    [
+      "Realizo test rápido y trato con atb a todos",
+      "Indico tratamiento con ibuprofeno según peso",
+      "Realizo tto empírico con ATB",
+      "Solicito laboratorio y Rx torax para descartar otros diagnósticos"
+    ],
+    1,
+    "En la faringitis viral no complicada de la pregunta anterior corresponde tratamiento sintomático; ibuprofeno es una opción si no hay contraindicaciones. No se necesita diagnóstico estreptocócico ante síntomas claramente virales.",
+    [
+      "No se indican antibióticos universales.",
+      "",
+      "No corresponde tratamiento antibacteriano empírico en un cuadro viral típico.",
+      "No se indican estudios de rutina sin sospecha de complicación."
+    ],
+    "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+  ],
+  [
+    "585:85:2048",
+    [
+      "Debe hacerse al minuto junto a la madre, después de la evaluación Apgar.",
+      "En los recién nacidos vigorosos y con respiración espontánea debe realizarse entre los dos y tres minutos ya que mejora los depósitos de hierro.",
+      "Debe realizarse mientras se hace el examen físico en la servocuna ya que es importante tener una fuente de calor en ese momento."
+    ],
+    1,
+    "La OMS recomienda pinzamiento tardío, no antes de un minuto, habitualmente entre uno y tres minutos si no se requiere intervención inmediata. Favorece depósitos de hierro. La opción B es la más explicativa; un minuto también puede ser aceptable, no debe imponerse por el Apgar.",
+    [
+      "No es necesario esperar el Apgar ni pinzar exactamente al minuto.",
+      "",
+      "No exige separación de la madre ni traslado a servocuna en todo recién nacido vigoroso."
+    ],
+    "https://www.who.int/tools/elena/interventions/cord-clamping"
+  ],
+  [
+    "585:88:2051",
+    [
+      "Debe evaluarse al 1er minuto y al 5to minuto mientras se realiza el examen físico del recién nacido.",
+      "Debe evaluarse al 1er minuto y al 5to minuto para determinar si el recién nacido necesita maniobras de reanimación.",
+      "Debe evaluarse al 1er minuto junto a su madre y al 5to minuto, es útil para evaluar el estado clínico del recién nacido."
+    ],
+    2,
+    "La puntuación Apgar describe el estado neonatal y la respuesta a intervenciones al minuto y cinco minutos. La reanimación se decide de inmediato por respiración y frecuencia cardíaca, sin esperar el puntaje. C expresa mejor su finalidad; A también describe parcialmente el momento correcto.",
+    [
+      "Describe el horario, pero no la finalidad específica del puntaje.",
+      "No se espera Apgar para iniciar reanimación.",
+      ""
+    ],
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/10/the-apgar-score"
+  ],
+  [
+    "586:93:2056",
+    [
+      "La OMS recomienda la alimentación exclusiva con leche materna hasta los dos años o mas.",
+      "La leche madura es rica en grasas y esta presente en los primeros dias posterior al nacimiento del bebe.",
+      "La leche materna esta siempre disponible, es un alimento adecuado y natural sin costo monetario."
+    ],
+    2,
+    "La lactancia exclusiva se recomienda durante los primeros seis meses y continuar junto con alimentación complementaria hasta dos años o más. C es la mejor opción, aunque la disponibilidad real y los costos indirectos pueden variar.",
+    [
+      "La exclusividad no se extiende a los dos años.",
+      "En los primeros días predomina el calostro.",
+      ""
+    ],
+    "https://www.who.int/news-room/questions-and-answers/item/breastfeeding"
+  ],
+  [
+    "587:94:2057",
+    [
+      "Se relaciona con la inteligencia cognitiva y emocional del niño y la madre.",
+      "No hay ventajas y es por eso que mas de la mitad de las mujeres no practica la lactancia materna.",
+      "Las ventajas son solo para el bebe ya que la madre pierde calcio al dar el pecho"
+    ],
+    0,
+    "La lactancia se asocia con beneficios infantiles y maternos, incluido menor riesgo de infecciones infantiles y ciertos cánceres maternos. La asociación con desarrollo cognitivo no demuestra causalidad para toda característica emocional de madre e hijo.",
+    [
+      "",
+      "Existen beneficios demostrados.",
+      "También hay beneficios para la madre."
+    ],
+    "https://www.who.int/news-room/questions-and-answers/item/breastfeeding"
+  ],
+  [
+    "587:95:2058",
+    [
+      "Hay que limpiar los pezones antes y después de las tomas, aplicar crema humectante diariamente.",
+      "La boca del bebé debe estar abierta con los labios evertidos, el labio inferior abarcando la mayor parte posible de la aerola.",
+      "La postura debe ser siempre cómoda para el bebe."
+    ],
+    1,
+    "Un agarre profundo se caracteriza por boca bien abierta, labios evertidos y mayor porción de areola visible por encima de la boca. La postura debe ser cómoda tanto para bebé como para madre; B describe específicamente el agarre.",
+    [
+      "No es necesario lavado especial de pezones ni crema sistemática.",
+      "",
+      "Es un principio general pero no describe por sí solo el agarre eficaz."
+    ],
+    "https://www.who.int/news-room/questions-and-answers/item/breastfeeding"
+  ],
+  [
+    "588:101:2064",
+    [
+      "Animarlo a toser y vigilar",
+      "Dar golpes secos en la espalda para ayudar a expulsar el cuerpo extraño",
+      "Abrir la vía aérea y con dos dedos en forma de pinza tratar de extraer el objeto"
+    ],
+    0,
+    "Si la tos es efectiva, alentar a toser y vigilar deterioro. Si aparece obstrucción grave, intervenir según edad; no realizar barrido digital a ciegas.",
+    [
+      "",
+      "Se reserva para obstrucción grave con tos ineficaz.",
+      "Puede empujar el objeto más profundamente si no es visible."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+  ],
+  [
+    "588:102:2065",
+    [
+      "Llamar al 107 o 911 y esperar afuera para dirigir al personal de emergencias",
+      "Verificar que la victima está inconciente; si es así, llamar al servicio de emergencia (SEM).",
+      "Realizar RCP durante 1 minuto; luego llamar al SEM.",
+      "Revisar la boca de la victima."
+    ],
+    1,
+    "Tras verificar seguridad, comprobar respuesta y activar emergencias ante falta de respuesta, evaluar respiración y comenzar RCP si corresponde. Solicitar DEA.",
+    [
+      "Abandonar a la víctima retrasa la evaluación y asistencia.",
+      "",
+      "No debe demorarse de rutina la activación en un colapso adulto presenciado.",
+      "No es el primer paso sistemático."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+  ],
+  [
+    "589:105:2068",
+    [
+      "RCP por el personal del SEM",
+      "RCP inmediata y la desfibrilación precoz (dentro de los 5 minutos o antes) por testigos circunstanciales.",
+      "Desfibrilación a los 10 minutos sin RCP",
+      "RCP inmediata sin desfibrilación a los 10 minutos"
+    ],
+    1,
+    "La RCP inmediata y desfibrilación lo antes posible en ritmos desfibrilables mejoran supervivencia tras paro cardíaco.",
+    [
+      "Esperar al SEM retrasa RCP.",
+      "",
+      "Retrasa intervenciones esenciales.",
+      "La RCP no reemplaza desfibrilación cuando está indicada."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+  ],
+  [
+    "589:106:2069",
+    [
+      "Aplicar 5 golpes en la espalda y luego revisar la boca.",
+      "Extender la cabeza y elevar el mentón.",
+      "Esperar hasta contar con una mascarilla u otro dispositivo de barrera para proceder.",
+      "Tomar y elevar la región submentoniana."
+    ],
+    1,
+    "La maniobra frente-mentón abre la vía aérea en ausencia de sospecha de lesión cervical. En lactantes se evita hiperextensión.",
+    [
+      "No corresponde salvo escenarios específicos de obstrucción.",
+      "",
+      "No se necesita demorar la apertura de vía aérea.",
+      "No describe adecuadamente la técnica recomendada."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+  ],
+  [
+    "590:109:2072",
+    [
+      "Las respiraciones deben ser lentas (de 1 segundo cada una) y suministrar un volumen de aire suficiente para hacer que el tórax se expanda.",
+      "La segunda respiración se debe administrar antes de que el aire de la primera se haya escapado, para acumular las respiraciones y aumentar la efectividad de la ventilación.",
+      "Las respiraciones se deben realizar lo más rápidamente posible para minimizar las interrupciones en las compresiones torácicas.",
+      "Las respiraciones deben ser lentas (de 5 segundos cada una)."
+    ],
+    0,
+    "Cada ventilación se administra en aproximadamente un segundo, con volumen suficiente para elevación visible del tórax, evitando ventilación excesiva y pausas prolongadas.",
+    [
+      "",
+      "No se pretende acumular aire; permitir espiración.",
+      "La velocidad excesiva puede generar insuflación gástrica y ventilación ineficaz.",
+      "Cinco segundos prolonga innecesariamente las pausas."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+  ],
+  [
+    "591:111:2074",
+    [
+      "Iniciar la respiración boca a boca o boca-mascarilla",
+      "Iniciar RCP",
+      "Colocar a la persona en la posición de recuperación.",
+      "Efectuar RCP durante 1 minuto pero solo compresiones torácicas."
+    ],
+    2,
+    "Una persona inconsciente que respira normalmente debe mantenerse con vía aérea permeable, en posición lateral de recuperación si no hay contraindicación, con vigilancia continua y emergencias activadas. Si deja de respirar normalmente, iniciar RCP.",
+    [
+      "No se indica ventilación artificial si respira normalmente.",
+      "No se inicia RCP mientras respira normalmente.",
+      "",
+      "No corresponde compresión torácica en este escenario."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+  ]
+];for(const [id,options,correct,why,ex,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();const raw=clean(q.original);const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:raw.slice(0,first).trim(),options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source:'Guía clínica identificada en referencia',url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:'recuperacion-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Alternativas recuperadas de la transcripción original sin cambiar su contenido.'}});}})();
