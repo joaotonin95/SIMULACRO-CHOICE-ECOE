@@ -299,7 +299,8 @@ function save() {
   } catch {}
 }
 
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const displayStudyText=s=>String(s??'').replace(/\bUAI\b/gi,'universidad');
+const esc=s=>displayStudyText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function isProvisional(k){return !k||!!(k&&(k.status==='provisional'||/Revisar con bibliografía actualizada|todavía no se ha validado individualmente/i.test(k.why||'')))}
 // Medical Premium: remove apenas controles de cronômetro, nunca o progresso de respostas.
 function removeTimerWidgets(){
@@ -315,39 +316,69 @@ function removeTimerWidgets(){
 }
 
 /* Dashboard Pro 2.0: navegación visual; preserva las claves y respuestas. */
+let studyBank=window.location?.hash==='#lutips'?'lutips':'main',studyFrameObserver=null;
+function studyBankTabs(){
+ return '<div class="study-bank-tabs" role="group" aria-label="Banco de estudio"><button type="button" class="study-bank-tab'+(studyBank==='main'?' on':'')+'" data-study-bank="main" aria-pressed="'+(studyBank==='main')+'">Simulacros y especialidades</button><button type="button" class="study-bank-tab'+(studyBank==='lutips'?' on':'')+'" data-study-bank="lutips" aria-pressed="'+(studyBank==='lutips')+'">Biblioteca LUTIPS</button></div>';
+}
+function selectStudyBank(bank){
+ studyBank=bank;
+ try{window.history?.replaceState(null,'',bank==='lutips'?'#lutips':window.location.pathname+window.location.search)}catch{}
+ home();
+}
+function bindStudyBank(){
+ studyFrameObserver?.disconnect();studyFrameObserver=null;
+ app.querySelectorAll('[data-study-bank]').forEach(b=>b.onclick=()=>selectStudyBank(b.dataset.studyBank));
+ const frame=document.getElementById('study-lutips-frame');
+ if(!frame||typeof frame.addEventListener!=='function')return;
+ frame.addEventListener('load',()=>{
+  try{
+   const content=frame.contentDocument.querySelector('.content');
+   if(!content)return;
+   const resize=()=>{frame.style.height=Math.max(480,Math.ceil(content.getBoundingClientRect().height)+16)+'px'};
+   resize();
+   if(typeof ResizeObserver!=='undefined'){studyFrameObserver=new ResizeObserver(resize);studyFrameObserver.observe(content)}
+  }catch{}
+ });
+}
 function dashShellStart(active){
  const nav=[['home','⌂','Inicio'],['exams','▤','Simulados'],['specialty','✚','Especialidades']];
- return '<div class="dash-shell"><aside class="dash-sidebar" aria-label="Navegación principal"><div class="dash-logo"><span class="dash-logo-mark" aria-hidden="true">+</span><span class="dash-logo-name">CHOICES<small>UAI · MEDICINA</small></span></div><p class="dash-nav-label">PLATAFORMA</p><nav class="dash-nav" aria-label="Secciones">'+nav.map(([id,icon,label])=>'<button class="dash-nav-btn'+(active===id?' active':'')+'" data-dash-nav="'+id+'" type="button"><span class="dash-nav-ico" aria-hidden="true">'+icon+'</span>'+label+'</button>').join('')+'</nav><div class="dash-sidebar-bottom"><strong>Final de Carrera · UAI</strong>Practicá a tu ritmo. Tus respuestas se guardan en este dispositivo.</div></aside><section class="dash-main">';
+ return '<div class="dash-shell"><aside class="dash-sidebar" aria-label="Navegación principal"><div class="dash-logo"><span class="dash-logo-mark" aria-hidden="true">+</span><span class="dash-logo-name">CHOICES<small>MEDICINA</small></span></div><p class="dash-nav-label">PLATAFORMA</p><nav class="dash-nav" aria-label="Secciones">'+nav.map(([id,icon,label])=>'<button class="dash-nav-btn'+(active===id?' active':'')+'" data-dash-nav="'+id+'" type="button"><span class="dash-nav-ico" aria-hidden="true">'+icon+'</span>'+label+'</button>').join('')+'</nav><div class="dash-sidebar-bottom"><strong>Final de Carrera · Medicina</strong>Practicá a tu ritmo. Tus respuestas se guardan en este dispositivo.</div></aside><section class="dash-main">';
 }
 function bindDashboardNav(){
  app.querySelectorAll('[data-dash-nav]').forEach(b=>b.onclick=()=>{
   const dest=b.dataset.dashNav;
-  if(dest==='specialty')S.year='Por especialidad';
-  home();
+  if(dest==='specialty'){studyBank='main';S.year='Por especialidad';}
+  if(dest==='home')studyBank='main';
+  selectStudyBank(studyBank);
   if(dest==='exams')document.getElementById('exam-library')?.scrollIntoView?.({behavior:'smooth',block:'start'});
  });
 }
 function openExam(id,continueProgress=false){
  const exam=EX.find(e=>e.id===id);if(!exam)return;
- S.ex=exam;S.year=exam.year;S.st=load(exam.id);S.i=continueProgress?Math.max(0,exam.qs.findIndex(q=>!S.st[q.n]?.c)):0;S.review=false;
+ studyBank='main';studyFrameObserver?.disconnect();studyFrameObserver=null;S.ex=exam;S.year=exam.year;S.st=load(exam.id);S.i=continueProgress?Math.max(0,exam.qs.findIndex(q=>!S.st[q.n]?.c)):0;S.review=false;
  try{localStorage.setItem('sim:last-exam',exam.id)}catch{}
  quiz();
 }
 
 function home(){
-  S.ex=null;const ys=[...new Set(EX.map(e=>e.year))];if(!S.year||!ys.some(y=>String(y)===String(S.year)))S.year=ys.includes('Por especialidad')?'Por especialidad':ys[0];
+  S.ex=null;
+  if(studyBank==='lutips'){
+   app.innerHTML=dashShellStart('exams')+'<div class="dash-topline"><span class="dash-breadcrumb">CHOICES / Panel de estudio</span><span class="dash-pill"><i class="dash-status-dot"></i> Estudio libre</span></div><div id="exam-library" class="section-title-row"><div><div class="section-kicker">BIBLIOTECA DE EXÁMENES</div><h2 class="section-heading">Tu panel de estudio</h2></div></div>'+studyBankTabs()+'<iframe id="study-lutips-frame" class="study-lutips-frame" src="lutips.html?embed=1" title="Biblioteca LUTIPS integrada"></iframe></section></div>';
+   removeTimerWidgets();bindDashboardNav();bindStudyBank();return;
+  }
+  const ys=[...new Set(EX.map(e=>e.year))];if(!S.year||!ys.some(y=>String(y)===String(S.year)))S.year=ys.includes('Por especialidad')?'Por especialidad':ys[0];
   const total=EX.reduce((a,e)=>a+e.qs.length,0),answered=EX.reduce((a,e)=>a+Object.values(load(e.id)).filter(answer=>answer?.c).length,0);
   const graded=EX.reduce((a,e)=>{const st=load(e.id);return a+e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])).length},0);
   const correct=EX.reduce((a,e)=>{const st=load(e.id);return a+e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])&&answerMatches((KEY[e.id]||{})[q.n],st[q.n].a)).length},0);
   const ungraded=EX.reduce((a,e)=>a+e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length,0);
   let h=dashShellStart('home')+'<div class="dash-topline"><span class="dash-breadcrumb">CHOICES / Panel de estudios</span><span class="dash-pill"><i class="dash-status-dot"></i> Estudio libre</span></div><header class="hero dash-welcome"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> BIENVENIDO A TU ESPACIO DE ESTUDIO</div><h1>Prepará tu <span>Final de Carrera</span></h1><p class="sub">Practicá con simulacros organizados por año y especialidad. Revisá las explicaciones y seguí tu progreso a tu ritmo.</p><div class="hero-tags"><span>✓ Respuestas guardadas</span><span>✦ Correcciones fundamentadas</span></div></div></header><div class="metrics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))"><div class="metric"><div class="metric-icon" aria-hidden="true">▦</div><strong>'+total+'</strong><span>Preguntas disponibles</span></div><div class="metric"><div class="metric-icon" aria-hidden="true">▤</div><strong>'+EX.length+'</strong><span>Simulacros</span></div><div class="metric"><div class="metric-icon" aria-hidden="true">✓</div><strong>'+answered+'</strong><span>Respondidas</span></div><div class="metric"><div class="metric-icon" aria-hidden="true">◎</div><strong>'+(graded?Math.round(100*correct/graded)+'%':'—')+'</strong><span>Aciertos en respuestas calificadas</span></div><div class="metric" title="Incluye todas las preguntas sin clave definitiva, respondidas o no, de los simulacros y especialidades. No incluye la Biblioteca LUTIPS."><div class="metric-icon" aria-hidden="true">!</div><strong>'+ungraded+'</strong><span>Respuestas sin puntuación definida</span></div></div>';
   // El acceso a los exámenes continúa desde la biblioteca de simulacros.
-  h+='<div id="exam-library" class="section-title-row"><div><div class="section-kicker">BIBLIOTECA DE EXÁMENES</div><h2 class="section-heading">Elegí tu simulacro</h2></div><a class="chip" href="lutips.html" aria-label="Abrir Biblioteca LUTIPS" style="text-decoration:none;color:var(--acc);font-weight:700">Biblioteca LUTIPS →</a></div><div class="years" aria-label="Categorías de simulacros">';
+  h+='<div id="exam-library" class="section-title-row"><div><div class="section-kicker">BIBLIOTECA DE EXÁMENES</div><h2 class="section-heading">Tu panel de estudio</h2></div></div>'+studyBankTabs()+'<div class="years" aria-label="Categorías de simulacros">';
   ys.forEach(y=>h+='<button class="chip'+(String(y)===String(S.year)?' on':'')+'" data-y="'+y+'">'+y+'</button>');
   h+='</div><input class="search-exams" id="search-exams" type="search" placeholder="Buscar simulacros en esta categoría…" aria-label="Buscar simulacros"><div class="exams">';
   EX.filter(e=>String(e.year)===String(S.year)).forEach(e=>{const st=load(e.id),n=Object.keys(st).length,k=Object.values(st).filter(v=>v.c).length;
-    const excluded=e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length;h+='<button class="ex" data-e="'+e.id+'"><b>'+e.name+'</b><span>'+e.qs.length+' preguntas · '+k+' respondidas'+(excluded?' · '+excluded+' sin puntuación definitiva':'')+'</span><div class="bar"><i style="width:'+(100*k/e.qs.length)+'%"></i></div></button>'});
-  app.innerHTML=h+'</div></section></div>';removeTimerWidgets();bindDashboardNav();document.getElementById('search-exams').oninput=function(){const t=this.value.toLocaleLowerCase();app.querySelectorAll('.ex').forEach(b=>b.hidden=!b.textContent.toLocaleLowerCase().includes(t));};
+    const excluded=e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length;h+='<button class="ex" data-e="'+e.id+'"><b>'+esc(e.name)+'</b><span>'+e.qs.length+' preguntas · '+k+' respondidas'+(excluded?' · '+excluded+' sin puntuación definitiva':'')+'</span><div class="bar"><i style="width:'+(100*k/e.qs.length)+'%"></i></div></button>'});
+  app.innerHTML=h+'</div></section></div>';removeTimerWidgets();bindDashboardNav();bindStudyBank();document.getElementById('search-exams').oninput=function(){const t=this.value.toLocaleLowerCase();app.querySelectorAll('.ex').forEach(b=>b.hidden=!b.textContent.toLocaleLowerCase().includes(t));};
   app.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{S.year=ys.find(y=>String(y)===b.dataset.y);home()});
   app.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openExam(b.dataset.e));
 }
@@ -359,7 +390,7 @@ function quiz(){
   const q=e.qs[S.i],st=S.st[q.n]||{},k=(KEY[e.id]||{})[q.n];
   const done=e.qs.filter(x=>S.st[x.n]?.c).length;
   const graded=e.qs.filter(x=>!needsReview((KEY[e.id]||{})[x.n])&&S.st[x.n]?.c).map(x=>({ok:answerMatches((KEY[e.id]||{})[x.n],S.st[x.n].a)}));
-  let h=dashShellStart('exams')+'<div class="dash-topline"><span class="dash-breadcrumb">CHOICES / '+esc(e.name)+'</span><span class="dash-pill"><i class="dash-status-dot"></i> Simulado</span></div><div class="quiz-brand"><span class="brand-mark" aria-hidden="true">+</span><span class="brand-text">CHOICES <small>DASHBOARD PRO 2.0 · UAI</small></span><span class="quiz-brand-note">Modo estudio libre</span></div><div class="top"><button class="link" id="back">← Volver a simulacros</button><span class="stats">'+done+' / '+e.qs.length+' respondidas'+(graded.length?' · '+graded.filter(v=>v.ok).length+' correctas':'')+'</span></div>';
+  let h=dashShellStart('exams')+'<div class="dash-topline"><span class="dash-breadcrumb">CHOICES / '+esc(e.name)+'</span><span class="dash-pill"><i class="dash-status-dot"></i> Simulado</span></div><div class="quiz-brand"><span class="brand-mark" aria-hidden="true">+</span><span class="brand-text">CHOICES <small>DASHBOARD PRO 2.0</small></span><span class="quiz-brand-note">Modo estudio libre</span></div><div class="top"><button class="link" id="back">← Volver a simulacros</button><span class="stats">'+done+' / '+e.qs.length+' respondidas'+(graded.length?' · '+graded.filter(v=>v.ok).length+' correctas':'')+'</span></div>';
   h+='<div class="progress-line" role="progressbar" aria-label="Progreso del examen" aria-valuenow="'+done+'" aria-valuemin="0" aria-valuemax="'+e.qs.length+'"><span style="width:'+(100*done/e.qs.length)+'%"></span></div>';
   h+='<div class="btns" style="margin:0 0 12px"><button class="btn" id="review">'+(S.review?'Mostrar todas las preguntas':'Revisar errores ('+wrong.length+')')+'</button></div>';
   h+='<div class="quiz-layout"><main class="card"><div class="qn">'+esc(e.name)+' · pregunta '+esc(q.n)+'</div>'+(needsReview(k)?'<span class="flag">⚠ '+(isProvisional(k)?'Respuesta pendiente de validación científica: no se califica':'Pregunta ambigua o clave discutible: no se califica')+'</span>':'')+'<p class="qt">'+esc(q.q)+'</p>'+(q.image&&['assets/ecg-iar-2026-03.webp','assets/ecg-iar-2026-80.png'].includes(q.image)?'<img src="'+esc(q.image)+'" alt="Electrocardiograma original de la pregunta '+esc(q.n)+'" style="width:100%;height:auto;margin:12px 0;border-radius:8px" loading="lazy">':'');

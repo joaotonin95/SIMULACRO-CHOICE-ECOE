@@ -62,7 +62,14 @@ assert.equal(vm.runInContext('EX.find(e=>e.id==="febrero-2024").qs.length',ctx),
 const nav=app.querySelectorAll('[data-dash-nav]');
 assert.deepEqual(nav.map(b=>b.dataset.dashNav),['home','exams','specialty'],'Sidebar must contain exactly Inicio, Simulados, Especialidades');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume|CONTINUAR PRACTICANDO|data-dash-nav="year2026"|data-dash-nav="lutips"/,'Removed UI returned');
-assert.match(app.innerHTML,/href="lutips\.html"/,'LUTIPS library link missing');
+assert.match(app.innerHTML,/data-study-bank="lutips"/,'Integrated LUTIPS tab missing');
+assert.doesNotMatch(app.innerHTML,/\bUAI\b/i,'Old institution visible on home');
+vm.runInContext('selectStudyBank("lutips")',ctx);
+assert.match(app.innerHTML,/id="study-lutips-frame"/);
+assert.match(app.innerHTML,/src="lutips\.html\?embed=1"/);
+assert.doesNotMatch(app.innerHTML,/\bUAI\b/i);
+vm.runInContext('selectStudyBank("main")',ctx);
+assert.match(app.innerHTML,/id="search-exams"/);
 vm.runInContext('openExam("iar-2026-completo")',ctx);
 assert.equal(storage.get('sim:last-exam'),'iar-2026-completo');
 for(const token of ['dash-shell','quiz-layout','quiz-side','data-o="A"','id="prev"','id="next"','id="review"','id="reset"']){

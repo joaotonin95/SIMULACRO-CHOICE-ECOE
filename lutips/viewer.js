@@ -1,4 +1,4 @@
-/* UAI-only study view. Archive files and saved answers are retained. */
+/* Selected medical study view. Archive files and saved answers are retained. */
 (function(){
 'use strict';
 const all=window.LUTIPS_SECTIONS||[],pages=window.LUTIPS_PAGES||[],qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];
@@ -38,8 +38,9 @@ const incompleteOriginals={
 };
 window.LUTIPS_NON_GRADEABLE=Object.fromEntries(retained.filter(q=>Object.hasOwn(incompleteOriginals,q.id)&&q.options.length<2&&!rs.some(r=>r.status==='validado'&&(r.questionId?r.questionId===q.id:r.page===q.page&&r.n===q.number))).map(q=>[q.id,{status:'no_calificable',reason:incompleteOriginals[q.id],page:q.page,n:q.number,reviewed:'2026-12-05'}]));
 window.LUTIPS_REVIEWS=rs.filter(r=>r.questionId?ids.has(r.questionId):keys.has(r.page+':'+r.n));
-const titles={'lutips-p0488':'2023','lutips-p0539':'Cirugía – 2019','lutips-p0561':'Pediatría – 2019','lutips-p0594':'Final de Carrera UAI – diciembre 2019'};
-window.LUTIPS_SECTIONS=all.filter(keep).map(s=>({...s,title:titles[s.id]||s.title}));
+const titles={'lutips-p0488':'2023','lutips-p0539':'Cirugía – 2019','lutips-p0561':'Pediatría – 2019','lutips-p0594':'Final de Carrera – diciembre 2019'};
+const studyLabel=s=>String(s??'').replace(/\bUAI\b/gi,'').replace(/\s{2,}/g,' ').trim()||'Exámenes de Medicina';
+window.LUTIPS_SECTIONS=all.filter(keep).map(s=>({...s,title:studyLabel(titles[s.id]||s.title),group:studyLabel(s.group)}));
 window.LUTIPS_SECTION_BY_QUESTION=Object.fromEntries(retained.map(q=>[q.id,sectionAt(q.page,q.line)]));
 window.LUTIPS_PAGES=pages.map(([p,t])=>[p,t.split(/\r?\n/).map((l,i)=>allowed.has(sectionAt(p,i))?l:'').join('\n')]).filter(([p,t])=>t.trim());
 
@@ -64,8 +65,8 @@ for(const [id,stem,opts] of practice)addPractice(originalQuestions.get(id),stem,
 
 window.LUTIPS_UAI_SCOPE={excludedSections:all.filter(s=>!keep(s)).map(s=>s.title),excludedQuestions:qs.length-retained.length,retainedQuestions:retained.length};
 const other=document.getElementById('othergroup');if(other){other.querySelector('option[value="boundary-unknown"]')?.remove();}
-const notice=document.querySelector('.notice');if(notice)notice.textContent='Biblioteca de estudio UAI. Se excluyen los exámenes de residencia, Examen Único, CABA, los duplicados de examen y las secciones vacías. Las preguntas sin revisión científica completa permanecen sin puntaje. Los registros sin contenido recuperable se muestran como no calificables, separados de las pendientes; no cuentan como claves validadas. El archivo original se conserva fuera de esta vista de estudio.';
-const hint=document.getElementById('matchcount');if(hint)hint.textContent='Buscá entre las páginas disponibles de UAI.';
+const notice=document.querySelector('.notice');if(notice)notice.textContent='Biblioteca de estudio de Medicina. Se excluyen los exámenes de residencia, Examen Único, CABA, los duplicados de examen y las secciones vacías. Las preguntas sin revisión científica completa permanecen sin puntaje. Los registros sin contenido recuperable se muestran como no calificables, separados de las pendientes; no cuentan como claves validadas. El archivo original se conserva fuera de esta vista de estudio.';
+const hint=document.getElementById('matchcount');if(hint)hint.textContent='Buscá entre las páginas disponibles de Medicina.';
 })();
 
 (function(){
@@ -74,7 +75,8 @@ const pages=(window.LUTIPS_PAGES||[]).slice().sort((a,b)=>a[0]-b[0]);
 const reviews=(window.LUTIPS_REVIEWS||[]).slice().sort((a,b)=>a.page-b.page||a.n-b.n);
 const byPage=new Map(pages);
 const $=id=>document.getElementById(id);
-const escapeText=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const studyText=s=>String(s??'').replace(/\bUAI\b/gi,'universidad');
+const escapeText=s=>studyText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lc=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let page=3,search='',hits=[];
 $('totalpages').textContent=pages.length.toLocaleString('es-AR');
@@ -88,8 +90,8 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()
 function showPage(n){
  n=Math.min(1004,Math.max(1,Number(n)||1));page=n;
  $('pageno').value=n;$('pagetitle').textContent='Página '+n+' / 1004';
- const t=byPage.get(n)||'Página no disponible en la biblioteca UAI.';
- $('pagetext').textContent=t;
+ const t=byPage.get(n)||'Página no disponible en la biblioteca de Medicina.';
+ $('pagetext').textContent=studyText(t);
  const related=reviews.filter(r=>r.page===n);
  $('reviewhint').textContent=related.length?'Revisiones disponibles en esta página: '+related.map(x=>'pregunta '+x.n).join(', ')+'. Abrí «Respuestas revisadas» para consultar fuentes y alternativas.':'Transcripción del texto original. La respuesta marcada en el PDF no equivale a una clave validada.';
  $('prev').disabled=n<=1;$('next').disabled=n>=1004;
@@ -152,7 +154,7 @@ function sectionFor(q){
  return found||'boundary-unknown';
 }
 const sectionMap=new Map(questions.map(q=>[q.id,sectionFor(q)]));
-const groups=[...new Set(sections.map(s=>s.group))].sort((a,b)=>a==='Exámenes prevalentes UAI'?-1:b==='Exámenes prevalentes UAI'?1:(Number(b)||0)-(Number(a)||0));
+const groups=[...new Set(sections.map(s=>s.group))].sort((a,b)=>a==='Exámenes prevalentes'?-1:b==='Exámenes prevalentes'?1:(Number(b)||0)-(Number(a)||0));
 function renderSumario(){
  let h='';
  $('qsection').innerHTML='<option value="all">Todos los exámenes</option>'+groups.map(g=>'<optgroup label="'+escapeText(g)+'">'+sections.filter(s=>s.group===g).map(s=>'<option value="'+s.id+'">'+escapeText(s.title)+' · pág. '+s.startPage+'</option>').join('')+'</optgroup>').join('');

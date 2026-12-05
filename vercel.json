@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/CHOICES_UAI_MELHORADO.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html.html",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
