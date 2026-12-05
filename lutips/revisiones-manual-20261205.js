@@ -649,3 +649,287 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://www.argentina.gob.ar/salud/dengue"
   ]
 ];for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Se conserva el original; esta versión de estudio no se atribuye al examen original.'}});}})();
+
+// Cuarto bloque manual: alternativas complementarias para registros incompletos.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "553:36:1849",
+    "Varón de 47 años con voz nasal, obstrucción nasal unilateral, hipoacusia de conducción y adenopatía yugulocarotídea ipsilateral de meses de evolución. ¿Diagnóstico más probable?",
+    [
+      "Carcinoma de nasofaringe (cavum)",
+      "Otitis externa aislada",
+      "Rinitis alérgica",
+      "Neuritis vestibular"
+    ],
+    0,
+    "La neoplasia nasofaríngea puede obstruir la trompa de Eustaquio y causar derrame de oído medio, obstrucción nasal y adenopatías cervicales. Requiere evaluación ORL, nasofibroscopia y biopsia.",
+    [
+      "",
+      "No explica la obstrucción nasal y adenopatía persistente.",
+      "Habitualmente no causa adenopatía unilateral de este patrón.",
+      "Causa vértigo sin explicar obstrucción nasal ni adenopatía."
+    ],
+    "NCI, Nasopharyngeal Cancer Treatment",
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/nasopharyngeal-treatment-pdq"
+  ],
+  [
+    "553:37:1850",
+    "Según el modelo de Prochaska, ¿en qué etapa está una persona que fuma y no reconoce el problema ni considera abandonar el consumo?",
+    [
+      "Precontemplación",
+      "Contemplación",
+      "Preparación",
+      "Mantenimiento"
+    ],
+    0,
+    "La precontemplación corresponde a ausencia de intención de cambio en el futuro próximo. Se explora motivación sin confrontación y se ofrece información personalizada.",
+    [
+      "",
+      "Existe consideración del cambio.",
+      "Hay intención próxima de actuar.",
+      "Implica sostener un cambio ya realizado."
+    ],
+    "NICE NG209, Tobacco: preventing uptake and supporting quitting",
+    "https://www.nice.org.uk/guidance/ng209"
+  ],
+  [
+    "553:39:1852",
+    "Respecto al eritema multiforme mayor, ¿qué afirmación es incorrecta?",
+    [
+      "Se caracteriza por ausencia de compromiso de mucosas",
+      "Puede presentar lesiones cutáneas en diana",
+      "Puede asociarse a infección por herpes simple",
+      "Debe diferenciarse del síndrome de Stevens-Johnson"
+    ],
+    0,
+    "El eritema multiforme mayor incluye compromiso mucoso. Actualmente se distingue del síndrome de Stevens-Johnson y necrólisis epidérmica tóxica, entidades diferentes frecuentemente asociadas a fármacos.",
+    [
+      "",
+      "Las lesiones en diana son características.",
+      "Es un desencadenante conocido.",
+      "Son entidades diferentes y requieren evaluación diferencial."
+    ],
+    "DermNet, Erythema multiforme",
+    "https://dermnetnz.org/topics/erythema-multiforme"
+  ],
+  [
+    "554:45:1858",
+    "Mujer de 36 años que fuma y refiere no estar motivada para abandonar el tabaco. ¿Intervención apropiada?",
+    [
+      "Explorar motivación, ofrecer consejo breve y apoyo cuando esté preparada",
+      "Negar nuevas consultas hasta que abandone el tabaco",
+      "Exigir fecha inmediata de abandono sin explorar preferencias",
+      "Evitar abordar el tabaquismo en controles posteriores"
+    ],
+    0,
+    "La intervención centrada en la persona permite explorar ambivalencia y favorecer cambios futuros. Ofrecer apoyo conductual y tratamientos cuando corresponda, sin coerción.",
+    [
+      "",
+      "La atención no debe condicionarse a la abstinencia.",
+      "La decisión compartida respeta la disposición al cambio.",
+      "Conviene revaluar periódicamente la disposición y ofrecer ayuda."
+    ],
+    "WHO, clinical treatment guideline for tobacco cessation in adults 2024",
+    "https://www.who.int/publications/i/item/9789240096431"
+  ],
+  [
+    "554:46:1859",
+    "Varón de 76 años con insuficiencia cardíaca y FEVI 33%, NYHA II pese a IECA y betabloqueante. Si función renal y potasio lo permiten, ¿qué fármaco de las opciones reduce morbimortalidad?",
+    [
+      "Espironolactona",
+      "Verapamilo",
+      "Ibuprofeno crónico",
+      "Suspender el betabloqueante sin indicación"
+    ],
+    0,
+    "Los antagonistas del receptor mineralocorticoide reducen eventos en IC con FEVI reducida si TFG >30 y K <5 mEq/L al iniciar. Monitorizar potasio y función renal. Optimizar además los cuatro pilares de tratamiento, incluido iSGLT2 y ARNI cuando proceda.",
+    [
+      "",
+      "Tiene efecto inotrópico negativo y se evita en IC con FEVI reducida.",
+      "Los AINE favorecen retención hidrosalina y descompensación.",
+      "Los betabloqueantes indicados reducen mortalidad; no retirarlos sin razón clínica."
+    ],
+    "AHA/ACC/HFSA 2022 Heart Failure Guideline",
+    "https://doi.org/10.1161/CIR.0000000000001063"
+  ],
+  [
+    "554:47:1860",
+    "Paciente de 63 años con exacerbación de EPOC, pH 7,30, PaCO2 58 mmHg y PaO2 54 mmHg. Si persiste acidosis tras tratamiento inicial y no hay contraindicaciones, ¿qué soporte ventilatorio se prefiere?",
+    [
+      "Ventilación no invasiva binivel con oxígeno titulado",
+      "Oxígeno al máximo flujo sin controlar saturación",
+      "Alta domiciliaria sin reevaluación",
+      "Intubación inmediata obligatoria en todos los casos"
+    ],
+    0,
+    "La acidosis respiratoria hipercápnica de una exacerbación de EPOC es indicación habitual de VNI si no hay contraindicación, con reevaluación estrecha y objetivo de SpO2 88–92%. Si falla, considerar intubación.",
+    [
+      "",
+      "El exceso de oxígeno puede agravar hipercapnia; titular y monitorizar.",
+      "La insuficiencia respiratoria requiere atención hospitalaria.",
+      "La intubación se reserva a fracaso o contraindicación de VNI u otras indicaciones urgentes."
+    ],
+    "ERS/ATS, Noninvasive ventilation for acute respiratory failure",
+    "https://doi.org/10.1183/13993003.02426-2016"
+  ],
+  [
+    "554:49:1862",
+    "En un hemograma, ¿qué parámetro cuantifica la heterogeneidad del tamaño eritrocitario (anisocitosis)?",
+    [
+      "RDW",
+      "VCM",
+      "HCM",
+      "Recuento plaquetario"
+    ],
+    0,
+    "RDW mide la dispersión del volumen eritrocitario. El VCM es el volumen promedio y puede ser normal aun con anisocitosis.",
+    [
+      "",
+      "Mide el tamaño medio, no su dispersión.",
+      "Mide la cantidad media de hemoglobina eritrocitaria.",
+      "Cuantifica plaquetas, no eritrocitos."
+    ],
+    "MSD Manual, Evaluation of Anemia",
+    "https://www.msdmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+  ],
+  [
+    "554:50:1863",
+    "¿Qué causa de ascitis habitualmente NO se asocia a un gradiente albúmina suero-ascitis (SAAG) ≥1,1 g/dL?",
+    [
+      "Carcinomatosis peritoneal sin hipertensión portal",
+      "Cirrosis con hipertensión portal",
+      "Insuficiencia cardíaca derecha",
+      "Síndrome de Budd-Chiari"
+    ],
+    0,
+    "Un SAAG ≥1,1 orienta a hipertensión portal. La carcinomatosis peritoneal aislada suele dar SAAG bajo; puede haber excepciones cuando coexiste hipertensión portal.",
+    [
+      "",
+      "La hipertensión portal cirrótica suele elevar el SAAG.",
+      "La congestión venosa hepática suele producir SAAG elevado.",
+      "La obstrucción del drenaje venoso hepático suele elevar el gradiente."
+    ],
+    "AASLD, Diagnosis and management of ascites",
+    "https://doi.org/10.1002/hep.31884"
+  ],
+  [
+    "555:3:1866",
+    "Gestante de 18 años, 37 semanas sin control prenatal, con convulsión tónico-clónica precedida de cefalea y epigastralgia. Ante sospecha de eclampsia, ¿tratamiento anticonvulsivante de elección?",
+    [
+      "Sulfato de magnesio",
+      "Fenitoína como primera elección rutinaria",
+      "Diazepam como tratamiento de mantenimiento preferido",
+      "Nifedipina como único anticonvulsivante"
+    ],
+    0,
+    "El sulfato de magnesio es el tratamiento de elección de eclampsia y prevención de recurrencia. Priorizar ABC, controlar HTA grave si está presente, vigilar toxicidad y planificar nacimiento tras estabilización.",
+    [
+      "",
+      "No es primera elección frente al magnesio.",
+      "Las benzodiacepinas pueden usarse en crisis refractarias, pero no sustituyen la pauta preferida.",
+      "Es antihipertensivo, no anticonvulsivante de elección."
+    ],
+    "WHO, recommendations for prevention and treatment of pre-eclampsia and eclampsia",
+    "https://www.who.int/publications/i/item/9789241548335"
+  ],
+  [
+    "555:4:1867",
+    "FUM 10/08/2018, consulta el 02/11/2018. Con ciclos regulares de 28 días, ¿edad gestacional y FPP calculadas por FUM?",
+    [
+      "12 semanas y FPP 17/05/2019",
+      "10 semanas y FPP 10/05/2019",
+      "14 semanas y FPP 24/05/2019",
+      "12 semanas y FPP 10/08/2019"
+    ],
+    0,
+    "Entre ambas fechas transcurren 84 días, equivalentes a 12 semanas exactas. La FPP por FUM +280 días es 17/05/2019. Confirmar datación con ecografía precoz si está indicada.",
+    [
+      "",
+      "La diferencia es 84 días, no 70.",
+      "No transcurrieron 98 días.",
+      "La FPP se calcula sumando 280 días, no un año."
+    ],
+    "ACOG, Methods for Estimating the Due Date",
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/05/methods-for-estimating-the-due-date"
+  ],
+  [
+    "555:5:1868",
+    "¿Qué músculos se conservan en la mastectomía radical modificada de Madden?",
+    [
+      "Pectoral mayor y menor",
+      "Solo pectoral mayor",
+      "Solo pectoral menor",
+      "Ninguno de los dos"
+    ],
+    0,
+    "La técnica de Madden conserva ambos músculos pectorales, a diferencia de la mastectomía radical clásica y de la técnica de Patey que puede sacrificar el menor.",
+    [
+      "",
+      "También se conserva el menor.",
+      "También se conserva el mayor.",
+      "La resección de ambos corresponde a la técnica radical clásica."
+    ],
+    "NCI, Mastectomy",
+    "https://www.cancer.gov/about-cancer/treatment/types/surgery/mastectomy"
+  ],
+  [
+    "555:10:1873",
+    "Paciente de 32 años con PAP anormal y colposcopia que muestra leucoplasia y mosaico irregular sobreelevado en la zona de transformación. ¿Conducta inicial para confirmar histología?",
+    [
+      "Biopsia dirigida de la lesión",
+      "Repetir PAP únicamente dentro de cinco años",
+      "Histerectomía sin confirmación histológica",
+      "Antibiótico empírico como único tratamiento"
+    ],
+    0,
+    "Una lesión colposcópica sospechosa requiere biopsia dirigida para diagnóstico histológico. La conducta posterior depende del resultado y del riesgo individual.",
+    [
+      "",
+      "Demora evaluación de una lesión sospechosa.",
+      "No es la conducta inicial sin diagnóstico histológico.",
+      "No permite descartar lesión intraepitelial o invasora."
+    ],
+    "ASCCP 2019 Risk-Based Management Consensus Guidelines",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/"
+  ],
+  [
+    "556:12:1875",
+    "¿A qué se denomina carcinoma oculto de mama en su presentación clásica?",
+    [
+      "Adenopatía metastásica compatible con origen mamario sin tumor primario mamario identificado clínicamente ni en imágenes",
+      "Carcinoma ductal in situ identificado por microcalcificaciones",
+      "Quiste mamario simple no palpable",
+      "Masa mamaria palpable sin metástasis"
+    ],
+    0,
+    "El cáncer mamario oculto puede presentarse mediante metástasis ganglionar axilar con inmunohistoquímica compatible y sin primario identificado tras evaluación mamaria apropiada, incluida RM cuando corresponda.",
+    [
+      "",
+      "Existe lesión primaria detectable en imágenes.",
+      "Es una lesión benigna, no carcinoma.",
+      "Existe tumor mamario clínicamente identificable."
+    ],
+    "NCI, Breast Cancer Treatment",
+    "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq"
+  ],
+  [
+    "556:14:1877",
+    "¿Cuál es la diferencia clínica típica entre amenaza de aborto y aborto en curso (inevitable)?",
+    [
+      "Cuello uterino cerrado en amenaza y abierto en aborto inevitable",
+      "Cuello abierto en ambos casos",
+      "Ausencia de sangrado en ambos",
+      "La edad gestacional por sí sola los diferencia"
+    ],
+    0,
+    "La amenaza de aborto suele presentar sangrado con cuello cerrado y embarazo potencialmente viable. En aborto inevitable hay dilatación cervical. Confirmar localización y viabilidad mediante ecografía según contexto.",
+    [
+      "",
+      "La amenaza generalmente presenta cuello cerrado.",
+      "Puede haber sangrado en ambos cuadros.",
+      "La evaluación clínica y ecográfica es necesaria."
+    ],
+    "MSD Manual, Spontaneous Abortion",
+    "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/spontaneous-abortion"
+  ]
+];for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Se conserva la transcripción original; las alternativas de estudio no se atribuyen al examen original.'}});}})();
