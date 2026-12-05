@@ -55,7 +55,7 @@ input{width:100%;padding:11px 12px;border:1px solid #cadce7;border-radius:10px;c
 <nav class="year-nav" aria-label="Años de examen"><div class="eyebrow year-eyebrow">ELEGÍ EL AÑO</div><div id="yearnav" class="year-buttons"></div></nav>
 <div class="year-secondary"><div id="yearheading" class="year-heading" aria-live="polite">Exámenes por año</div><label class="other-label" for="othergroup">Otros exámenes <select id="othergroup"><option value="">Seleccionar…</option><option value="Exámenes prevalentes UAI">Exámenes prevalentes UAI</option><option value="Sin año identificado">Sin año identificado</option><option value="boundary-unknown">Preguntas sin sección asignada</option></select></label></div>
 <section class="panel" id="sumario" hidden aria-hidden="true"><h2>Sumario de exámenes por año</h2><p class="note">Se muestra una sola copia de cada examen duplicado. La transcripción original se conserva en el archivo. Las preguntas en límites de sección se asignan mediante el encabezado original cuando puede localizarse.</p><div id="sumariolist" class="reviewlist"></div></section><section class="panel" id="reader" aria-label="Consulta de la transcripción original"><button id="backtoquestions" class="pagepick back-link" type="button">← Volver a las preguntas</button><div class="reader"><div class="controls"><label for="search">Buscar palabra, enfermedad o número</label><input id="search" type="search" placeholder="Ej.: bronquiolitis, 158."><p class="note" id="matchcount">Buscá entre las 1.004 páginas del acervo.</p><label for="pageno">Ir a la página del PDF</label><input id="pageno" type="number" min="1" max="1004" value="3"><div class="results" id="results" aria-label="Páginas encontradas"></div></div><article class="paper"><div class="pagehead"><h2 id="pagetitle">Página 3</h2><div class="page-nav"><button id="prev" type="button">← Anterior</button><button id="next" type="button">Siguiente →</button></div></div><p class="note" id="reviewhint"></p><div class="original" id="pagetext"></div></article></div></section>
-<section class="panel on" id="questions" aria-label="Preguntas del examen"><div class="controls" style="position:static;margin-bottom:15px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:210px"><label for="qsearch">Buscar preguntas por tema o enunciado</label><input type="search" id="qsearch" placeholder="Ej.: cardiología, bronquiolitis, 25."></div><div style="min-width:160px"><label for="qstatus">Estado de revisión</label><select id="qstatus" style="width:100%;border:1px solid #cadce7;border-radius:10px;background:white;color:#19324d;padding:11px"><option value="all">Todas las preguntas</option><option value="validated">Con gabarito validado</option><option value="pending">Pendientes o discutibles</option></select></div></div><div class="controls" style="position:static;margin-bottom:12px"><label for="qsection">Elegí el examen</label><select id="qsection" style="width:100%;padding:10px"><option value="all">Todos los exámenes</option></select><button type="button" id="qreset" class="pagepick" hidden>Reiniciar este simulacro</button><p class="note" id="exammeta" aria-live="polite"></p><button type="button" class="pagepick" id="readexam" hidden>Consultar texto original del examen</button></div><p class="note" id="qsummary"></p><div id="qlist" class="reviewlist"></div><div class="page-nav" style="justify-content:space-between;margin-top:18px"><button id="qprev" type="button">← Anterior</button><span id="qposition" class="note"></span><button id="qnext" type="button">Siguiente →</button></div></section>
+<section class="panel on" id="questions" aria-label="Preguntas del examen"><div class="controls" style="position:static;margin-bottom:15px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:210px"><label for="qsearch">Buscar preguntas por tema o enunciado</label><input type="search" id="qsearch" placeholder="Ej.: cardiología, bronquiolitis, 25."></div><div style="min-width:160px"><label for="qstatus">Estado de revisión</label><select id="qstatus" style="width:100%;border:1px solid #cadce7;border-radius:10px;background:white;color:#19324d;padding:11px"><option value="all">Todas las preguntas</option><option value="validated">Con gabarito validado</option><option value="pending">Pendientes o discutibles</option><option value="non-gradeable">No calificables — original incompleto</option></select></div></div><div class="controls" style="position:static;margin-bottom:12px"><label for="qsection">Elegí el examen</label><select id="qsection" style="width:100%;padding:10px"><option value="all">Todos los exámenes</option></select><button type="button" id="qreset" class="pagepick" hidden>Reiniciar este simulacro</button><p class="note" id="exammeta" aria-live="polite"></p><button type="button" class="pagepick" id="readexam" hidden>Consultar texto original del examen</button></div><p class="note" id="qsummary"></p><div id="qlist" class="reviewlist"></div><div class="page-nav" style="justify-content:space-between;margin-top:18px"><button id="qprev" type="button">← Anterior</button><span id="qposition" class="note"></span><button id="qnext" type="button">Siguiente →</button></div></section>
 <section class="panel" id="reviews" hidden aria-hidden="true"><div class="reviewlist" id="reviewlist"></div></section>
 </main></div>
   <script defer src="lutips/pages-0001-0050.js"></script>
@@ -115,7 +115,7 @@ input{width:100%;padding:11px 12px;border:1px solid #cadce7;border-radius:10px;c
 <script defer src="lutips/revisiones-lote30.js"></script>
 <script defer src="lutips/revisiones-coincidencias-exactas-v2.js"></script>
 <script defer src="lutips/revisiones-manual-20261205.js"></script>
-<script defer src="lutips/viewer.js?v=8"></script>
+<script defer src="lutips/viewer.js?v=9"></script>
 <script id="year-navigation">
 (function(){
 'use strict';
@@ -147,11 +147,11 @@ function initYearNavigation(){
   return found||'boundary-unknown';
  }
  const reviewMap=new Map(reviews.slice().sort((a,b)=>a.page-b.page||a.n-b.n).map(r=>[r.questionId||r.page+':'+r.n,r]));
- const counts=new Map();
+ const counts=new Map(),nonGradeable=window.LUTIPS_NON_GRADEABLE||{};
  for(const q of questions){
   const id=sectionFor(q),r=reviewMap.get(q.id)||reviewMap.get(q.page+':'+q.number);
-  if(!counts.has(id))counts.set(id,{total:0,valid:0});
-  const c=counts.get(id);c.total++;if(r?.status==='validado')c.valid++;
+  if(!counts.has(id))counts.set(id,{total:0,valid:0,closed:0});
+  const c=counts.get(id);c.total++;if(r?.status==='validado')c.valid++;else if(nonGradeable[q.id])c.closed++;
  }
  const years=[...new Set(sections.filter(s=>s.year!=null).map(s=>String(s.year)))].sort((a,b)=>Number(a)-Number(b));
  const yearnav=$('yearnav'),selector=$('qsection'),other=$('othergroup');
@@ -161,8 +161,8 @@ function initYearNavigation(){
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='questions'));
  }
  function updateExamMeta(){
-  const id=selector.value,s=sections.find(x=>x.id===id),c=counts.get(id)||{total:0,valid:0};
-  $('exammeta').textContent=c.total?c.total+' preguntas · '+c.valid+' validadas · '+(c.total-c.valid)+' pendientes'+(s?' · Pág. '+s.startPage+'–'+s.endPage:''):'No hay preguntas indexadas en esta sección. Consultá el texto original.';
+  const id=selector.value,s=sections.find(x=>x.id===id),c=counts.get(id)||{total:0,valid:0,closed:0};
+  $('exammeta').textContent=c.total?c.total+' preguntas · '+c.valid+' validadas · '+(c.total-c.valid-c.closed)+' pendientes · '+c.closed+' no calificables'+(s?' · Pág. '+s.startPage+'–'+s.endPage:''):'No hay preguntas indexadas en esta sección. Consultá el texto original.';
   $('readexam').hidden=!s;
  }
  function chooseGroup(group){

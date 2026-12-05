@@ -30,6 +30,13 @@ for(const [id,fragId,start,end,continuation] of [
 const retained=qs.filter(q=>allowed.has(sectionAt(q.page,q.line))&&!fragments.has(q.id));
 const ids=new Set(retained.map(q=>q.id)),keys=new Set(retained.map(q=>q.page+':'+q.number));
 window.LUTIPS_QUESTIONS=retained;
+// Tres registros archivados por falta de contenido recuperable; no son claves validadas.
+const incompleteOriginals={
+ '156:755:recovered-v2':'Solo consta «Marque el enunciado incorrecto:» en la transcripción de la página 156. No se recuperaron las alternativas; no se pudo verificar la imagen de la página.',
+ '156:756:recovered-v2':'Solo consta «Marque el enunciado incorrecto:» en la transcripción de la página 156. No se recuperaron las alternativas; no se pudo verificar la imagen de la página.',
+ '563:14:1927':'Solo consta «Marque la opción correcta:» en la transcripción de la página 563. No se recuperó el contenido de las alternativas ni se pudo verificar la imagen de la página.'
+};
+window.LUTIPS_NON_GRADEABLE=Object.fromEntries(retained.filter(q=>Object.hasOwn(incompleteOriginals,q.id)&&q.options.length<2&&!rs.some(r=>r.status==='validado'&&(r.questionId?r.questionId===q.id:r.page===q.page&&r.n===q.number))).map(q=>[q.id,{status:'no_calificable',reason:incompleteOriginals[q.id],page:q.page,n:q.number,reviewed:'2026-12-05'}]));
 window.LUTIPS_REVIEWS=rs.filter(r=>r.questionId?ids.has(r.questionId):keys.has(r.page+':'+r.n));
 const titles={'lutips-p0488':'2023','lutips-p0539':'Cirugía – 2019','lutips-p0561':'Pediatría – 2019','lutips-p0594':'Final de Carrera UAI – diciembre 2019'};
 window.LUTIPS_SECTIONS=all.filter(keep).map(s=>({...s,title:titles[s.id]||s.title}));
@@ -57,7 +64,7 @@ for(const [id,stem,opts] of practice)addPractice(originalQuestions.get(id),stem,
 
 window.LUTIPS_UAI_SCOPE={excludedSections:all.filter(s=>!keep(s)).map(s=>s.title),excludedQuestions:qs.length-retained.length,retainedQuestions:retained.length};
 const other=document.getElementById('othergroup');if(other){other.querySelector('option[value="boundary-unknown"]')?.remove();}
-const notice=document.querySelector('.notice');if(notice)notice.textContent='Biblioteca de estudio UAI. Se excluyen los exámenes de residencia, Examen Único, CABA, los duplicados de examen y las secciones vacías. Las preguntas sin revisión científica completa permanecen sin puntaje. El archivo original se conserva fuera de esta vista de estudio.';
+const notice=document.querySelector('.notice');if(notice)notice.textContent='Biblioteca de estudio UAI. Se excluyen los exámenes de residencia, Examen Único, CABA, los duplicados de examen y las secciones vacías. Las preguntas sin revisión científica completa permanecen sin puntaje. Los registros sin contenido recuperable se muestran como no calificables, separados de las pendientes; no cuentan como claves validadas. El archivo original se conserva fuera de esta vista de estudio.';
 const hint=document.getElementById('matchcount');if(hint)hint.textContent='Buscá entre las páginas disponibles de UAI.';
 })();
 
@@ -120,6 +127,7 @@ function renderReviews(){
 /* Lectura individual de preguntas. Las no revisadas quedan SIN calificar. */
 const questions=(window.LUTIPS_QUESTIONS||[]);
 const reviewMap=new Map(reviews.map(r=>[r.questionId || r.page+':'+r.n,r]));
+const nonGradeable=window.LUTIPS_NON_GRADEABLE||{};
 let qquery='',qfilter='all',qpage=0,qsection='all';
 const QPAGE=15;
 const sections=(window.LUTIPS_SECTIONS||[]);
@@ -174,7 +182,8 @@ function filteredQuestions(){
   if(qsection!=='all'&&sectionMap.get(q.id)!==qsection)return false;
   const r=selectedReview(q);
   if(qfilter==='validated'&&r?.status!=='validado')return false;
-  if(qfilter==='pending'&&r?.status==='validado')return false;
+  if(qfilter==='pending'&&(r?.status==='validado'||nonGradeable[q.id]))return false;
+  if(qfilter==='non-gradeable'&&!nonGradeable[q.id])return false;
   return !term||lc(q.number+' '+q.stem+' '+q.original).includes(term);
  });
 }
@@ -197,20 +206,23 @@ function renderQuestions(){
  const maxPage=Math.max(0,Math.ceil(filtered.length/QPAGE)-1);
  qpage=Math.min(qpage,maxPage);
  const start=qpage*QPAGE,subset=filtered.slice(start,start+QPAGE);
- $('qsummary').textContent=filtered.length+' registros de preguntas identificados automáticamente por su numeración. Los textos fragmentados deben cotejarse con la página original. Solo '+reviews.filter(r=>r.status==='validado').length+' claves tienen revisión inicial.';
+ const graded=filtered.filter(q=>selectedReview(q)?.status==='validado').length,closed=filtered.filter(q=>nonGradeable[q.id]).length;
+ $('qsummary').textContent=filtered.length+' registros · '+graded+' con clave revisada · '+(filtered.length-graded-closed)+' pendientes · '+closed+' no calificables (original incompleto).';
  $('qposition').textContent=filtered.length?(start+1)+'–'+(start+subset.length)+' de '+filtered.length:'Sin coincidencias';
  $('qprev').disabled=qpage===0;$('qnext').disabled=qpage>=maxPage;
  let h='';
  for(const q of subset){
-  const review=selectedReview(q),valid=review?.status==='validado';
+  const review=selectedReview(q),valid=review?.status==='validado',closed=nonGradeable[q.id];
   const answerId=q.id+(review?.variant?':'+review.variant:'');
   const chosen=savedAnswers[answerId],opts=review?review.options:q.options;
   const letters=review?opts.map((_,i)=>'ABCDE'[i]):q.letters;
-  h+='<article class="question-card"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Revisión científica registrada':'Pendiente de validación')+'</span> <span class="note">Página '+q.page+' · Nº '+q.number+'</span>';
+  h+='<article class="question-card"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Revisión científica registrada':closed?'No calificable — original incompleto':'Pendiente de validación')+'</span> <span class="note">Página '+q.page+' · Nº '+q.number+'</span>';
   h+='<h3>'+escapeText(q.number+'. '+(review?review.stem:q.stem))+'</h3>';
   h+=questionImage(review);
   if(review)h+='<p class="note">'+(review.variant?(valid?'Versión adaptada y calificable; original conservado abajo.':'Versión complementaria para practicar, sin puntaje validado; original conservado abajo.'):'Versión revisada; consultar la transcripción original abajo.')+'</p>';
-  if(opts.length>=2){
+  if(closed){
+   h+='<div class="review-body"><b>Registro revisado sin clave asignada.</b><p>'+escapeText(closed.reason)+'</p><p>No se incluye en la puntuación del simulacro. Se conserva la transcripción original y podrá reabrirse si se recupera el contenido.</p></div>';
+  }else if(opts.length>=2){
    h+='<div class="answers">';
    opts.forEach((option,i)=>{
     const letter=letters[i],selected=chosen===letter;
@@ -221,7 +233,7 @@ function renderQuestions(){
   }else{
    h+='<p class="note">No se recuperaron todas las alternativas en la extracción automática. Consultá el texto completo de la página original.</p>';
   }
-  if(chosen||review?.incomplete){
+  if(!closed&&(chosen||review?.incomplete)){
    if(valid){
     h+='<div class="review-body"><strong>'+(chosen===review.answer?'✓ Respuesta correcta.':'Respuesta incorrecta. Clave revisada: '+escapeText(review.answer)+'.')+'</strong><p>'+escapeText(review.why)+'</p>';
     for(const [letter,reason] of Object.entries(review.wrong||{}))h+='<p><b>'+letter+'.</b> '+escapeText(reason)+'</p>';
