@@ -2300,3 +2300,609 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
   ]
 ];for(const [id,stem,options,correct,why,ex,source,url,sourceId] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);if(sourceId){const origin=qs.find(x=>x.id===sourceId);if(!origin||options.some((o,i)=>origin.options[i]!==o))throw new Error('Source mismatch '+id);}rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:sourceId?q.original.split(/respuesta:/i)[0].replace(/\s+/g,' ').trim():'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:sourceId?'recuperacion-manual-dic2026':'complementario-manual-dic2026',...(sourceId?{recoveredFrom:sourceId}:{}),originalReview:{stem:q.original,options:q.options,why:sourceId?'Alternativas recuperadas de una copia equivalente identificada.':'Se conserva la transcripción original; la versión de estudio no se atribuye al examen original.'}});}})();
+
+// Undécimo bloque manual: originales recuperados y versiones complementarias claramente diferenciadas.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "551:18:1831",
+    "Varón de 35 años con dolor inguinal de cadera y limitación funcional, con antecedente de exposición significativa a corticoides. Si se sospecha osteonecrosis femoral y la radiografía es normal, ¿qué estudio permite detectarla precozmente?",
+    [
+      "Resonancia magnética de cadera",
+      "Radiografía de tórax",
+      "Electrocardiograma",
+      "Ecografía abdominal"
+    ],
+    0,
+    "La osteonecrosis puede asociarse a glucocorticoides y provocar dolor inguinal. La RM es sensible en fases iniciales; una breve exposición a corticoides no confirma por sí sola la etiología. Evaluar otras causas, incluida artritis séptica cuando corresponda.",
+    [
+      "",
+      "No estudia la cabeza femoral.",
+      "No diagnostica osteonecrosis.",
+      "No estudia adecuadamente el hueso femoral."
+    ],
+    "ACR Appropriateness Criteria: Osteonecrosis",
+    "https://acsearch.acr.org/docs/69420/Narrative/"
+  ],
+  [
+    "552:23:1836",
+    "¿Qué vacunación corresponde revisar en el personal sanitario argentino, además de los esquemas de calendario según edad y antecedentes?",
+    [
+      "Hepatitis B, antigripal anual y dTpa según actividad y antecedentes",
+      "Solo fiebre amarilla para todo el personal",
+      "Únicamente BCG anual",
+      "Suspender vacunas si trabaja en un hospital"
+    ],
+    0,
+    "Hepatitis B y antigripal son especialmente relevantes para todo el personal. La dTpa se indica según recomendaciones nacionales y exposición (especialmente atención de menores de 12 meses); completar otras vacunas y verificar inmunidad cuando corresponda.",
+    [
+      "",
+      "La fiebre amarilla depende de riesgo geográfico y exposición.",
+      "BCG no se repite anualmente.",
+      "El trabajo sanitario aumenta la importancia de la inmunización."
+    ],
+    "Ministerio de Salud de Argentina, calendario y personal de salud",
+    "https://www.argentina.gob.ar/salud/vacunas"
+  ],
+  [
+    "552:27:1840",
+    "¿Cuál de las siguientes NO es una complicación inmunológica característica de la leucemia linfática crónica?",
+    [
+      "Trombosis venosa como manifestación inmunológica típica",
+      "Anemia hemolítica autoinmune",
+      "Trombocitopenia inmune",
+      "Hipogammaglobulinemia"
+    ],
+    0,
+    "La LLC puede complicarse con citopenias autoinmunes, hipogammaglobulinemia e infecciones. La trombosis puede ocurrir, pero no constituye una complicación inmunológica definitoria.",
+    [
+      "",
+      "Es una complicación autoinmune reconocida.",
+      "Es una complicación autoinmune reconocida.",
+      "Es frecuente y aumenta susceptibilidad a infecciones."
+    ],
+    "NCI, Chronic Lymphocytic Leukemia Treatment",
+    "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq"
+  ],
+  [
+    "552:29:1842",
+    "¿En qué situación suele indicarse AAS a dosis baja como prevención secundaria, si no hay contraindicación ni una estrategia antitrombótica alternativa?",
+    [
+      "Enfermedad coronaria aterosclerótica establecida",
+      "Toda persona mayor de 50 años",
+      "Toda persona con gastropatía erosiva",
+      "Toda persona con más de un factor de riesgo cardiovascular"
+    ],
+    0,
+    "El AAS es una opción de prevención secundaria en enfermedad coronaria, individualizada según sangrado, anticoagulación y tratamiento concomitante. No existe una indicación universal tras cualquier evento cardiovascular.",
+    [
+      "",
+      "La edad sola no justifica AAS preventivo.",
+      "El riesgo hemorrágico puede contraindicarlo.",
+      "La prevención primaria requiere valoración individual."
+    ],
+    "AHA/ACC 2025, Acute Coronary Syndromes",
+    "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know"
+  ],
+  [
+    "554:44:1857",
+    "En dispepsia funcional persistente, tras evaluación apropiada y tratamiento inicial de H. pylori si está presente, ¿qué clase farmacológica puede considerarse si predominan síntomas de dismotilidad y no hay respuesta a medidas iniciales?",
+    [
+      "Procinético seleccionado según beneficio, riesgo y disponibilidad",
+      "Antibiótico de amplio espectro indefinido",
+      "Anticoagulante oral",
+      "Corticoide sistémico crónico"
+    ],
+    0,
+    "Los procinéticos pueden considerarse en pacientes seleccionados con síntomas persistentes; no existe una indicación universal de cinitaprida. La estrategia depende de edad, riesgo, H. pylori, síntomas y respuesta a IBP u otras opciones.",
+    [
+      "",
+      "No corresponde sin infección bacteriana indicada.",
+      "No trata dispepsia.",
+      "No es tratamiento estándar."
+    ],
+    "ACG/CAG, Management of Dyspepsia",
+    "https://doi.org/10.1038/ajg.2017.154"
+  ],
+  [
+    "554:48:1861",
+    "En un paciente con infarto agudo de miocardio, ¿qué hallazgo aislado NO establece por sí mismo diagnóstico de shock cardiogénico?",
+    [
+      "Extrasístoles ventriculares monomorfas aisladas",
+      "Hipotensión persistente con hipoperfusión por falla de bomba",
+      "Oliguria y lactato elevado en contexto de falla de bomba",
+      "Deterioro del sensorio y signos de hipoperfusión con falla cardíaca aguda"
+    ],
+    0,
+    "El shock cardiogénico implica perfusión tisular insuficiente por disfunción cardíaca. Las extrasístoles aisladas pueden aparecer durante un infarto sin que exista shock.",
+    [
+      "",
+      "Es un patrón compatible con shock.",
+      "Son signos compatibles con hipoperfusión.",
+      "Son signos compatibles con hipoperfusión."
+    ],
+    "AHA/ACC 2025, Acute Coronary Syndromes",
+    "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know"
+  ],
+  [
+    "555:11:1874",
+    "Gestante de 39 semanas con dilatación completa, presentación cefálica en primer plano de Hodge y frecuencia fetal normal. ¿Qué conducta inicial es apropiada si no se documenta detención del descenso ni compromiso maternofetal?",
+    [
+      "Evaluar posición, descenso, dinámica y evolución del segundo período; no realizar parto instrumental con cabeza alta",
+      "Realizar fórceps alto inmediatamente",
+      "Indicar cesárea obligatoria por la dilatación completa aislada",
+      "Administrar uterotónicos sin evaluar dinámica ni contraindicaciones"
+    ],
+    0,
+    "La cabeza alta requiere valoración de posición, pelvis y progresión. La cesárea puede ser necesaria ante detención, desproporción o compromiso, pero la información original no establece por sí sola esa indicación. No se realiza parto instrumental con cabeza no encajada.",
+    [
+      "",
+      "La cabeza alta no cumple requisitos para parto instrumental.",
+      "Se necesita una indicación obstétrica adicional.",
+      "La conducción del parto exige valoración y vigilancia."
+    ],
+    "NICE, Intrapartum care",
+    "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+  ],
+  [
+    "556:13:1876",
+    "Según CDC U.S. SPR 2024, una usuaria de anticonceptivos orales combinados presenta un episodio aislado de vómito poco después de una píldora activa, sin persistencia durante 24 horas. ¿Qué recomienda esta guía?",
+    [
+      "Continuar la toma habitual; no es necesario repetir la dosis ni agregar protección de rutina",
+      "Suspender el envase por una semana",
+      "Usar anticoncepción de emergencia obligatoriamente",
+      "Abandonar permanentemente anticoncepción hormonal"
+    ],
+    0,
+    "CDC 2024 no exige una dosis adicional si el vómito o diarrea dura menos de 48 horas. Otras guías o prospectos, incluida la pauta histórica argentina de 2014 citada en el original, aconsejan repetir tras vómito precoz. Seguir las instrucciones del producto y protocolo aplicable.",
+    [
+      "",
+      "Aumenta el intervalo libre de hormonas.",
+      "No se indica sistemáticamente en este escenario.",
+      "No es necesario por un episodio aislado."
+    ],
+    "CDC, U.S. Selected Practice Recommendations 2024",
+    "https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html"
+  ],
+  [
+    "557:25:1888",
+    "Gestante de 28 semanas con placenta previa oclusiva total, metrorragia leve y estabilidad maternofetal. ¿Conducta inicial apropiada?",
+    [
+      "Evaluación hospitalaria, vigilancia maternofetal, evitar tacto vaginal digital y considerar corticoides si riesgo de parto prematuro",
+      "Tacto vaginal digital repetido para localizar la placenta",
+      "Cesárea inmediata obligatoria en toda paciente estable",
+      "Alta sin evaluación ni indicaciones"
+    ],
+    0,
+    "En una hemorragia por placenta previa se priorizan estabilidad materna y evaluación fetal; si el sangrado es leve y cesa puede considerarse conducta expectante. La tocolisis no es obligatoria y se individualiza, evitando retrasar un nacimiento indicado.",
+    [
+      "",
+      "Puede desencadenar hemorragia grave.",
+      "Depende de sangrado y estado maternofetal.",
+      "Se necesita valoración y planificación."
+    ],
+    "RCOG, Placenta Praevia and Placenta Accreta",
+    "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/"
+  ],
+  [
+    "559:35:1898",
+    "Mujer de 62 años que fuma desde hace 15 años, asintomática. ¿Qué enfoque de control preventivo es adecuado?",
+    [
+      "Revisar tamizajes mamario, colorrectal y cervical según antecedentes; evaluar riesgo de osteoporosis y paquetes-año y ofrecer cesación tabáquica",
+      "Radiografía de tórax anual universal para detectar cáncer pulmonar",
+      "Espirometría de rastreo rutinaria en toda persona sin síntomas",
+      "ECG anual obligatorio en lugar de tamizajes oncológicos"
+    ],
+    0,
+    "Los tamizajes se seleccionan por edad, riesgo y antecedentes. La TC de baja dosis para cáncer pulmonar requiere criterios de edad y exposición tabáquica; 15 años de tabaquismo sin intensidad no permiten determinar elegibilidad.",
+    [
+      "",
+      "La radiografía no es el método recomendado de tamizaje pulmonar.",
+      "No se recomienda espirometría sistemática en asintomáticos.",
+      "No sustituye tamizajes recomendados."
+    ],
+    "USPSTF, Published Recommendations",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results"
+  ],
+  [
+    "559:36:1899",
+    "Mujer de 43 años con miomatosis, sangrado persistente y anemia pese a tratamiento hormonal, biopsia endometrial benigna. Si no desea preservar fertilidad ni útero y prefiere tratamiento definitivo, ¿qué opción puede ofrecerse tras evaluación y estabilización?",
+    [
+      "Histerectomía",
+      "Antibióticos como tratamiento definitivo de miomas",
+      "Observación sin evaluar anemia ni sangrado",
+      "Anticoagulación como tratamiento del sangrado"
+    ],
+    0,
+    "La histerectomía es definitiva para sangrado debido a miomas, tras decisión compartida y evaluación del riesgo. Considerar alternativas conservadoras según anatomía, síntomas y preferencias; tratar anemia.",
+    [
+      "",
+      "Los miomas no son una infección.",
+      "El sangrado persistente sintomático requiere manejo.",
+      "Puede agravar hemorragia y no trata su causa."
+    ],
+    "NICE NG88, Heavy menstrual bleeding",
+    "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations"
+  ],
+  [
+    "560:43:1906",
+    "Mujer de 18 años, fumadora, con sangrado menstrual abundante y anemia ferropénica leve, desea anticoncepción altamente eficaz y reducir el sangrado. Sin contraindicación y si acepta el método, ¿cuál es una opción apropiada?",
+    [
+      "DIU con levonorgestrel, junto con preservativo para prevención de ITS",
+      "DIU de cobre elegido específicamente para disminuir sangrado",
+      "Método del ritmo como método más eficaz",
+      "Preservativo como único método de eficacia equivalente a DIU"
+    ],
+    0,
+    "El DIU con levonorgestrel combina alta eficacia anticonceptiva y reducción habitual del sangrado. Evaluar causa de anemia, preferencias y elegibilidad; el preservativo complementa la prevención de ITS.",
+    [
+      "",
+      "El cobre puede aumentar sangrado menstrual.",
+      "La eficacia con uso típico es inferior.",
+      "La eficacia anticonceptiva con uso típico es inferior, aunque protege de ITS."
+    ],
+    "CDC, Contraception and Birth Control Methods",
+    "https://www.cdc.gov/contraception/about/"
+  ],
+  [
+    "560:45:1908",
+    "Entre estos métodos reversibles, ¿cuál presenta mayor eficacia anticonceptiva con uso típico?",
+    [
+      "Implante subdérmico",
+      "Preservativo externo",
+      "Método de retiro",
+      "Píldora anticonceptiva de uso diario"
+    ],
+    0,
+    "El implante tiene una tasa de falla inferior al 1% con uso típico y no depende de la adherencia diaria. Los DIU también tienen eficacia muy alta.",
+    [
+      "",
+      "La tasa de falla con uso típico es superior.",
+      "La eficacia depende de uso correcto en cada relación.",
+      "El olvido de dosis reduce eficacia con uso típico."
+    ],
+    "CDC, Contraception and Birth Control Methods",
+    "https://www.cdc.gov/contraception/about/"
+  ],
+  [
+    "560:46:1909",
+    "¿Qué conjunto de intervenciones preventivas corresponde al control prenatal habitual?",
+    [
+      "Control de presión arterial, rastreos indicados, vacunación según calendario y suplementación de ácido fólico/hierro según protocolo",
+      "Evitar toda vacunación durante el embarazo",
+      "Omitir controles si la gestante está asintomática",
+      "Realizar estudios invasivos de rutina a todas las gestantes"
+    ],
+    0,
+    "El control prenatal incluye evaluación maternofetal, detección de riesgos, prevención de infecciones, vacunación y suplementación nutricional. Los estudios se individualizan por edad gestacional y riesgo.",
+    [
+      "",
+      "Algunas vacunas están específicamente indicadas durante embarazo.",
+      "La ausencia de síntomas no excluye complicaciones.",
+      "No se indican procedimientos invasivos indiscriminados."
+    ],
+    "OMS, Antenatal care",
+    "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience"
+  ],
+  [
+    "560:47:1910",
+    "Gestante de 36 semanas con hipertensión gestacional tratada, PA 140/90, monitoreo fetal reactivo, trabajo de parto avanzado con 8 cm de dilatación. Sin datos de compromiso, ¿qué enfoque es apropiado?",
+    [
+      "Control del trabajo de parto con vigilancia materna y monitorización fetal continua, reevaluando signos de gravedad",
+      "Cesárea obligatoria exclusivamente por hipertensión no grave",
+      "Suspender todo monitoreo porque la FCF inicial es normal",
+      "Intentar detener sistemáticamente el parto avanzado con tocolíticos"
+    ],
+    0,
+    "La hipertensión tratada requiere control intraparto de PA y vigilancia fetal continua según riesgo. La vía del nacimiento depende de evolución y condiciones maternofetales; valorar sangrado y descartar complicaciones.",
+    [
+      "",
+      "No es una indicación automática de cesárea.",
+      "La situación puede evolucionar durante el parto.",
+      "No se indica tocolisis sistemática a las 36 semanas con parto avanzado."
+    ],
+    "NICE NG133 y NG229",
+    "https://www.nice.org.uk/guidance/ng229/chapter/recommendations"
+  ],
+  [
+    "561:48:1911",
+    "Gestante de 28 semanas con tuberculosis pulmonar activa confirmada. ¿Cuál es la conducta general?",
+    [
+      "Iniciar tratamiento antituberculoso apropiado para embarazo sin demora, estudiar susceptibilidad y aplicar medidas de control de infección",
+      "Diferir todo tratamiento hasta después del parto",
+      "Tratar solo con un fármaco de forma rutinaria",
+      "Usar estreptomicina como primera elección durante embarazo"
+    ],
+    0,
+    "La tuberculosis activa debe tratarse durante embarazo por riesgo maternofetal y de transmisión. Elegir esquema multidroga según susceptibilidad y protocolo local; estreptomicina está contraindicada por ototoxicidad fetal.",
+    [
+      "",
+      "La enfermedad activa no debe quedar sin tratar.",
+      "Favorece fracaso y resistencia.",
+      "Es un fármaco contraindicado en embarazo."
+    ],
+    "CDC, Tuberculosis Clinical Care and Treatment During Pregnancy",
+    "https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html"
+  ],
+  [
+    "561:49:1912",
+    "Gestante con HBsAg positivo, anti-HBs negativo, anti-HBc total positivo, HBeAg negativo y anti-HBe positivo. Sin resultados previos ni anti-HBc IgM, ¿cómo se interpreta?",
+    [
+      "Infección actual por VHB; falta información para distinguir aguda de crónica y determinar replicación",
+      "Inmunidad exclusiva por vacunación",
+      "Infección resuelta con certeza",
+      "Ausencia de infección por HBeAg negativo"
+    ],
+    0,
+    "HBsAg y anti-HBc positivos indican infección actual. Para establecer cronicidad se requiere persistencia de HBsAg por al menos seis meses o evaluación compatible, incluida IgM anti-HBc; HBeAg negativo no excluye replicación. Evaluar ADN-VHB y prevenir transmisión perinatal.",
+    [
+      "",
+      "La vacunación aislada no genera anti-HBc.",
+      "HBsAg positivo no confirma resolución.",
+      "Puede existir infección activa HBeAg negativa."
+    ],
+    "CDC, Clinical Testing and Diagnosis for Hepatitis B",
+    "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html"
+  ],
+  [
+    "561:50:1913",
+    "Mujer con carcinoma invasor de mama de 1,5 cm, adenopatías axilares ipsilaterales fijas y sin metástasis a distancia. ¿Cuál es la clasificación clínica TNM?",
+    [
+      "cT1c cN2a cM0",
+      "cT2 cN2a cM0",
+      "cT1c cN0 cM0",
+      "cT1c cN2a cM1"
+    ],
+    0,
+    "Un tumor de más de 1 cm y hasta 2 cm corresponde a T1c. Ganglios axilares ipsilaterales fijos o conglomerados corresponden a cN2a; sin metástasis a distancia, cM0. El gabarito histórico T2 es incorrecto para 1,5 cm.",
+    [
+      "",
+      "T2 corresponde a tamaño mayor de 2 cm y hasta 5 cm.",
+      "Las adenopatías fijas no corresponden a N0.",
+      "No hay evidencia de metástasis a distancia."
+    ],
+    "NCI, Breast Cancer TNM Staging",
+    "https://www.cancer.gov/types/breast/stages/tnm-staging-system"
+  ],
+  [
+    "568:9:1972",
+    "Paciente de 73 años con diverticulitis complicada por absceso intraabdominal de 5 cm accesible al drenaje, estable y sin peritonitis generalizada. ¿Qué manejo inicial es apropiado?",
+    [
+      "Antibióticos y drenaje percutáneo guiado por imagen",
+      "Resección urgente con anastomosis primaria obligatoria en todos los casos",
+      "Colostomía transversa sistemática",
+      "Cirugía de Hartmann obligatoria aunque responda al drenaje"
+    ],
+    0,
+    "Para abscesos grandes accesibles, en pacientes estables, se considera drenaje percutáneo más antibióticos; cirugía ante fracaso, falta de acceso o peritonitis generalizada. El original omite el tamaño y contiene discordancia de localización, por lo que no permite elegir una conducta única.",
+    [
+      "",
+      "No es obligatoria en todo absceso localizado.",
+      "No constituye la estrategia inicial habitual.",
+      "Se reserva a indicaciones quirúrgicas según gravedad y contexto."
+    ],
+    "WSES 2020, acute colonic diverticulitis",
+    "https://doi.org/10.1186/s13017-020-00313-4"
+  ],
+  [
+    "572:24:1987",
+    "¿Qué panel de infecciones debe contemplarse en la primera consulta prenatal en Argentina, según protocolos aplicables?",
+    [
+      "VIH, sífilis, hepatitis B, Chagas y evaluación de hepatitis C/toxoplasmosis según recomendaciones vigentes",
+      "Solo rubéola y hepatitis B",
+      "Solo VIH y excluir sífilis",
+      "No realizar serologías si no hay síntomas"
+    ],
+    0,
+    "El control prenatal incluye pesquisa de VIH, sífilis, hepatitis B y Chagas, además de otras infecciones según programa vigente y riesgo. Las opciones históricas no representan necesariamente el panel actual completo.",
+    [
+      "",
+      "Omite infecciones prioritarias.",
+      "Omite la pesquisa de sífilis y otras infecciones.",
+      "Muchas infecciones maternas son asintomáticas."
+    ],
+    "Ministerio de Salud de Argentina, control prenatal e infecciones perinatales",
+    "https://www.argentina.gob.ar/salud"
+  ],
+  [
+    "583:74:2037",
+    null,
+    [
+      "Influenza",
+      "Rinovirus",
+      "Parainfluenza",
+      "Adenovirus"
+    ],
+    1,
+    "Entre las opciones, rinovirus es un agente muy frecuente de infección respiratoria alta con faringitis. Los virus predominan como causa de faringitis aguda; la frecuencia relativa depende de edad, estación y método diagnóstico.",
+    [
+      "Puede causar faringitis, especialmente en circulación estacional.",
+      "",
+      "Puede causar cuadros respiratorios, pero no es el agente más frecuente entre estas opciones en general.",
+      "Puede causar faringitis y conjuntivitis, pero no es el agente más frecuente en general."
+    ],
+    "CDC, common cold",
+    "https://www.cdc.gov/common-cold/about/index.html",
+    "raw"
+  ],
+  [
+    "585:83:2046",
+    null,
+    [
+      "Vitamina K (im/vo), vacuna hepatitis B y colirio yodopovidona al 2,5%.",
+      "Aspirado de secreciones para evitar obstrucción de la vía aérea, Vitamina K (im/vo) y colirio yodopovidona al 2,5%.",
+      "Vitamina K (im/vo) y colirio yodopovidona al 2,5%."
+    ],
+    0,
+    "A es la opción más completa: vitamina K (preferentemente IM), vacuna hepatitis B al nacimiento y profilaxis ocular según protocolo local. La vía oral de vitamina K requiere esquemas específicos y es menos fiable que IM; la formulación ocular depende de normativa y disponibilidad.",
+    [
+      "",
+      "La aspiración rutinaria de secreciones no está indicada en recién nacidos vigorosos y omite hepatitis B.",
+      "Omite vacuna hepatitis B al nacimiento."
+    ],
+    "Ministerio de Salud de Argentina, cuidados del recién nacido",
+    "https://www.argentina.gob.ar/salud/1000dias/corresponsabilidad-en-la-crianza-y-los-cuidados/los-cuidados-durante-el-primer-mes-de",
+    "raw"
+  ],
+  [
+    "585:86:2049",
+    "¿Cuál de los siguientes hallazgos del desarrollo en un lactante de dos meses es esperable?",
+    [
+      "Sonrisa social y levantar la cabeza estando boca abajo",
+      "Deambulación independiente",
+      "Lenguaje de dos palabras",
+      "Persistencia obligatoria de todos los reflejos primitivos hasta la edad escolar"
+    ],
+    0,
+    "La sonrisa social y el inicio del control cefálico son hitos esperables alrededor de dos meses. Los hitos tienen variabilidad; la persistencia anormal de reflejos primitivos o su reaparición exige evaluación. La pregunta original contenía más de una afirmación plausible.",
+    [
+      "",
+      "Corresponde a una edad mucho mayor.",
+      "Corresponde a una edad mucho mayor.",
+      "Los reflejos primitivos se integran progresivamente."
+    ],
+    "CDC, Developmental Milestones",
+    "https://www.cdc.gov/act-early/milestones/"
+  ],
+  [
+    "585:87:2050",
+    "¿Qué recomendación reduce el riesgo de muerte súbita del lactante durante el sueño?",
+    [
+      "Colocar al bebé boca arriba sobre superficie firme, plana y despejada para cada sueño",
+      "Colocarlo boca abajo de rutina",
+      "Utilizar almohadas y protectores acolchados",
+      "Compartir sofá con el lactante para dormir"
+    ],
+    0,
+    "El sueño en decúbito supino sobre superficie firme y sin objetos blandos reduce riesgo de muerte relacionada con el sueño. Ofrecer chupete según contexto. El original tenía varias afirmaciones preventivas correctas y no permitía una única elección.",
+    [
+      "",
+      "La posición prona aumenta riesgo durante sueño no supervisado.",
+      "Aumentan riesgo de asfixia.",
+      "El sofá compartido es una superficie insegura."
+    ],
+    "AAP, 2022 safe sleep recommendations",
+    "https://doi.org/10.1542/peds.2022-057990"
+  ],
+  [
+    "586:89:2052",
+    "¿Qué pesquisas de rutina se realizan en recién nacidos en Argentina?",
+    [
+      "Pesquisa metabólica mediante sangre de talón, pesquisa auditiva y evaluación ocular con reflejo rojo",
+      "Ecografía transfontanelar universal en todos los recién nacidos sanos",
+      "Ecografía de caderas universal sin considerar evaluación clínica ni protocolo",
+      "Omitir la pesquisa si el examen físico es normal"
+    ],
+    0,
+    "La pesquisa neonatal y auditiva son obligatorias y se realiza evaluación ocular inicial con reflejo rojo. La ecografía cerebral y de caderas se indican según riesgo, hallazgos y protocolo. El fondo de ojo especializado no equivale al reflejo rojo.",
+    [
+      "",
+      "No es una indicación universal.",
+      "La estrategia depende del protocolo y factores de riesgo.",
+      "Las condiciones pesquisadas pueden ser asintomáticas."
+    ],
+    "Ministerio de Salud de Argentina, cuidados durante el primer mes",
+    "https://www.argentina.gob.ar/salud/1000dias/corresponsabilidad-en-la-crianza-y-los-cuidados/los-cuidados-durante-el-primer-mes-de"
+  ],
+  [
+    "586:90:2053",
+    "En la evaluación de sífilis congénita, ¿qué hallazgo serológico neonatal es particularmente sugestivo de infección?",
+    [
+      "Título no treponémico en suero neonatal al menos cuatro veces mayor que el materno (dos diluciones)",
+      "Serología treponémica positiva aislada como prueba definitiva",
+      "VDRL de sangre del cordón como muestra preferida",
+      "Título neonatal menor que el materno que excluye siempre infección"
+    ],
+    0,
+    "Un título no treponémico neonatal al menos cuatro veces superior al materno apoya sífilis congénita. No equivale a cuatro diluciones: son dos pasos de dilución. La ausencia del criterio no excluye infección; interpretar con tratamiento materno y examen.",
+    [
+      "",
+      "Los anticuerpos IgG maternos pueden atravesar placenta.",
+      "Se prefiere suero neonatal; la sangre de cordón puede contaminarse.",
+      "Un título menor no excluye enfermedad."
+    ],
+    "CDC, Congenital Syphilis",
+    "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm"
+  ],
+  [
+    "586:91:2054",
+    "Recién nacido asintomático con evaluación normal, título no treponémico no superior cuatro veces al materno, madre adecuadamente tratada antes del embarazo, títulos bajos estables y seguimiento asegurado. ¿Qué manejo puede corresponder según CDC?",
+    [
+      "Seguimiento clínico y serológico cada dos a tres meses hasta negativización sin tratamiento neonatal en este escenario de muy bajo riesgo",
+      "Penicilina intravenosa diez días obligatoria en todos los casos",
+      "No efectuar ningún seguimiento serológico si VDRL neonatal es reactivo",
+      "Administrar antibiótico oral como profilaxis"
+    ],
+    0,
+    "CDC permite no tratar en escenarios de sífilis congénita improbable, con seguimiento apropiado de títulos reactivos. La conducta cambia si el tratamiento materno fue insuficiente, reciente o existe reinfección. El enunciado original no aporta todos esos datos.",
+    [
+      "",
+      "No todos los recién nacidos expuestos requieren diez días de tratamiento.",
+      "Los títulos reactivos requieren seguimiento hasta negativización.",
+      "No es pauta recomendada."
+    ],
+    "CDC, Congenital Syphilis",
+    "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm"
+  ],
+  [
+    "587:98:2061",
+    "Un profesional sanitario solo presencia el colapso súbito de un niño de 8 años, sin respiración normal ni pulso. Si aún no activó emergencias y no dispone de teléfono inmediato, ¿qué secuencia indica AHA/AAP 2025?",
+    [
+      "Activar emergencias y buscar DEA de inmediato por tratarse de colapso súbito presenciado, e iniciar RCP y usar DEA cuanto antes",
+      "Realizar siempre cinco ciclos antes de activar emergencias, aunque el colapso sea presenciado",
+      "Esperar sin RCP hasta que llegue ayuda",
+      "Administrar solo ventilaciones pese a ausencia de pulso"
+    ],
+    0,
+    "El algoritmo de reanimador único distingue colapso súbito presenciado: activar respuesta y obtener DEA de inmediato. Si puede llamar sin abandonar al niño, hacerlo y comenzar RCP prontamente. En colapso no presenciado, la secuencia puede diferir.",
+    [
+      "",
+      "La pauta de dos minutos antes de alejarse se aplica al colapso no presenciado en determinadas circunstancias.",
+      "Retrasa soporte vital.",
+      "La ausencia de pulso exige compresiones y ventilaciones según algoritmo."
+    ],
+    "AHA/AAP 2025, Pediatric Basic Life Support",
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"
+  ],
+  [
+    "594:121:2084",
+    null,
+    [
+      "Bolo de lidocaína seguido de una infusión continúa de lidocaína.",
+      "Aspirina masticable, nitroglicerina sublingual y morfina i.v.",
+      "Bolo de amiodarona seguido de un inhibidor de la ECA por vía oral.",
+      "Bloqueante de los canales de calcio más furosemida por vía i.v."
+    ],
+    1,
+    "B es la opción histórica más cercana, pero solo el AAS tiene indicación inicial habitual en SCA sin contraindicación; nitratos se individualizan por presión y contraindicaciones, y morfina se reserva para dolor refractario, no de rutina. La reperfusión y tratamiento antitrombótico se determinan según cuadro.",
+    [
+      "No se utiliza lidocaína profiláctica de rutina.",
+      "",
+      "Amiodarona se reserva a arritmias específicas; IECA según indicación.",
+      "No es esquema inicial universal."
+    ],
+    "AHA/ACC 2025, Acute Coronary Syndromes",
+    "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know",
+    "raw"
+  ],
+  [
+    "994:279:3720",
+    "carmen y pedro tienen 3 hijos, enrique de 5 anos, isabel de 4 y raquel de 1. recientemente han notado que enrique tiene ciertos problemas para subir las escaleras y se cansa mucho cuando corre. despues de unas pruebas médicas, le han diagnosticado una enfermedad genética llamada, distrófica musculoar de duchennne. señale la alternativa correcta sobre el tipo pobable de esta enfermedad.",
+    [
+      "la madre es la que le ha transmitido la enfermedad",
+      "el padre es el que ha transmitido la enfermedad",
+      "ambos padres le han transmitido la enfermedad",
+      "si tuvieran otro váron tendria un 100% de tener la posibilidad de tener la enfermedad"
+    ],
+    0,
+    "Duchenne tiene herencia ligada al X. Si la madre es portadora, cada hijo varón tiene 50% de probabilidad de heredar la variante. A es la mejor alternativa en el contexto del examen, pero pueden existir variantes de novo o mosaicismo y se requiere estudio genético.",
+    [
+      "",
+      "El padre aporta cromosoma Y a sus hijos varones.",
+      "No se requiere herencia de variantes de ambos progenitores.",
+      "El riesgo de un hijo varón de una madre portadora es 50%, no 100%."
+    ],
+    "MedlinePlus Genetics, Duchenne and Becker muscular dystrophy",
+    "https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/",
+    "page994"
+  ]
+];for(const [id,stem,options,correct,why,ex,source,url,kind] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();let raw=clean(q.original),display=stem;if(kind==='raw'){const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);display=raw.slice(0,first).trim();}else if(kind==='page994'){const p=window.LUTIPS_PAGES.find(p=>p[0]===994);const page=clean(p[1]);if(options.some(o=>!page.includes(clean(o))))throw new Error('Source mismatch '+id);display=stem;}else display='[Ejercicio complementario — versión de estudio] '+stem;if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:display,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:kind?'recuperacion-manual-dic2026':'complementario-manual-dic2026',...(kind==='page994'?{recoveredFrom:'63:278:277; página original 994'}:{}),originalReview:{stem:q.original,options:q.options,why:kind?'Opciones recuperadas de la transcripción original.':'Se conserva la transcripción original; la versión de estudio no se atribuye al examen original.'}});}})();
