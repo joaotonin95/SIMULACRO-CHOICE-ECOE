@@ -192,3 +192,35 @@ q.original=q.original.slice(0,match.index).trim();q.stem=parentStem;q.options=pa
 }
 qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
+
+/* February 2015: restore the 59–70 sequence and join a lab/dose numeric fragment to question 12. */
+(function(){
+ const qs=window.LUTIPS_QUESTIONS,pages=new Map(window.LUTIPS_PAGES||[]);
+ const head=qs.find(q=>q.id==='675:59:2485');
+ const clean=s=>s.replace(/\n\s*\.\s*(?=\n|$)/g,' ').replace(/\s+/g,' ').trim();
+ if(head){
+ const raw=head.original, ms=[...raw.matchAll(/^\s*(6[0-9]|70)\s*-\s*/gm)];
+ const starts=[[59,0,0],...ms.map(m=>[Number(m[1]),m.index,m[0].length])];
+ const locs={59:[675,34],60:[676,7],61:[676,21],62:[676,28],63:[676,39],64:[677,3],65:[677,10],66:[677,20],67:[677,26],68:[677,32],69:[677,39],70:[677,45]};
+ const records=starts.map(([n,start,skip],i)=>{
+ const rawPart=raw.slice(start,starts[i+1]?.[1]??raw.length).trim();
+ const body=n===59?rawPart:rawPart.replace(/^\d+\s*-\s*/,'');
+ const opts=[...body.matchAll(/^\s*([A-E])\s*-\s*/gm)];
+ if(opts.map(m=>m[1]).join('')!=='ABCDE')return null;
+ const [page,line]=locs[n];
+ return {id:n===59?head.id:page+':'+n+':recovered-2015-line'+line,page,number:n,line,stem:clean(body.slice(0,opts[0].index)),options:opts.map((m,j)=>clean(body.slice(m.index+m[0].length,opts[j+1]?.index??body.length))),letters:['A','B','C','D','E'],original:rawPart};
+ });
+ if(records.length===12&&records.every(Boolean)){
+ Object.assign(head,records[0]);for(const q of records.slice(1))if(!qs.some(x=>x.id===q.id))qs.push(q);
+ }
+ }
+ const q=qs.find(x=>x.id==='663:12:2437'),f=qs.find(x=>x.id==='663:300:2438');
+ if(q&&f){
+ const raw=(pages.get(663)||'').split(/\r?\n/).slice(23,43).join('\n').trim(),body=raw.replace(/^12\.\s*/,'');
+ const opts=[...body.matchAll(/^\s*([A-E])\.\s+/gm)];
+ if(opts.map(m=>m[1]).join('')==='ABCDE'){
+ q.stem=clean(body.slice(0,opts[0].index));q.options=opts.map((m,i)=>clean(body.slice(m.index+m[0].length,opts[i+1]?.index??body.length)));q.letters=['A','B','C','D','E'];q.original=raw;qs.splice(qs.indexOf(f),1);
+ }
+ }
+ qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
