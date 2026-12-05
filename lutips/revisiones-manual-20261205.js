@@ -1383,3 +1383,263 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/septic-abortion"
   ]
 ];for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Se conserva la transcripción original; las alternativas de estudio no se atribuyen al examen original.'}});}})();
+
+// Séptimo bloque: recuperación manual de alternativas sin letras, copiadas de la transcripción original.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "581:64:2027",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    1,
+    "En dengue sospechado se prefiere paracetamol; evitar ibuprofeno y otros AINE por el riesgo hemorrágico.",
+    [
+      "El ibuprofeno no es una alternativa segura en este contexto.",
+      ""
+    ],
+    "https://www.cdc.gov/dengue/hcp/clinical-care/index.html"
+  ],
+  [
+    "581:65:2028",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    1,
+    "La frase dice efervescencia, no defervescencia. La fase crítica suele comenzar al descender la fiebre; vigilar durante las siguientes 24–48 horas. Si el término original pretendía decir defervescencia, esa afirmación sería verdadera.",
+    [
+      "Confunde el aumento o persistencia febril con el descenso de la fiebre.",
+      ""
+    ],
+    "https://www.cdc.gov/dengue/hcp/clinical-care/index.html"
+  ],
+  [
+    "581:66:2029",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    1,
+    "En los primeros siete días se recomienda detección directa (NAAT o NS1) combinada con IgM según disponibilidad y protocolo. IgG aislada no diagnostica infección aguda.",
+    [
+      "Solicitar solo IgM e IgG puede perder casos tempranos.",
+      ""
+    ],
+    "https://www.cdc.gov/dengue/es/hcp/diagnosis-testing/pruebas-clinicas.html"
+  ],
+  [
+    "582:71:2034",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    1,
+    "El contacto cutáneo casual no transmite estos arbovirus; la transmisión habitual es por Aedes. Zika también puede transmitirse sexualmente y por vía vertical, entre otras vías no habituales.",
+    [
+      "Tocar a una persona enferma no constituye la vía habitual de transmisión.",
+      ""
+    ],
+    "https://www.cdc.gov/dengue/transmission/index.html"
+  ],
+  [
+    "583:75:2038",
+    [
+      "Fiebre mayor a 38°",
+      "Exudados amigdalinos",
+      "Rinorrea",
+      "Ausencia de tos"
+    ],
+    2,
+    "Centor incluye fiebre, exudado o hipertrofia amigdalina, adenopatías cervicales anteriores dolorosas y ausencia de tos. McIsaac añade edad.",
+    [
+      "Forma parte de Centor.",
+      "Forma parte de Centor.",
+      "",
+      "Forma parte de Centor."
+    ],
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html"
+  ],
+  [
+    "583:77:2040",
+    [
+      "5",
+      "7",
+      "10",
+      "14"
+    ],
+    2,
+    "La pauta oral habitual de penicilina V o amoxicilina para faringitis estreptocócica confirmada es de diez días.",
+    [
+      "No es la duración estándar de estos betalactámicos.",
+      "No es la duración estándar de estos betalactámicos.",
+      "",
+      "No se requiere prolongar rutinariamente a catorce días."
+    ],
+    "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+  ],
+  [
+    "584:80:2043",
+    [
+      "Antes de los 6 meses",
+      "Luego de los 5 años",
+      "Entre los 6 y 24 meses",
+      "Entre los 2 y 10 años"
+    ],
+    2,
+    "La OMA es especialmente frecuente entre los seis meses y dos años por factores anatómicos e inmunológicos.",
+    [
+      "Puede presentarse, pero no representa el pico habitual.",
+      "La incidencia disminuye con la edad.",
+      "",
+      "Incluye edades con incidencia generalmente menor."
+    ],
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html"
+  ],
+  [
+    "584:81:2044",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    0,
+    "En niños seleccionados de dos años o más con OMA no grave, sin otorrea y con seguimiento garantizado, puede observarse 48–72 horas antes de iniciar antibiótico si no mejora.",
+    [
+      "",
+      "La observación es una opción aceptada cuando se cumplen criterios."
+    ],
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html"
+  ],
+  [
+    "584:82:2045",
+    [
+      "La mayoria de las rinosinusitis requiere tratamiento atb",
+      "El nivel hidroaéreo y la opacidad del seno pueden ser signos radiológicos",
+      "Algunos signos de gravedad son Fiebre alta, cefalea intensa y dolor facial",
+      "El tratamiento de elección es Amoxicilina"
+    ],
+    0,
+    "La mayoría de las rinosinusitis agudas son virales. Reservar antibióticos para criterios de infección bacteriana; amoxicilina o amoxicilina-clavulánico según edad y protocolo.",
+    [
+      "",
+      "Pueden observarse, aunque no se recomienda imagen rutinaria en casos no complicados.",
+      "Pueden sugerir enfermedad grave; valorar complicaciones.",
+      "Puede ser opción de primera línea en pacientes seleccionados."
+    ],
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html"
+  ],
+  [
+    "585:84:2047",
+    [
+      "Se debe realizar hemograma, hepatograma, función renal, orina completa, examen de LCR, Rx de huesos largos y tórax, ecografía cerebral, fondo de ojo y examen auditivo y una dosis (im) de penicilina benzatinica.",
+      "Se debe realizar hemograma, hepatograma, función renal, orina completa, examen de LCR, Rx de huesos largos y tórax, ecografía cerebral, fondo de ojo y examen auditivo y 10 días de penicilina G (ev)",
+      "Debe recibir una dosis de penicilina benzatinica el niño y los padres"
+    ],
+    1,
+    "Un recién nacido sintomático requiere evaluación de sífilis congénita y tratamiento parenteral durante diez días. Los estudios adicionales se indican según hallazgos; la penicilina G cristalina EV es una pauta de elección.",
+    [
+      "Una sola dosis de benzatina no es suficiente en enfermedad clínica.",
+      "",
+      "El tratamiento de los padres no reemplaza la pauta neonatal."
+    ],
+    "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm"
+  ],
+  [
+    "586:92:2055",
+    [
+      "Se debe realizar hemograma, hepatograma, función renal, orina completa, examen de LCR, Rx de huesos largos y tórax, ecografía cerebral, fondo de ojo y examen auditivo y una dosis (im) de penicilina benzatinica.",
+      "Se debe realizar hemograma, hepatograma, función renal, orina completa, examen de LCR, Rx de huesos largos y tórax, ecografía cerebral, fondo de ojo y examen auditivo y 10 días de penicilina G (ev)",
+      "Debe recibir una dosis de penicilina benzatinica el niño y los padres."
+    ],
+    1,
+    "La sífilis congénita clínica requiere tratamiento completo con penicilina parenteral durante diez días y evaluación de compromiso sistémico; los estudios se ajustan al caso.",
+    [
+      "Una sola dosis no es suficiente en un recién nacido sintomático.",
+      "",
+      "La terapia de los padres no sustituye el tratamiento neonatal."
+    ],
+    "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm"
+  ],
+  [
+    "587:96:2059",
+    [
+      "A temperatura ambiente hasta 4 horas, en heladera hasta 4 días y en freezer hasta 6 días.",
+      "A temperatura ambiente hasta 6 horas, en heladera hasta 6 días y en freezer hasta 6 meses.",
+      "A temperatura ambiente hasta 4 horas, en heladera hasta 4 días y en freezer hasta 6 meses."
+    ],
+    2,
+    "Para leche recién extraída, CDC recomienda hasta cuatro horas a temperatura ambiente de 25 °C o menos, cuatro días refrigerada y preferentemente dentro de seis meses congelada; hasta doce meses es aceptable.",
+    [
+      "Seis días congelada no es el límite habitual recomendado.",
+      "Excede las recomendaciones conservadoras de tiempo ambiente y refrigeración.",
+      ""
+    ],
+    "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/storage-handling/index.html"
+  ],
+  [
+    "587:97:2060",
+    [
+      "Deben ser entre 100 a 140 por minuto, comprimir 1/3 anteroposterior del tórax y dejar que el mismo expanda.",
+      "Fuerte y rápido (100 a 120 por minuto), comprimir 1/4 anteroposterior del tórax y dejar que el mismo expanda",
+      "Fuerte y rápido (100 a 120 por minuto), comprimir 1/3 anteroposterior del tórax y dejar que el mismo expanda."
+    ],
+    2,
+    "En lactantes y niños, comprimir a 100–120/min, al menos un tercio del diámetro anteroposterior, con retroceso completo.",
+    [
+      "La frecuencia excede el rango recomendado.",
+      "La profundidad de un cuarto es insuficiente.",
+      ""
+    ],
+    "https://doi.org/10.1542/peds.2025-074350"
+  ],
+  [
+    "587:99:2062",
+    [
+      "Carotideo, no mas de 10 segundos.",
+      "Braquial, no mas de 10 segundos.",
+      "Radial, no mas de 10 segundos."
+    ],
+    1,
+    "En lactantes, el profesional sanitario puede comprobar el pulso braquial durante no más de diez segundos; si no puede confirmarlo con signos compatibles, iniciar RCP.",
+    [
+      "No es el sitio preferido en lactantes.",
+      "",
+      "El radial no es el sitio preferido para esta evaluación."
+    ],
+    "https://doi.org/10.1542/peds.2025-074350"
+  ],
+  [
+    "588:100:2063",
+    [
+      "Los ciclos de RCP con un reanimador es de 30 compresiones por 3 ventilaciones",
+      "Los ciclos de RCP con un reanimador es de 30 compresiones, no es necesario ventilar",
+      "Los ciclos de RCP con un reanimador es de 30 compresiones por 2 ventilaciones"
+    ],
+    2,
+    "Con un reanimador entrenado y sin vía aérea avanzada, la relación pediátrica convencional es 30:2. Con dos reanimadores en pediatría es 15:2.",
+    [
+      "No se recomiendan tres ventilaciones por ciclo.",
+      "La ventilación es especialmente importante en pediatría.",
+      ""
+    ],
+    "https://doi.org/10.1542/peds.2025-074350"
+  ],
+  [
+    "588:103:2066",
+    [
+      "15:2",
+      "30:2",
+      "5:1",
+      "12:4"
+    ],
+    1,
+    "En RCP convencional del adulto sin vía aérea avanzada, la relación es 30 compresiones por dos ventilaciones.",
+    [
+      "No es la relación estándar para adultos.",
+      "",
+      "No es la relación estándar.",
+      "No es la relación estándar."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+  ]
+];for(const [id,options,correct,why,ex,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();const raw=clean(q.original);const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:raw.slice(0,first).trim(),options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source:'Guía clínica identificada en referencia',url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:'recuperacion-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Alternativas recuperadas de la transcripción original sin cambiar su contenido.'}});}})();
