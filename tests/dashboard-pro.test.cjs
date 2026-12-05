@@ -64,12 +64,12 @@ assert.deepEqual(nav.map(b=>b.dataset.dashNav),['home','exams','specialty'],'Sid
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume|CONTINUAR PRACTICANDO|data-dash-nav="year2026"|data-dash-nav="lutips"/,'Removed UI returned');
 assert.doesNotMatch(app.innerHTML,/data-study-bank=/,'Separate bank tabs must be absent');
 assert.deepEqual([...app.innerHTML.matchAll(/data-y="([^"]+)"/g)].map(m=>m[1]),['2008','2013','2015','2019','2021','2022','2023','2024','2025','2026','Por especialidad']);
-assert.match(app.innerHTML,/<strong class="mc-card-value">3807<\/strong>/);
+assert.match(app.innerHTML,/<strong class="mc-card-value">3804<\/strong>/);
 assert.match(app.innerHTML,/<strong class="mc-card-value">54<\/strong>/);
-assert.equal(vm.runInContext('integratedExams.reduce((a,e)=>a+e.total,0)',ctx),2174);
+assert.equal(vm.runInContext('integratedExams.reduce((a,e)=>a+e.total,0)',ctx),2171);
 for(const yr of [2008,2013,2015,2019,2021,2022,2023]){vm.runInContext('S.year='+yr+';home()',ctx);assert.match(app.innerHTML,/data-integrated-exam=/);}
 vm.runInContext('S.year="Por especialidad";home()',ctx);
-assert.match(app.innerHTML,/Otros exámenes sin año identificado/);
+assert.doesNotMatch(app.innerHTML,/Otros exámenes sin año identificado/);
 assert.doesNotMatch(app.innerHTML,/data-study-bank=/);
 vm.runInContext('openIntegratedExam("lutips-p0786")',ctx);
 assert.match(app.innerHTML,/id="study-lutips-frame"/);
@@ -99,7 +99,7 @@ vm.runInContext('home()',ctx);
 assert.match(app.innerHTML,/<span>88 preguntas<\/span><span>1 respondidas<\/span>/,'Saved progress missing from exam library');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume/,'Removed resume card returned');
 assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
-assert.match(app.innerHTML,/<strong class="mc-card-value">3807<\/strong>/,'Unified question count missing');
+assert.match(app.innerHTML,/<strong class="mc-card-value">3804<\/strong>/,'Unified question count missing');
 console.log('PASS Dashboard Pro 2.0: 1633 questions, 33 exams, sidebar, library link, scoring, ECG, persistence and no timer');
 
 vm.runInContext('S.year=2025;home()',ctx);assert.match(app.innerHTML,/data-e="osce-agosto-2025"/);
@@ -132,7 +132,7 @@ assert.match(app.innerHTML,/Cirugía 2019/);assert.match(app.innerHTML,/Pediatr�
 const combined=vm.runInContext('integratedExams.find(e=>e.id==="lutips-p0866")',ctx);
 assert.equal(combined.total,145);
 assert.equal(new Set(combined.buckets.flatMap(b=>b[1].split(','))).size,145);
-assert.equal(vm.runInContext('integratedExams.reduce((n,e)=>n+e.total,0)',ctx),2174);
+assert.equal(vm.runInContext('integratedExams.reduce((n,e)=>n+e.total,0)',ctx),2171);
 vm.runInContext('openIntegratedExam("lutips-p0866")',ctx);
 assert.match(app.innerHTML,/Simulacro Choice 2021/);assert.match(app.innerHTML,/exam=lutips-p0866/);
 console.log('PASS: exact annual names, chronological order, 145 merged questions, specialty relocation and preserved total');

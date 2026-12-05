@@ -8,3 +8,16 @@ ctx.document={getElementById:el,querySelectorAll:()=>[]};ctx.window.addEventList
 for(const id of ['qlist','reviewlist','sumariolist','qsection','results','pagetext','pagetitle','reviewhint','qsummary'])assert.doesNotMatch(el(id).innerHTML+' '+el(id).textContent,/\bUAI\b/i,id);
 for(const q of qs.filter(q=>/\bUAI\b/i.test(q.original)).slice(0,15)){el('qsearch').input({target:{value:q.stem.slice(0,40)}});assert.doesNotMatch(el('qlist').innerHTML,/\bUAI\b/i);}
 console.log('PASS: same 2174 records, 2171 reviewed and 3 non-gradeable; neutral labels and rendered content');
+// Incomplete originals remain in the archive but cannot be presented or counted in a simulation.
+el('qsearch').input({target:{value:''}});
+assert.match(el('qsummary').textContent,/^2171 registros/);
+assert.doesNotMatch(html,/Consultar texto original del examen|id="readexam"|value="non-gradeable"/i);
+for(const id of ['156:755:recovered-v2','156:756:recovered-v2','563:14:1927']){
+ assert.ok(w.LUTIPS_NON_GRADEABLE[id]);
+ assert.ok(qs.some(q=>q.id===id));
+}
+for(const file of ['exam-catalog.js','exam-catalog-extra.js'])new vm.Script(fs.readFileSync(file,'utf8')).runInContext(ctx);
+const catalog=w.MED_EXAM_ORGANIZATION.organizeCatalog(w.MED_EXAM_CATALOG);
+assert.equal(catalog.reduce((n,e)=>n+e.total,0),2171);
+assert.ok(catalog.every(e=>e.closed===0&&e.buckets.every(b=>!b[2].includes('!'))));
+console.log('PASS: 3 incomplete originals excluded from all active counts and exam cards; archive preserved');

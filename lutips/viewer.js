@@ -128,7 +128,7 @@ function renderReviews(){
 }
 
 /* Lectura individual de preguntas. Las no revisadas quedan SIN calificar. */
-const questions=(window.LUTIPS_QUESTIONS||[]);
+const questions=(window.LUTIPS_QUESTIONS||[]).filter(q=>!window.LUTIPS_NON_GRADEABLE?.[q.id]);
 const reviewMap=new Map(reviews.map(r=>[r.questionId || r.page+':'+r.n,r]));
 const nonGradeable=window.LUTIPS_NON_GRADEABLE||{};
 let qquery='',qfilter='all',qpage=0,qsection='all';
@@ -187,7 +187,6 @@ function filteredQuestions(){
   if(qfilter==='errors'){const chosen=savedAnswers[q.id+(r?.variant?':'+r.variant:'')];if(nonGradeable[q.id]||r?.status!=='validado'||!chosen||chosen===r.answer)return false;}
   if(qfilter==='validated'&&r?.status!=='validado')return false;
   if(qfilter==='pending'&&(r?.status==='validado'||nonGradeable[q.id]))return false;
-  if(qfilter==='non-gradeable'&&!nonGradeable[q.id])return false;
   return !term||lc(q.number+' '+q.stem+' '+q.original).includes(term);
  });
 }
@@ -211,7 +210,7 @@ function renderQuestions(){
  qpage=Math.min(qpage,maxPage);
  const start=qpage*QPAGE,subset=filtered.slice(start,start+QPAGE);
  const graded=filtered.filter(q=>selectedReview(q)?.status==='validado').length,closed=filtered.filter(q=>nonGradeable[q.id]).length;
- $('qsummary').textContent=filtered.length+' registros · '+graded+' con clave revisada · '+(filtered.length-graded-closed)+' pendientes · '+closed+' no calificables (original incompleto).';
+ $('qsummary').textContent=filtered.length+' registros · '+graded+' con clave revisada · '+(filtered.length-graded-closed)+' pendientes.';
  $('qposition').textContent=filtered.length?(start+1)+'–'+(start+subset.length)+' de '+filtered.length:'Sin coincidencias';
  $('qprev').disabled=qpage===0;$('qnext').disabled=qpage>=maxPage;
  let h='';

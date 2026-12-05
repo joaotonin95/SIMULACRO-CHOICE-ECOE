@@ -19,6 +19,8 @@ function organizeCatalog(raw){
   let card={...e,name:names[e.id]||e.name};
   if(specialty[e.id])card={...card,year:'Por especialidad',group:specialty[e.id]};
   if(e.id===merged[0]){const buckets=new Map();for(const p of parts)for(const [v,ids,keys] of p.buckets){const b=buckets.get(v)||['',''];b[0]+=(b[0]?',':'')+ids;b[1]+=keys;buckets.set(v,b)}card={...card,total:parts.reduce((n,p)=>n+p.total,0),valid:parts.reduce((n,p)=>n+p.valid,0),closed:parts.reduce((n,p)=>n+p.closed,0),buckets:[...buckets].map(([v,b])=>[v,...b]),sourceSections:merged.slice()};}
+  // Los registros sin clave por original incompleto se conservan en el archivo, no en el simulacro.
+  if(card.closed){const buckets=card.buckets.map(([variant,ids,keys])=>{const keep=ids.split(',').map((id,i)=>[id,keys[i]]).filter(([,key])=>key!=='!');return [variant,keep.map(x=>x[0]).join(','),keep.map(x=>x[1]).join('')]}).filter(b=>b[1]);card={...card,total:card.total-card.closed,closed:0,buckets};}
   return card;
  });
 }
