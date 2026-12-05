@@ -108,3 +108,25 @@ q=find(812,12);
 if(q)assign(q,q.stem,['Muestra venosa','Enfisema pulmonar','Bronquitis crónica','Neumonía','Embolia pulmonar'],['A','B','F','G','H']);
 qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
+
+/* UAI 2022: split source questions 65/66 and 69/70 without changing existing IDs. */
+(function(){
+const qs=window.LUTIPS_QUESTIONS,pages=new Map(window.LUTIPS_PAGES||[]);
+for(const [id,n,p,stem,opts] of [
+ ['529:65:1728',66,530,'¿En qué pacientes se aconseja rastreo de bacteriuria asintomática (BA)?',['Pacientes institucionalizados y/o mayores de 65 años','Diabéticos','Pacientes que serán sometidos a procedimientos urológicos','Pacientes con alteraciones del tracto urinario y/o que requieren cateterización intermitente o sondaje vesical']],
+ ['531:69:1731',70,531,'¿cuál de los siguientes fármacos tiene una acción inespecífica?',['Metoclopramida','Ranitidina','Omeprazol','Sucralfato']]
+]){
+ const q=qs.find(x=>x.id===id);if(!q)continue;
+ const match=q.original.match(new RegExp('^\\s*'+n+'\\s+¿','m'));if(!match)continue;
+ const raw=q.original.slice(match.index).trim(),head=q.original.slice(0,match.index).trim();
+ const line=(pages.get(p)||'').split(/\r?\n/).findIndex(l=>new RegExp('^\\s*'+n+'\\s+¿').test(l));
+ if(line<0)continue;
+ if(!qs.some(x=>x.page===p&&x.number===n)){
+  qs.push({id:p+':'+n+':recovered-2022-v1',page:p,number:n,line,stem,options:opts,letters:['A','B','C','D'],original:raw});
+ }
+ q.original=head;
+ if(n===66){q.stem='¿Cuál de los siguientes antibióticos orales utilizaría en el tratamiento de un forúnculo con celulitis?';q.options=['Cefalexina','Penicilina','Clindamicina','Amoxicilina'];q.letters=['A','B','C','D'];}
+ else{q.stem='cual de los siguientes No forma parte del examen fisico en la evaluacion del paciente con vértigo?';}
+}
+qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
