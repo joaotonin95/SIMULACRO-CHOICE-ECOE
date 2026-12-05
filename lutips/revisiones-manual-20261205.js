@@ -933,3 +933,249 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/spontaneous-abortion"
   ]
 ];for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Se conserva la transcripción original; las alternativas de estudio no se atribuyen al examen original.'}});}})();
+
+// Quinto bloque manual: se distinguen recuperaciones documentadas y versiones complementarias.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "554:1:1864",
+    "En el caso del olvido de la toma de 1 comprimido activo de ACO menor a 12 hs, ¿qué indica?",
+    [
+      "Tomar el comprimido cuanto antes y continuar el esquema habitual",
+      "Suspender el envase y esperar la próxima menstruación",
+      "Utilizar anticoncepción de emergencia obligatoriamente",
+      "Omitir todos los comprimidos de la semana"
+    ],
+    0,
+    "Ante un retraso inferior a 24 horas de una píldora activa combinada, tomarla al recordarlo y continuar a la hora habitual, incluso si implica dos comprimidos el mismo día. No se requiere protección adicional de rutina.",
+    [
+      "",
+      "Aumenta el intervalo sin hormonas y el riesgo de ovulación.",
+      "No es necesaria de rutina por este retraso aislado.",
+      "Aumenta el riesgo de falla."
+    ],
+    "CDC U.S. SPR 2024",
+    "https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html"
+  ],
+  [
+    "554:2:1865",
+    "Gestante de 22 años, 37 semanas, en trabajo de parto con 5 cm de dilatación, VIH tratado desde la semana 20 y carga viral inferior a 50 copias/ml a las 35 semanas. Sin contraindicación obstétrica, ¿cuál es la vía de nacimiento apropiada?",
+    [
+      "Continuar trabajo de parto para nacimiento vaginal y mantener TAR",
+      "Cesárea obligatoria exclusivamente por diagnóstico de VIH",
+      "Suspender TAR durante trabajo de parto",
+      "Indicar cesárea por CD4 superior a 250"
+    ],
+    0,
+    "La supresión virológica próxima al nacimiento permite parto vaginal según indicaciones obstétricas. Mantener TAR; verificar adherencia y carga viral reciente, individualizar profilaxis neonatal y manejo intraparto según protocolo local.",
+    [
+      "",
+      "El VIH con supresión no constituye por sí solo indicación de cesárea.",
+      "El tratamiento debe mantenerse.",
+      "El recuento CD4 descrito no indica cesárea."
+    ],
+    "NIH Perinatal HIV Guidelines, Intrapartum care",
+    "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/intrapartum-care"
+  ],
+  [
+    "555:7:1870",
+    "Entre estos métodos anticonceptivos, ¿cuál tiene menor eficacia anticonceptiva con uso típico?",
+    [
+      "Preservativo externo",
+      "Implante subdérmico",
+      "DIU de cobre",
+      "DIU con levonorgestrel"
+    ],
+    0,
+    "Entre los métodos propuestos, el preservativo externo presenta mayor tasa de fallas con uso típico, aunque aporta protección frente a ITS. Los métodos de larga duración dependen menos de la adherencia cotidiana.",
+    [
+      "",
+      "Tiene eficacia muy alta y escasa dependencia del uso diario.",
+      "Tiene eficacia muy alta.",
+      "Tiene eficacia muy alta."
+    ],
+    "Ministerio de Salud de Argentina, Métodos anticonceptivos",
+    "https://www.argentina.gob.ar/salud/sexual/metodos-anticonceptivos"
+  ],
+  [
+    "555:9:1872",
+    "En una mujer embarazada asintomática con urocultivo positivo para estreptococo del grupo B, ¿qué conducta corresponde?",
+    [
+      "Profilaxis antibiótica intraparto con cualquier recuento; tratar bacteriuria anteparto si ≥100.000 UFC/ml",
+      "No indicar profilaxis si el cultivo posterior es negativo",
+      "Tratar cualquier recuento durante el embarazo y omitir profilaxis intraparto",
+      "Indicar cesárea obligatoria únicamente por bacteriuria"
+    ],
+    0,
+    "La bacteriuria por EGB documentada durante la gestación indica profilaxis intraparto independientemente del recuento. En ausencia de síntomas, el tratamiento anteparto se indica habitualmente con ≥100.000 UFC/ml. Individualizar por alergias y protocolo local.",
+    [
+      "",
+      "Un cultivo posterior negativo no elimina la indicación intraparto.",
+      "No corresponde omitir profilaxis intraparto.",
+      "La colonización no determina por sí sola la vía del nacimiento."
+    ],
+    "ACOG Committee Opinion 797; CRICO 2026",
+    "https://doi.org/10.1097/AOG.0000000000003668"
+  ],
+  [
+    "556:15:1878",
+    "¿Cuál de las siguientes condiciones no es categoría 4 de elegibilidad para anticonceptivos hormonales combinados?",
+    [
+      "Hipertensión grave de 160/100 mmHg o superior",
+      "Fumadora de más de 20 cigarrillos al día menor de 35 años",
+      "Migraña con aura",
+      "Enfermedad vascular asociada a hipertensión"
+    ],
+    1,
+    "En fumadoras menores de 35 años, los combinados son generalmente categoría 2 por tabaquismo aislado. La edad, la intensidad del tabaquismo y factores cardiovasculares adicionales modifican la decisión. Se precisan las opciones ambiguas del registro paralelo de página 933.",
+    [
+      "La hipertensión grave contraindica los combinados.",
+      "",
+      "La migraña con aura es categoría 4.",
+      "La enfermedad vascular hipertensiva es categoría 4."
+    ],
+    "CDC U.S. MEC 2024",
+    "https://www.cdc.gov/contraception/hcp/usmec/"
+  ],
+  [
+    "556:16:1879",
+    "Con respecto a la Ley argentina 26.130 de anticoncepción quirúrgica, señale lo correcto:",
+    [
+      "Las personas mayores de edad pueden solicitar ligadura tubaria o vasectomía con consentimiento informado, sin autorización de pareja",
+      "Se exige tener al menos dos hijos",
+      "Se requiere autorización del cónyuge",
+      "Toda persona debe obtener autorización judicial previa"
+    ],
+    0,
+    "La ley reconoce acceso a anticoncepción quirúrgica a solicitud de la persona mayor de edad con consentimiento informado, sin autorización conyugal ni requisito de paridad. La modificación por Ley 27.655 reconoce el derecho de las personas con discapacidad y prevé apoyos cuando corresponda.",
+    [
+      "",
+      "No existe requisito de número de hijos.",
+      "No corresponde autorización de pareja.",
+      "No se exige autorización judicial generalizada."
+    ],
+    "Argentina, Ley 26.130 actualizada y Ley 27.655",
+    "https://www.argentina.gob.ar/node/160025"
+  ],
+  [
+    "556:18:1881",
+    "Con respecto a la anticoncepción de emergencia, señale lo correcto:",
+    [
+      "Debe utilizarse lo antes posible tras una relación sin protección; existen opciones eficaces hasta cinco días",
+      "Interrumpe un embarazo implantado",
+      "Protege frente a infecciones de transmisión sexual",
+      "Solo puede usarse si han pasado más de cinco días"
+    ],
+    0,
+    "La anticoncepción de emergencia previene un embarazo tras una exposición de riesgo; el DIU de cobre y las píldoras disponibles tienen ventanas de uso de hasta cinco días, con diferencias de eficacia y recomendaciones según método. El levonorgestrel debe tomarse cuanto antes.",
+    [
+      "",
+      "No interrumpe un embarazo establecido.",
+      "No protege frente a ITS.",
+      "Esperar reduce la oportunidad de prevenir el embarazo."
+    ],
+    "CDC U.S. SPR 2024",
+    "https://www.cdc.gov/mmwr/volumes/73/rr/rr7303a1.htm"
+  ],
+  [
+    "556:20:1883",
+    "¿Cuál de las siguientes combinaciones contiene exclusivamente condiciones que contraindican anticoncepción hormonal combinada (categoría 4)?",
+    [
+      "Dislipidemia aislada, anemia ferropénica y diabetes sin complicaciones",
+      "Migraña sin aura, várices simples y dislipidemia aislada",
+      "HTA ≥160/100 mmHg, tabaquismo ≥15 cigarrillos/día desde los 35 años y migraña con aura",
+      "Epilepsia, tabaquismo sin precisar edad y cualquier hepatopatía crónica"
+    ],
+    2,
+    "Las tres condiciones de C representan riesgo inaceptable para combinados; en HTA basta PAS ≥160 o PAD ≥100. La versión de página 93 contiene estas condiciones pero presenta opciones fusionadas; se aclaran para evitar clasificaciones incorrectas.",
+    [
+      "No todas son categoría 4.",
+      "No todas son categoría 4; las várices simples no contraindican combinados.",
+      "",
+      "Cada condición exige evaluación específica y no es categoría 4 universal."
+    ],
+    "CDC U.S. MEC 2024",
+    "https://www.cdc.gov/contraception/hcp/usmec/"
+  ],
+  [
+    "557:22:1885",
+    null,
+    [
+      "BIRADS 0",
+      "BIRADS 1",
+      "BIRADS 2",
+      "BIRADS 3"
+    ],
+    2,
+    "Calcificaciones vasculares de aspecto típico y ganglio intramamario de características benignas corresponden a BI-RADS 2, con control habitual según riesgo. Se recuperaron las cuatro alternativas de la versión equivalente 517:17:1680.",
+    [
+      "Es evaluación incompleta que requiere imágenes adicionales.",
+      "Es estudio negativo sin hallazgos; aquí hay hallazgos benignos.",
+      "",
+      "Es probablemente benigno y requiere seguimiento corto, no el caso de hallazgos típicamente benignos."
+    ],
+    "ACR/RSNA, Breast imaging reports",
+    "https://www.radiologyinfo.org/en/info/article-breast-imaging-report",
+    "517:17:1680"
+  ],
+  [
+    "558:31:1894",
+    null,
+    [
+      "Conización cervical",
+      "Histerectomía total",
+      "Tratamiento destructivo local",
+      "Legrado endocervical"
+    ],
+    0,
+    "En una paciente no embarazada con CIN III confirmado se indica tratamiento; la escisión cervical es preferida porque permite estudiar la pieza y excluir invasión. No se presupone extensión endocervical no descrita. Alternativas recuperadas de la versión 522:31:1694.",
+    [
+      "",
+      "No es tratamiento primario indicado únicamente por CIN III.",
+      "La ablación tiene requisitos estrictos de elegibilidad; la escisión es preferida.",
+      "No constituye tratamiento definitivo de una lesión de alto grado."
+    ],
+    "ASCCP Risk-Based Management Guidelines",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/",
+    "522:31:1694"
+  ],
+  [
+    "559:37:1900",
+    "¿Qué evaluación es necesaria antes de iniciar anticonceptivos orales combinados en una persona sana?",
+    [
+      "Anamnesis dirigida a contraindicaciones y medición de presión arterial",
+      "Papanicolaou obligatorio antes de prescribir",
+      "Ecografía transvaginal obligatoria",
+      "Dosaje de hormonas sexuales obligatorio"
+    ],
+    0,
+    "Es esencial evaluar antecedentes y presión arterial para descartar contraindicaciones. En una persona sana no es necesario exigir examen pélvico, citología o estudios de laboratorio de rutina como condición de acceso.",
+    [
+      "",
+      "Se realiza según programa de rastreo, no como requisito del método.",
+      "No se necesita de rutina para iniciarlo.",
+      "No es requisito habitual."
+    ],
+    "CDC U.S. SPR 2024",
+    "https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html"
+  ],
+  [
+    "559:34:1897",
+    "¿Cuál de las siguientes condiciones es categoría 4 para iniciar un DIU?",
+    [
+      "Embarazo confirmado",
+      "Nuliparidad",
+      "Antecedente de cesárea sin complicaciones",
+      "Antecedente de embarazo ectópico resuelto"
+    ],
+    0,
+    "No debe insertarse un DIU durante un embarazo confirmado. La nuliparidad, la cesárea previa y un ectópico previo resuelto no constituyen por sí mismos contraindicaciones absolutas.",
+    [
+      "",
+      "No es categoría 4.",
+      "No es contraindicación absoluta.",
+      "No contraindica el método por sí solo."
+    ],
+    "CDC U.S. MEC 2024",
+    "https://www.cdc.gov/contraception/hcp/usmec/"
+  ]
+];for(const [id,stem,options,correct,why,ex,source,url,sourceId] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:sourceId?q.original.split(/\n\s*(?:BIRADS 2|respuesta:)/i)[0].replace(/\s+/g,' ').trim():'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:sourceId?'recuperacion-manual-dic2026':'complementario-manual-dic2026',...(sourceId?{recoveredFrom:sourceId}:{}),originalReview:{stem:q.original,options:q.options,why:sourceId?'Alternativas recuperadas de una copia equivalente identificada.':'Se conserva la transcripción original; las alternativas de estudio no se atribuyen al examen original.'}});}})();
