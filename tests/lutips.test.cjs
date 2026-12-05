@@ -4,8 +4,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const root=path.resolve(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'lutips.html'),'utf8');
 const home=fs.readFileSync(path.join(root,'app.js'),'utf8');
-assert.match(home,/data-study-bank="lutips"/,'Falta acesso integrado à biblioteca LUTIPS');
-assert.match(home,/src="lutips\.html\?embed=1"/,'Biblioteca deve abrir no mesmo painel');
+assert.match(home,/data-integrated-exam=/,'Falta acesso integrado aos exames');
+assert.match(home,/src="lutips\.html\?embed=1&amp;exam=/,'Exame deve abrir no mesmo painel');
 assert.ok(!home.includes("['lutips','▤','Biblioteca LUTIPS']"),'LUTIPS não deve aparecer no menu lateral');
 assert.match(html,/id="reader"/);
 assert.match(html,/id="reviews"/);

@@ -545,3 +545,6 @@ html.embedded-study,html.embedded-study body{background:transparent}.embedded-st
 .main-content .pagepick,.main-content .choice-btn{overflow-wrap:anywhere}
 .main-content .btn:disabled{opacity:.5;box-shadow:none}
 @media(max-width:900px){.dash-shell .main-content .quiz-layout{grid-template-columns:minmax(0,1fr)}.sidebar .nav-menu{margin-top:0}.sidebar .nav-item button{white-space:normal}.main-content .controls{position:static}.main-content .reader{grid-template-columns:minmax(0,1fr)}}
+
+.undated-exams-heading{grid-column:1/-1;color:var(--text-main);font-size:1.05rem;margin:18px 0 0;padding:0 0 10px;border-bottom:1px solid var(--border-color)}
+#integrated-back{margin:0 0 18px}.single-exam .controls{min-width:0}.single-exam .controls>div{max-width:100%}

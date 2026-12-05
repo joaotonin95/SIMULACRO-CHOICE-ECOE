@@ -56,20 +56,35 @@ for(const token of ['dash-shell','dash-sidebar','dash-nav','search-exams','data-
 }
 assert.equal((app.innerHTML.match(/class="metric metric-card"/g)||[]).length,5,'Five performance indicators missing');
 assert.ok(app.innerHTML.includes('Respondidas'),'Answered question indicator missing');
-const pending=vm.runInContext('EX.reduce((a,e)=>a+e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length,0)',ctx);
+const pending=vm.runInContext('EX.reduce((a,e)=>a+e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length,0)+integratedExams.reduce((a,e)=>a+e.total-e.valid,0)',ctx);
 assert.ok(app.innerHTML.includes('Respuestas sin puntuación definida</span>')&&app.innerHTML.includes('<strong class="metric-value">'+pending+'</strong>'),'Ungraded KPI differs from active answer keys');
 assert.equal(vm.runInContext('EX.find(e=>e.id==="febrero-2024").qs.length',ctx),92,'Original February question missing');
 const nav=app.querySelectorAll('[data-dash-nav]');
 assert.deepEqual(nav.map(b=>b.dataset.dashNav),['home','exams','specialty'],'Sidebar must contain exactly Inicio, Simulados, Especialidades');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume|CONTINUAR PRACTICANDO|data-dash-nav="year2026"|data-dash-nav="lutips"/,'Removed UI returned');
-assert.match(app.innerHTML,/data-study-bank="lutips"/,'Integrated LUTIPS tab missing');
-assert.doesNotMatch(app.innerHTML,/\bUAI\b/i,'Old institution visible on home');
-vm.runInContext('selectStudyBank("lutips")',ctx);
+assert.doesNotMatch(app.innerHTML,/data-study-bank=/,'Separate bank tabs must be absent');
+assert.deepEqual([...app.innerHTML.matchAll(/data-y="([^"]+)"/g)].map(m=>m[1]),['2008','2013','2015','2019','2021','2022','2023','2024','2025','2026','Por especialidad']);
+assert.match(app.innerHTML,/<strong class="metric-value">3807<\/strong>/);
+assert.match(app.innerHTML,/<strong class="metric-value">56<\/strong>/);
+assert.equal(vm.runInContext('integratedExams.reduce((a,e)=>a+e.total,0)',ctx),2174);
+for(const yr of [2008,2013,2015,2019,2021,2022,2023]){vm.runInContext('S.year='+yr+';home()',ctx);assert.match(app.innerHTML,/data-integrated-exam=/);}
+vm.runInContext('S.year="Por especialidad";home()',ctx);
+assert.match(app.innerHTML,/Otros exámenes sin año identificado/);
+assert.doesNotMatch(app.innerHTML,/data-study-bank=/);
+vm.runInContext('openIntegratedExam("lutips-p0786")',ctx);
 assert.match(app.innerHTML,/id="study-lutips-frame"/);
-assert.match(app.innerHTML,/src="lutips\.html\?embed=1"/);
-assert.doesNotMatch(app.innerHTML,/\bUAI\b/i);
-vm.runInContext('selectStudyBank("main")',ctx);
+assert.match(app.innerHTML,/src="lutips\.html\?embed=1&amp;exam=lutips-p0786"/);
+assert.match(app.innerHTML,/id="integrated-back"/);
+vm.runInContext('home()',ctx);
+assert.match(app.innerHTML,/data-integrated-exam="lutips-p0786"/);
 assert.match(app.innerHTML,/id="search-exams"/);
+const archiveSample=vm.runInContext('integratedExams.find(e=>e.id==="lutips-p0786")',ctx);
+const bucket=archiveSample.buckets.find(b=>/[ABCDE]/.test(b[2]));const i=bucket[2].search(/[ABCDE]/);const id=bucket[1].split(',')[i]+(bucket[0]?':'+bucket[0]:'');
+storage.set('lutips:answers',JSON.stringify({[id]:bucket[2][i]}));
+assert.equal(vm.runInContext('integratedStats(integratedExams.find(e=>e.id==="lutips-p0786"),archiveAnswers()).correct',ctx),1);
+vm.runInContext('home()',ctx);
+assert.match(app.innerHTML,/<span>85 preguntas<\/span><span>1 respondidas<\/span>/);
+storage.delete('lutips:answers');
 vm.runInContext('openExam("iar-2026-completo")',ctx);
 assert.equal(storage.get('sim:last-exam'),'iar-2026-completo');
 for(const token of ['dash-shell','quiz-layout','quiz-side','data-o="A"','id="prev"','id="next"','id="review"','id="reset"']){
@@ -84,7 +99,7 @@ vm.runInContext('home()',ctx);
 assert.match(app.innerHTML,/<span>88 preguntas<\/span><span>1 respondidas<\/span>/,'Saved progress missing from exam library');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume/,'Removed resume card returned');
 assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
-assert.ok(app.innerHTML.includes('1.633')===false || app.innerHTML.includes('1633'),'Unexpected question count format');
+assert.match(app.innerHTML,/<strong class="metric-value">3807<\/strong>/,'Unified question count missing');
 console.log('PASS Dashboard Pro 2.0: 1633 questions, 33 exams, sidebar, library link, scoring, ECG, persistence and no timer');
 
 vm.runInContext('S.year=2025;home()',ctx);assert.match(app.innerHTML,/data-e="osce-agosto-2025"/);
