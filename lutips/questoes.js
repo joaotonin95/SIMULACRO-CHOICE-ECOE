@@ -130,3 +130,46 @@ for(const [id,n,p,stem,opts] of [
 }
 qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
+
+/* Recover March 2021 source items swallowed by the preceding question 26.
+   Keep original identifiers for existing records; new IDs use source page and line. */
+(function(){
+const qs=window.LUTIPS_QUESTIONS,pages=new Map(window.LUTIPS_PAGES||[]);
+const anchor=qs.find(x=>x.id==='877:26:3193');
+if(!anchor)return;
+const lines=[];
+for(let p=877;p<=887;p++){
+ const rows=(pages.get(p)||'').split(/\r?\n/);
+ for(let i=0;i<rows.length;i++){
+  if(p===877&&i<=18)continue;
+  if(p===887&&i>=21)break;
+  lines.push({p,i,t:rows[i]});
+ }
+}
+const starts=lines.map((x,i)=>({i,m:x.t.match(/^\s*(\d{1,3})\s*-\s*(\S.*)$/)})).filter(x=>x.m);
+function recover(p,line,n,raw){
+ if(qs.some(q=>q.page===p&&q.line===line))return;
+ const a=raw.split(/\r?\n/),opts=[],stem=[];
+ let current=null;
+ for(let i=0;i<a.length;i++){
+  let l=a[i].trim();if(!l||l==='.'||/^CAMPOS MARÍA LUCÍA\s*[–-]\s*MEDICINA\.?$/i.test(l))continue;
+  if(i===0)l=l.replace(/^\d{1,3}\s*-\s*/,'');
+  const m=l.match(/^([a-h])\s*[-.)]\s*(.+)$/i);
+  if(m){current={letter:m[1].toUpperCase(),text:m[2]};opts.push(current);}
+  else if(current)current.text+=' '+l;else stem.push(l);
+ }
+ qs.push({id:p+':'+n+':recovered-2021-line'+line,page:p,number:n,line,stem:stem.join(' '),options:opts.map(o=>o.text),letters:opts.map(o=>o.letter),original:raw});
+}
+for(let j=0;j<starts.length;j++){
+ const x=starts[j],loc=lines[x.i],n=Number(x.m[1]),raw=lines.slice(x.i,starts[j+1]?.i??lines.length).map(l=>l.t).join('\n').trim();
+ recover(loc.p,loc.i,n,raw);
+}
+const marker=anchor.original.indexOf('Examen Choice – Marzo 2021');
+if(marker>=0){anchor.original=anchor.original.slice(0,marker).trim();anchor.stem='Cual es emergencia hipertensiva?';}
+const prior=qs.find(x=>x.id==='876:22:3190');
+if(prior){
+ const m=prior.original.match(/^\s*23\s*-\s*outra Causa/m);
+ if(m){const raw=prior.original.slice(m.index).trim();recover(876,36,23,raw);prior.original=prior.original.slice(0,m.index).trim();prior.stem='Paciente 65, con perdida de equilibrio hace 2 meses y ahora con perdida de la voz, cual dx?';prior.options=['parkinson','meniere'];prior.letters=['A','B'];}
+}
+qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
