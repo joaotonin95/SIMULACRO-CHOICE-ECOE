@@ -109,7 +109,7 @@ if(q)assign(q,q.stem,['Muestra venosa','Enfisema pulmonar','Bronquitis crónica'
 qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
 
-/* UAI 2022: split source questions 65/66 and 69/70 without changing existing IDs. */
+/* Medicina 2022: split source questions 65/66 and 69/70 without changing existing IDs. */
 (function(){
 const qs=window.LUTIPS_QUESTIONS,pages=new Map(window.LUTIPS_PAGES||[]);
 for(const [id,n,p,stem,opts] of [

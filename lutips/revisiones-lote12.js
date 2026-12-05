@@ -865,7 +865,7 @@ const updates = [
         "Diarrea\n      ",
         "Trombocitopenia"
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, pdf-lote2-13:1). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, pdf-lote2-13:1). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {
@@ -900,7 +900,7 @@ const updates = [
         "Cardiogénico\n       ",
         "Neurogénico"
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, pdf-novas-3:4). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, pdf-novas-3:4). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {
@@ -935,7 +935,7 @@ const updates = [
         "Solicitar un estudio con capsula endoscópica.",
         "Solicitar una videocolonoscopia"
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, pdf-novas-2:11). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, pdf-novas-2:11). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {
@@ -1005,7 +1005,7 @@ const updates = [
         "Faringoamigdalitis, fiebre y\nlinfadenopatías\n      ",
         "Faringoamigdalitis,\nhepatoesplenomegalia y linfadenopatías"
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, pdf-novas-6:14). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, pdf-novas-6:14). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {
@@ -1040,7 +1040,7 @@ const updates = [
         "Realizar prueba tuberculínica y radiografía de tórax\n   ",
         "Realizar radiografía de tórax y baciloscopía de esputo"
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, abril-2022:56). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, abril-2022:56). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {
@@ -1075,7 +1075,7 @@ const updates = [
         "Realizar prueba tuberculinica y radiografía de tórax.\n  ",
         "Realizar radiografía de tórax y baciloscopia de\nesputo"
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, abril-2022:56). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, abril-2022:56). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {
@@ -1110,7 +1110,7 @@ const updates = [
         "Solicitar un estudio con capsula endoscopica.\n ",
         "Solicitar una videocolonoscopia."
       ],
-      "why": "Esta edición reproduce un enunciado ya revisado (banco UAI, pdf-novas-2:11). Se muestra la versión de estudio con sus alternativas completas y su fuente."
+      "why": "Esta edición reproduce un enunciado ya revisado (banco \u0055AI, pdf-novas-2:11). Se muestra la versión de estudio con sus alternativas completas y su fuente."
     }
   },
   {

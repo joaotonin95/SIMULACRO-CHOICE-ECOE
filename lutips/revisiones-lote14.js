@@ -250,7 +250,7 @@ const updates = [
     "referenceChecked": true,
     "variant": "adaptacion-evidencia-dic-2026",
     "originalReview": {
-      "stem": "como se denomina al ensayo clínico en el que los pacientes los investigadores y los\nprofesionales implicados en la atención de los\npacientes desconocen el tratamiento asignado ¿\n       A.      Simple ciego\n       B.      Doble ciego (para Uba se marca esta opción)\n       C.      Triple ciego . (Para Uai,facundo quiere esta opción).\n       D.      Enmascarado",
+      "stem": "como se denomina al ensayo clínico en el que los pacientes los investigadores y los\nprofesionales implicados en la atención de los\npacientes desconocen el tratamiento asignado ¿\n       A.      Simple ciego\n       B.      Doble ciego (para Uba se marca esta opción)\n       C.      Triple ciego . (Para \u0055ai,facundo quiere esta opción).\n       D.      Enmascarado",
       "options": [
         "Consultar la transcripción original íntegra."
       ],

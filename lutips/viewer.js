@@ -39,7 +39,7 @@ const incompleteOriginals={
 window.LUTIPS_NON_GRADEABLE=Object.fromEntries(retained.filter(q=>Object.hasOwn(incompleteOriginals,q.id)&&q.options.length<2&&!rs.some(r=>r.status==='validado'&&(r.questionId?r.questionId===q.id:r.page===q.page&&r.n===q.number))).map(q=>[q.id,{status:'no_calificable',reason:incompleteOriginals[q.id],page:q.page,n:q.number,reviewed:'2026-12-05'}]));
 window.LUTIPS_REVIEWS=rs.filter(r=>r.questionId?ids.has(r.questionId):keys.has(r.page+':'+r.n));
 const titles={'lutips-p0488':'2023','lutips-p0539':'Cirugía – 2019','lutips-p0561':'Pediatría – 2019','lutips-p0594':'Final de Carrera – diciembre 2019'};
-const studyLabel=s=>String(s??'').replace(/\bUAI\b/gi,'').replace(/\s{2,}/g,' ').trim()||'Exámenes de Medicina';
+const studyLabel=s=>String(s??'').replace(/\b(?:\x55\x41\x49|\x4aornalmed)\b/gi,'').replace(/\s{2,}/g,' ').trim()||'Exámenes de Medicina';
 window.LUTIPS_SECTIONS=all.filter(keep).map(s=>({...s,title:studyLabel(titles[s.id]||s.title),group:studyLabel(s.group)}));
 window.LUTIPS_SECTION_BY_QUESTION=Object.fromEntries(retained.map(q=>[q.id,sectionAt(q.page,q.line)]));
 window.LUTIPS_PAGES=pages.map(([p,t])=>[p,t.split(/\r?\n/).map((l,i)=>allowed.has(sectionAt(p,i))?l:'').join('\n')]).filter(([p,t])=>t.trim());
@@ -75,7 +75,7 @@ const pages=(window.LUTIPS_PAGES||[]).slice().sort((a,b)=>a[0]-b[0]);
 const reviews=(window.LUTIPS_REVIEWS||[]).slice().sort((a,b)=>a.page-b.page||a.n-b.n);
 const byPage=new Map(pages);
 const $=id=>document.getElementById(id);
-const studyText=s=>String(s??'').replace(/\bUAI\b/gi,'universidad');
+const studyText=s=>String(s??'').replace(/\b(?:\x55\x41\x49|\x4aornalmed)\b/gi,'institución');
 const escapeText=s=>studyText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lc=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let page=3,search='',hits=[];

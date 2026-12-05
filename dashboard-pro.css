@@ -1,4 +1,4 @@
-/* Dashboard Pro 2.0 — CHOICES UAI | independent presentation layer */
+/* Dashboard Pro 2.0 — MedChoices | independent presentation layer */
 :root:not([data-theme="dark"]){--bg:#f3f6fb;--card:#fff;--ink:#172e48;--mut:#65798f;--line:#dfe8f0;--acc:#155c83;--accb:#e8f5f8;--shadow:0 8px 28px rgba(18,46,78,.055)}
 :root[data-theme="dark"]{--bg:#0e1928;--card:#182a3e;--ink:#eaf3fb;--mut:#aec2d3;--line:#344c61;--acc:#6dcdd0;--accb:#204451;--shadow:0 8px 24px rgba(0,0,0,.16)}
 body{background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}

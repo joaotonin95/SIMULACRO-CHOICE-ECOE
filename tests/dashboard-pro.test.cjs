@@ -54,10 +54,10 @@ assert.equal(vm.runInContext('EX.length',ctx),33);
 for(const token of ['dash-shell','dash-sidebar','dash-nav','search-exams','data-e=','data-y=']){
  assert.ok(app.innerHTML.includes(token),'Home missing '+token);
 }
-assert.equal((app.innerHTML.match(/class="metric"/g)||[]).length,5,'Five performance indicators missing');
+assert.equal((app.innerHTML.match(/class="metric metric-card"/g)||[]).length,5,'Five performance indicators missing');
 assert.ok(app.innerHTML.includes('Respondidas'),'Answered question indicator missing');
 const pending=vm.runInContext('EX.reduce((a,e)=>a+e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length,0)',ctx);
-assert.ok(app.innerHTML.includes('<strong>'+pending+'</strong><span>Respuestas sin puntuación definida</span>'),'Ungraded KPI differs from active answer keys');
+assert.ok(app.innerHTML.includes('Respuestas sin puntuación definida</span>')&&app.innerHTML.includes('<strong class="metric-value">'+pending+'</strong>'),'Ungraded KPI differs from active answer keys');
 assert.equal(vm.runInContext('EX.find(e=>e.id==="febrero-2024").qs.length',ctx),92,'Original February question missing');
 const nav=app.querySelectorAll('[data-dash-nav]');
 assert.deepEqual(nav.map(b=>b.dataset.dashNav),['home','exams','specialty'],'Sidebar must contain exactly Inicio, Simulados, Especialidades');
@@ -81,7 +81,7 @@ assert.equal(JSON.parse(storage.get('sim:iar-2026-completo'))[80].a,'B','Answer 
 assert.ok(app.innerHTML.includes('assets/ecg-iar-2026-80.png'),'ECG missing');
 assert.ok(app.innerHTML.includes('1 correctas'),'Scoring missing');
 vm.runInContext('home()',ctx);
-assert.ok(app.innerHTML.includes('88 preguntas · 1 respondidas'),'Saved progress missing from exam library');
+assert.match(app.innerHTML,/<span>88 preguntas<\/span><span>1 respondidas<\/span>/,'Saved progress missing from exam library');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume/,'Removed resume card returned');
 assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
 assert.ok(app.innerHTML.includes('1.633')===false || app.innerHTML.includes('1633'),'Unexpected question count format');

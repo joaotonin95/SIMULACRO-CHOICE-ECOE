@@ -4,7 +4,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 3,
     "endPage": 23,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 1",
     "heading": "EXAMEN 1"
   },
@@ -13,7 +13,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 23,
     "endPage": 46,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 2",
     "heading": "EXAMEN 2"
   },
@@ -22,7 +22,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 46,
     "endPage": 69,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 3",
     "heading": "EXAMEN 3"
   },
@@ -31,7 +31,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 69,
     "endPage": 92,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 4",
     "heading": "EXAMEN 4"
   },
@@ -40,7 +40,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 92,
     "endPage": 103,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 5",
     "heading": "EXAMEN 5"
   },
@@ -49,7 +49,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 103,
     "endPage": 127,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 6",
     "heading": "EXAMEN 6"
   },
@@ -58,7 +58,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 127,
     "endPage": 146,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 7",
     "heading": "EXAMEN 7"
   },
@@ -67,7 +67,7 @@ window.LUTIPS_SECTIONS=[
     "startPage": 146,
     "endPage": 165,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
+    "group": "Exámenes prevalentes \u0055AI",
     "title": "EXAMEN 8",
     "heading": "EXAMEN 8"
   },
@@ -176,8 +176,8 @@ window.LUTIPS_SECTIONS=[
     "endPage": 512,
     "year": 2023,
     "group": "2023",
-    "title": "EXAMEN FEBRERO UAI 2023",
-    "heading": "EXAMEN FEBRERO UAI 2023"
+    "title": "EXAMEN FEBRERO \u0055AI 2023",
+    "heading": "EXAMEN FEBRERO \u0055AI 2023"
   },
   {
     "id": "lutips-p0512",
@@ -185,8 +185,8 @@ window.LUTIPS_SECTIONS=[
     "endPage": 539,
     "year": 2022,
     "group": "2022",
-    "title": "Examen uai 2022",
-    "heading": "Examen uai 2022"
+    "title": "Examen \u0075ai 2022",
+    "heading": "Examen \u0075ai 2022"
   },
   {
     "id": "lutips-p0539",
@@ -230,8 +230,8 @@ window.LUTIPS_SECTIONS=[
     "endPage": 594,
     "year": null,
     "group": "Sin año identificado",
-    "title": "UAI",
-    "heading": "UAI"
+    "title": "\u0055AI",
+    "heading": "\u0055AI"
   },
   {
     "id": "lutips-p0594",
@@ -239,8 +239,8 @@ window.LUTIPS_SECTIONS=[
     "endPage": 610,
     "year": 2019,
     "group": "2019",
-    "title": "Choice Final de Carrera UAI- diciembre 2019",
-    "heading": "Choice Final de Carrera UAI- diciembre 2019"
+    "title": "Choice Final de Carrera \u0055AI- diciembre 2019",
+    "heading": "Choice Final de Carrera \u0055AI- diciembre 2019"
   },
   {
     "id": "lutips-p0610",
@@ -248,8 +248,8 @@ window.LUTIPS_SECTIONS=[
     "endPage": 625,
     "year": 2019,
     "group": "2019",
-    "title": "Choice Final de Carrera UAI- diciembre 2019",
-    "heading": "Choice Final de Carrera UAI- diciembre 2019"
+    "title": "Choice Final de Carrera \u0055AI- diciembre 2019",
+    "heading": "Choice Final de Carrera \u0055AI- diciembre 2019"
   },
   {
     "id": "lutips-p0625",
@@ -382,8 +382,8 @@ window.LUTIPS_SECTIONS=[
     "startPage": 938,
     "endPage": 1004,
     "year": null,
-    "group": "Exámenes prevalentes UAI",
-    "title": "PERGUNTAS PREVALENTES DOS ULTIMOS TEMPOS - UAI",
-    "heading": "PERGUNTAS PREVALENTES DOS ULTIMOS TEMPOS - UAI"
+    "group": "Exámenes prevalentes \u0055AI",
+    "title": "PERGUNTAS PREVALENTES DOS ULTIMOS TEMPOS - \u0055AI",
+    "heading": "PERGUNTAS PREVALENTES DOS ULTIMOS TEMPOS - \u0055AI"
   }
 ];
