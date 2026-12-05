@@ -58,3 +58,53 @@ window.LUTIPS_QUESTIONS=cleaned;
 
 /* Recover Q199 without changing existing question identifiers. */
 (function(){const qs=window.LUTIPS_QUESTIONS;const q={"id":"44:199:recovered-v1","page":44,"number":199,"line":33,"stem":"Paciente de 80 años con síncope al subir escaleras, soplo sistólico eyectivo 3/6 y ECG con ritmo sinusal e hipertrofia ventricular izquierda. ¿Qué exploración diagnóstica solicitaría primero?","options":["Test en tabla basculante","Holter de 24 horas","Ecocardiograma Doppler","Estudio electrofisiológico","Prueba de esfuerzo"],"letters":["A","B","C","D","E"],"original":"Paciente de 80 años con síncope al subir escaleras, soplo sistólico eyectivo 3/6 y ECG con ritmo sinusal e hipertrofia ventricular izquierda. ¿Qué exploración diagnóstica solicitaría primero?\nA. Test en tabla basculante\nB. Holter de 24 horas\nC. Ecocardiograma Doppler\nD. Estudio electrofisiológico\nE. Prueba de esfuerzo"};if(!qs.some(x=>x.page===44&&x.number===199)){const i=qs.findIndex(x=>x.page===45&&x.number===200);qs.splice(i<0?qs.length:i,0,q);}})();
+
+
+/* LUTIPS 2008: restore source option boundaries, preserving question IDs. */
+(function(){
+'use strict';
+const qs=window.LUTIPS_QUESTIONS,pages=new Map(window.LUTIPS_PAGES||[]);
+const flat=s=>s.replace(/\s+/g,' ').trim();
+const find=(p,n)=>qs.find(q=>q.page===p&&q.number===n);
+function assign(q,stem,opts,letters){Object.assign(q,{stem:flat(stem),options:opts.map(flat),letters:letters||opts.map((_,i)=>'ABCDE'[i])});}
+function parse(raw){
+ const ms=[...raw.matchAll(/(?:^|\s)([a-e])\s*[.)-]\s*/gi)];
+ if(ms.length<2||ms.length>5||ms.map(m=>m[1].toUpperCase()).join('')!=='ABCDE'.slice(0,ms.length))return null;
+ return {stem:flat(raw.slice(0,ms[0].index)),options:ms.map((m,i)=>flat(raw.slice(m.index+m[0].length,ms[i+1]?.index??raw.length))),letters:ms.map(m=>m[1].toUpperCase())};
+}
+let q=find(792,19);
+if(q)assign(q,q.stem,['enf. Autosomica dominante','enf. Autosomica recesiva','enf. Ligada al cromosoma x','poligenica','ligada al grupo hla']);
+q=find(793,22);
+if(q)assign(q,q.stem,['Cáncer de esófago superior.','Divertículo faringoesofagico.','Parálisis de cuerda vocal','Parálisis recurrencial','Tumor lingual']);
+q=find(795,30);
+if(q){
+ const pieces=q.original.split(/^\s*(3[1-5])-\s*/m),first=parse(pieces[0]);
+ if(first&&pieces.length===11){
+  const recovered=[];
+  for(let i=1;i<pieces.length;i+=2){
+   const n=Number(pieces[i]),raw=pieces[i+1],p=parse(raw);if(!p)break;
+   let page=q.page,line=q.line;
+   for(let pg=q.page;pg<=797;pg++){
+    const idx=(pages.get(pg)||'').split(/\r?\n/).findIndex(l=>new RegExp('^\\s*'+n+'-').test(l));
+    if(idx>=0){page=pg;line=idx;break;}
+   }
+   recovered.push({id:page+':'+n+':recovered-2008-v1',page,line,number:n,original:raw,...p});
+  }
+  if(recovered.length===5){Object.assign(q,first,{original:pieces[0]});qs.push(...recovered.filter(x=>!qs.some(y=>y.page===x.page&&y.number===x.number)));}
+ }
+}
+for(const [p,n] of [[797,36],[798,38],[798,39],[800,46],[800,47],[801,48],[801,49],[801,50],[804,60]]){
+ q=find(p,n);if(q){const result=parse(q.original);if(result)Object.assign(q,result);}
+}
+q=find(800,44);
+if(q){
+ const opts=['Angioplastia coronaria.','Tratamiento médico.','By-pass aortocoronario.','Inhibidores de la ECA.','Trasplante cardíaco.'];
+ const fragments=opts.map((o,i)=>qs.find(x=>x.page===800&&x.number===i+1&&flat(x.stem)===o));
+ if(fragments.every(Boolean)){assign(q,q.stem,opts,['1','2','3','4','5']);q.original+='\n'+opts.map((o,i)=>(i+1)+'. '+o).join('\n');for(const f of fragments)qs.splice(qs.indexOf(f),1);}
+}
+q=find(812,11);
+if(q)assign(q,q.original.split(/^\s*f\)/m)[0],['Clamidia trachomatis.','Neisseria gonorrea','Ureoplasma Urealiticum','E. coli','Pseudomona Aeruginosa'],['F','G','H','I','J']);
+q=find(812,12);
+if(q)assign(q,q.stem,['Muestra venosa','Enfisema pulmonar','Bronquitis crónica','Neumonía','Embolia pulmonar'],['A','B','F','G','H']);
+qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
