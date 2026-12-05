@@ -2095,3 +2095,208 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
   ]
 ];for(const [id,options,correct,why,ex,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();const raw=clean(q.original);const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:raw.slice(0,first).trim(),options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source:url.includes('heart.org')?'AHA/AAP Guidelines for CPR and ECC 2025':'CDC Clinical Testing Guidance for Dengue',url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:'recuperacion-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Alternativas recuperadas de la transcripción original sin cambiar su contenido.'}});}})();
+
+// Décimo bloque: recuperación de una copia equivalente y versiones complementarias explícitas.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "553:43:1856",
+    null,
+    [
+      "Dolor abdominal que solo calma al evacuar el intestino",
+      "Dolor que despierta al paciente mientras duerme",
+      "Heces acintadas o en forma de belotitas",
+      "Presencia de diarrea alternada con constipación"
+    ],
+    1,
+    "El dolor nocturno que interrumpe el sueño amerita reevaluar el diagnóstico y posibles causas orgánicas, aunque no es específico. Valorar también anemia, sangrado, pérdida de peso y antecedentes familiares.",
+    [
+      "Es compatible con SII, sin constituir por sí mismo alarma.",
+      "",
+      "La forma de las heces aislada no constituye una alarma específica.",
+      "Es compatible con SII mixto."
+    ],
+    "ACG, guía de síndrome de intestino irritable",
+    "https://doi.org/10.14309/ajg.0000000000001036",
+    "151:725:recovered-v2"
+  ],
+  [
+    "558:28:1891",
+    "Gestante de 29 semanas con VDRL y prueba treponémica positivas, sin tratamiento documentado ni datos que permitan establecer infección reciente. ¿Qué pauta corresponde para sífilis latente de duración desconocida?",
+    [
+      "Penicilina G benzatínica 2.400.000 UI IM semanal por tres dosis",
+      "Penicilina G benzatínica en una única dosis como pauta suficiente para duración desconocida",
+      "Doxiciclina como primera elección durante la gestación",
+      "Diferir tratamiento hasta después del parto"
+    ],
+    0,
+    "La sífilis latente de duración desconocida se trata con tres dosis semanales de penicilina benzatínica. En gestación se exige respetar intervalos; si transcurren más de nueve días, reiniciar la pauta según CDC. Evaluar parejas y seguimiento serológico.",
+    [
+      "",
+      "Es insuficiente en infección de duración desconocida.",
+      "No es sustituto adecuado de penicilina durante la gestación.",
+      "La demora aumenta el riesgo fetal."
+    ],
+    "CDC, Syphilis During Pregnancy; Latent Syphilis",
+    "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm"
+  ],
+  [
+    "559:39:1902",
+    "Gestante de 18 semanas asintomática, sin evidencia de inmunidad a varicela, con posible exposición hace siete días. Si se confirma exposición significativa y susceptibilidad, ¿qué profilaxis recomienda CDC?",
+    [
+      "Solicitar IgG urgente y administrar inmunoglobulina específica lo antes posible si es susceptible, dentro de diez días de exposición",
+      "Administrar vacuna viva de varicela durante el embarazo",
+      "Esperar aparición de exantema para investigar inmunidad",
+      "Administrar antibióticos profilácticos"
+    ],
+    0,
+    "Verificar que el contacto ocurrió durante el período contagioso. En gestantes susceptibles con exposición significativa, CDC recomienda VariZIG cuanto antes y dentro de diez días. Consultar disponibilidad y protocolo local; no administrar vacuna viva durante la gestación.",
+    [
+      "",
+      "La vacuna viva está contraindicada durante el embarazo.",
+      "La profilaxis es dependiente del tiempo.",
+      "No previenen infección por virus varicela-zóster."
+    ],
+    "CDC, Clinical Guidance for People at Risk for Severe Varicella",
+    "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/"
+  ],
+  [
+    "560:41:1904",
+    "Gestante de 35 semanas y 6 días en trabajo de parto pretérmino, con resultado de cultivo de estreptococo del grupo B pendiente y sin alergia a penicilina. ¿Conducta intraparto?",
+    [
+      "Iniciar profilaxis con penicilina G IV: 5 millones UI iniciales y 2,5–3 millones UI cada cuatro horas hasta el nacimiento",
+      "Esperar el cultivo sin profilaxis pese a parto pretérmino",
+      "Administrar una dosis oral de amoxicilina y dar por completa la profilaxis",
+      "Indicar cesárea únicamente por cultivo pendiente"
+    ],
+    0,
+    "El parto pretérmino con estado EGB desconocido indica profilaxis intraparto. Penicilina G IV es primera elección sin alergia. Reevaluar si se descarta trabajo de parto o se obtiene resultado negativo válido.",
+    [
+      "",
+      "El parto antes de 37 semanas constituye un criterio de riesgo.",
+      "No es pauta intraparto recomendada.",
+      "El estado EGB desconocido no determina por sí solo la vía del nacimiento."
+    ],
+    "CDC, Prevent Group B Strep, antibiotic regimens",
+    "https://www2.cdc.gov/vaccines/m/gbs3/antibiotics.html"
+  ],
+  [
+    "560:42:1905",
+    "Gestante de 38 semanas con diabetes gestacional tratada con insulina, en trabajo de parto activo. Según NICE, ¿cómo se maneja la glucemia durante el parto?",
+    [
+      "Medir glucemia capilar cada hora y mantenerla entre 4 y 7 mmol/L (72–126 mg/dl), usando insulina y glucosa IV si no se alcanza el objetivo",
+      "No medir glucemia hasta después del nacimiento",
+      "Mantener hiperglucemia persistente superior a 250 mg/dl",
+      "Suspender toda vigilancia por tratarse de diabetes gestacional"
+    ],
+    0,
+    "NICE recomienda control horario y objetivo 4–7 mmol/L durante trabajo de parto y nacimiento. Los protocolos locales pueden fijar objetivos ligeramente diferentes. Ajustar insulina y aporte de glucosa para evitar hipo e hiperglucemia.",
+    [
+      "",
+      "La vigilancia intraparto es necesaria.",
+      "No es un objetivo terapéutico apropiado.",
+      "La diabetes gestacional tratada con insulina requiere seguimiento."
+    ],
+    "NICE NG3, Diabetes in pregnancy",
+    "https://www.nice.org.uk/guidance/ng3/chapter/Recommendations"
+  ],
+  [
+    "557:26:1889",
+    "Gestante de 38 semanas y un día con diabetes gestacional controlada exclusivamente con dieta, crecimiento fetal normal y sin complicaciones. Según NICE, ¿hasta cuándo se permite manejo expectante?",
+    [
+      "Hasta 40 semanas y 6 días como máximo, individualizando según controles",
+      "Cesárea inmediata obligatoria a las 38 semanas",
+      "Hasta 42 semanas sin reevaluación",
+      "Inducir a las 34 semanas en todos los casos"
+    ],
+    0,
+    "NICE aconseja nacimiento no más allá de 40+6 en diabetes gestacional no complicada; anticiparlo ante complicaciones maternas o fetales. La guía histórica citada en la pregunta original indicaba 40 semanas; los protocolos pueden diferir.",
+    [
+      "",
+      "El diagnóstico aislado no obliga a cesárea inmediata.",
+      "Supera el límite recomendado por NICE.",
+      "No se justifica prematuridad electiva universal."
+    ],
+    "NICE NG3, Diabetes in pregnancy",
+    "https://www.nice.org.uk/guidance/ng3/chapter/Recommendations"
+  ],
+  [
+    "560:44:1907",
+    "Gestante con VIH próxima al término. Según las recomendaciones NIH, ¿qué condición indica ofrecer cesárea programada a las 38 semanas específicamente para reducir transmisión perinatal?",
+    [
+      "Carga viral desconocida o superior a 1.000 copias/ml cerca del nacimiento",
+      "Carga viral menor de 50 copias/ml con adherencia adecuada como única condición",
+      "CD4 superior a 500 células/mm³ como única condición",
+      "Diagnóstico de VIH independientemente de carga viral y circunstancias obstétricas"
+    ],
+    0,
+    "NIH recomienda cesárea programada a las 38 semanas ante ARN VIH >1.000 copias/ml o desconocido cerca del nacimiento. Si ya comenzó trabajo de parto o se rompieron membranas, individualizar conducta; mantener TAR y valorar zidovudina IV.",
+    [
+      "",
+      "La supresión virológica permite planificar nacimiento según criterios obstétricos.",
+      "El CD4 aislado no determina esta indicación.",
+      "La recomendación depende de carga viral y situación obstétrica."
+    ],
+    "NIH Perinatal HIV Guidelines, Intrapartum Care",
+    "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/intrapartum-care"
+  ],
+  [
+    "590:110:2073",
+    "Adulto consciente con obstrucción grave de vía aérea por cuerpo extraño, incapaz de hablar o toser eficazmente. ¿Qué secuencia recomienda AHA 2025?",
+    [
+      "Cinco golpes interescapulares seguidos de cinco compresiones abdominales, repetir hasta resolución o pérdida de respuesta",
+      "Solo compresiones abdominales como única maniobra inicial",
+      "Dar agua para facilitar el paso del cuerpo extraño",
+      "Ventilación boca a boca enérgica mientras sigue consciente"
+    ],
+    0,
+    "AHA 2025 incorpora golpes en la espalda como primera maniobra, alternados con compresiones abdominales. En embarazo avanzado o imposibilidad de rodear abdomen se usan compresiones torácicas. Si pierde respuesta, iniciar RCP y activar emergencias.",
+    [
+      "",
+      "Es una pauta incompleta según la actualización 2025.",
+      "Puede agravar la obstrucción y retrasar la asistencia.",
+      "No es la conducta indicada en una persona consciente con obstrucción grave."
+    ],
+    "AHA 2025, Adult Basic Life Support",
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+  ],
+  [
+    "591:112:2075",
+    "Mujer de 85 años en paro cardíaco con fibrilación ventricular, diez minutos desde colapso sin RCP previa. El equipo dispone de desfibrilador. ¿Qué conducta actual corresponde?",
+    [
+      "Iniciar RCP inmediatamente mientras se prepara el desfibrilador y aplicar descarga tan pronto como esté listo, retomando RCP de inmediato",
+      "Esperar obligatoriamente cinco minutos de RCP antes de desfibrilar",
+      "Intubar y administrar adrenalina endotraqueal antes de desfibrilar",
+      "Administrar golpes precordiales repetidos en lugar de desfibrilar"
+    ],
+    0,
+    "La FV, incluso de baja amplitud, es un ritmo desfibrilable. Realizar compresiones mientras se prepara el equipo y evitar demorar la descarga de manera sistemática. Ninguna opción histórica describe exactamente esta pauta.",
+    [
+      "",
+      "No se exige una demora fija de cinco minutos.",
+      "La intubación o fármacos no deben retrasar la descarga.",
+      "No reemplazan RCP y desfibrilación."
+    ],
+    "AHA 2025, Adult Basic Life Support",
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+  ],
+  [
+    "593:118:2081",
+    "En paro adulto por FV refractaria, ¿qué papel tiene la vasopresina según las recomendaciones AHA actuales?",
+    [
+      "No sustituye rutinariamente a la adrenalina; no demostró ventaja como alternativa o asociada a esta",
+      "Administrar vasopresina 40 U cada tres a cinco minutos como primera elección",
+      "Usar vasopresina como sustituto obligatorio de la primera dosis de adrenalina",
+      "Usarla por su supuesta estimulación betaadrenérgica superior"
+    ],
+    0,
+    "La adrenalina permanece como vasopresor estándar durante RCP. La vasopresina sola o combinada no ofrece ventaja demostrada frente a adrenalina estándar. La opción histórica que la proponía como sustituto ya no refleja la práctica recomendada.",
+    [
+      "",
+      "No es pauta recomendada.",
+      "No constituye sustituto obligatorio ni preferido.",
+      "Su mecanismo principal no es estimulación betaadrenérgica."
+    ],
+    "AHA 2025, Adult Advanced Life Support",
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  ]
+];for(const [id,stem,options,correct,why,ex,source,url,sourceId] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);if(sourceId){const origin=qs.find(x=>x.id===sourceId);if(!origin||options.some((o,i)=>origin.options[i]!==o))throw new Error('Source mismatch '+id);}rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:sourceId?q.original.split(/respuesta:/i)[0].replace(/\s+/g,' ').trim():'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:sourceId?'recuperacion-manual-dic2026':'complementario-manual-dic2026',...(sourceId?{recoveredFrom:sourceId}:{}),originalReview:{stem:q.original,options:q.options,why:sourceId?'Alternativas recuperadas de una copia equivalente identificada.':'Se conserva la transcripción original; la versión de estudio no se atribuye al examen original.'}});}})();
