@@ -1179,3 +1179,207 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://www.cdc.gov/contraception/hcp/usmec/"
   ]
 ];for(const [id,stem,options,correct,why,ex,source,url,sourceId] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:sourceId?q.original.split(/\n\s*(?:BIRADS 2|respuesta:)/i)[0].replace(/\s+/g,' ').trim():'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:sourceId?'recuperacion-manual-dic2026':'complementario-manual-dic2026',...(sourceId?{recoveredFrom:sourceId}:{}),originalReview:{stem:q.original,options:q.options,why:sourceId?'Alternativas recuperadas de una copia equivalente identificada.':'Se conserva la transcripción original; las alternativas de estudio no se atribuyen al examen original.'}});}})();
+
+// Sexto bloque manual: versiones complementarias con original conservado.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "556:19:1882",
+    "Gestante de 19 semanas con VDRL reactiva 1:2, sin tratamiento previo documentado y sin posibilidad inmediata de prueba treponémica. ¿Conducta prioritaria en contexto de riesgo de pérdida de seguimiento?",
+    [
+      "Iniciar tratamiento con penicilina según estadio, gestionar confirmación y seguimiento serológico",
+      "Descartar sífilis por título bajo",
+      "Esperar al parto para evaluar la infección",
+      "Indicar doxiciclina como alternativa de elección"
+    ],
+    0,
+    "Un título bajo no excluye infección. Obtener confirmación treponémica cuando sea posible, pero no retrasar tratamiento indicado si no se puede asegurar seguimiento. La penicilina es el tratamiento con eficacia demostrada para prevenir sífilis congénita.",
+    [
+      "",
+      "La magnitud del título no descarta sífilis.",
+      "La demora expone al feto a infección.",
+      "No sustituye a la penicilina durante el embarazo."
+    ],
+    "CDC, Syphilis During Pregnancy",
+    "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm"
+  ],
+  [
+    "557:23:1886",
+    "Gestante de 30 semanas con rotura prematura de membranas, afebril, líquido claro, sin trabajo de parto ni compromiso fetal. ¿Conducta inicial?",
+    [
+      "Internación y vigilancia, corticoides antenatales, antibióticos de latencia y manejo expectante si no hay contraindicaciones",
+      "Cesárea inmediata en todos los casos",
+      "Alta sin vigilancia ni tratamiento",
+      "Tocolisis prolongada obligatoria como único tratamiento"
+    ],
+    0,
+    "A las 30 semanas se favorece prolongar la gestación con vigilancia maternofetal si no hay infección, desprendimiento, trabajo de parto avanzado o compromiso fetal. Antibióticos de latencia y corticoides reducen complicaciones; considerar magnesio si nacimiento prematuro inminente según protocolo.",
+    [
+      "",
+      "La rotura aislada no obliga a cesárea.",
+      "Requiere evaluación y vigilancia.",
+      "No se recomienda tocolisis prolongada de rutina en este contexto."
+    ],
+    "NICE NG25, Preterm labour and birth",
+    "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations"
+  ],
+  [
+    "557:24:1887",
+    "Adolescente de 15 años en Argentina solicita renovar anticonceptivos orales combinados que tolera adecuadamente. ¿Conducta compatible con la normativa vigente?",
+    [
+      "Brindar consejería y acceso al método sin exigir acompañamiento adulto, evaluando elegibilidad",
+      "Entregar por única vez y exigir acompañante adulto para futuras consultas",
+      "Negar el método hasta los 18 años",
+      "Exigir autorización judicial"
+    ],
+    0,
+    "Desde los 13 años se reconoce autonomía para acceder a métodos anticonceptivos reversibles. Evaluar seguridad clínica, ofrecer información y respetar privacidad y consentimiento.",
+    [
+      "",
+      "No corresponde condicionar futuras entregas a la presencia de una persona adulta.",
+      "La edad no constituye esa barrera legal.",
+      "No se requiere autorización judicial para este acceso."
+    ],
+    "Ministerio de Salud de Argentina, Métodos anticonceptivos",
+    "https://www.argentina.gob.ar/salud/sexual/metodos-anticonceptivos"
+  ],
+  [
+    "558:30:1893",
+    "Mujer de 28 años con dolor hipogástrico, flujo mucopurulento, dolor uterino y a la movilización cervical, sin peritonismo ni absceso ecográfico. Si se descarta embarazo y cumple criterios de manejo ambulatorio, ¿qué esquema CDC corresponde?",
+    [
+      "Ceftriaxona 500 mg IM única, doxiciclina 100 mg cada 12 h y metronidazol 500 mg cada 12 h, ambos por 14 días",
+      "Metronidazol solo durante tres días",
+      "Fluconazol oral como monoterapia",
+      "Esperar resultados microbiológicos antes de iniciar cualquier tratamiento"
+    ],
+    0,
+    "El cuadro orienta a EPI. El tratamiento empírico debe cubrir gonococo, clamidia y anaerobios. Reevaluar en 72 h, solicitar pruebas de ITS y evaluar parejas. La dosis de ceftriaxona se ajusta según peso y contexto.",
+    [
+      "",
+      "No cubre adecuadamente gonococo ni clamidia.",
+      "Es antifúngico, no tratamiento de EPI.",
+      "La demora aumenta riesgo de secuelas."
+    ],
+    "CDC, Pelvic Inflammatory Disease",
+    "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+  ],
+  [
+    "559:38:1901",
+    "Adolescente de 16 años en Argentina solicita orientación anticonceptiva porque está en pareja. ¿Abordaje apropiado?",
+    [
+      "Consejería sobre métodos disponibles, elección informada, preservativo y oferta de pruebas de ITS según riesgo y consentimiento",
+      "Imponer un método sin consultar preferencias",
+      "Exigir autorización parental para iniciar cualquier método reversible",
+      "Omitir prevención de ITS si elige anticoncepción hormonal"
+    ],
+    0,
+    "La atención debe respetar autonomía, confidencialidad y elección informada. La doble protección y las pruebas de ITS según riesgo y consentimiento forman parte de la consejería integral.",
+    [
+      "",
+      "Desconoce el consentimiento y las preferencias.",
+      "No es requisito para métodos reversibles desde los 13 años.",
+      "Los métodos hormonales no previenen ITS."
+    ],
+    "Ministerio de Salud de Argentina, Métodos anticonceptivos",
+    "https://www.argentina.gob.ar/salud/sexual/metodos-anticonceptivos"
+  ],
+  [
+    "557:21:1884",
+    "Paciente de 52 años con carcinoma de cuello uterino de 5 cm limitado al cuello, sin metástasis ni compromiso parametrial. ¿Tratamiento definitivo habitual para estadio FIGO IB3?",
+    [
+      "Radioterapia externa y braquiterapia con quimioterapia concurrente basada en platino si es elegible",
+      "Conización aislada",
+      "Observación sin tratamiento",
+      "Hormonoterapia exclusiva"
+    ],
+    0,
+    "Un tumor cervical mayor de 4 cm limitado al cuello corresponde a IB3 si no hay extensión que determine estadio superior. La quimiorradiación definitiva con braquiterapia es estrategia habitual, individualizada por equipo oncológico.",
+    [
+      "",
+      "No es suficiente para un tumor invasor de este tamaño.",
+      "La enfermedad invasora requiere tratamiento.",
+      "No constituye tratamiento definitivo estándar."
+    ],
+    "NCI, Cervical Cancer Treatment",
+    "https://www.cancer.gov/types/cervical/hp/cervical-treatment-pdq"
+  ],
+  [
+    "558:29:1892",
+    "Gestante de 19 semanas con PA 140/90 mmHg en dos mediciones, creatinina 1,13 mg/dl y proteinuria 250 mg/24 h. ¿Enfoque inicial más apropiado?",
+    [
+      "Evaluar hipertensión crónica y posible enfermedad renal, con estudios basales de función renal, proteinuria y evaluación cardiovascular según hallazgos",
+      "Diagnosticar hipertensión gestacional típica sin estudiar función renal",
+      "Descartar hipertensión por proteinuria menor de 300 mg",
+      "Indicar finalización inmediata solo por estos valores"
+    ],
+    0,
+    "La hipertensión antes de 20 semanas orienta a hipertensión crónica. Una creatinina de 1,13 es anormal en la gestación y requiere investigación. La evaluación renal y cardiovascular se individualiza; la ecografía renal puede estar indicada.",
+    [
+      "",
+      "La hipertensión gestacional comienza habitualmente después de 20 semanas.",
+      "La proteinuria no es requisito para diagnosticar hipertensión.",
+      "No hay indicación automática de finalización por esos valores aislados."
+    ],
+    "NICE NG133, Hypertension in pregnancy",
+    "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+  ],
+  [
+    "558:32:1895",
+    "Mujer posmenopáusica de 65 años con masa ovárica quística de 6 cm y proyección papilar de 5 mm. ¿Conducta apropiada?",
+    [
+      "Estratificar riesgo de malignidad con ecografía especializada y CA125, derivar para evaluación quirúrgica especializada",
+      "Control sin evaluación adicional durante cinco años",
+      "Punción aspirativa rutinaria como tratamiento definitivo",
+      "Indicar anticonceptivos combinados para resolver el quiste"
+    ],
+    0,
+    "La proyección papilar en una masa anexial posmenopáusica exige estratificación del riesgo y evaluación especializada. CA125 complementa las imágenes, pero un resultado normal no excluye malignidad.",
+    [
+      "",
+      "No corresponde vigilancia prolongada sin estratificar riesgo.",
+      "No es manejo habitual de una masa sospechosa y puede ocasionar derrame.",
+      "No es tratamiento apropiado en este contexto."
+    ],
+    "RCOG, Ovarian Cysts in Postmenopausal Women",
+    "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/ovarian-cysts-in-postmenopausal-women-green-top-guideline-no-34/"
+  ],
+  [
+    "559:33:1896",
+    "Gestante de 9 semanas en Argentina, antecedente de residencia rural en Entre Ríos. ¿Qué estudio permite investigar infección crónica por Trypanosoma cruzi?",
+    [
+      "Serología con dos técnicas de distinto principio; resolver discordancia con una tercera",
+      "Hemocultivo bacteriano como único estudio",
+      "Dosaje de troponina como prueba etiológica",
+      "Esperar síntomas cardíacos para solicitar estudios"
+    ],
+    0,
+    "La infección crónica por T. cruzi se diagnostica mediante dos pruebas serológicas de diferente principio. El diagnóstico materno permite organizar evaluación del recién nacido y seguimiento.",
+    [
+      "",
+      "No diagnostica infección crónica por T. cruzi.",
+      "No demuestra la etiología.",
+      "La infección puede ser asintomática; el control prenatal es una oportunidad diagnóstica."
+    ],
+    "OPS, Chagas",
+    "https://www.paho.org/es/temas/enfermedad-chagas"
+  ],
+  [
+    "559:40:1903",
+    "Gestante de aproximadamente 10 semanas con fiebre 39,6 °C, hipotensión 80/50, taquicardia y sangrado vaginal maloliente. ¿Prioridad de manejo ante sospecha de aborto séptico?",
+    [
+      "Reanimación urgente, antibióticos intravenosos de amplio espectro y control del foco uterino con equipo obstétrico",
+      "Alta con antitérmicos",
+      "Esperar cultivos antes de reanimar o iniciar antibióticos",
+      "Observación ambulatoria sin evaluación uterina"
+    ],
+    0,
+    "Los datos sugieren infección uterina complicada con inestabilidad hemodinámica. Se requiere tratamiento inmediato de sepsis y control del foco tan pronto como sea posible tras estabilización inicial; obtener cultivos sin retrasar tratamiento.",
+    [
+      "",
+      "La hipotensión indica gravedad y requiere atención hospitalaria.",
+      "No deben retrasarse intervenciones vitales.",
+      "El control del foco es esencial."
+    ],
+    "MSD Manual, Septic Abortion",
+    "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/septic-abortion"
+  ]
+];for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Se conserva la transcripción original; las alternativas de estudio no se atribuyen al examen original.'}});}})();
