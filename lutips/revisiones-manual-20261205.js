@@ -120,3 +120,288 @@
   ]
 ];
 for(const [id,answer,recovered,why,wrong,source,url,sourceId] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const options=recovered||q.options;let stem=q.stem;if(sourceId&&q.options.length===0)stem=q.original.split(/\n\s*a[.)]\s*/i)[0].replace(/\s+/g,' ').trim();rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer,stem,options,why,wrong,source,url,verified:'2026-12-05',referenceChecked:true,...(sourceId?{transcriptionReviewed:true,recoveredFrom:sourceId,originalReview:{stem:q.original,options:q.options}}:{})});}})();
+
+// Segundo bloque manual. Alternativas nuevas explícitamente complementarias: no se presentan como originales del PDF.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "549:2:1815",
+    "Las características morfológicas de la anemia ferropénica son:",
+    [
+      "VCM y HCM bajos con RDW habitualmente elevado",
+      "VCM elevado con neutrófilos hipersegmentados",
+      "Esferocitos con reticulocitosis marcada",
+      "VCM elevado por reticulocitosis"
+    ],
+    0,
+    "La ferropenia establecida produce microcitosis, hipocromía y anisocitosis; la respuesta reticulocitaria suele ser insuficiente antes de tratar. Confirmar con ferritina e interpretar según inflamación.",
+    [
+      "",
+      "Orienta a anemia megaloblástica.",
+      "Orienta a hemólisis, no a ferropenia típica.",
+      "La reticulocitosis no caracteriza la ferropenia no tratada."
+    ],
+    "MSD Manual, Iron Deficiency Anemia",
+    "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+  ],
+  [
+    "549:4:1817",
+    "Mujer de 52 años asintomática, de riesgo promedio, sin antecedentes de tabaquismo de alto riesgo. ¿Cuál NO corresponde al rastreo sistemático?",
+    [
+      "Mamografía según intervalo recomendado",
+      "Rastreo de cáncer colorrectal mediante método validado",
+      "Rastreo de cáncer de cuello uterino si corresponde",
+      "Tomografía de tórax de baja dosis sin criterios de riesgo"
+    ],
+    3,
+    "El rastreo colorrectal está indicado a esta edad; el método depende del programa local y las preferencias. La TC de baja dosis se reserva a personas con criterios de riesgo tabáquico. El enunciado se precisa porque el único gabarito original (fibrocolonoscopía) no es defendible como exclusión universal.",
+    [
+      "Es una estrategia de rastreo de cáncer mamario en esta edad.",
+      "Es apropiado en la edad y riesgo descritos; incluye estrategias fecales y colonoscopia.",
+      "Se realiza según edad, antecedentes y pruebas previas.",
+      ""
+    ],
+    "USPSTF, colorectal and lung cancer screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+  ],
+  [
+    "550:7:1820",
+    "La diabetes mellitus tipo 1:",
+    [
+      "Puede asociarse a otras enfermedades endocrinas autoinmunes",
+      "Nunca se asocia a enfermedad tiroidea autoinmune",
+      "Se define por resistencia periférica a la insulina exclusivamente",
+      "No requiere insulina cuando existe deficiencia absoluta"
+    ],
+    0,
+    "La DM1 autoinmune se asocia a enfermedad tiroidea autoinmune, Addison y otras enfermedades como celiaquía. La destrucción de células beta lleva a deficiencia de insulina.",
+    [
+      "",
+      "La asociación tiroidea está bien establecida.",
+      "No es el mecanismo definitorio de DM1.",
+      "La insulina es esencial ante deficiencia absoluta."
+    ],
+    "ADA/EASD 2026, Management of Type 1 Diabetes",
+    "https://doi.org/10.2337/dci26-0122"
+  ],
+  [
+    "550:9:1822",
+    "El tratamiento de elección de la anemia ferropénica no complicada, con buena absorción y tolerancia, es:",
+    [
+      "Hierro oral una vez al día o en días alternos según tolerancia",
+      "Vitamina B12 intramuscular como tratamiento exclusivo",
+      "Transfusión sistemática",
+      "Hierro intravenoso obligatorio en todos los casos"
+    ],
+    0,
+    "Las sales ferrosas orales son adecuadas inicialmente; una toma diaria como máximo o días alternos pueden mejorar tolerancia. La dosis se individualiza, se busca la causa y se controla la respuesta. No es obligatorio usar 200 mg diarios.",
+    [
+      "",
+      "La B12 trata su propia deficiencia, no repone hierro.",
+      "Se reserva a situaciones clínicas específicas; no es tratamiento rutinario.",
+      "Se reserva a intolerancia, fracaso, malabsorción o indicación clínica."
+    ],
+    "AGA 2024, Management of Iron Deficiency Anemia",
+    "https://www.cghjournal.org/article/S1542-3565%2824%2900410-5/fulltext"
+  ],
+  [
+    "550:10:1823",
+    "Una mujer de 30 años presenta lesiones maculopapulosas no pruriginosas en tronco, palmas y plantas. ¿Qué estudios deben solicitarse para confirmar la sospecha de sífilis secundaria?",
+    [
+      "VDRL o RPR más prueba treponémica",
+      "Hemocultivos como única prueba",
+      "IgM para herpes simple como única prueba",
+      "Cultivo bacteriano superficial de las máculas"
+    ],
+    0,
+    "El exantema palmoplantar orienta a sífilis secundaria. El diagnóstico serológico utiliza pruebas no treponémicas y treponémicas; considerar VIH y otras ITS.",
+    [
+      "",
+      "No es el método habitual para diagnosticar sífilis.",
+      "No confirma infección por T. pallidum.",
+      "No confirma sífilis y las máculas no se diagnostican mediante cultivo superficial."
+    ],
+    "CDC, Syphilis STI Treatment Guidelines",
+    "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+  ],
+  [
+    "550:11:1824",
+    "¿Cuál es el tratamiento más adecuado de una bronquitis aguda no complicada en el adulto, sin sospecha de neumonía?",
+    [
+      "Tratamiento sintomático y orientación sobre signos de alarma",
+      "Amoxicilina sistemática durante siete días",
+      "Ceftriaxona parenteral sistemática",
+      "Corticoide sistémico obligatorio"
+    ],
+    0,
+    "La bronquitis aguda no complicada suele ser viral y no se beneficia de antibióticos de rutina. Evaluar neumonía, tos ferina y otras indicaciones específicas. Se corrige el gabarito histórico que indicaba amoxicilina.",
+    [
+      "",
+      "No se recomienda de rutina en este escenario.",
+      "No se justifica un antibiótico parenteral sin indicación.",
+      "No es tratamiento universal en ausencia de otra enfermedad que lo indique."
+    ],
+    "CDC, Outpatient Clinical Care for Adults",
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html"
+  ],
+  [
+    "550:13:1826",
+    "Paciente con fiebre neutropénica tras quimioterapia por leucemia y sospecha de aspergilosis pulmonar invasiva. ¿Qué estudios son útiles en la evaluación inicial?",
+    [
+      "TC de tórax y galactomanano, interpretado según contexto",
+      "Radiografía normal como criterio suficiente para excluir aspergilosis",
+      "Serología IgE total como única prueba",
+      "Urocultivo como prueba confirmatoria de aspergilosis pulmonar"
+    ],
+    0,
+    "La TC torácica y el galactomanano sérico o en lavado broncoalveolar son útiles en pacientes hematológicos de riesgo. La profilaxis activa contra mohos modifica el rendimiento; considerar microbiología y tratamiento precoz según riesgo.",
+    [
+      "",
+      "La radiografía es menos sensible y no excluye infección invasiva.",
+      "IgE no diagnostica aspergilosis invasiva.",
+      "No permite confirmar infección pulmonar por Aspergillus."
+    ],
+    "IDSA, Aspergillosis guideline",
+    "https://www.idsociety.org/practice-guideline/aspergillosis/"
+  ],
+  [
+    "551:14:1827",
+    "En un paciente con VIH que inicia tratamiento antirretroviral, ¿qué determinación es más útil para verificar respuesta virológica?",
+    [
+      "Cuantificación de carga viral de VIH (ARN plasmático)",
+      "Repetición de serología de anticuerpos anti-VIH",
+      "Hemoglobina aislada",
+      "Recuento de linfocitos totales como único marcador"
+    ],
+    0,
+    "La carga viral permite documentar supresión y detectar fracaso virológico. CD4 complementa la valoración inmunológica.",
+    [
+      "",
+      "Los anticuerpos persisten y no cuantifican respuesta al tratamiento.",
+      "No mide replicación viral.",
+      "No reemplaza la carga viral ni el recuento específico de CD4."
+    ],
+    "NIH, HIV RNA and CD4 monitoring",
+    "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/plasma-hiv-1-rna-cd4-monitoring"
+  ],
+  [
+    "551:16:1829",
+    "Mujer de 24 años con prurito, eritema vulvar y flujo verdoso espumoso. Si se confirma tricomoniasis, ¿cuál es el tratamiento preferido según CDC?",
+    [
+      "Metronidazol 500 mg por vía oral cada 12 horas durante siete días",
+      "Fluconazol 150 mg como dosis única",
+      "Cefalexina como monoterapia",
+      "Nistatina tópica como único tratamiento"
+    ],
+    0,
+    "En mujeres, CDC recomienda metronidazol oral durante siete días; tratar parejas sexuales, evitar relaciones hasta completar tratamiento y considerar nueva prueba a los tres meses.",
+    [
+      "",
+      "Trata candidiasis, no tricomoniasis.",
+      "No es activa contra T. vaginalis.",
+      "Es antifúngica, no tratamiento de tricomoniasis."
+    ],
+    "CDC, Trichomoniasis",
+    "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm"
+  ],
+  [
+    "551:22:1835",
+    "En adultos con DM2, ¿qué hallazgo justifica considerar inicio de insulina según ADA 2026, sin constituir por sí solo una obligación absoluta?",
+    [
+      "HbA1c superior a 10%",
+      "HbA1c de 6,5% aislada y sin síntomas",
+      "Tabaquismo como único hallazgo",
+      "Sobrepeso sin hiperglucemia"
+    ],
+    0,
+    "ADA recomienda considerar insulina ante síntomas de hiperglucemia o valores muy elevados (HbA1c >10% o glucemia ≥300 mg/dl). Catabolismo o crisis requieren evaluación urgente. La conducta depende del contexto.",
+    [
+      "",
+      "No alcanza ese criterio de hiperglucemia marcada.",
+      "Indica intervención para cesación, no insulinoterapia por sí mismo.",
+      "No es indicación aislada de insulina."
+    ],
+    "ADA 2026, Pharmacologic Approaches",
+    "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/"
+  ],
+  [
+    "552:31:1844",
+    "Adulto con asma que requiere escalón 3 según GINA 2026 y dispone de budesonida-formoterol. ¿Cuál es la estrategia preferida?",
+    [
+      "ICS-formoterol a dosis baja como mantenimiento y rescate (MART)",
+      "Salbutamol como único tratamiento",
+      "Salmeterol sin corticoide inhalado",
+      "Prednisona oral crónica como primera opción"
+    ],
+    0,
+    "GINA prefiere Track 1 con ICS-formoterol como mantenimiento y rescate en escalón 3, reduciendo exacerbaciones graves. Verificar técnica, adherencia y formulación. ICS-LABA con SABA de rescate puede ser alternativa cuando MART no es viable.",
+    [
+      "",
+      "SABA solo no trata la inflamación.",
+      "LABA sin ICS no debe usarse en asma.",
+      "El corticoide sistémico crónico no es primera elección por sus efectos adversos."
+    ],
+    "GINA 2026, executive summary",
+    "https://academic.oup.com/ajrccm/article/212/12/2919/8885525"
+  ],
+  [
+    "552:33:1846",
+    "Paciente adulto capaz autoriza estudios diagnósticos y solicita expresamente no recibir los resultados, autorizando que se informen a sus familiares directos. ¿Qué corresponde según Ley argentina 26.529?",
+    [
+      "Respetar su decisión y autorización, documentándolas y verificando a quién informar",
+      "Comunicar los resultados al paciente contra su voluntad en todos los casos",
+      "Informar a terceros sin autorización por ser familiares",
+      "Negar la atención si no acepta conocer los resultados"
+    ],
+    0,
+    "La ley reconoce el derecho a no recibir información sanitaria y permite comunicarla a terceros con autorización del paciente. Debe documentarse la voluntad y respetarse confidencialidad y excepciones legales.",
+    [
+      "",
+      "Desconoce el derecho a no recibir información.",
+      "El parentesco no reemplaza la autorización.",
+      "No corresponde condicionar la asistencia a renunciar a ese derecho."
+    ],
+    "Argentina, Ley 26.529, arts. 2 y 4",
+    "https://www.argentina.gob.ar/normativa/nacional/ley-26529-160432/actualizacion"
+  ],
+  [
+    "553:34:1847",
+    "Mujer con Hb 10,4 g/dl, VCM 65 fl, HCM 19 pg y RDW 18%. ¿Cuál es el diagnóstico más probable?",
+    [
+      "Anemia ferropénica",
+      "Anemia megaloblástica por déficit de B12",
+      "Hemólisis aislada con reticulocitosis",
+      "Aplasia medular como explicación típica"
+    ],
+    0,
+    "Microcitosis, hipocromía y RDW elevado favorecen ferropenia. Confirmar con ferritina y otros estudios de hierro; considerar talasemia y anemia inflamatoria según contexto.",
+    [
+      "",
+      "Suele producir macrocitosis.",
+      "No explica típicamente este patrón hipocrómico microcítico.",
+      "Suele cursar con citopenias y anemia normo o macrocítica."
+    ],
+    "MSD Manual, Iron Deficiency Anemia",
+    "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+  ],
+  [
+    "553:42:1855",
+    "Varón adulto no alérgico, peso menor de 150 kg, con uretritis gonocócica no complicada y clamidia aún no excluida. Según CDC, ¿qué esquema corresponde?",
+    [
+      "Ceftriaxona 500 mg IM única más doxiciclina 100 mg oral cada 12 horas durante siete días",
+      "Ceftriaxona 125 mg IM más azitromicina como esquema universal",
+      "Amoxicilina oral como monoterapia",
+      "Metronidazol como monoterapia"
+    ],
+    0,
+    "CDC recomienda ceftriaxona 500 mg IM (1 g si ≥150 kg) y tratamiento de clamidia si no se excluyó. Obtener pruebas microbiológicas y evaluar otras ITS y parejas. Adaptar a protocolos locales y resistencia.",
+    [
+      "",
+      "Es un esquema histórico con dosis de ceftriaxona insuficiente para la recomendación CDC actual.",
+      "No es pauta empírica recomendada por resistencia gonocócica.",
+      "No cubre adecuadamente gonococo ni clamidia."
+    ],
+    "CDC, Gonococcal infections",
+    "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+  ]
+];
+for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — alternativas no disponibles en el original] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'El archivo conserva el enunciado y el gabarito histórico; las alternativas de estudio son nuevas y no se atribuyen al examen original.'}});}})();
