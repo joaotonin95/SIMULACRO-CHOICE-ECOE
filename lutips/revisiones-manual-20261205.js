@@ -1915,3 +1915,183 @@ for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x
     "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
   ]
 ];for(const [id,options,correct,why,ex,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();const raw=clean(q.original);const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:raw.slice(0,first).trim(),options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source:'Guía clínica identificada en referencia',url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:'recuperacion-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Alternativas recuperadas de la transcripción original sin cambiar su contenido.'}});}})();
+
+// Noveno bloque: revisión manual de alternativas originales, contrastada con AHA/AAP 2025 y CDC.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "582:67:2030",
+    [
+      "Verdadero",
+      "Falso"
+    ],
+    1,
+    "Después del día 7, IgM es la prueba principal para dengue; IgG aislada no confirma infección aguda. Investigar otros arbovirus y diagnósticos de acuerdo con exposición, epidemiología y protocolo. No corresponde exigir el mismo panel a todos los viajeros.",
+    [
+      "La palabra únicamente hace incorrecta la afirmación; la selección de pruebas se individualiza.",
+      ""
+    ],
+    "https://www.cdc.gov/dengue/hcp/diagnosis-testing/"
+  ],
+  [
+    "589:107:2070",
+    [
+      "Ausencia de capacidad de respuesta y obstrucción de la vía aérea por la lengua relajada caída hacia atrás.",
+      "Obstrucción grave de la vía aérea por un cuerpo extraño con intercambio gaseoso inadecuado.",
+      "Vías aéreas infectadas e inflamadas.",
+      "Una convulsión por um posible traumatismo craneoencefálico."
+    ],
+    1,
+    "Inicio súbito durante el juego, tos inefectiva, estridor y cianosis indican probable obstrucción grave por cuerpo extraño; requiere asistencia inmediata.",
+    [
+      "No describe el cuadro de una niña inicialmente consciente con inicio súbito.",
+      "",
+      "Una infección suele tener otros antecedentes y evolución.",
+      "No hay datos que sugieran traumatismo o convulsión."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support/"
+  ],
+  [
+    "590:108:2071",
+    [
+      "Aproximadamente 20 veces por minuto (1 cada 3 segundos).",
+      "Aproximadamente 15 veces por minuto (1 cada 4 segundos).",
+      "Aproximadamente 10-12 veces por minuto (1 cada 5 segundos).",
+      "Aproximadamente 6 veces por minuto (1 cada 10 segundos)."
+    ],
+    0,
+    "AHA/AAP 2025 recomienda 20–30 ventilaciones por minuto (una cada 2–3 segundos) en niños con pulso y ventilación inadecuada. A es la única opción dentro del rango.",
+    [
+      "",
+      "Es inferior al rango recomendado.",
+      "Es inferior al rango pediátrico recomendado.",
+      "Es insuficiente."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support/"
+  ],
+  [
+    "591:113:2076",
+    [
+      "Adrenalina 1 mg por vía intravenosa.",
+      "Cloruro de calcio 5 ml de una solución al 10% por vía intravenosa.",
+      "Cardioversión sincronizada con 200 J.",
+      "Bicarbonato de sodio 1 mEq/kg por via intravenosa."
+    ],
+    0,
+    "En paro adulto por actividad eléctrica sin pulso administrar adrenalina 1 mg IV/IO lo antes posible, repetir cada 3–5 minutos y buscar causas reversibles mientras continúa RCP de calidad.",
+    [
+      "",
+      "No se indica calcio de rutina; reservar para causas específicas.",
+      "La AESP no es un ritmo desfibrilable y la cardioversión sincronizada no está indicada.",
+      "No se recomienda bicarbonato sistemático; hay indicaciones específicas."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ],
+  [
+    "592:114:2077",
+    [
+      "Controlar a la persona que maneja la vía aérea, el cuerpo no debe estar tocando el dispositivo de bolsa mascarilla o el tubo endotraqueal, el oxigeno no debe estar fluyendo directamente hacia el pecho.",
+      "Controlarse a uno mismo, las manos deben estar correctamente colocadas en las paletas, el cuerpo no debe estar tocando el paciente o la cama.",
+      "Controlar los electrodos del monitor, los electrodos deben estar desconectados para evitar que la descarga dañe el monitor.",
+      "Controlar a los demás, nadie debe estar tocando el paciente, la cama o el equipo conectado al paciente"
+    ],
+    2,
+    "No se desconectan rutinariamente los electrodos de un monitor compatible con desfibrilación. Se confirma que nadie toca al paciente y se evita flujo de oxígeno libre sobre el tórax; seguir instrucciones del equipo.",
+    [
+      "Es una precaución de seguridad.",
+      "Es una precaución de seguridad; hoy se prefieren parches autoadhesivos.",
+      "",
+      "Es una precaución de seguridad."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ],
+  [
+    "592:115:2078",
+    [
+      "Un pulso periférico que es débil e irregular indica la presencia de una FV.",
+      "Una disminución súbita de la presión arterial indica FV.",
+      "Las señales de artefactos que aparecen en el monitor pueden parecer una FV.",
+      "Disminuir la amplitud de la señal (“ganancia”) a cero puede mejorar la señal de la FV."
+    ],
+    2,
+    "Los artefactos por movimiento, compresiones o electrodos pueden simular fibrilación ventricular. Interpretar el monitor junto con la evaluación clínica y minimizar pausas.",
+    [
+      "La FV verdadera no genera pulso eficaz.",
+      "La hipotensión por sí sola no identifica FV.",
+      "",
+      "Reducir la ganancia a cero elimina la visualización de la señal."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ],
+  [
+    "592:116:2079",
+    [
+      "Intubación del esófago.",
+      "Intubación del bronquio principal izquierdo.",
+      "Intubación del bronquio principal derecho.",
+      "Neumotórax a tensión bilateral."
+    ],
+    0,
+    "Gorgoteo epigástrico sin ventilación pulmonar después de intubación sugiere intubación esofágica. Confirmar con capnografía de onda continua y corregir inmediatamente la vía aérea.",
+    [
+      "",
+      "La intubación selectiva suele dejar ventilación en un hemitórax.",
+      "La intubación selectiva suele dejar ventilación en un hemitórax.",
+      "No explica tan bien la insuflación gástrica inmediatamente tras la intubación."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ],
+  [
+    "593:117:2080",
+    [
+      "Amiodarona 300 mg en bolo i.v.",
+      "Lidocaína 150 mg en bolo i.v.",
+      "Magnesio 3 g en bolo i.v., diluido en 10 ml de dextrosa al 5% en agua.",
+      "Procainamida 20 mg/min., hasta una dosis máxima de 17 mg/Kg."
+    ],
+    0,
+    "En FV/TV sin pulso refractaria a descargas puede utilizarse amiodarona 300 mg IV/IO o lidocaína a dosis por peso. La dosis de lidocaína propuesta no corresponde a la dosis inicial habitual en 50 kg.",
+    [
+      "",
+      "150 mg supera la dosis inicial de 1–1,5 mg/kg para este peso.",
+      "No es fármaco de rutina para FV salvo indicación específica, como torsades de pointes.",
+      "No es el antiarrítmico recomendado para este escenario de paro."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ],
+  [
+    "593:119:2082",
+    [
+      "Adrenalina 3 mg por vía i.v.",
+      "Atropina 3 mg por vía i.v.",
+      "Adrenalina 1 mg por vía i.v.",
+      "Atropina 0,5 mg por vía i.v."
+    ],
+    2,
+    "En asistolia adulta se administra adrenalina 1 mg IV/IO cuanto antes y cada 3–5 minutos durante RCP. No se recomienda atropina para asistolia.",
+    [
+      "No es la dosis estándar de adrenalina.",
+      "Atropina no está indicada en asistolia.",
+      "",
+      "Atropina no está indicada en asistolia."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ],
+  [
+    "594:120:2083",
+    [
+      "Embolia pulmonar masiva.",
+      "Hipovolemia.",
+      "Infarto agudo de miocardio masivo.",
+      "Ruptura miocárdica."
+    ],
+    1,
+    "La hipovolemia es una causa reversible de AESP susceptible de corrección inmediata con reposición apropiada y control de la causa. Las demás también pueden requerir intervenciones específicas urgentes.",
+    [
+      "Puede requerir reperfusión específica, no responde generalmente a reposición aislada.",
+      "",
+      "Puede requerir reperfusión y soporte avanzado.",
+      "Requiere intervención específica según complicación mecánica."
+    ],
+    "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+  ]
+];for(const [id,options,correct,why,ex,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;const clean=s=>s.replace(/\s+/g,' ').trim();const raw=clean(q.original);const first=raw.indexOf(clean(options[0]));if(first<0||options.some(o=>!raw.includes(clean(o))))throw new Error('Option not in original '+id);if(options.length!==ex.length||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCDE'[correct],stem:raw.slice(0,first).trim(),options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCDE'[i],v]).filter(([l])=>l!=='ABCDE'[correct])),source:url.includes('heart.org')?'AHA/AAP Guidelines for CPR and ECC 2025':'CDC Clinical Testing Guidance for Dengue',url,verified:'2026-12-05',referenceChecked:true,transcriptionReviewed:true,variant:'recuperacion-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Alternativas recuperadas de la transcripción original sin cambiar su contenido.'}});}})();
