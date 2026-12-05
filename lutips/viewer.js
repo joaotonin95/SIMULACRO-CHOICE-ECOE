@@ -96,12 +96,13 @@ function listPages(){
  if(hits.length>120){list.insertAdjacentHTML('beforeend','<p class="note">Mostrando las primeras 120 coincidencias. Escribí más términos para acotar la búsqueda.</p>');}
  list.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>showPage(Number(b.dataset.page)));
 }
+function questionImage(r){return r?.image&&/^lutips\/[a-z0-9-]+\.svg$/.test(r.image)?'<figure style="margin:12px 0"><img src="'+escapeText(r.image)+'" alt="'+escapeText(r.imageAlt||'Imagen del enunciado')+'" width="742" height="315" style="display:block;width:100%;max-width:742px;height:auto;border:1px solid #dce8f0;border-radius:6px" loading="lazy"></figure>':'';}
 function renderReviews(){
  let h='';
  for(const r of reviews){
   const valid=r.status==='validado';
   h+='<article class="review"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Clave revisada':'Sin puntuación definitiva')+'</span> <span class="note">Página '+r.page+' · pregunta '+r.n+' · revisión '+escapeText(r.verified)+'</span>';
-  h+='<h3>'+escapeText(r.n+'. '+r.stem)+'</h3><div class="answers">';
+  h+='<h3>'+escapeText(r.n+'. '+r.stem)+'</h3>'+questionImage(r)+'<div class="answers">';
   r.options.forEach((opt,i)=>{
    const letter='ABCDE'[i],best=valid&&letter===r.answer;
    h+='<div class="answer'+(best?' best':'')+'"><b>'+letter+'</b><div>'+escapeText(opt)+(best?' <strong>✓ Respuesta correcta</strong>':'')+'</div></div>';
@@ -206,6 +207,7 @@ function renderQuestions(){
   const letters=review?opts.map((_,i)=>'ABCDE'[i]):q.letters;
   h+='<article class="question-card"><span class="badge '+(valid?'ok':'pending')+'">'+(valid?'Revisión científica registrada':'Pendiente de validación')+'</span> <span class="note">Página '+q.page+' · Nº '+q.number+'</span>';
   h+='<h3>'+escapeText(q.number+'. '+(review?review.stem:q.stem))+'</h3>';
+  h+=questionImage(review);
   if(review)h+='<p class="note">'+(review.variant?(valid?'Versión adaptada y calificable; original conservado abajo.':'Versión complementaria para practicar, sin puntaje validado; original conservado abajo.'):'Versión revisada; consultar la transcripción original abajo.')+'</p>';
   if(opts.length>=2){
    h+='<div class="answers">';
