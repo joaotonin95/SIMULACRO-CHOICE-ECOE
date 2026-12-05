@@ -326,10 +326,10 @@ function selectStudyBank(bank){
  try{window.history?.replaceState(null,'',window.location.pathname+window.location.search)}catch{}
  home();
 }
-function openIntegratedExam(id){
+function openIntegratedExam(id,errorsOnly=false){
  const exam=integratedExams.find(x=>x.id===id);if(!exam)return;
- activeIntegratedExam=exam;studyBank='main';S.year=exam.year;
- app.innerHTML=dashShellStart('exams')+'<div class="dash-topline top-bar"><span class="dash-breadcrumb breadcrumb">MedChoices / '+esc(exam.year==='Por especialidad'?'Por especialidades':exam.year)+' / '+esc(exam.name)+'</span><span class="dash-pill">Estudio libre</span></div><button class="btn" id="integrated-back">← Volver a simulacros</button><div class="section-header"><h2>'+esc(exam.name)+'</h2></div><iframe id="study-lutips-frame" class="study-lutips-frame" src="lutips.html?embed=1&amp;exam='+encodeURIComponent(exam.id)+'" title="Preguntas del examen"></iframe></section></div>';
+ S.ex=null;activeIntegratedExam=exam;studyBank='main';S.year=exam.year;
+ app.innerHTML=dashShellStart('exams')+'<div class="dash-topline top-bar"><span class="dash-breadcrumb breadcrumb">MedChoices / '+esc(exam.year==='Por especialidad'?'Por especialidades':exam.year)+' / '+esc(exam.name)+'</span><span class="dash-pill">Estudio libre</span></div><button class="btn" id="integrated-back">← Volver a simulacros</button><div class="section-header"><h2>'+esc(exam.name)+'</h2></div><iframe id="study-lutips-frame" class="study-lutips-frame" src="lutips.html?embed=1&amp;exam='+encodeURIComponent(exam.id)+(errorsOnly?'&amp;errors=1':'')+'" title="Preguntas del examen"></iframe></section></div>';
  removeTimerWidgets();bindDashboardNav();bindStudyBank();document.getElementById('integrated-back').onclick=()=>home();
 }
 function bindStudyBank(){
@@ -359,6 +359,31 @@ function openExam(id,continueProgress=false){
  quiz();
 }
 
+function deficitEntries(archive){
+ const entries=[];
+ for(const e of EX){const st=load(e.id),count=e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])&&!answerMatches((KEY[e.id]||{})[q.n],st[q.n].a)).length;if(count)entries.push({id:e.id,name:e.name,count,kind:'main'});}
+ for(const e of integratedExams){const st=integratedStats(e,archive),count=st.graded-st.correct;if(count)entries.push({id:e.id,name:e.name,count,kind:'archive'});}
+ return entries.sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,'es'));
+}
+function practiceDeficit(kind,id){
+ if(kind==='archive'){openIntegratedExam(id,true);return;}
+ openExam(id);if(S.ex?.id!==id)return;
+ S.review=true;quiz();
+}
+function headerMetric(label,value,icon,kind,note='',percent=null,purple=false){
+ return '<div class="mc-metric-card"><div class="mc-card-header"><span class="mc-card-label">'+esc(label)+'</span><span class="mc-icon-box mc-icon-'+kind+'" aria-hidden="true">'+icon+'</span></div><strong class="mc-card-value">'+esc(value)+'</strong>'+(percent===null?'':'<div class="mc-progress-track" role="progressbar" aria-label="'+esc(label)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+Math.round(percent)+'"><i class="mc-progress-fill'+(purple?' mc-fill-purple':'')+'" style="width:'+Math.max(0,Math.min(100,percent))+'%"></i></div>')+(note?'<p class="mc-metric-note">'+esc(note)+'</p>':'')+'</div>';
+}
+function studyHeader(total,answered,graded,correct,ungraded,archive){
+ const deficits=deficitEntries(archive);
+ const actions=deficits.slice(0,4).map(e=>'<button type="button" class="mc-deficit-btn" data-deficit-kind="'+e.kind+'" data-deficit-id="'+esc(e.id)+'"><span class="mc-deficit-info"><span class="mc-deficit-name">'+esc(e.name)+'</span><span class="mc-deficit-tag">'+e.count+' '+(e.count===1?'error':'errores')+'</span></span><span class="mc-action-cta">Practicar →</span></button>').join('');
+ return '<header class="mc-header-container"><div class="mc-top-meta"><span class="mc-badge-section">ESTUDIO CLÍNICO</span><span class="mc-status-pill"><i class="mc-dot"></i> Estudio libre</span></div><div class="mc-hero-title"><h1>Prepará tu <span class="mc-brand-highlight">Final de Carrera</span></h1><p>Practicá con simulacros por año y especialidad. Seguí tu progreso y reforzá tus errores.</p></div><div class="mc-metrics-grid">'+
+ headerMetric('Preguntas disponibles',total,'▦','pink')+
+ headerMetric('Simulacros',EX.length+integratedExams.length,'▤','purple')+
+ headerMetric('Respondidas',answered,'✓','pink','',100*answered/(total||1))+
+ headerMetric('Aciertos en respuestas calificadas',graded?Math.round(100*correct/graded)+'%':'—','◎','purple',graded?correct+' de '+graded+' correctas':'Todavía no hay respuestas calificadas',graded?100*correct/graded:0,true)+
+ headerMetric('Respuestas sin puntuación definida',ungraded,'!','alert','Incluye registros no calificables por original incompleto')+
+ '<div class="mc-metric-card"><div class="mc-card-header"><span class="mc-card-label">Áreas a reforzar</span><span class="mc-icon-box mc-icon-alert" aria-hidden="true">!</span></div><div class="mc-deficit-actions">'+(actions||'<p class="mc-metric-note">Aún no hay errores registrados en respuestas calificadas. Practicá para identificar qué reforzar.</p>')+'</div>'+(deficits.length>4?'<p class="mc-metric-note">Se muestran los cuatro exámenes con más errores registrados.</p>':'')+'</div></div></header>';
+}
 function home(){
   S.ex=null;activeIntegratedExam=null;
   const ys=studyYears;if(!S.year||!ys.some(y=>String(y)===String(S.year)))S.year=2026;
@@ -367,8 +392,7 @@ function home(){
   const graded=EX.reduce((a,e)=>{const st=load(e.id);return a+e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])).length},0)+archiveStats.reduce((a,e)=>a+e.graded,0);
   const correct=EX.reduce((a,e)=>{const st=load(e.id);return a+e.qs.filter(q=>st[q.n]?.c&&!needsReview((KEY[e.id]||{})[q.n])&&answerMatches((KEY[e.id]||{})[q.n],st[q.n].a)).length},0)+archiveStats.reduce((a,e)=>a+e.correct,0);
   const ungraded=EX.reduce((a,e)=>a+e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length,0)+integratedExams.reduce((a,e)=>a+e.total-e.valid,0);
-  let h=dashShellStart('home')+'<div class="dash-topline top-bar"><span class="dash-breadcrumb breadcrumb">MedChoices / Panel de estudios</span><span class="dash-pill"><i class="dash-status-dot"></i> Estudio libre</span></div><header class="hero-banner"><div class="hero-copy hero-text"><div class="hero-badge">ESTUDIO CLÍNICO</div><h1>Prepará tu <span>Final de Carrera</span></h1><p class="sub">Practicá con simulacros organizados por año y especialidad. Revisá las explicaciones y seguí tu progreso a tu ritmo.</p><div class="hero-tags"><span>✓ Respuestas guardadas</span><span>✦ Correcciones fundamentadas</span></div></div></header><div class="metrics metrics-grid"><div class="metric metric-card"><div class="metric-header"><span class="metric-title">Preguntas disponibles</span><div class="metric-icon icon-pink" aria-hidden="true">▦</div></div><strong class="metric-value">'+total+'</strong></div><div class="metric metric-card"><div class="metric-header"><span class="metric-title">Simulacros</span><div class="metric-icon icon-purple" aria-hidden="true">▤</div></div><strong class="metric-value">'+(EX.length+integratedExams.length)+'</strong></div><div class="metric metric-card"><div class="metric-header"><span class="metric-title">Respondidas</span><div class="metric-icon icon-mint" aria-hidden="true">✓</div></div><strong class="metric-value">'+answered+'</strong><div class="progress-bar-bg"><i class="progress-bar-fill" style="width:'+Math.min(100,100*answered/(total||1))+'%"></i></div></div><div class="metric metric-card"><div class="metric-header"><span class="metric-title">Aciertos en respuestas calificadas</span><div class="metric-icon icon-purple" aria-hidden="true">◎</div></div><strong class="metric-value">'+(graded?Math.round(100*correct/graded)+'%':'—')+'</strong><div class="progress-bar-bg"><i class="progress-bar-fill" style="width:'+(graded?100*correct/graded:0)+'%"></i></div></div><div class="metric metric-card" title="Incluye todas las preguntas sin clave definitiva, respondidas o no, de los simulacros y especialidades. Incluye registros no calificables por original incompleto."><div class="metric-header"><span class="metric-title">Respuestas sin puntuación definida</span><div class="metric-icon icon-pink" aria-hidden="true">!</div></div><strong class="metric-value">'+ungraded+'</strong></div></div>';
-  // El acceso a los exámenes continúa desde la biblioteca de simulacros.
+  let h=dashShellStart('home')+studyHeader(total,answered,graded,correct,ungraded,archive);
   h+='<div id="exam-library" class="section-title-row section-header"><div><div class="section-kicker">BIBLIOTECA DE EXÁMENES</div><h2 class="section-heading">Simulacros y especialidades</h2></div></div><div class="controls-bar"><div class="years filter-pills" aria-label="Categorías de simulacros">';
   ys.forEach(y=>h+='<button class="chip pill'+(String(y)===String(S.year)?' on active':'')+'" data-y="'+y+'">'+(y==='Por especialidad'?'Por especialidades':y)+'</button>');
   h+='</div><div class="search-box"><input class="search-exams" id="search-exams" type="search" placeholder="Buscar simulacros en esta categoría…" aria-label="Buscar simulacros"></div></div><div class="exams cards-grid">';
@@ -380,6 +404,7 @@ function home(){
   let undatedHeading=false;
   for(const e of imported){if(e.year==='Por especialidad'&&isUndatedCollection(e)&&!undatedHeading){h+='<h3 class="undated-exams-heading">Otros exámenes sin año identificado</h3>';undatedHeading=true;}const k=integratedStats(e,archive).answered;h+='<button class="ex specialty-card" data-integrated-exam="'+esc(e.id)+'"><div class="card-top"><span class="spec-icon" aria-hidden="true">✚</span><b class="spec-title">'+esc(e.name)+'</b></div><div class="card-stats"><span>'+e.total+' preguntas</span><span>'+k+' respondidas</span></div>'+(e.total-e.valid?'<span class="pending-count">'+(e.total-e.valid)+' sin puntuación definitiva</span>':'')+'<div class="bar mini-progress"><i class="mini-progress-fill" style="width:'+(100*k/e.total)+'%"></i></div>'+(e.year==='Por especialidad'?'<span class="note">'+esc(e.group==='Exámenes prevalentes'?'Exámenes prevalentes · sin año identificado':e.group)+'</span>':'')+'</button>';}
   app.innerHTML=h+'</div></section></div>';removeTimerWidgets();bindDashboardNav();bindStudyBank();document.getElementById('search-exams').oninput=function(){const t=this.value.toLocaleLowerCase();app.querySelectorAll('.ex').forEach(b=>b.hidden=!b.textContent.toLocaleLowerCase().includes(t));};
+  app.querySelectorAll('[data-deficit-id]').forEach(b=>b.onclick=()=>practiceDeficit(b.dataset.deficitKind,b.dataset.deficitId));
   app.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{S.year=ys.find(y=>String(y)===b.dataset.y);home()});
   app.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openExam(b.dataset.e));
 }

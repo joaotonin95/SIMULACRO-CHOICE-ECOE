@@ -54,18 +54,18 @@ assert.equal(vm.runInContext('EX.length',ctx),33);
 for(const token of ['dash-shell','dash-sidebar','dash-nav','search-exams','data-e=','data-y=']){
  assert.ok(app.innerHTML.includes(token),'Home missing '+token);
 }
-assert.equal((app.innerHTML.match(/class="metric metric-card"/g)||[]).length,5,'Five performance indicators missing');
+assert.equal((app.innerHTML.match(/class="mc-metric-card"/g)||[]).length,6,'Six performance cards missing');
 assert.ok(app.innerHTML.includes('Respondidas'),'Answered question indicator missing');
 const pending=vm.runInContext('EX.reduce((a,e)=>a+e.qs.filter(q=>needsReview((KEY[e.id]||{})[q.n])).length,0)+integratedExams.reduce((a,e)=>a+e.total-e.valid,0)',ctx);
-assert.ok(app.innerHTML.includes('Respuestas sin puntuación definida</span>')&&app.innerHTML.includes('<strong class="metric-value">'+pending+'</strong>'),'Ungraded KPI differs from active answer keys');
+assert.ok(app.innerHTML.includes('Respuestas sin puntuación definida</span>')&&app.innerHTML.includes('<strong class="mc-card-value">'+pending+'</strong>'),'Ungraded KPI differs from active answer keys');
 assert.equal(vm.runInContext('EX.find(e=>e.id==="febrero-2024").qs.length',ctx),92,'Original February question missing');
 const nav=app.querySelectorAll('[data-dash-nav]');
 assert.deepEqual(nav.map(b=>b.dataset.dashNav),['home','exams','specialty'],'Sidebar must contain exactly Inicio, Simulados, Especialidades');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume|CONTINUAR PRACTICANDO|data-dash-nav="year2026"|data-dash-nav="lutips"/,'Removed UI returned');
 assert.doesNotMatch(app.innerHTML,/data-study-bank=/,'Separate bank tabs must be absent');
 assert.deepEqual([...app.innerHTML.matchAll(/data-y="([^"]+)"/g)].map(m=>m[1]),['2008','2013','2015','2019','2021','2022','2023','2024','2025','2026','Por especialidad']);
-assert.match(app.innerHTML,/<strong class="metric-value">3807<\/strong>/);
-assert.match(app.innerHTML,/<strong class="metric-value">56<\/strong>/);
+assert.match(app.innerHTML,/<strong class="mc-card-value">3807<\/strong>/);
+assert.match(app.innerHTML,/<strong class="mc-card-value">56<\/strong>/);
 assert.equal(vm.runInContext('integratedExams.reduce((a,e)=>a+e.total,0)',ctx),2174);
 for(const yr of [2008,2013,2015,2019,2021,2022,2023]){vm.runInContext('S.year='+yr+';home()',ctx);assert.match(app.innerHTML,/data-integrated-exam=/);}
 vm.runInContext('S.year="Por especialidad";home()',ctx);
@@ -99,8 +99,23 @@ vm.runInContext('home()',ctx);
 assert.match(app.innerHTML,/<span>88 preguntas<\/span><span>1 respondidas<\/span>/,'Saved progress missing from exam library');
 assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume/,'Removed resume card returned');
 assert.ok(app.innerHTML.includes('100%'),'Accuracy KPI missing');
-assert.match(app.innerHTML,/<strong class="metric-value">3807<\/strong>/,'Unified question count missing');
+assert.match(app.innerHTML,/<strong class="mc-card-value">3807<\/strong>/,'Unified question count missing');
 console.log('PASS Dashboard Pro 2.0: 1633 questions, 33 exams, sidebar, library link, scoring, ECG, persistence and no timer');
 
 vm.runInContext('S.year=2025;home()',ctx);assert.match(app.innerHTML,/data-e="osce-agosto-2025"/);
 vm.runInContext('openExam("osce-agosto-2025");S.st={1:{a:"A",c:1}};save();quiz()',ctx);assert.equal(JSON.parse(storage.get('sim:osce-agosto-2025'))[1].a,'A');
+// Deficit shortcuts use actual saved, gradable mistakes in both question banks.
+const missed=vm.runInContext('EX.find(e=>e.id==="iar-2026-completo").qs.find(q=>!needsReview(KEY["iar-2026-completo"][q.n]))',ctx);
+const wrongLetter=vm.runInContext('["A","B","C","D","E"].find(a=>!answerMatches(KEY["iar-2026-completo"]['+JSON.stringify(missed.n)+'],a))',ctx);
+vm.runInContext('openExam("iar-2026-completo");S.st={};S.st['+JSON.stringify(missed.n)+']={a:'+JSON.stringify(wrongLetter)+',c:1,revision:'+JSON.stringify(missed.reviewVersion)+'};save();home()',ctx);
+assert.match(app.innerHTML,/data-deficit-id="iar-2026-completo"/);
+vm.runInContext('practiceDeficit("main","iar-2026-completo")',ctx);
+assert.equal(vm.runInContext('S.review',ctx),true);
+assert.equal(vm.runInContext('S.ex.qs[S.i].n',ctx),missed.n);
+storage.set('lutips:answers',JSON.stringify({[id]:bucket[2][i]==='A'?'B':'A'}));
+vm.runInContext('home()',ctx);
+assert.match(app.innerHTML,/data-deficit-id="lutips-p0786"/);
+vm.runInContext('practiceDeficit("archive","lutips-p0786")',ctx);
+assert.match(app.innerHTML,/exam=lutips-p0786&amp;errors=1/);
+assert.equal(vm.runInContext('S.ex',ctx),null);
+console.log('PASS: saved mistakes are counted and both deficit shortcuts open error review');

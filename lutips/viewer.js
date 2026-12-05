@@ -183,6 +183,7 @@ function filteredQuestions(){
  return questions.filter(q=>{
   if(qsection!=='all'&&sectionMap.get(q.id)!==qsection)return false;
   const r=selectedReview(q);
+  if(qfilter==='errors'){const chosen=savedAnswers[q.id+(r?.variant?':'+r.variant:'')];if(nonGradeable[q.id]||r?.status!=='validado'||!chosen||chosen===r.answer)return false;}
   if(qfilter==='validated'&&r?.status!=='validado')return false;
   if(qfilter==='pending'&&(r?.status==='validado'||nonGradeable[q.id]))return false;
   if(qfilter==='non-gradeable'&&!nonGradeable[q.id])return false;

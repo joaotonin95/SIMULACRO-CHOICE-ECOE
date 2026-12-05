@@ -34,8 +34,8 @@ for(const script of scripts){
     .runInContext(ctx,{timeout:15000});
 }
 assert.equal(vm.runInContext('EX.reduce((n,e)=>n+e.qs.length,0)',ctx),1633);
-assert.ok(app.innerHTML.includes('hero-copy'), 'New home header not rendered');
-assert.ok(app.innerHTML.includes('hero-tags'), 'Home benefits not rendered');
+assert.ok(app.innerHTML.includes('mc-hero-title'), 'New home header not rendered');
+assert.ok(app.innerHTML.includes('mc-deficit-actions'), 'Home benefits not rendered');
 assert.ok(app.innerHTML.includes('search-exams'), 'Search removed');
 assert.ok(app.innerHTML.includes('data-y='), 'Categories removed');
 assert.ok(app.innerHTML.includes('data-e='), 'Exam links removed');
