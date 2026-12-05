@@ -234,3 +234,13 @@ const b=qs.find(q=>q.id==='806:68:2952'),c=qs.find(q=>q.id==='807:69:2953');
 if(b&&c&&b.options.length===0&&c.options.length===4){b.stem=b.stem.replace(/\s*\.\s*$/,'')+' '+c.stem;b.original=b.original+'\n'+c.original;b.options=c.options.slice();b.letters=c.letters.slice();qs.splice(qs.indexOf(c),1);}
 qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
+
+/* 2013: restore questions 36–39 from the merged 35th record. */
+(function(){
+const qs=window.LUTIPS_QUESTIONS,q=qs.find(x=>x.id==='633:35:2319');if(!q)return;
+const raw=q.original,marks=[...raw.matchAll(/^\s*(36|37|38|39)\s+(?=\S)/gm)];
+if(marks.map(m=>m[1]).join(',')!=='36,37,38,39')return;
+const starts=[{n:35,i:0,len:0},...marks.map(m=>({n:+m[1],i:m.index,len:m[0].length}))],clean=x=>x.replace(/\s+/g,' ').trim(),loc={36:18,37:26,38:40,39:49};
+const records=starts.map((m,i)=>{let original=raw.slice(m.i,starts[i+1]?.i??raw.length).trim(),body=raw.slice(m.i+m.len,starts[i+1]?.i??raw.length).trim(),opts=[...body.matchAll(/^\s*([A-E])\)\s+/gm)];if(opts.map(x=>x[1]).join('')!=='ABCDE')return null;return {id:m.n===35?q.id:'633:'+m.n+':recovered-2013-line'+loc[m.n],page:633,number:m.n,line:m.n===35?q.line:loc[m.n],stem:clean(body.slice(0,opts[0].index)),options:opts.map((o,j)=>clean(body.slice(o.index+o[0].length,opts[j+1]?.index??body.length))),letters:['A','B','C','D','E'],original};});
+if(records.every(Boolean)){Object.assign(q,records[0]);for(let x of records.slice(1))if(!qs.some(y=>y.id===x.id))qs.push(x);qs.sort((a,b)=>a.page-b.page||a.line-b.line);}
+})();
