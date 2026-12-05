@@ -173,3 +173,22 @@ if(prior){
 }
 qs.sort((a,b)=>a.page-b.page||a.line-b.line);
 })();
+
+/* March 2021: restore three questions introduced by en-dash numbering. */
+(function(){
+const qs=window.LUTIPS_QUESTIONS,pages=new Map(window.LUTIPS_PAGES||[]);
+for(const [id,p,n,stem,options,letters,parentStem,parentOptions,parentLetters] of [
+['884:116:recovered-2021-line23',884,59,'Paciente COVID, dímero-D de 750 y PaFi en 112 con ARm. Cuál es la conducta adecuada?',['Posición prono','Agrega anticoagulante','Cambia la FiO2'],['D','E','F'],'Tratamiento paciente con insuficiencia cardiaca',['IECA, betabloqueante y espironolactona'],['B']],
+['884:62:recovered-2021-line42',884,63,'Antígeno Carcinoembrionario (CEA)',['Seguimiento para detectar recurrencia luego de resección'],['B'],'Lesiones costrosas en rostro',['Impétigo'],['B']],
+['885:66:recovered-2021-line11',885,67,'Flujo vaginal',['Leucorrea fisiológica'],['B'],'Erupción espalda',['Enfermedad celíaca (dermatitis herpetiforme)'],['B']]
+]){
+const q=qs.find(x=>x.id===id);if(!q)continue;
+const re=new RegExp('^\\s*'+n+'\\s+[–—]\\s*','m');
+const match=q.original.match(re);if(!match)continue;
+const line=(pages.get(p)||'').split(/\r?\n/).findIndex(l=>re.test(l));
+if(line<0)continue;
+if(!qs.some(x=>x.page===p&&x.line===line))qs.push({id:p+':'+n+':recovered-2021-extra',page:p,number:n,line,stem,options,letters,original:q.original.slice(match.index).trim()});
+q.original=q.original.slice(0,match.index).trim();q.stem=parentStem;q.options=parentOptions;q.letters=parentLetters;
+}
+qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
