@@ -65,7 +65,7 @@ assert.doesNotMatch(app.innerHTML,/dash-continue|dash-resume|CONTINUAR PRACTICAN
 assert.doesNotMatch(app.innerHTML,/data-study-bank=/,'Separate bank tabs must be absent');
 assert.deepEqual([...app.innerHTML.matchAll(/data-y="([^"]+)"/g)].map(m=>m[1]),['2008','2013','2015','2019','2021','2022','2023','2024','2025','2026','Por especialidad']);
 assert.match(app.innerHTML,/<strong class="mc-card-value">3807<\/strong>/);
-assert.match(app.innerHTML,/<strong class="mc-card-value">56<\/strong>/);
+assert.match(app.innerHTML,/<strong class="mc-card-value">54<\/strong>/);
 assert.equal(vm.runInContext('integratedExams.reduce((a,e)=>a+e.total,0)',ctx),2174);
 for(const yr of [2008,2013,2015,2019,2021,2022,2023]){vm.runInContext('S.year='+yr+';home()',ctx);assert.match(app.innerHTML,/data-integrated-exam=/);}
 vm.runInContext('S.year="Por especialidad";home()',ctx);
@@ -119,3 +119,20 @@ vm.runInContext('practiceDeficit("archive","lutips-p0786")',ctx);
 assert.match(app.innerHTML,/exam=lutips-p0786&amp;errors=1/);
 assert.equal(vm.runInContext('S.ex',ctx),null);
 console.log('PASS: saved mistakes are counted and both deficit shortcuts open error review');
+// Ordered names, unified 2021, and relocated specialty exams.
+const plan={2008:[85],2013:[164],2015:[100],2019:[100],2021:[145],2022:[100,99,100],2023:[85,91],2024:[92,92,100],2025:[160,100,100],2026:[88,79]};
+for(const [year,sizes] of Object.entries(plan)){
+ vm.runInContext('S.year='+year+';home()',ctx);
+ const cards=[...app.innerHTML.matchAll(/<b class="spec-title">([^<]+)<\/b><\/div><div class="card-stats"><span>(\d+) preguntas/g)];
+ assert.deepEqual(cards.map(m=>m[1]),sizes.map((_,i)=>'Simulacro Choice '+year+(sizes.length>1?'/'+(i+1):'')));
+ assert.deepEqual(cards.map(m=>Number(m[2])),sizes);
+}
+vm.runInContext('S.year="Por especialidad";home()',ctx);
+assert.match(app.innerHTML,/Cirugía 2019/);assert.match(app.innerHTML,/Pediatría 2019/);
+const combined=vm.runInContext('integratedExams.find(e=>e.id==="lutips-p0866")',ctx);
+assert.equal(combined.total,145);
+assert.equal(new Set(combined.buckets.flatMap(b=>b[1].split(','))).size,145);
+assert.equal(vm.runInContext('integratedExams.reduce((n,e)=>n+e.total,0)',ctx),2174);
+vm.runInContext('openIntegratedExam("lutips-p0866")',ctx);
+assert.match(app.innerHTML,/Simulacro Choice 2021/);assert.match(app.innerHTML,/exam=lutips-p0866/);
+console.log('PASS: exact annual names, chronological order, 145 merged questions, specialty relocation and preserved total');

@@ -68,7 +68,8 @@ const other=document.getElementById('othergroup');if(other){other.querySelector(
 const notice=document.querySelector('.notice');if(notice)notice.textContent='Biblioteca de estudio de Medicina. Se excluyen los exámenes de residencia, Examen Único, CABA, los duplicados de examen y las secciones vacías. Las preguntas sin revisión científica completa permanecen sin puntaje. Los registros sin contenido recuperable se muestran como no calificables, separados de las pendientes; no cuentan como claves validadas. El archivo original se conserva fuera de esta vista de estudio.';
 const hint=document.getElementById('matchcount');if(hint)hint.textContent='Buscá entre las páginas disponibles de Medicina.';
 })();
-
+// Proyección de navegación: conserva los IDs de cada pregunta y sus variantes.
+if(window.MED_EXAM_ORGANIZATION){const organized=window.MED_EXAM_ORGANIZATION.organizeSections(window.LUTIPS_SECTIONS,window.LUTIPS_SECTION_BY_QUESTION);window.LUTIPS_SECTIONS=organized.sections;window.LUTIPS_SECTION_BY_QUESTION=organized.assignment;}
 (function(){
 'use strict';
 const pages=(window.LUTIPS_PAGES||[]).slice().sort((a,b)=>a[0]-b[0]);
