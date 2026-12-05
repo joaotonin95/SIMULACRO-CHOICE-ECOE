@@ -8,7 +8,25 @@ const keep=s=>!/(\bunico\b|\bresidencia\b)/.test(norm(s.title))&&!excluded.has(s
 const allowed=new Set(all.filter(keep).map(s=>s.id));
 const boundaries=all.map(s=>{const lines=(byPage.get(s.startPage)||'').split(/\r?\n/),target=norm(s.heading);const m=lines.map((l,i)=>({l:norm(l),i})).filter(x=>x.l===target||target.length>12&&(x.l.startsWith(target)||target.startsWith(x.l)&&x.l.length>15));return {...s,line:m.length===1?m[0].i:null};});
 function sectionAt(page,line){let found=null;for(const s of boundaries){if(page<s.startPage)break;if(page===s.startPage){if(s.line===null)return null;if(line<s.line)break;}found=s.id;}return found;}
-const retained=qs.filter(q=>allowed.has(sectionAt(q.page,q.line)));
+/* Restore two original surgery cases split at thousands separators in lab values. */
+const fragments=new Set();
+for(const [id,fragId,start,end,continuation] of [
+ ['545:34:1795','546:18:1796',4,14,true],
+ ['546:35:1797','546:355:1798',14,27,false]
+]){
+ const q=qs.find(x=>x.id===id),f=qs.find(x=>x.id===fragId);
+ if(!q||!f||f.options.length!==4)continue;
+ const lines=(byPage.get(546)||'').split(/\r?\n/).slice(start,end);
+ const optionLine=lines.findIndex(l=>/^\s*a\)\s+\S/i.test(l));
+ if(optionLine<0)continue;
+ const raw=lines.join('\n').trim();
+ const head=lines.slice(0,optionLine).join(' ').replace(/^\s*35\)\s*/,'').replace(/\s+/g,' ').trim();
+ q.stem=(continuation?q.stem.trim()+' '+head:head);
+ q.original=(continuation?q.original.trim()+'\n'+raw:raw);
+ q.options=f.options.slice();q.letters=['A','B','C','D'];
+ fragments.add(fragId);
+}
+const retained=qs.filter(q=>allowed.has(sectionAt(q.page,q.line))&&!fragments.has(q.id));
 const ids=new Set(retained.map(q=>q.id)),keys=new Set(retained.map(q=>q.page+':'+q.number));
 window.LUTIPS_QUESTIONS=retained;
 window.LUTIPS_REVIEWS=rs.filter(r=>r.questionId?ids.has(r.questionId):keys.has(r.page+':'+r.n));
