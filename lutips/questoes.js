@@ -247,3 +247,19 @@ if(records.every(Boolean)){Object.assign(q,records[0]);for(let x of records.slic
 
 /* 2013: join the original septic arthritis question split at a laboratory reference value. */
 (function(){const qs=window.LUTIPS_QUESTIONS,a=qs.find(q=>q.id==='642:80:2360'),b=qs.find(q=>q.id==='643:11:2361');if(a&&b&&!a.options.length&&b.options.length===5){a.stem=a.stem.trim()+' '+b.stem.trim();a.original=a.original.trim()+'\n'+b.original.trim();a.options=b.options.slice();a.letters=b.letters.slice();qs.splice(qs.indexOf(b),1);}})();
+
+/* 2013: recover separate questions from three concatenated source records. */
+(function(){
+const qs=window.LUTIPS_QUESTIONS,pages=window.LUTIPS_PAGES||[];
+const plans=[['651:30:2405',[0,11,23]],['655:43:2423',[0,14,28,39,59,74]],['657:61:2424',[0,12,20,41,47,60,74,83,91,100,108,121,129,136]]];
+const clean=s=>s.replace(/^\s*\.\s*$/gm,'').replace(/\s+/g,' ').trim();
+for(const [id,starts] of plans){const q=qs.find(x=>x.id===id);if(!q||q.options.length)continue;const lines=q.original.split(/\r?\n/);const records=starts.map((start,i)=>{
+const original=lines.slice(start,starts[i+1]??lines.length).join('\n').trim();
+const ms=[...original.matchAll(/^[ \t]*(?:\(([A-E])\)|([a-e])\.\s*|([a-e])\s+)(?=\S|\s*\S)/gm)];
+const letters=ms.map(m=>(m[1]||m[2]||m[3]).toUpperCase());if(!['ABCD','ABCDE'].includes(letters.join('')))return null;
+const first=lines[start].trim(),loc=pages.filter(([p])=>p>=q.page&&p<=q.page+5).flatMap(([p,t])=>t.split(/\r?\n/).map((l,line)=>({page:p,line,l:l.trim()}))).find(x=>x.l===first);
+const number=i===0?q.number:(Number(first.match(/^(\d+)\s*-/)?.[1])||Number((q.number+i/100).toFixed(2)));
+return {id:i===0?id:id+':split'+i,page:loc?.page??q.page,number,line:loc?.line??q.line+i/100,stem:clean(original.slice(0,ms[0].index)),options:ms.map((m,j)=>clean(original.slice(m.index+m[0].length,ms[j+1]?.index??original.length))),letters,original,sourceNumber:i===0?q.number:(first.match(/^(\d+)\s*-/)?.[1]??null)};
+});if(records.every(Boolean)){Object.assign(q,records[0]);for(const x of records.slice(1))if(!qs.some(y=>y.id===x.id))qs.push(x);}}
+qs.sort((a,b)=>a.page-b.page||a.line-b.line);
+})();
