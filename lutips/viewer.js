@@ -9,7 +9,8 @@ const allowed=new Set(all.filter(keep).map(s=>s.id));
 const boundaries=all.map(s=>{const lines=(byPage.get(s.startPage)||'').split(/\r?\n/),target=norm(s.heading);const m=lines.map((l,i)=>({l:norm(l),i})).filter(x=>x.l===target||target.length>12&&(x.l.startsWith(target)||target.startsWith(x.l)&&x.l.length>15));return {...s,line:m.length===1?m[0].i:null};});
 function sectionAt(page,line){let found=null;for(const s of boundaries){if(page<s.startPage)break;if(page===s.startPage){if(s.line===null)return null;if(line<s.line)break;}found=s.id;}return found;}
 /* Restore two original surgery cases split at thousands separators in lab values. */
-const fragments=new Set();
+// Fragmentos comprobados: no son preguntas independientes. El texto de las páginas y el archivo de índice se conservan.
+const fragments=new Set(['5:1:13','28:1:122','33:5:153','126:1:453','126:3:455','126:5:457','129:5:458','153:3:459']);
 for(const [id,fragId,start,end,continuation] of [
  ['545:34:1795','546:18:1796',4,14,true],
  ['546:35:1797','546:355:1798',14,27,false]
