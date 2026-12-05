@@ -405,3 +405,247 @@ for(const [id,answer,recovered,why,wrong,source,url,sourceId] of rows){const q=q
   ]
 ];
 for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — alternativas no disponibles en el original] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'El archivo conserva el enunciado y el gabarito histórico; las alternativas de estudio son nuevas y no se atribuyen al examen original.'}});}})();
+
+// Tercer bloque: ejercicios complementarios claramente identificados, sin modificar la transcripción.
+(function(){'use strict';const qs=window.LUTIPS_QUESTIONS||[],rs=window.LUTIPS_REVIEWS||[];const rows=[
+  [
+    "549:1:1814",
+    "En la evaluación del sobrecrecimiento bacteriano del intestino delgado (SIBO), ¿qué afirmación es incorrecta?",
+    [
+      "La histología de una biopsia aislada es una prueba específica para confirmar SIBO",
+      "La prueba de aliento puede utilizarse en pacientes seleccionados",
+      "El cultivo cuantitativo de aspirado del intestino delgado puede aportar evidencia directa",
+      "Los síntomas por sí solos no son específicos"
+    ],
+    0,
+    "La histología aislada no cuantifica el sobrecrecimiento. El cultivo de aspirado y las pruebas respiratorias tienen indicaciones y limitaciones.",
+    [
+      "",
+      "Es una herramienta diagnóstica indirecta.",
+      "Permite cuantificar bacterias, aunque es invasivo y puede contaminarse.",
+      "Distensión y diarrea tienen múltiples causas."
+    ],
+    "ACG, Small Intestinal Bacterial Overgrowth",
+    "https://gi.org/topics/small-intestinal-bacterial-overgrowth/"
+  ],
+  [
+    "549:3:1816",
+    "¿Cuál de las siguientes corresponde a una acción de prevención secundaria?",
+    [
+      "Mamografía de rastreo en población elegible",
+      "Saneamiento ambiental",
+      "Vacunación antes de contraer una enfermedad",
+      "Rehabilitación de secuelas de un ACV"
+    ],
+    0,
+    "La prevención secundaria busca detectar enfermedad precozmente para intervenir oportunamente.",
+    [
+      "",
+      "Es prevención primaria.",
+      "Es prevención primaria.",
+      "Es prevención terciaria."
+    ],
+    "CDC, niveles de prevención",
+    "https://stacks.cdc.gov/view/cdc/11422/cdc_11422_DS1.pdf"
+  ],
+  [
+    "550:8:1821",
+    "Paciente de 23 años con ojo rojo unilateral, visión borrosa, dolor 6–7/10, inyección periquerática, córnea clara, miosis con reflejo enlentecido y PIO de 15 mmHg. ¿Diagnóstico más probable?",
+    [
+      "Uveítis anterior aguda",
+      "Conjuntivitis aguda no complicada",
+      "Glaucoma agudo por cierre angular",
+      "Hemorragia subconjuntival aislada"
+    ],
+    0,
+    "Dolor ocular, alteración visual, inyección ciliar y miosis orientan a uveítis anterior. Confirmar con lámpara de hendidura y evaluación oftalmológica urgente.",
+    [
+      "",
+      "No suele provocar miosis ni dolor profundo intenso.",
+      "Habitualmente cursa con PIO elevada, pupila media fija y edema corneal.",
+      "Suele ser indolora y no altera la visión."
+    ],
+    "Merck Manual, Overview of Uveitis",
+    "https://www.merckmanuals.com/professional/eye-disorders/uveitis-and-related-disorders/overview-of-uveitis"
+  ],
+  [
+    "550:12:1825",
+    "Varón de 62 años con EPOC, VEF1 42%, aumento de disnea y expectoración mucopurulenta durante 48 h, SatO2 90%, sin condensación radiográfica. ¿Conducta respecto de antibióticos?",
+    [
+      "Considerar antibiótico como amoxicilina-clavulánico según riesgo, alergias y resistencia local",
+      "No indicar antibióticos en ninguna exacerbación sin infiltrado",
+      "Indicar antibiótico durante un mes a todos los pacientes",
+      "Usar antifúngico como primera elección"
+    ],
+    0,
+    "La disnea y la purulencia apoyan antibioticoterapia según gravedad y riesgo. La ausencia de infiltrado no excluye exacerbación bacteriana. Individualizar la duración, habitualmente corta.",
+    [
+      "",
+      "La indicación no depende de demostrar neumonía radiológica.",
+      "No se recomienda un mes sistemáticamente.",
+      "No hay datos de infección fúngica."
+    ],
+    "GOLD, recomendaciones sobre exacerbaciones; revisión 2026",
+    "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1952056/full"
+  ],
+  [
+    "551:15:1828",
+    "Varón de 35 años con bulto inguinal asintomático y examen compatible con hernia inguinal. ¿Qué afirmación es incorrecta?",
+    [
+      "La ecografía es obligatoria para toda hernia clínicamente evidente",
+      "El diagnóstico puede establecerse clínicamente",
+      "En varones asintomáticos seleccionados puede considerarse vigilancia",
+      "Dolor intenso e irreductibilidad requieren evaluación urgente"
+    ],
+    0,
+    "Las imágenes se reservan para dudas diagnósticas. La vigilancia es una opción en determinados varones asintomáticos con información sobre signos de alarma.",
+    [
+      "",
+      "El examen físico es el método inicial habitual.",
+      "Es una estrategia aceptada con decisión compartida.",
+      "Puede indicar incarceración o estrangulación."
+    ],
+    "NIDDK, Inguinal Hernia",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+  ],
+  [
+    "551:19:1832",
+    "Mujer de 23 años con epilepsia y anticonceptivos orales combinados. Si el tipo de crisis permite elegir entre estas opciones, ¿qué fármaco evita la inducción enzimática que reduce la eficacia anticonceptiva?",
+    [
+      "Levetiracetam",
+      "Carbamazepina",
+      "Fenitoína",
+      "Fenobarbital"
+    ],
+    0,
+    "Levetiracetam no es un inductor enzimático relevante. La selección depende del tipo de epilepsia y del contexto reproductivo; los estrógenos pueden disminuir concentraciones de lamotrigina.",
+    [
+      "",
+      "Induce enzimas y puede reducir eficacia anticonceptiva.",
+      "Es inductor enzimático.",
+      "Es inductor enzimático."
+    ],
+    "NICE NG217, Principles of treatment",
+    "https://www.nice.org.uk/guidance/ng217/chapter/principles-of-treatment-safety-monitoring-and-withdrawal"
+  ],
+  [
+    "551:20:1833",
+    "Varón de 28 años con traumatismo craneoencefálico grave y politraumatismo. ¿Conducta inicial más adecuada?",
+    [
+      "Evaluación primaria ABCDE con protección cervical y control inmediato de hemorragias críticas",
+      "Tomografía sin estabilización previa",
+      "Examen ortopédico completo antes de asegurar vía aérea",
+      "Esperar laboratorio para reanimar"
+    ],
+    0,
+    "La evaluación primaria identifica y trata amenazas vitales. Evitar hipoxia e hipotensión en el TCE grave. Integrar las imágenes cuando el estado lo permita.",
+    [
+      "",
+      "No debe retrasar intervenciones vitales.",
+      "El examen secundario no precede a estabilización.",
+      "No se demoran intervenciones urgentes por resultados."
+    ],
+    "NICE NG39, Major trauma",
+    "https://www.nice.org.uk/guidance/ng39/chapter/Recommendations"
+  ],
+  [
+    "552:24:1837",
+    "Paciente de 45 años con DM2, fiebre, mialgias, cefalea retroocular, dolor abdominal intenso, petequias, leucopenia de 3200/mm³ y plaquetas de 70.000/mm³. En contexto epidemiológico compatible, ¿diagnóstico más probable?",
+    [
+      "Dengue con signos de alarma",
+      "Influenza no complicada",
+      "Faringitis estreptocócica no complicada",
+      "Rinitis alérgica"
+    ],
+    0,
+    "El síndrome febril con cefalea retroocular, exantema, leucopenia y trombocitopenia orienta a dengue. El dolor abdominal intenso es signo de alarma; exige evaluación urgente, vigilancia y confirmación según fase.",
+    [
+      "",
+      "No explica adecuadamente el conjunto de hallazgos.",
+      "No hay síndrome faríngeo característico.",
+      "No causa este síndrome febril sistémico."
+    ],
+    "Ministerio de Salud de Argentina, Dengue",
+    "https://www.argentina.gob.ar/salud/dengue"
+  ],
+  [
+    "552:25:1838",
+    "¿A qué tipo de diseño epidemiológico corresponde un estudio de casos y controles?",
+    [
+      "Observacional analítico, selecciona participantes por presencia o ausencia del desenlace y compara exposiciones",
+      "Transversal descriptivo de prevalencia",
+      "Ensayo aleatorizado",
+      "Cohorte que parte de la exposición y evalúa incidencia"
+    ],
+    0,
+    "Los casos y controles se seleccionan según el desenlace; se comparan exposiciones. La medida típica es la odds ratio.",
+    [
+      "",
+      "El transversal mide exposición y desenlace en una población definida en un momento o período.",
+      "El ensayo asigna una intervención.",
+      "La cohorte parte de la exposición o población en riesgo."
+    ],
+    "CDC, Field Epi Manual",
+    "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+  ],
+  [
+    "552:30:1843",
+    "Adulto de 40 años con dispepsia no investigada, sin signos de alarma ni riesgo elevado de cáncer gástrico. ¿Conducta inicial habitual según ACG/CAG?",
+    [
+      "Prueba no invasiva de H. pylori y tratamiento si es positiva; valorar IBP si negativa o persistencia",
+      "Endoscopia obligatoria en todos los pacientes",
+      "Tomografía toracoabdominal sistemática",
+      "Antibióticos empíricos sin confirmar infección"
+    ],
+    0,
+    "En menores de 60 años de riesgo promedio se recomienda investigar H. pylori y tratar si se detecta; valorar IBP. La endoscopia se individualiza por edad, riesgo y evolución.",
+    [
+      "",
+      "No es obligatoria universalmente.",
+      "No es estudio rutinario.",
+      "Se recomienda confirmar infección."
+    ],
+    "ACG/CAG, Management of Dyspepsia",
+    "https://gi.org/guideline/management-of-dyspepsia/"
+  ],
+  [
+    "552:32:1845",
+    "¿Cuál no es un síntoma cardinal definitorio de dispepsia funcional, aunque puede coexistir?",
+    [
+      "Pirosis retroesternal",
+      "Plenitud posprandial",
+      "Saciedad precoz",
+      "Dolor epigástrico"
+    ],
+    0,
+    "La pirosis es característica de reflujo. Los síntomas cardinales de dispepsia incluyen plenitud posprandial, saciedad precoz, dolor y ardor epigástrico.",
+    [
+      "",
+      "Es un síntoma cardinal.",
+      "Es un síntoma cardinal.",
+      "Es un síntoma cardinal."
+    ],
+    "ACG/CAG, Management of Dyspepsia",
+    "https://gi.org/guideline/management-of-dyspepsia/"
+  ],
+  [
+    "582:69:2032",
+    "En pacientes con sospecha de dengue, ¿cuáles son condiciones que requieren valoración especial por riesgo de complicaciones?",
+    [
+      "Embarazo",
+      "Edades extremas, especialmente lactantes y adultos mayores",
+      "Comorbilidades como diabetes o hipertensión",
+      "Todas las anteriores"
+    ],
+    3,
+    "Embarazo, edades extremas y comorbilidades requieren evaluación individualizada. Se aclara la opción B histórica, que decía literalmente 'Mayor o menor a un año'.",
+    [
+      "Es una condición relevante, pero no la única.",
+      "Son condiciones relevantes, pero no las únicas.",
+      "Son condiciones relevantes, pero no las únicas.",
+      ""
+    ],
+    "Ministerio de Salud de Argentina, Dengue",
+    "https://www.argentina.gob.ar/salud/dengue"
+  ]
+];for(const [id,stem,options,correct,why,ex,source,url] of rows){const q=qs.find(x=>x.id===id);if(!q)throw new Error('Missing '+id);if(rs.some(r=>r.questionId===id||(!r.questionId&&r.page===q.page&&r.n===q.number)))continue;if(options.length!==4||ex.length!==4||ex.some((v,i)=>i!==correct&&!v.trim()))throw new Error('Incomplete '+id);rs.push({page:q.page,n:q.number,questionId:id,status:'validado',answer:'ABCD'[correct],stem:'[Ejercicio complementario — versión de estudio] '+stem,options,why,wrong:Object.fromEntries(ex.map((v,i)=>['ABCD'[i],v]).filter(([l])=>l!=='ABCD'[correct])),source,url,verified:'2026-12-05',referenceChecked:true,variant:'complementario-manual-dic2026',originalReview:{stem:q.original,options:q.options,why:'Se conserva el original; esta versión de estudio no se atribuye al examen original.'}});}})();
